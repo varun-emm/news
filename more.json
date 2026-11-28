@@ -1,68 +1,47 @@
 {
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T03:49:11+05:30",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T03:49:07+05:30",
  "stories": [
   {
-   "id": "2026-11-28-x1",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Canada",
-   "emoji": "⚖️",
-   "stat": "Upheld",
-   "statLabel": "Quebec's religious symbols ban",
-   "headline": "Canada's top court largely upholds Quebec's religious symbols ban",
+   "id": "2026-11-29-x1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🧹",
+   "stat": "39",
+   "statLabel": "live-out workers interviewed",
+   "headline": "Report finds migrant domestic workers in Bengaluru struggle to save",
    "body": [
-    "Canada's Supreme Court left in place Quebec's ban on teachers, police and some public workers wearing religious symbols at work.",
-    "The ban covers items such as hijabs and turbans.",
-    "The court struck down a face-uncovering rule for elected members."
+    "A study of migrant domestic workers in Bengaluru found many get no monthly leave and little savings.",
+    "Basics like rent, water and power eat 38% of their income.",
+    "27 of 39 workers share a single room with three or more people."
    ],
    "joke": "",
-   "vc": "Hiring rules affect who can work in public jobs.",
-   "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban",
-   "linkLabel": "Al Jazeera",
-   "color": "#374151",
+   "vc": "Fair pay rules would help a workforce many homes depend on.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/little-savings-poor-working-conditions-report-documents-plight-of-migrant-domestic-workers-in-bengaluru/article71754153.ece",
+   "linkLabel": "The Hindu",
+   "color": "#065f46",
    "font": "news"
   },
   {
-   "id": "2026-11-28-x2",
-   "section": "india",
-   "source": "Inc42",
-   "kicker": "Payments",
-   "emoji": "💳",
-   "stat": "25",
-   "statLabel": "circulars merged into one",
-   "headline": "RBI merges 25 card payment rules into one framework",
-   "body": [
-    "The RBI combined 25 circulars on debit, credit and prepaid cards into a single framework.",
-    "Token service providers must get annual security audits and file monthly reports.",
-    "Card issuers are told to avoid restrictive network deals."
-   ],
-   "joke": "Rulebook diet: 25 into 1.",
-   "vc": "Simpler rules cut compliance costs for card issuers and fintechs.",
-   "url": "https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/",
-   "linkLabel": "Inc42",
-   "color": "#6d28d9",
-   "font": "finance"
-  },
-  {
-   "id": "2026-11-28-x3",
+   "id": "2026-11-29-x2",
    "section": "india",
    "source": "The Hindu",
    "kicker": "Karnataka",
-   "emoji": "💊",
-   "stat": "53",
-   "statLabel": "private drug labs in Karnataka",
-   "headline": "Karnataka wants a national portal to track substandard medicines",
+   "emoji": "⛽",
+   "stat": "7 days",
+   "statLabel": "to explain discrepancies",
+   "headline": "Karnataka issues notice to IOCL's Bengaluru terminal over ethanol measurements",
    "body": [
-    "Karnataka's drugs controller called for a national portal tracking substandard medicines.",
-    "It would pool results from government and private testing labs.",
-    "Karnataka has about 53 private drug-testing labs."
+    "Karnataka served a show-cause notice on Indian Oil over measurement gaps in ethanol and petrol at its Devanagonthi terminal.",
+    "IOCL has seven days to respond.",
+    "The terminal is in Bengaluru."
    ],
-   "joke": "Tracking bad pills, nationally.",
-   "vc": "Better data helps pull unsafe medicines from shelves faster.",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-seeks-national-portal-to-track-substandard-drugs/article71747077.ece",
+   "joke": "Measuring fuel: harder than it looks, apparently.",
+   "vc": "Accurate fuel blending checks protect consumers and tax revenue.",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-serves-show-cause-notice-to-iocl-terminal-in-bengaluru-over-ethanol-measurement-discrepancies/article71751423.ece",
    "linkLabel": "The Hindu",
-   "color": "#065f46",
+   "color": "#c2410c",
    "font": "news"
   }
  ]

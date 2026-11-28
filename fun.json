@@ -1,224 +1,230 @@
 {
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T03:49:11+05:30",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T03:49:07+05:30",
  "items": [
   {
-   "id": "2026-11-28-fw1",
+   "id": "2026-11-29-fw1",
    "type": "fashion",
-   "source": "GQ UK",
-   "emoji": "🎾",
-   "color": "#1e3a8a",
-   "headline": "Carlos Alcaraz celebrated his ATP Finals win in a gold Rolex",
-   "caption": "A yellow-gold Daytona with a meteorite dial.",
+   "source": "Highsnobiety",
+   "emoji": "⛳",
+   "color": "#7c2d12",
+   "headline": "The best golf clothes don't look like golf clothes",
+   "caption": "Pierre Golf makes clothes that just happen to work on the course.",
    "body": [
-    "It's worth around £40,000.",
-    "He also wore it when he won Wimbledon.",
-    "Style lesson: a lucky watch is a great watch."
+    "Golf clothing has rarely been seen as cool.",
+    "This label wants to change that.",
+    "How to wear it: a knit polo with pleated trousers."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/carlos-alcaraz-rolex-watch-atp-finals-23-11-2026",
-   "linkLabel": "GQ UK",
+   "url": "https://www.highsnobiety.com/p/pierre-golf-brand/",
+   "linkLabel": "Highsnobiety",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b042c8980066a5bf95a136b/16:9/w_1280,c_limit/091-Alcarez-Rolex.jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/carlos-alcaraz-rolex-watch-atp-finals-23-11-2026",
+    "url": "https://www.highsnobiety.com/static-assets/dato/1795452446-pierre-golf.jpg",
+    "credit": "Highsnobiety",
+    "creditUrl": "https://www.highsnobiety.com/p/pierre-golf-brand/",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-11-28-fw2",
-   "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🏆",
-   "color": "#14532d",
-   "headline": "Vogue's Best Dressed People of 2026",
-   "caption": "An unranked list of the year's 50 best dressed.",
-   "body": [
-    "Athletes, actors and couples all made it.",
-    "Vogue calls it highly subjective.",
-    "Style lesson: confidence is the common thread."
-   ],
-   "url": "https://www.vogue.com/article/best-dressed-2026",
-   "linkLabel": "Vogue",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b046a2bad27bb6008907d16/16:9/w_1280,c_limit/0d09d8ed-20f5-4b5d-94dd-b412d8f53314.mov",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/best-dressed-2026",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-11-28-fw3",
-   "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🧥",
-   "color": "#581c87",
-   "headline": "Hailey Bieber's jacket collection keeps growing",
-   "caption": "Opera coats, leathers and trenches in New York.",
-   "body": [
-    "On November 17 she wore a Phoebe Philo shaggy jacket.",
-    "Vogue calls it a post-quiet-luxury era.",
-    "Style lesson: let the coat be the outfit."
-   ],
-   "url": "https://www.vogue.com/article/hailey-biebers-it-jacket-wardrobe-is-becoming-untenable-2026-11-21",
-   "linkLabel": "Vogue",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b017d2a028838831446b4ad/16:9/w_1280,c_limit/BGUS_3745854_003.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/hailey-biebers-it-jacket-wardrobe-is-becoming-untenable-2026-11-21",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-11-28-fw4",
-   "type": "fashion",
-   "source": "Robb Report",
-   "emoji": "💰",
-   "color": "#9f1239",
-   "headline": "An F.P. Journe sells for $11 million in Paris",
-   "caption": "The most expensive watch ever auctioned in France.",
-   "body": [
-    "It's a Tourbillon Souverain 'Souscription'.",
-    "It sold at Bonhams Paris.",
-    "Style lesson: independent watchmakers are the new blue chips."
-   ],
-   "url": "https://robbreport.com/style/watch-collector/f-p-journe-most-expensive-watch-auctioned-france-1238851766/",
-   "linkLabel": "Robb Report",
-   "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/11/f-p-journe-tourbillon-souverain-souscription.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/watch-collector/f-p-journe-most-expensive-watch-auctioned-france-1238851766/",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-11-28-fw5",
-   "type": "fashion",
-   "source": "Dazed",
-   "emoji": "📿",
-   "color": "#0f766e",
-   "headline": "Wooden tile bracelets are the underground's new favourite",
-   "caption": "Rappers like fakemink and Lil Uzi Vert are stacking them.",
-   "body": [
-    "Paris brand 1199 is at the centre of the hype.",
-    "The style comes from religious souvenir shops.",
-    "How to wear it: stack a few on one wrist."
-   ],
-   "url": "https://www.dazeddigital.com/fashion/article/71332/1/the-undergrounds-new-favourite-accessory-is-a-bracelet",
-   "linkLabel": "Dazed",
-   "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/0-437-3000-2000/azure/dazed-prod/1450/9/1459210.jpg",
-    "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71332/1/the-undergrounds-new-favourite-accessory-is-a-bracelet",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-11-28-fw6",
+   "id": "2026-11-29-fw2",
    "type": "fashion",
    "source": "WWD",
-   "emoji": "🗻",
-   "color": "#78350f",
-   "headline": "White Mountaineering names a new creative director",
-   "caption": "Alessandro Pungetti, longtime C.P. Company head designer.",
+   "emoji": "🛌",
+   "color": "#1e3a8a",
+   "headline": "Pyjama-maker Derek Rose launches everyday menswear",
+   "caption": "The 100-year-old British brand adds ready-to-wear for men.",
    "body": [
-    "He succeeds founder Yosuke Aizawa after 20 years.",
-    "His first collection is Fall 2027 in Paris.",
-    "Style lesson: technical outerwear is here to stay."
+    "Selena Gomez wore its satin pyjamas in Paris.",
+    "The new clothes are just as soft.",
+    "How to wear it: silk shirt, wide trousers."
    ],
-   "url": "https://wwd.com/menswear-news/mens-designer-luxury/white-mountaineering-creative-director-alessandro-pungetti-1239420982/",
+   "url": "https://wwd.com/menswear-news/mens-lifestyle/luxury-pajama-maker-derek-rose-new-collection-menswear-soft-1239429258/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/11/3N1A6670-copy.jpg?crop=0px%2C1859px%2C4535px%2C2537px&resize=1000%2C563",
+    "url": "https://wwd.com/wp-content/uploads/2026/11/20260811_Derek_Rose_0416_FINAL_Resized.jpg?crop=0px%2C609px%2C5149px%2C2886px&resize=1000%2C563",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/white-mountaineering-creative-director-alessandro-pungetti-1239420982/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-lifestyle/luxury-pajama-maker-derek-rose-new-collection-menswear-soft-1239429258/",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-11-28-fw7",
+   "id": "2026-11-29-fw3",
    "type": "fashion",
-   "source": "GQ",
-   "emoji": "🎬",
-   "color": "#334155",
-   "headline": "'The Thomas Crown Affair' is an essential menswear movie",
-   "caption": "GQ looks back at Steve McQueen's 1968 style ahead of the reboot.",
+   "source": "Dazed",
+   "emoji": "🚬",
+   "color": "#14532d",
+   "headline": "Charli xcx, Connor Storrie and ROSÉ star for Saint Laurent",
+   "caption": "The house marks 60 years of Le Smoking.",
    "body": [
-    "The 1999 remake is worth watching for the suits.",
-    "Michael B. Jordan leads the new one.",
-    "Style lesson: suede desert boots with a suit."
+    "Anthony Vaccarello left after a golden SS27 show.",
+    "His successor hasn't been named yet.",
+    "Style lesson: a tuxedo works on anyone."
    ],
-   "url": "https://www.gq.com/story/thomas-crown-affair-michael-b-jordan-reboot-menswear",
-   "linkLabel": "GQ",
+   "url": "https://www.dazeddigital.com/fashion/article/71397/1/charli-xcx-connor-storrie-and-rose-are-le-smoking-hot-for-saint-laurent",
+   "linkLabel": "Dazed",
    "image": {
-    "url": "https://media.gq.com/photos/6afb4616f5263b44744a7e3c/16:9/w_1280,c_limit/Thomas-Crown-Affair-Lede%20(1).jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/thomas-crown-affair-michael-b-jordan-reboot-menswear",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-11-28-f1",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🎨",
-   "color": "#9a3412",
-   "headline": "Street art at intersections may make drivers safer",
-   "caption": "Studies found fewer crashes where colourful pavement art and safety changes went in.",
-   "body": [
-    "Injury crashes dropped 29% at the average intersection studied.",
-    "Researchers say the road changes also helped."
-   ],
-   "url": "https://www.goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find/",
-   "linkLabel": "GNN",
-   "embed": false
-  },
-  {
-   "id": "2026-11-28-f2",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "📦",
-   "color": "#1e40af",
-   "headline": "A vending machine lets volunteers anywhere help homeless people",
-   "caption": "Tulsa's 'BeSeen Machine' connects users to virtual volunteers by phone.",
-   "body": [
-    "It hands out blankets, meals and even dog food.",
-    "The BeHeard Movement started six years ago."
-   ],
-   "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-   "linkLabel": "GNN",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-BeHeard-Movement-via-Instagram.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
+    "url": "https://images-prod.dazeddigital.com/1200/203-0-2063-1375/azure/dazed-prod/1450/9/1459977.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71397/1/charli-xcx-connor-storrie-and-rose-are-le-smoking-hot-for-saint-laurent",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-11-28-f3",
+   "id": "2026-11-29-fw4",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "📸",
+   "color": "#581c87",
+   "headline": "Photos from Shanghai's Nu China club scene",
+   "caption": "A youth movement remixing global music through a local lens.",
+   "body": [
+    "Young people use VPNs to find international influences.",
+    "'It's based on the internet, but super local,' says rapper Billionhappy.",
+    "Style lesson: borrow widely, wear it your way."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71379/1/photos-nu-china-style-shanghai-underground-clubs-live-from-earth-street-style",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/0-563-1837-1224/azure/dazed-prod/1450/9/1459728.jpeg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71379/1/photos-nu-china-style-shanghai-underground-clubs-live-from-earth-street-style",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-11-29-fw5",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🖼️",
+   "color": "#9f1239",
+   "headline": "MoMA PS1 plans a Latin American fashion exhibition",
+   "caption": "'Malvestir' opens April 22, 2027, with 20 artists and designers.",
+   "body": [
+    "Willy Chavarria and Luar's Raul Lopez are taking part.",
+    "It explores identity, class and power in dress.",
+    "Style lesson: clothes tell your story."
+   ],
+   "url": "https://www.vogue.com/article/moma-ps1-malvestir-exhibition-new-york-announcement",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6afeff88a053989b1bd9c6c9/16:9/w_1280,c_limit/1.62854_CFA_Syncretism_..jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/moma-ps1-malvestir-exhibition-new-york-announcement",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-29-fw6",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "👖",
+   "color": "#0f766e",
+   "headline": "Charles Melton is still the king of gigantic pants",
+   "caption": "He keeps wearing one huge pair after another this fall.",
+   "body": [
+    "His run started at the Academy Gala in October.",
+    "GQ put him on its best pants list in 2024.",
+    "How to wear it: wide trousers, fitted top."
+   ],
+   "url": "https://www.gq.com/story/charles-melton-big-pants-11-18-2026",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6afdba4ab568e285d263791e/16:9/w_1280,c_limit/1117-Charles-Melton-Pants-Lede-1.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/charles-melton-big-pants-11-18-2026",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-29-fw7",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🍕",
+   "color": "#78350f",
+   "headline": "Studio Underd0g's boldest watch yet",
+   "caption": "The British indie brand puts out a moonphase calendar watch.",
+   "body": [
+    "It's known for bright, food-themed designs.",
+    "The new watch is the 04SERIES.",
+    "Style lesson: fun can still be serious watchmaking."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/studio-underd0g-04series-17-11-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6afb382c363975b12843bad5/16:9/w_1280,c_limit/057-Underdog-watch.gif",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/studio-underd0g-04series-17-11-26",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-29-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏺",
-   "color": "#7c2d12",
-   "headline": "Roman glass found in a nomad noble's tomb in Mongolia",
-   "caption": "A Xiongnu tomb held a Roman glass cup and a silver-and-crystal pendant.",
+   "emoji": "🪙",
+   "color": "#a16207",
+   "headline": "'Worthless' coins in a shoebox sell for $36,000",
+   "caption": "Twelve Chinese coins expected to fetch $250 sparked a bidding war in England.",
    "body": [
-    "It shows how far Silk Road trade reached.",
-    "The Xiongnu linked Rome, Han China and Korea."
+    "Two Chinese bidders battled at Hansons Auctioneers in Kent.",
+    "The room applauded when the hammer fell."
    ],
-   "url": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+   "url": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/An-aerial-view-of-the-tomb-credit-National-Museum-of-Korea.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Chinese-coins-Hansons-Auctioneers-via-SWNS-cropped.jpeg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+    "creditUrl": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-11-29-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🧠",
+   "color": "#1e40af",
+   "headline": "Tiny 'BrainBots' carry medicine into the brain, then dissolve",
+   "caption": "Caltech scientists built nano-robots that cross the blood-brain barrier.",
+   "body": [
+    "They worked in tests on mice.",
+    "They could help treat brain disorders and cancer."
+   ],
+   "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-11-29-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🍌",
+   "color": "#ca8a04",
+   "headline": "A boy in a banana suit is cheering up a small Indiana town",
+   "caption": "'Banana Man' bikes around Linton handing out smiley-banana cards.",
+   "body": [
+    "People honk, wave and stop for photos.",
+    "There are even Banana Man T-shirts now."
+   ],
+   "url": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
     "preview": true
    },
    "embed": true
