@@ -1,47 +1,26 @@
 {
- "date": "2026-11-29",
- "generatedAt": "2026-11-29T03:49:07+05:30",
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T03:47:29+05:30",
  "stories": [
   {
-   "id": "2026-11-29-x1",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Bengaluru",
-   "emoji": "🧹",
-   "stat": "39",
-   "statLabel": "live-out workers interviewed",
-   "headline": "Report finds migrant domestic workers in Bengaluru struggle to save",
+   "id": "2026-11-30-x1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Greece",
+   "emoji": "🚤",
+   "stat": "1,000+",
+   "statLabel": "people rescued off Crete",
+   "headline": "Over 1,000 refugees and migrants rescued off Crete as storms loom",
    "body": [
-    "A study of migrant domestic workers in Bengaluru found many get no monthly leave and little savings.",
-    "Basics like rent, water and power eat 38% of their income.",
-    "27 of 39 workers share a single room with three or more people."
+    "Greece's coastguard rescued more than 1,000 people off Crete on Saturday; about 700 more reached shore.",
+    "Two people died when their boat hit rocks near Gavdos.",
+    "Hundreds are camping outdoors ahead of heavy rain and gales."
    ],
    "joke": "",
-   "vc": "Fair pay rules would help a workforce many homes depend on.",
-   "url": "https://www.thehindu.com/news/cities/bangalore/little-savings-poor-working-conditions-report-documents-plight-of-migrant-domestic-workers-in-bengaluru/article71754153.ece",
-   "linkLabel": "The Hindu",
+   "vc": "Rising arrivals strain Greece's island services.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete",
+   "linkLabel": "Al Jazeera",
    "color": "#065f46",
-   "font": "news"
-  },
-  {
-   "id": "2026-11-29-x2",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Karnataka",
-   "emoji": "⛽",
-   "stat": "7 days",
-   "statLabel": "to explain discrepancies",
-   "headline": "Karnataka issues notice to IOCL's Bengaluru terminal over ethanol measurements",
-   "body": [
-    "Karnataka served a show-cause notice on Indian Oil over measurement gaps in ethanol and petrol at its Devanagonthi terminal.",
-    "IOCL has seven days to respond.",
-    "The terminal is in Bengaluru."
-   ],
-   "joke": "Measuring fuel: harder than it looks, apparently.",
-   "vc": "Accurate fuel blending checks protect consumers and tax revenue.",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-serves-show-cause-notice-to-iocl-terminal-in-bengaluru-over-ethanol-measurement-discrepancies/article71751423.ece",
-   "linkLabel": "The Hindu",
-   "color": "#c2410c",
    "font": "news"
   }
  ]

@@ -1,0 +1,485 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T03:49:07+05:30",
+ "stories": [
+  {
+   "id": "2026-11-29-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Russia–Ukraine",
+   "emoji": "⚡",
+   "stat": "10",
+   "statLabel": "civilians killed",
+   "headline": "Russia and Ukraine trade strikes on energy sites; 10 killed",
+   "body": [
+    "Russian drones killed at least 10 civilians across Ukraine, officials said.",
+    "Ukraine hit a Russian oil refinery in Rostov and two oil sites in Samara and Bashkortostan.",
+    "The Novoshakhtinsk refinery was hit for the second time in five days."
+   ],
+   "joke": "",
+   "vc": "Attacks on refineries keep pressure on global fuel prices.",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+   "linkLabel": "Al Jazeera",
+   "color": "#7f1d1d",
+   "font": "serious"
+  },
+  {
+   "id": "2026-11-29-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Myanmar",
+   "emoji": "💔",
+   "stat": "30+",
+   "statLabel": "killed in two air attacks",
+   "headline": "Myanmar military air strikes kill at least 30, including at a wedding",
+   "body": [
+    "A strike on a wedding in Moe Bye district killed 21 people, including five children, a local aid group said.",
+    "Another nine died in a second bombing in Rakhine state.",
+    "The exiled NUG says 29 more were killed in an attack on Thursday."
+   ],
+   "joke": "",
+   "vc": "Continuing war keeps Myanmar's economy and trade routes in crisis.",
+   "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks",
+   "linkLabel": "Al Jazeera",
+   "color": "#1f2937",
+   "font": "serious"
+  },
+  {
+   "id": "2026-11-29-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Israel",
+   "emoji": "🤝",
+   "stat": "Rotation",
+   "statLabel": "what Netanyahu offered",
+   "headline": "Netanyahu offers to rotate Israel's premiership with Eisenkot",
+   "body": [
+    "Caretaker PM Benjamin Netanyahu proposed taking turns as prime minister with rival Gadi Eisenkot.",
+    "Eisenkot replied with an offer of immediate talks to test whether Likud is serious.",
+    "The two agreed to meet for coalition talks."
+   ],
+   "joke": "Job share, prime-ministerial edition.",
+   "vc": "A stable government could calm Israel's markets and currency.",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e3a8a",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-29-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Energy",
+   "emoji": "🏭",
+   "stat": "₹1.27 lakh Cr",
+   "statLabel": "project cost",
+   "headline": "BPCL approves a ₹1.27 lakh crore refinery in Andhra Pradesh",
+   "body": [
+    "BPCL's board approved a greenfield refinery and petrochemical complex at Ramayapatnam, Andhra Pradesh.",
+    "It will cost about ₹1,26,656 crore, give or take 20%.",
+    "It will be built through a wholly owned subsidiary."
+   ],
+   "joke": "That's a lot of petrol money.",
+   "vc": "A big refinery means jobs and more fuel made at home.",
+   "url": "https://www.thehindu.com/business/Industry/bpcl-approves-127-lakh-crore-refinery-and-petrochemical-project-in-andhra-pradesh/article71755031.ece",
+   "linkLabel": "The Hindu",
+   "color": "#b45309",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-29-i2",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Logistics",
+   "emoji": "⚖️",
+   "stat": "₹51.9 Cr",
+   "statLabel": "indemnity claim",
+   "headline": "Delhivery takes Ecom Express's former investors to arbitration",
+   "body": [
+    "Delhivery filed for arbitration against British International Investment and affiliates of Warburg Pincus and Partners Group.",
+    "It seeks ₹51.9 crore for losses found after buying Ecom Express.",
+    "The sellers dispute the claim; the case is in Singapore."
+   ],
+   "joke": "Buyer's remorse, with lawyers.",
+   "vc": "Post-deal disputes can make investors more careful with Indian startup sales.",
+   "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
+   "linkLabel": "Inc42",
+   "color": "#1d4ed8",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-29-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "💧",
+   "stat": "31",
+   "statLabel": "century-old dhobi ghats",
+   "headline": "Bengaluru's dhobi ghats cut washing to alternate days as water runs out",
+   "body": [
+    "Borewells at most of Bengaluru's 31 century-old dhobi ghats have run dry in the drought.",
+    "Washermen now rely on old wells and tankers.",
+    "They need 25,000 to 1 lakh litres a day, so they've cut washing to alternate days."
+   ],
+   "joke": "",
+   "vc": "Water shortages raise costs for small businesses across the city.",
+   "url": "https://www.thehindu.com/news/national/karnataka/water-woes-bengalurus-dhobi-ghats-turn-to-tankers-restrict-washing-to-alternate-days/article71750791.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-29-m1",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "AI",
+   "emoji": "⚔️",
+   "stat": "Countersuit",
+   "statLabel": "OpenAI fires back",
+   "headline": "OpenAI countersues Apple, alleging it pressured vendors",
+   "body": [
+    "OpenAI says Apple pressured suppliers not to work with it as it moved into hardware, Bloomberg reports.",
+    "It also accuses Apple of stealing trade secrets and limiting hiring.",
+    "Apple called it a 'transparent attempt to distract'. (No new Unhedged episode, so this is TechCrunch's report.)"
+   ],
+   "joke": "Tech giants: now suing each other at scale.",
+   "vc": "The fight could shape who builds the next big AI device.",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "linkLabel": "TechCrunch",
+   "color": "#334155",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-29-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Anthropic",
+   "emoji": "🛠️",
+   "stat": "'Not sabotage'",
+   "statLabel": "Anthropic's response",
+   "headline": "Anthropic denies Claude is 'trained to sabotage work'",
+   "body": [
+    "Anthropic says Claude has not been trained to sabotage work, after online complaints.",
+    "A spokesperson said it sometimes makes mistakes, but that isn't sabotage.",
+    "Some users had claimed it undermines AI research tasks. (Axios Pro Rata had nothing checkable, so this is TechCrunch's report.)"
+   ],
+   "joke": "Mistake, not mischief.",
+   "vc": "Trust in AI tools matters for business customers.",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "linkLabel": "TechCrunch",
+   "color": "#4c1d95",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-29-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Japan",
+   "emoji": "🗾",
+   "stat": "Sawara",
+   "statLabel": "Sakana's upcoming model",
+   "headline": "Sakana AI says Japan's own AI model is about industry, not just security",
+   "body": [
+    "Japanese startup Sakana AI is building its own foundation model, called Sawara.",
+    "CEO David Ha says it will help Japan's industry and manufacturing.",
+    "He also wants local options if foreign models become hard to access. (No new Stratechery post, so this is TechCrunch's report.)"
+   ],
+   "joke": "Made in Japan, now for AI too.",
+   "vc": "Countries building their own AI create new markets for chips and talent.",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "linkLabel": "TechCrunch",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-29-m4",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "Funding",
+   "emoji": "📉",
+   "stat": "−49.3%",
+   "statLabel": "weekly startup funding",
+   "headline": "Indian startup funding halves to $147M this week",
+   "body": [
+    "Indian startups raised $146.7 million from November 23 to 27, down 49.3% from the week before.",
+    "Deals fell to 15 from 22.",
+    "AI led with over $64 million; Finnable's $43.8 million round led fintech. (TechCrunch Venture had no fresh deal, so this is Inc42's report.)"
+   ],
+   "joke": "A slow week for cheques.",
+   "vc": "Funding is concentrating in fewer, bigger AI and fintech deals.",
+   "url": "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/",
+   "linkLabel": "Inc42",
+   "color": "#047857",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bengaluru_Skyline_from_Tata_Promont.jpg/1280px-Bengaluru_Skyline_from_Tata_Promont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kushagra140 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bengaluru_Skyline_from_Tata_Promont.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-29-m5",
+   "section": "money",
+   "source": "The Hindu",
+   "kicker": "Tata",
+   "emoji": "📜",
+   "stat": "Nov 30",
+   "statLabel": "Tata Sons board meeting",
+   "headline": "Tata Sons files caveats after court refuses to stop its board meeting",
+   "body": [
+    "The Bombay High Court refused to delay Tata Sons' November 30 board meeting, as two Tata trusts wanted.",
+    "The trusts also wanted to stop Chandrasekaran from using his casting vote.",
+    "Tata Sons filed caveats so it will be heard if they appeal. (No Economist piece was readable, so this is The Hindu's report.)"
+   ],
+   "joke": "Board meeting: still on.",
+   "vc": "Governance fights at Tata can sway shares across the group.",
+   "url": "https://www.thehindu.com/business/Industry/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753663.ece",
+   "linkLabel": "The Hindu",
+   "color": "#9a3412",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-29-v1",
+   "section": "women",
+   "source": "The Hindu",
+   "kicker": "Online safety",
+   "emoji": "🛡️",
+   "stat": "+118.4%",
+   "statLabel": "online crimes against women, 2020–24",
+   "headline": "Deepfakes and revenge drive a surge in online abuse of women",
+   "body": [
+    "Delhi Police say cyberstalking and tech-driven revenge crimes have at least doubled in a year.",
+    "Morphed images and AI deepfakes are increasingly used to target women.",
+    "National data shows online crimes against women rose 118.4%, from 22,188 cases in 2020 to 48,475 in 2024."
+   ],
+   "joke": "",
+   "vc": "Online abuse can push women out of jobs and public life.",
+   "url": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+   "linkLabel": "The Hindu",
+   "color": "#be185d",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Delhi_police_headquarters.JPG/1280px-Delhi_police_headquarters.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arjuncm3 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Delhi_police_headquarters.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-11-29-v2",
+   "section": "women",
+   "source": "TechCrunch",
+   "kicker": "Sports",
+   "emoji": "⚽",
+   "stat": "Free",
+   "statLabel": "picks, no real-money betting",
+   "headline": "New app Rival is built just for women's sports fans",
+   "body": [
+    "Rival launched for fans of women's sports, timed with the NWSL championship.",
+    "Users make free picks, earn points and join leaderboards, with no real-money gambling.",
+    "It also gathers schedules, scores, news and where to watch."
+   ],
+   "joke": "Fantasy sports, no fantasy finances.",
+   "vc": "Fan apps help women's leagues grow audiences and sponsors.",
+   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "linkLabel": "TechCrunch",
+   "color": "#9d174d",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-29-v3",
+   "section": "women",
+   "source": "UN News",
+   "kicker": "DR Congo",
+   "emoji": "⚠️",
+   "stat": "Ituri",
+   "statLabel": "province where fighting continues",
+   "headline": "UN warns of deepening violence against women in eastern DR Congo",
+   "body": [
+    "The UN says violence against women and girls is deepening in eastern DR Congo.",
+    "WHO and Ebola responders were trapped sheltering in a hospital maternity ward amid fighting in Ituri.",
+    "Heavy rain also made it unsafe to move them."
+   ],
+   "joke": "",
+   "vc": "Conflict cuts women's access to healthcare and income.",
+   "url": "https://news.un.org/en/story/2026/11/1168865",
+   "linkLabel": "UN News",
+   "color": "#a21caf",
+   "font": "serious"
+  },
+  {
+   "id": "2026-11-29-h1",
+   "section": "health",
+   "source": "The Quint",
+   "kicker": "Delhi",
+   "emoji": "🏥",
+   "stat": "345 → 495",
+   "statLabel": "beds at Holy Family Hospital",
+   "headline": "Delhi's Holy Family Hospital opens a 150-bed super speciality block",
+   "body": [
+    "Vice President C.P. Radhakrishnan opened the new block at Holy Family Hospital on November 27.",
+    "It adds 150 beds, taking capacity from 345 to 495, for cancer care, bone marrow transplants and neurology.",
+    "The non-profit says general ward charges are at least 30% below corporate hospitals."
+   ],
+   "joke": "Bigger hospital, same founding name.",
+   "vc": "Non-profit capacity keeps advanced care affordable for more patients.",
+   "url": "https://www.thequint.com/fit/health-news/vice-president-radhakrishnan-inaugurates-holy-family-hospital-super-speciality-block",
+   "linkLabel": "The Quint",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-29-h2",
+   "section": "health",
+   "source": "Lapaas Voice",
+   "kicker": "Punjab",
+   "emoji": "🤝",
+   "stat": "150",
+   "statLabel": "beds acquired",
+   "headline": "Park Hospitals completes buy of a 150-bed hospital in Zirakpur",
+   "body": [
+    "Park Medi World completed its acquisition of Mehar Hospital in Zirakpur, Punjab, on November 26.",
+    "The 150-bed hospital is now a wholly owned subsidiary.",
+    "The deal was valued at about ₹107 crore."
+   ],
+   "joke": "Shopping for hospitals, Tricity edition.",
+   "vc": "Chains are buying hospitals to grow faster in smaller cities.",
+   "url": "https://lapaasvoice.com/park-medi-world-completes-100-acquisition-of-mehar-mediserve-adds-150-bed-hospital-in-zirakpur",
+   "linkLabel": "Lapaas Voice",
+   "color": "#115e59",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-29-h3",
+   "section": "health",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🫀",
+   "stat": "15",
+   "statLabel": "Chinese specialists visiting",
+   "headline": "Chinese medical team visits Bengaluru's Jayadeva and St. Martha's hospitals",
+   "body": [
+    "A 15-member team from Guizhou Medical University toured Jayadeva Institute's wards, ICUs and cath labs.",
+    "It also visited St. Martha's Hospital.",
+    "The visit explored healthcare cooperation between India and China."
+   ],
+   "joke": "Hospital tour, international edition.",
+   "vc": "Knowledge exchange can bring new methods to public hospitals.",
+   "url": "https://www.thehindu.com/news/national/karnataka/chinese-medical-delegation-visits-jayadeva-st-marthas-hospitals/article71751285.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0891b2",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Public_function_at_Sri_Jayadeva_Institute_of_Cardiology_Bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Vinay Ambali / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Public_function_at_Sri_Jayadeva_Institute_of_Cardiology_Bangalore.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-29-t1",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "AI",
+   "emoji": "🤖",
+   "stat": "Humans in loop",
+   "statLabel": "BlackRock's rule",
+   "headline": "BlackRock says AI agents in trading back offices must be tightly governed",
+   "body": [
+    "BlackRock's new Aladdin AI agent checks post-trade problems, like mismatched settlement instructions, before staff see them.",
+    "Its engineering head said AI can be expensive and is often not needed at all.",
+    "Humans stay firmly in charge, BlackRock says."
+   ],
+   "joke": "Robot assistant, human boss.",
+   "vc": "Careful AI use can cut back-office costs without new risks.",
+   "url": "https://www.thetradenews.com/blackrock-takes-stock-of-agentic-ais-potential/",
+   "linkLabel": "The TRADE",
+   "color": "#1e1b4b",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-29-t2",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Reporting",
+   "emoji": "📑",
+   "stat": "5",
+   "statLabel": "regulatory regimes covered",
+   "headline": "Velocity Trade picks Bloomberg for global trade reporting",
+   "body": [
+    "Broker-dealer Velocity Trade chose Bloomberg's Regulatory Reporting Hub.",
+    "It covers reporting rules in the EU, UK, Australia, Canada and Singapore.",
+    "The aim is one system instead of separate setups in each market."
+   ],
+   "joke": "One form to rule them all.",
+   "vc": "Simpler reporting cuts compliance costs for global brokers.",
+   "url": "https://www.thetradenews.com/bloomberg-to-support-velocity-trade-global-reporting-build-out/",
+   "linkLabel": "The TRADE",
+   "color": "#0c4a6e",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bloomberg_Terminal.jpg/1280px-Bloomberg_Terminal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Amin / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bloomberg_Terminal.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-29-t3",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "₹9",
+   "statLabel": "the midpoint of ₹8 and ₹10",
+   "headline": "Explainer: What is the 'spread' between buying and selling prices?",
+   "body": [
+    "Imagine the school shop buys old comics for ₹8 and sells them for ₹10.",
+    "Grown-ups call these the 'bid' and 'ask'. The ₹2 gap is the 'spread', and ₹9 in the middle is the 'midpoint'.",
+    "At US exchange IEX, one order type trades more than 90% of the time at the midpoint.",
+    "Meeting in the middle means buyer and seller share the gap fairly.",
+    "Smaller spreads mean cheaper trading for everyone."
+   ],
+   "joke": "Meet me in the middle.",
+   "vc": "Spreads are a hidden cost of trading.",
+   "url": "https://www.thetradenews.com/thought-leadership/stability-over-speed-rethinking-midpoint-liquidity-in-us-equities/",
+   "linkLabel": "The TRADE",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-29-r1",
+   "section": "f1",
+   "source": "Autosport",
+   "kicker": "Qatar GP",
+   "emoji": "🏁",
+   "stat": "1:21.695",
+   "statLabel": "Russell's pole lap",
+   "headline": "Russell beats Antonelli to pole for the Qatar Grand Prix",
+   "body": [
+    "George Russell took his sixth pole of 2026, with team-mate Kimi Antonelli second as Mercedes locked out the front row.",
+    "McLaren's Norris and Piastri start third and fourth.",
+    "Ferrari struggled: Leclerc was seventh, 1.26 seconds off pole."
+   ],
+   "joke": "Mercedes: two cars, one front row, zero company.",
+   "vc": "Mercedes' late-season pace boosts its pitch to sponsors for 2027.",
+   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/",
+   "linkLabel": "Autosport",
+   "color": "#dc2626",
+   "font": "impact",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg/1280px-2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Liauzh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg",
+    "license": "CC BY 4.0"
+   }
+  }
+ ]
+}
