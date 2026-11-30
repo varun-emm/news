@@ -1,0 +1,211 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T03:47:29+05:30",
+ "items": [
+  {
+   "id": "2026-11-30-fw1",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "🪑",
+   "color": "#7c2d12",
+   "headline": "The real-life wardrobe of Michael Bennett",
+   "caption": "The Super Bowl champion traded the NFL for furniture design.",
+   "body": [
+    "He studied architecture and interior design after retiring.",
+    "He calls NFL tunnel style 'terrible'.",
+    "Style lesson: dress for your next chapter."
+   ],
+   "url": "https://www.gq.com/story/real-life-wardrobe-michael-bennett",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b04aa8f7caa32c455ecf224/16:9/w_1280,c_limit/RLW-Social%20Template.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/real-life-wardrobe-michael-bennett",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-30-fw2",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "🧶",
+   "color": "#1e3a8a",
+   "headline": "Nicole Farhi relaunches online",
+   "caption": "A 37-piece collection of men's and women's essentials.",
+   "body": [
+    "Prices run from £150 to £1,200.",
+    "Richard Biedul is co-creative director.",
+    "Style lesson: buy fewer, better basics."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-fashion/nicole-farhi-relaunch-maxine-hargreaves-adams-1239427236/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/11/Garcon-Final-1-NICOLEFAHI_AW26_DAY_TWO_1045a-2.jpeg?crop=0px%2C0px%2C4664px%2C2610px&resize=1000%2C563",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/nicole-farhi-relaunch-maxine-hargreaves-adams-1239427236/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-30-fw3",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🧳",
+   "color": "#14532d",
+   "headline": "Bond's favourite luggage brand breaks its own rules",
+   "caption": "Globe-Trotter changes its suitcase formula after 129 years.",
+   "body": [
+    "Daniel Craig's 007 used its cases.",
+    "So did Queen Elizabeth II and Kate Moss.",
+    "Style lesson: good luggage is part of the outfit."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74491639/globe-trotter-james-bond-luggage-brand/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/1467bd34-fdaf-4db3-8c98-9c0a874e06c6.jpg?crop=1.00xw:0.401xh;0,0.460xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74491639/globe-trotter-james-bond-luggage-brand/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-30-fw4",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "⏹️",
+   "color": "#581c87",
+   "headline": "Movado's new Tempo-Matic is inspired by a '70s classic",
+   "caption": "A square watch from a brand watch nerds are rediscovering.",
+   "body": [
+    "Movado was founded in 1881 in Switzerland.",
+    "It has been American-owned since 1983.",
+    "Style lesson: square watches stand out."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74470531/movado-tempo-matic-watch/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/e12a077a-99e4-41ed-80f0-27b66b92e701.jpg?crop=1xw:0.75xh;0xw,0.094xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74470531/movado-tempo-matic-watch/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-30-fw5",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🥾",
+   "color": "#9f1239",
+   "headline": "Chanel's thigh-high waders are already a hit",
+   "caption": "Another 'freaky' shoe has shoppers rushing to stores.",
+   "body": [
+    "Unusual footwear has ruled this fall.",
+    "Celebrities keep wearing strange shoes.",
+    "Style lesson: one bold piece, everything else simple."
+   ],
+   "url": "https://www.vogue.com/article/chanel-thigh-high-rain-boots-fall-shoe",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6aff2869294befaa22384686/16:9/w_1280,c_limit/Chanel_Rain_3x4.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/chanel-thigh-high-rain-boots-fall-shoe",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-30-fw6",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "👕",
+   "color": "#0f766e",
+   "headline": "Everyone is wearing CYDN3YYY's goofy tees",
+   "caption": "Cydney Sherman started her T-shirt brand at 16; Olivia Rodrigo wore one in 2022.",
+   "body": [
+    "She used to DM stylists cold on Instagram.",
+    "Now, at 21, they come to her.",
+    "How to wear it: a funny tee under a sharp jacket."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71371/1/everyone-is-wearing-cydn3yyy-cydney-sherman-t-shirts",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/0-630-2400-1600/azure/dazed-prod/1450/9/1459625.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71371/1/everyone-is-wearing-cydn3yyy-cydney-sherman-t-shirts",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-11-30-fw7",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#78350f",
+   "headline": "Casio x APC is the cleanest collab watch of 2026",
+   "caption": "The brands' second team-up.",
+   "body": [
+    "Their first was in 2024.",
+    "Both love understated design.",
+    "Style lesson: a simple digital watch goes with everything."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/casio-apc-watch-16-11-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6afae871d58ab93356957ab7/16:9/w_1280,c_limit/055-APC-Casio-HP.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/casio-apc-watch-16-11-26",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-11-30-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🛒",
+   "color": "#9a3412",
+   "headline": "NFL's Shedeur Sanders pays for everyone's groceries before Thanksgiving",
+   "caption": "The Browns quarterback took over a checkout lane at a Cleveland store.",
+   "body": [
+    "He walked around inviting more shoppers into the free line.",
+    "He chose Dave's Market for the surprise."
+   ],
+   "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Shadeur-Sanders-YouTube-channel.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-11-30-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🌳",
+   "color": "#3f6212",
+   "headline": "A gingerbread Hadrian's Wall honours the felled Sycamore Gap tree",
+   "caption": "A 71-year-old baker recreated the famous spot for a festival in Cumbria.",
+   "body": [
+    "The tree was one of England's most photographed.",
+    "It took him weeks to design and bake."
+   ],
+   "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Gingerbread-model-of-Sycamore-Gap-tree-and-Hadrians-Wall-SWNS.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}

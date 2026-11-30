@@ -1,0 +1,491 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T03:47:29+05:30",
+ "stories": [
+  {
+   "id": "2026-11-30-h1",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Srinagar",
+   "emoji": "👶",
+   "stat": "10",
+   "statLabel": "NICU beds",
+   "headline": "Srinagar's JLNM Hospital opens its first newborn ICU",
+   "body": [
+    "Jawaharlal Nehru Memorial Hospital in Rainawari, Srinagar, has opened its first NICU with 10 beds for critically ill newborns.",
+    "It was set up by pooling district-level resources.",
+    "It has already started admitting babies."
+   ],
+   "joke": "Tiny patients, big upgrade.",
+   "vc": "Local newborn ICUs save families long, risky trips to big hospitals.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/jlnm-hospital-srinagar-opens-10-bed-nicu-for-critical-care-184141",
+   "linkLabel": "Medical Dialogues",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-30-h2",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Mangaluru",
+   "emoji": "🏗️",
+   "stat": "₹70 → ₹100 Cr",
+   "statLabel": "OPD block cost",
+   "headline": "Mangaluru's Wenlock Hospital OPD block stuck awaiting green clearance",
+   "body": [
+    "A new outpatient block at Wenlock Hospital in Mangaluru is waiting for environmental clearance.",
+    "Karnataka approved ₹70 crore in January, but the cost is now about ₹100 crore.",
+    "The extra money is for a three-floor building and facilities."
+   ],
+   "joke": "Paperwork: the slowest department.",
+   "vc": "Delays push up costs for public hospital projects.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/wenlock-hospitals-rs-100-crore-opd-block-awaits-environmental-clearance-184084",
+   "linkLabel": "Medical Dialogues",
+   "color": "#115e59",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Wenlock_Hospital_at_Mangalore.jpg/1280px-Wenlock_Hospital_at_Mangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ಗಣೇಶ್ ಎಂ / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Wenlock_Hospital_at_Mangalore.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-30-h3",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Tamil Nadu",
+   "emoji": "🏥",
+   "stat": "600",
+   "statLabel": "beds in the new building",
+   "headline": "Trichy government hospital's ₹134-crore, 600-bed block",
+   "body": [
+    "Trichy's MGM Government Hospital has a new 600-bed super speciality building, set to be opened by CM Joseph Vijay.",
+    "It cost ₹134 crore, up from an estimated ₹110 crore.",
+    "It has an OPD, over 10 operation theatres and emergency units. (First reported on November 19; few new hospital stories this week.)"
+   ],
+   "joke": "More beds, shorter queues.",
+   "vc": "Bigger public hospitals ease crowding for patients from nearby districts.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/cm-joseph-vijay-to-inaugurate-600-bed-hospital-building-at-mgmgh-trichy-183573",
+   "linkLabel": "Medical Dialogues",
+   "color": "#0891b2",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-30-m1",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Startups",
+   "emoji": "🚀",
+   "stat": "Dec 31",
+   "statLabel": "shutdown date",
+   "headline": "Indian AI coding startup Rocket is shutting down",
+   "body": [
+    "Rocket, an Indian rival to Lovable and Replit, will shut down on December 31.",
+    "It says investors cancelled a planned funding round, leaving it only months of cash.",
+    "Users are asked to download their code and data. (No new Unhedged episode, so this is TechCrunch's report.)"
+   ],
+   "joke": "",
+   "vc": "Vibe-coding startups face a brutal funding market.",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "linkLabel": "TechCrunch",
+   "color": "#7c2d12",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-30-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Crypto",
+   "emoji": "📉",
+   "stat": "−95%",
+   "statLabel": "WLFI from its peak",
+   "headline": "Trump family-backed crypto token WLFI plunges again",
+   "body": [
+    "World Liberty Financial's WLFI token lost about half its value overnight on Friday.",
+    "It's now down more than 95% from its all-time high, says the newsletter Citation Needed.",
+    "The company reportedly sold most of its Ethereum to shore up a loan. (Axios Pro Rata had nothing checkable, so this is TechCrunch's report.)"
+   ],
+   "joke": "To the moon, then the basement.",
+   "vc": "Celebrity-linked tokens carry big risks for retail buyers.",
+   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+   "linkLabel": "TechCrunch",
+   "color": "#4c1d95",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-30-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Media",
+   "emoji": "📨",
+   "stat": "Slowing",
+   "statLabel": "Substack's revenue growth",
+   "headline": "Is the newsletter business slowing down?",
+   "body": [
+    "Substack's revenue growth is slowing and Beehiiv missed its Q3 target, the WSJ reports.",
+    "Both have reportedly explored being acquired.",
+    "Substack says it's focused on spending its $100 million Series C. (No new Stratechery post, so this is TechCrunch's report.)"
+   ],
+   "joke": "Inbox full, wallet less so.",
+   "vc": "Crowded inboxes and AI make paid newsletters harder to grow.",
+   "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+   "linkLabel": "TechCrunch",
+   "color": "#334155",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Substack_F%C3%AAte_at_Lincoln%E2%80%99s_Inn_2026-06-16.jpg/1280px-Substack_F%C3%AAte_at_Lincoln%E2%80%99s_Inn_2026-06-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Matt Brown / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Substack_F%C3%AAte_at_Lincoln%E2%80%99s_Inn_2026-06-16.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-11-30-m4",
+   "section": "money",
+   "source": "The Hindu",
+   "kicker": "Tata",
+   "emoji": "💼",
+   "stat": "₹25,000 Cr",
+   "statLabel": "SP Group's ask",
+   "headline": "SP Group asks Tata Sons for a ₹25,000 crore buyback",
+   "body": [
+    "Shapoorji Pallonji Group, which owns just over 18% of Tata Sons, wants to sell shares worth about ₹25,000 crore.",
+    "It prefers a buyback by Tata Sons, or a sale to approved buyers.",
+    "It says it's a simple commercial deal. (TechCrunch Venture had no fresh deal, so this is The Hindu's report.)"
+   ],
+   "joke": "Family business, family cash-out.",
+   "vc": "A big buyback would change Tata Sons' cash and ownership.",
+   "url": "https://www.thehindu.com/business/Industry/sp-group-asks-tata-sons-for-25000-crore-buyback/article71758327.ece",
+   "linkLabel": "The Hindu",
+   "color": "#1d4ed8",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-30-m5",
+   "section": "money",
+   "source": "The Hindu",
+   "kicker": "M&A",
+   "emoji": "🔩",
+   "stat": "$3.5B",
+   "statLabel": "APL Apollo deal size",
+   "headline": "Tata Steel board to review pushback on its APL Apollo deal",
+   "body": [
+    "Tata Steel's board meets on December 1 to weigh feedback on its roughly $3.5 billion APL Apollo Tubes deal.",
+    "It agreed to buy a 26.4% stake from the Gupta family at ₹2,100 a share.",
+    "Investors and proxy advisers have criticised the structure. (No Economist piece was readable, so this is a Reuters report via The Hindu.)"
+   ],
+   "joke": "Steel deal, under stress test.",
+   "vc": "Minority shareholders want fair terms in big takeovers.",
+   "url": "https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0f766e",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tata_Steel_Jamshedpur_3.jpg/1280px-Tata_Steel_Jamshedpur_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kharbaan Ghaltaan / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tata_Steel_Jamshedpur_3.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-30-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Spain",
+   "emoji": "🗳️",
+   "stat": "PP + Vox",
+   "statLabel": "projected near a majority",
+   "headline": "Spain votes; exit poll puts right-wing parties near a majority",
+   "body": [
+    "Votes are being counted after Spain's snap general election.",
+    "An RTVE exit poll put the conservative PP and far-right Vox within reach of a majority.",
+    "PM Pedro Sánchez's Socialists were projected second."
+   ],
+   "joke": "",
+   "vc": "A new government could change Spain's tax and spending plans.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+   "linkLabel": "Al Jazeera",
+   "color": "#9a3412",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Madryt_-_budynek_parlamentu%2C_edificio_del_parlamento_-_panoramio.jpg/1280px-Madryt_-_budynek_parlamentu%2C_edificio_del_parlamento_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "tawa / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Madryt_-_budynek_parlamentu,_edificio_del_parlamento_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-11-30-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Guatemala",
+   "emoji": "⚖️",
+   "stat": "1982",
+   "statLabel": "year of the alleged killings",
+   "headline": "Ex-colonel arrested over Guatemala civil-war atrocities",
+   "body": [
+    "Guatemala arrested 73-year-old retired colonel Otto Noack Sierra as he entered the country.",
+    "He is accused over the killings and disappearances of hundreds of Indigenous Ixil Maya people in 1982.",
+    "Rights groups called it a step towards justice."
+   ],
+   "joke": "",
+   "vc": "Justice for past abuses can rebuild trust in institutions.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war",
+   "linkLabel": "Al Jazeera",
+   "color": "#374151",
+   "font": "serious"
+  },
+  {
+   "id": "2026-11-30-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Taiwan",
+   "emoji": "🇹🇼",
+   "stat": "Gains",
+   "statLabel": "for Taiwan's governing party",
+   "headline": "China insists on 'reunification' after Taiwan's local election results",
+   "body": [
+    "Taiwan's governing party made big gains in local elections.",
+    "China said political changes on the island can't stop 'reunification'.",
+    "Taipei urged Beijing to be pragmatic and talk."
+   ],
+   "joke": "",
+   "vc": "Cross-strait tension matters for the world's chip supply.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e3a8a",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Taipei_Taiwan_Presidential-Office-Building-01.jpg/1280px-Taipei_Taiwan_Presidential-Office-Building-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CEphoto, Uwe Aranas / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Presidential-Office-Building-01.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-11-30-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Markets",
+   "emoji": "💸",
+   "stat": "₹1.54 lakh Cr",
+   "statLabel": "FPI buying in November",
+   "headline": "Foreign investors pour a record ₹1.54 lakh crore into Indian stocks",
+   "body": [
+    "Foreign portfolio investors put a record ₹1.54 lakh crore into Indian shares in November.",
+    "It follows outflows of about ₹35,000 crore in each of September and October.",
+    "A global AI-stock sell-off and strong local earnings drove the shift."
+   ],
+   "joke": "The money came back, with friends.",
+   "vc": "Big inflows support share prices and the rupee.",
+   "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece",
+   "linkLabel": "The Hindu",
+   "color": "#15803d",
+   "font": "finance",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/National_Stock_Exchange_of_India_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "zadeus / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange_of_India_2.jpg",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-11-30-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Manipur",
+   "emoji": "🏕️",
+   "stat": "~4 years",
+   "statLabel": "in relief camps",
+   "headline": "Thousands of displaced people march in Manipur for safe return home",
+   "body": [
+    "Thousands of people displaced by Manipur's ethnic violence marched in Imphal on Sunday.",
+    "Many have spent nearly four years in relief camps since May 2023.",
+    "They demand justice and dignified resettlement."
+   ],
+   "joke": "",
+   "vc": "Resettlement needs funding and safe conditions to rebuild livelihoods.",
+   "url": "https://www.thehindu.com/news/national/manipur/thousands-of-people-displaced-by-ethnic-clashes-hold-march-in-manipur-demand-dignified-resettlement/article71757677.ece",
+   "linkLabel": "The Hindu",
+   "color": "#92400e",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Imphal_At_Dusk.jpg/1280px-Imphal_At_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DeepanjanGhosh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Imphal_At_Dusk.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-11-30-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "💻",
+   "stat": "₹500–1,000",
+   "statLabel": "paid to cyber centres",
+   "headline": "Bengaluru residents struggle with glitchy property portals",
+   "body": [
+    "Kaveri 2.0 and e-Swathu, Karnataka's online property portals, keep failing with outages and payment errors.",
+    "Many residents now pay cyber centres ₹500 to ₹1,000 to finish applications.",
+    "The online system was meant to make registration easier."
+   ],
+   "joke": "Digital India, offline queues.",
+   "vc": "Broken portals add hidden costs to property deals.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-citizens-struggle-with-technical-snag-in-kaveri-20-e-swathu-portal/article71754934.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-30-v1",
+   "section": "women",
+   "source": "The Hindu",
+   "kicker": "Karnataka",
+   "emoji": "🩺",
+   "stat": "₹15,000",
+   "statLabel": "monthly pay ASHA workers want",
+   "headline": "Karnataka's ASHA workers continue strike despite a ₹2,000 raise",
+   "body": [
+    "ASHA health workers in Karnataka are continuing their indefinite strike.",
+    "CM D.K. Shivakumar announced a ₹2,000 monthly honorarium hike from January 1.",
+    "Their union says key demands, including ₹15,000 a month, remain unmet."
+   ],
+   "joke": "",
+   "vc": "Fair pay for frontline health workers, mostly women, keeps village healthcare running.",
+   "url": "https://www.thehindu.com/news/national/karnataka/asha-workers-to-continue-stir-despite-cms-assurance-of-2000-honorarium-hike/article71755271.ece",
+   "linkLabel": "The Hindu",
+   "color": "#be185d",
+   "font": "news"
+  },
+  {
+   "id": "2026-11-30-v2",
+   "section": "women",
+   "source": "Kenya Today",
+   "kicker": "Africa",
+   "emoji": "🛡️",
+   "stat": "98%",
+   "statLabel": "of Sudan's verified conflict sexual-violence victims are women and girls",
+   "headline": "Women rights defenders in Africa face rising threats, groups warn",
+   "body": [
+    "On International Women Human Rights Defenders Day, DefendDefenders warned women activists face growing violence and harassment.",
+    "It said sexual violence is used to silence women in conflict zones like DR Congo and Sudan.",
+    "UN Women urged governments to protect defenders online and offline."
+   ],
+   "joke": "",
+   "vc": "Steady funding helps women-led groups keep doing their work.",
+   "url": "https://kenya-today.com/report-women-human-rights-defenders-call-for-greater-protection-on-international-day-35132",
+   "linkLabel": "Kenya Today",
+   "color": "#9d174d",
+   "font": "serious"
+  },
+  {
+   "id": "2026-11-30-v3",
+   "section": "women",
+   "source": "TechCrunch",
+   "kicker": "Privacy",
+   "emoji": "📵",
+   "stat": "Secret",
+   "statLabel": "recordings of dates",
+   "headline": "A man secretly recorded his dates to get AI feedback",
+   "body": [
+    "A New York Times profile describes a hedge fund manager who secretly recorded dates.",
+    "He then asked an AI chatbot for feedback on how they went.",
+    "TechCrunch's advice: don't do this."
+   ],
+   "joke": "Romance, now with surveillance. Please don't.",
+   "vc": "Consent and privacy concerns are rising as AI tools spread.",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "linkLabel": "TechCrunch",
+   "color": "#a21caf",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-30-t1",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "Brokers",
+   "emoji": "📈",
+   "stat": "+54%",
+   "statLabel": "CMC Markets revenue",
+   "headline": "CMC Markets' profit more than doubles as revenue jumps 54%",
+   "body": [
+    "Online broker CMC Markets reported profit more than doubling, with revenue up 54%.",
+    "It also secured UK crypto registration, though its shares came under pressure.",
+    "It's hiring a director in Cyprus, signalling a push for a CySEC licence."
+   ],
+   "joke": "Busy markets, busy brokers.",
+   "vc": "Volatile markets boost trading volumes and broker profits.",
+   "url": "https://www.financemagnates.com/forex/weekly-recap-cmc-markets-profit-more-than-doubles-revenue-rises-54-metaquotes-warns-of-ddos-attacks/",
+   "linkLabel": "Finance Magnates",
+   "color": "#1e1b4b",
+   "font": "finance"
+  },
+  {
+   "id": "2026-11-30-t2",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "Compute markets",
+   "emoji": "🖥️",
+   "stat": "2028",
+   "statLabel": "furthest settlement month",
+   "headline": "Polymarket lets traders bet on future AI chip rental prices",
+   "body": [
+    "Polymarket launched markets on the hourly rental price of Nvidia H100, B200 and B300 chips.",
+    "Settlement months run from December 2026 to December 2028.",
+    "Together they form a 'forward curve' for the cost of compute."
+   ],
+   "joke": "Betting on the price of brains.",
+   "vc": "Compute prices could become a tradable asset like oil.",
+   "url": "https://www.financemagnates.com/fintech/polymarket-turns-gpu-price-bets-into-a-compute-forward-curve/",
+   "linkLabel": "Finance Magnates",
+   "color": "#0c4a6e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-30-t3",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "2026 → 2028",
+   "statLabel": "prices for many future dates",
+   "headline": "Explainer: What is a 'forward curve'?",
+   "body": [
+    "Imagine guessing what a cricket bat will cost next month, next year and in two years.",
+    "If you list those guesses in order, you get a line showing where prices might go.",
+    "Traders call that line a 'forward curve'.",
+    "This week, Polymarket built one for renting Nvidia AI chips, with dates out to 2028.",
+    "It helps companies plan and protect themselves from price jumps."
+   ],
+   "joke": "Tomorrow's prices, today.",
+   "vc": "Planning beats guessing.",
+   "url": "https://www.financemagnates.com/fintech/polymarket-turns-gpu-price-bets-into-a-compute-forward-curve/",
+   "linkLabel": "Finance Magnates",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-11-30-r1",
+   "section": "f1",
+   "source": "Autosport",
+   "kicker": "Qatar GP",
+   "emoji": "🏆",
+   "stat": "31s",
+   "statLabel": "Antonelli's winning margin",
+   "headline": "Antonelli wins in Qatar for his 10th victory of 2026",
+   "body": [
+    "Kimi Antonelli won the Qatar GP by 31 seconds after pole-sitter George Russell's Mercedes was damaged.",
+    "Oscar Piastri took third, holding off Max Verstappen.",
+    "Verstappen still clinched second in the championship with a round to go."
+   ],
+   "joke": "Mercedes 1-2, but one car was held together with hope.",
+   "vc": "A dominant Mercedes boosts its sponsor appeal for 2027.",
+   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/",
+   "linkLabel": "Autosport",
+   "color": "#dc2626",
+   "font": "impact"
+  }
+ ]
+}

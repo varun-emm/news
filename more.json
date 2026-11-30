@@ -1,27 +1,5 @@
 {
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T03:47:29+05:30",
- "stories": [
-  {
-   "id": "2026-11-30-x1",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Greece",
-   "emoji": "🚤",
-   "stat": "1,000+",
-   "statLabel": "people rescued off Crete",
-   "headline": "Over 1,000 refugees and migrants rescued off Crete as storms loom",
-   "body": [
-    "Greece's coastguard rescued more than 1,000 people off Crete on Saturday; about 700 more reached shore.",
-    "Two people died when their boat hit rocks near Gavdos.",
-    "Hundreds are camping outdoors ahead of heavy rain and gales."
-   ],
-   "joke": "",
-   "vc": "Rising arrivals strain Greece's island services.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete",
-   "linkLabel": "Al Jazeera",
-   "color": "#065f46",
-   "font": "news"
-  }
- ]
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T03:47:32+05:30",
+ "stories": []
 }
