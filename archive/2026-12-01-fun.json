@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T03:47:32+05:30",
+ "items": [
+  {
+   "id": "2026-12-01-fw1",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🕶️",
+   "color": "#7c2d12",
+   "headline": "Rihanna and A$AP Rocky dress in sync",
+   "caption": "Spotted arm in arm in Beverly Hills.",
+   "body": [
+    "Rihanna wore pink Dior aviators and a green anorak.",
+    "It was a break in Rocky's world tour.",
+    "Style lesson: coordinate colours, not outfits."
+   ],
+   "url": "https://www.vogue.com/article/rihanna-asap-rocky-outfit-formula-2026-11-23",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b04a824ad27bb6008908f36/16:9/w_1280,c_limit/BGUS_3748023_001.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/rihanna-asap-rocky-outfit-formula-2026-11-23",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-01-fw2",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "🧥",
+   "color": "#1e3a8a",
+   "headline": "Menswear designers criticise Jensen Huang's leather jackets",
+   "caption": "As he returns to Nvidia, designers question the look.",
+   "body": [
+    "Musk, Bezos and Dorsey also love leather jackets.",
+    "Designers say the look lacks sophistication for a top boss.",
+    "Style lesson: a uniform is fine, if it fits."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-fashion/jensen-huang-leather-jacket-style-controversy-1239425231/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/11/gettyimages-2301328074-594x594-1.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/jensen-huang-leather-jacket-style-controversy-1239425231/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-01-fw3",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🚗",
+   "color": "#14532d",
+   "headline": "The car coat is back",
+   "caption": "Esquire picks options from Dunhill, Percival and more.",
+   "body": [
+    "Shorter than an overcoat.",
+    "Grown-up without being stuffy.",
+    "How to wear it: over a knit and chinos."
+   ],
+   "url": "https://www.esquire.com/style/a74123958/best-car-coats/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/c9f83eaf-c1c0-410a-bf69-18664fa34f32.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/a74123958/best-car-coats/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-01-fw4",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "🍸",
+   "color": "#581c87",
+   "headline": "How will Robert Pattinson's James Bond dress?",
+   "caption": "Two 007 wardrobe experts make their predictions.",
+   "body": [
+    "Sean Connery's suits came from tailor Anthony Sinclair.",
+    "A soft shoulder and nipped waist made them timeless.",
+    "Style lesson: tailoring beats trends."
+   ],
+   "url": "https://www.gq.com/story/how-will-robert-pattinson-james-bond-dress-11-19-2026",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6afe1ed2ae0a9d999ef54b50/16:9/w_1280,c_limit/JAMES%20BOND%20copy.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/how-will-robert-pattinson-james-bond-dress-11-19-2026",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-01-fw5",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🎮",
+   "color": "#9f1239",
+   "headline": "The most stylish video game characters, ranked",
+   "caption": "Dazed ranks gaming's best outfits.",
+   "body": [
+    "Fashion houses keep crossing into games.",
+    "Louis Vuitton was an early mover in 2019.",
+    "Style lesson: dress like the main character."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71377/1/the-most-stylish-video-game-characters-best-dressed-grand-theft-auto-vi-gta-6",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/759/0-209-759-506/azure/dazed-prod/1450/1/1451819.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71377/1/the-most-stylish-video-game-characters-best-dressed-grand-theft-auto-vi-gta-6",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-01-fw6",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "⌚",
+   "color": "#0f766e",
+   "headline": "Tom Holland and Zendaya wore gold watches to the Governors Awards",
+   "caption": "Holland wore a rose-gold Cartier Tank Louis Cartier.",
+   "body": [
+    "His suit: a black double-breasted Louis Vuitton.",
+    "The Tank dates back to 1922.",
+    "Style lesson: a small gold watch with black tie."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74457769/tom-holland-zendaya-watches-governors-awards/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/48b164b3-3e9d-4d16-ae7f-268af3958b7c.jpeg?crop=1.00xw:0.334xh;0,0.0499xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74457769/tom-holland-zendaya-watches-governors-awards/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-01-fw7",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "📚",
+   "color": "#78350f",
+   "headline": "A new book explores JFK Jr.'s style",
+   "caption": "Jeremy Freed's 'American Style' traces his influence.",
+   "body": [
+    "The '90s revival keeps his look relevant.",
+    "Freed spoke at Brooks Brothers' flagship.",
+    "Style lesson: simple, preppy, relaxed."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-lifestyle/jfk-jr-style-book-jeremy-freed-michael-bastian-1239413292/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/11/9781523539123_RetailCover_3DCover.png?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-lifestyle/jfk-jr-style-book-jeremy-freed-michael-bastian-1239413292/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-01-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🐕",
+   "color": "#9a3412",
+   "headline": "Service dog gets a 'Dogtorate' for helping his owner through university",
+   "caption": "York St John University honoured McGee alongside Dr. Jan Hanson.",
+   "body": [
+    "He wore a matching navy academic gown.",
+    "He helped calm her anxiety and navigate crowds."
+   ],
+   "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Friday-rush-11-1.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-01-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🚕",
+   "color": "#1e40af",
+   "headline": "London cabbies take sick children to see the Christmas lights",
+   "caption": "28 black cabs became festive sleighs for Great Ormond Street patients.",
+   "body": [
+    "Drivers volunteered their time.",
+    "Families toured Regent Street and other famous spots."
+   ],
+   "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-01-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏨",
+   "color": "#065f46",
+   "headline": "An old Niagara Falls power plant will become a hotel",
+   "caption": "The Toronto Power Generating Station will be saved from decay.",
+   "body": [
+    "Ontario broke ground on the project on November 12.",
+    "Guests will get dramatic views of the falls."
+   ],
+   "url": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-rendering-of-the-Toronto-Power-Generating-Station-as-a-hotel-credit-Pearle-Hospitality-released.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}

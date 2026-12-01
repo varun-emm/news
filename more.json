@@ -1,5 +1,69 @@
 {
- "date": "2026-12-01",
- "generatedAt": "2026-12-01T03:47:32+05:30",
- "stories": []
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T03:49:33+05:30",
+ "stories": [
+  {
+   "id": "2026-12-02-x1",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Books",
+   "emoji": "📚",
+   "stat": "Feb 27, 2027",
+   "statLabel": "India Kindle store closes",
+   "headline": "Amazon will shut its Kindle e-book store in India",
+   "body": [
+    "Amazon is closing its Indian e-book store and ending Kindle Unlimited and Prime Reading in India from February 2027.",
+    "Readers will have to buy e-books from Amazon.com instead.",
+    "UPI and other local payment options will no longer work for Kindle e-books."
+   ],
+   "joke": "Plot twist: the store closes.",
+   "vc": "Indian readers may pay more and lose local payment options.",
+   "url": "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/",
+   "linkLabel": "Inc42",
+   "color": "#065f46",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-02-x2",
+   "section": "money",
+   "source": "Finance Magnates",
+   "kicker": "Trading",
+   "emoji": "🕐",
+   "stat": "24/7",
+   "statLabel": "US stock trading on Robinhood",
+   "headline": "Robinhood plans round-the-clock US stock trading from January",
+   "body": [
+    "Robinhood plans to let select US stocks and ETFs trade seven days a week from January, the WSJ reports.",
+    "It would add weekend sessions from Friday night to early Monday.",
+    "That links its existing overnight market into a full week."
+   ],
+   "joke": "Markets that never sleep.",
+   "vc": "Weekend trading could change how news moves prices.",
+   "url": "https://www.financemagnates.com/fintech/robinhood-plans-january-debut-for-247-us-stock-trading-wsj-reports/",
+   "linkLabel": "Finance Magnates",
+   "color": "#a16207",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-02-x3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Health",
+   "emoji": "🎗️",
+   "stat": "41M",
+   "statLabel": "people living with HIV",
+   "headline": "World AIDS Day: HIV infections rise in some countries as funding falls",
+   "body": [
+    "About 41 million people live with HIV, and about 1.2 million got it last year.",
+    "Nearly 570,000 people died from AIDS-related illness, about 1,600 a day.",
+    "Prevention funding cuts are linked to rising infections in several countries."
+   ],
+   "joke": "",
+   "vc": "Cutting prevention can raise long-term health costs.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls",
+   "linkLabel": "Al Jazeera",
+   "color": "#831843",
+   "font": "serious"
+  }
+ ]
 }

@@ -1,230 +1,275 @@
 {
- "date": "2026-12-01",
- "generatedAt": "2026-12-01T03:47:32+05:30",
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T03:49:33+05:30",
  "items": [
   {
-   "id": "2026-12-01-fw1",
+   "id": "2026-12-02-fw1",
    "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🕶️",
+   "source": "Highsnobiety",
+   "emoji": "🏪",
    "color": "#7c2d12",
-   "headline": "Rihanna and A$AP Rocky dress in sync",
-   "caption": "Spotted arm in arm in Beverly Hills.",
+   "headline": "Canadian store HAVEN on 20 years in menswear",
+   "caption": "Brothers Arthur and Daniel Chmielewski built it by doing things themselves.",
    "body": [
-    "Rihanna wore pink Dior aviators and a green anorak.",
-    "It was a break in Rocky's world tour.",
-    "Style lesson: coordinate colours, not outfits."
+    "It's one of North America's most complete menswear shops.",
+    "They've stayed consistent for two decades.",
+    "Style lesson: shop where people know clothes."
    ],
-   "url": "https://www.vogue.com/article/rihanna-asap-rocky-outfit-formula-2026-11-23",
-   "linkLabel": "Vogue",
+   "url": "https://www.highsnobiety.com/p/haven-20th-anniversary-interview/",
+   "linkLabel": "Highsnobiety",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b04a824ad27bb6008908f36/16:9/w_1280,c_limit/BGUS_3748023_001.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/rihanna-asap-rocky-outfit-formula-2026-11-23",
+    "url": "https://www.highsnobiety.com/static-assets/dato/1795454994-haven-20th-anniversary-interview-01.jpg",
+    "credit": "Highsnobiety",
+    "creditUrl": "https://www.highsnobiety.com/p/haven-20th-anniversary-interview/",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-01-fw2",
-   "type": "fashion",
-   "source": "WWD",
-   "emoji": "🧥",
-   "color": "#1e3a8a",
-   "headline": "Menswear designers criticise Jensen Huang's leather jackets",
-   "caption": "As he returns to Nvidia, designers question the look.",
-   "body": [
-    "Musk, Bezos and Dorsey also love leather jackets.",
-    "Designers say the look lacks sophistication for a top boss.",
-    "Style lesson: a uniform is fine, if it fits."
-   ],
-   "url": "https://wwd.com/menswear-news/mens-fashion/jensen-huang-leather-jacket-style-controversy-1239425231/",
-   "linkLabel": "WWD",
-   "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/11/gettyimages-2301328074-594x594-1.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/jensen-huang-leather-jacket-style-controversy-1239425231/",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-01-fw3",
-   "type": "fashion",
-   "source": "Esquire",
-   "emoji": "🚗",
-   "color": "#14532d",
-   "headline": "The car coat is back",
-   "caption": "Esquire picks options from Dunhill, Percival and more.",
-   "body": [
-    "Shorter than an overcoat.",
-    "Grown-up without being stuffy.",
-    "How to wear it: over a knit and chinos."
-   ],
-   "url": "https://www.esquire.com/style/a74123958/best-car-coats/",
-   "linkLabel": "Esquire",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/c9f83eaf-c1c0-410a-bf69-18664fa34f32.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/a74123958/best-car-coats/",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-01-fw4",
+   "id": "2026-12-02-fw2",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "🍸",
-   "color": "#581c87",
-   "headline": "How will Robert Pattinson's James Bond dress?",
-   "caption": "Two 007 wardrobe experts make their predictions.",
+   "emoji": "👕",
+   "color": "#1e3a8a",
+   "headline": "The undershirt is fall's most crucial garment",
+   "caption": "It's the unsung hero of your wardrobe, says GQ.",
    "body": [
-    "Sean Connery's suits came from tailor Anthony Sinclair.",
-    "A soft shoulder and nipped waist made them timeless.",
-    "Style lesson: tailoring beats trends."
+    "Jackets get the credit, but undershirts do the work.",
+    "A good one improves every layer on top.",
+    "How to wear it: a fitted tee under an open shirt."
    ],
-   "url": "https://www.gq.com/story/how-will-robert-pattinson-james-bond-dress-11-19-2026",
+   "url": "https://www.gq.com/story/fall-style-undershirt-layering",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6afe1ed2ae0a9d999ef54b50/16:9/w_1280,c_limit/JAMES%20BOND%20copy.jpg",
+    "url": "https://media.gq.com/photos/6b0d8f26756c023fb81f221c/16:9/w_1280,c_limit/Main-Story-Header-v2.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/how-will-robert-pattinson-james-bond-dress-11-19-2026",
+    "creditUrl": "https://www.gq.com/story/fall-style-undershirt-layering",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-01-fw5",
+   "id": "2026-12-02-fw3",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "🏎️",
+   "color": "#14532d",
+   "headline": "The luxury business of the Las Vegas F1 race is booming",
+   "caption": "Victory comes with extra caviar on the neon-lit Strip.",
+   "body": [
+    "Cars raced past the Paris casino's facade.",
+    "The Strip was closed each race night.",
+    "Style lesson: race-day dressing is now its own thing."
+   ],
+   "url": "https://www.gq.com/story/2026-f1-las-vegas-grand-prix-photo-diary",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b0708a805dfddd1a40432ae/16:9/w_1280,c_limit/2611-GQ_Vegas_Canon_01363.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/2026-f1-las-vegas-grand-prix-photo-diary",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-02-fw4",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "👟",
+   "color": "#581c87",
+   "headline": "Vogue's biggest fashion moments of 2026",
+   "caption": "Freaky shoes, leg hair and model governors made the list.",
+   "body": [
+    "Midlife-crisis motorcycle jackets did too.",
+    "Vogue looks back at what got people talking.",
+    "Style lesson: fashion is meant to spark talk."
+   ],
+   "url": "https://www.vogue.com/article/fashion-news-year-in-review-2026",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b060b7e110fd5c5e0147104/16:9/w_1280,c_limit/Artboard%201.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/fashion-news-year-in-review-2026",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-02-fw5",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🎮",
+   "emoji": "🌧️",
    "color": "#9f1239",
-   "headline": "The most stylish video game characters, ranked",
-   "caption": "Dazed ranks gaming's best outfits.",
+   "headline": "The best red carpet looks from The Fashion Awards 2026",
+   "caption": "British designers shone as it poured with rain in London again.",
    "body": [
-    "Fashion houses keep crossing into games.",
-    "Louis Vuitton was an early mover in 2019.",
-    "Style lesson: dress like the main character."
+    "Hollywood names and Love Island stars mixed.",
+    "Independent labels stood out.",
+    "Style lesson: dress for drama, carry an umbrella."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71377/1/the-most-stylish-video-game-characters-best-dressed-grand-theft-auto-vi-gta-6",
+   "url": "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/759/0-209-759-506/azure/dazed-prod/1450/1/1451819.jpg",
+    "url": "https://images-prod.dazeddigital.com/1200/0-75-1995-1330/azure/dazed-prod/1460/0/1460528.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71377/1/the-most-stylish-video-game-characters-best-dressed-grand-theft-auto-vi-gta-6",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-01-fw6",
-   "type": "fashion",
-   "source": "Esquire",
-   "emoji": "⌚",
-   "color": "#0f766e",
-   "headline": "Tom Holland and Zendaya wore gold watches to the Governors Awards",
-   "caption": "Holland wore a rose-gold Cartier Tank Louis Cartier.",
-   "body": [
-    "His suit: a black double-breasted Louis Vuitton.",
-    "The Tank dates back to 1922.",
-    "Style lesson: a small gold watch with black tie."
-   ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74457769/tom-holland-zendaya-watches-governors-awards/",
-   "linkLabel": "Esquire",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/48b164b3-3e9d-4d16-ae7f-268af3958b7c.jpeg?crop=1.00xw:0.334xh;0,0.0499xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74457769/tom-holland-zendaya-watches-governors-awards/",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-01-fw7",
+   "id": "2026-12-02-fw6",
    "type": "fashion",
    "source": "WWD",
-   "emoji": "📚",
-   "color": "#78350f",
-   "headline": "A new book explores JFK Jr.'s style",
-   "caption": "Jeremy Freed's 'American Style' traces his influence.",
+   "emoji": "📊",
+   "color": "#0f766e",
+   "headline": "Menswear stores are buying fewer, pricier pieces, and more outerwear",
+   "caption": "Wholesale platform Joor says average prices are now $250 to $1,000.",
    "body": [
-    "The '90s revival keeps his look relevant.",
-    "Freed spoke at Brooks Brothers' flagship.",
-    "Style lesson: simple, preppy, relaxed."
+    "Unit volumes are falling as prices rise.",
+    "Europe, the Middle East and Africa lead the shift.",
+    "Style lesson: buy fewer, better coats."
    ],
-   "url": "https://wwd.com/menswear-news/mens-lifestyle/jfk-jr-style-book-jeremy-freed-michael-bastian-1239413292/",
+   "url": "https://wwd.com/menswear-news/mens-fashion/mens-retailers-quality-over-quantity-buying-outerwear-joor-1239464007/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/11/9781523539123_RetailCover_3DCover.png?w=1000&h=563&crop=1",
+    "url": "https://wwd.com/wp-content/uploads/2026/10/Dunhill-Resized.jpg?crop=0px%2C0px%2C2250px%2C1261px&resize=1000%2C563",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-lifestyle/jfk-jr-style-book-jeremy-freed-michael-bastian-1239413292/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/mens-retailers-quality-over-quantity-buying-outerwear-joor-1239464007/",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-01-f1",
+   "id": "2026-12-02-fw7",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "☕",
+   "color": "#78350f",
+   "headline": "Haunted Starbucks is more than an internet meme",
+   "caption": "The indie label makes absurd, internet-born clothes like caps that fit four.",
+   "body": [
+    "Think three-person T-shirts and wizard-hat hoodies.",
+    "North West has worn its skull tee.",
+    "Style lesson: humour is a style too."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71442/1/haunted-starbucks-more-than-a-meme-james-wallace-interview",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1185/33-140-1185-790/azure/dazed-prod/1460/0/1460564.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71442/1/haunted-starbucks-more-than-a-meme-james-wallace-interview",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-02-fw8",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "❄️",
+   "color": "#334155",
+   "headline": "Omega and Swatch launch a MoonSwatch where no two are alike",
+   "caption": "The Silver Snowflake is the 39th watch in the series.",
+   "body": [
+    "Each one is different.",
+    "It's been a quiet year for MoonSwatch until now.",
+    "Style lesson: fun watches can still feel special."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74531981/omega-swatch-moonswatch-silver-snowflake/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/d37a6440-de79-41a0-9e29-24a874e2e7bc.jpg?crop=1xw:0.7994011976047904xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74531981/omega-swatch-moonswatch-silver-snowflake/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-02-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🐕",
+   "emoji": "🚚",
    "color": "#9a3412",
-   "headline": "Service dog gets a 'Dogtorate' for helping his owner through university",
-   "caption": "York St John University honoured McGee alongside Dr. Jan Hanson.",
+   "headline": "A stranger gave a man his late grandfather's old tow truck",
+   "caption": "The seller refused his cash offer and handed over the 1968 truck for free.",
    "body": [
-    "He wore a matching navy academic gown.",
-    "He helped calm her anxiety and navigate crowds."
+    "Cole Schmidt hadn't seen it since 2015.",
+    "'It belongs to that family,' the seller said."
    ],
-   "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+   "url": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Friday-rush-11-1.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cole-Schmidt-left-with-Rob-Allor-after-Allor-delivered-a-tow-truck-belonging-to-Schmidts-late-grandfather-supplied-to-WA-Post-as-a-courtesy-of-Rob-Allor.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+    "creditUrl": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-01-f2",
+   "id": "2026-12-02-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🚕",
+   "emoji": "📞",
    "color": "#1e40af",
-   "headline": "London cabbies take sick children to see the Christmas lights",
-   "caption": "28 black cabs became festive sleighs for Great Ormond Street patients.",
+   "headline": "Leave a 30-second message of support for a stranger",
+   "caption": "A British creator built a platform for kind voice notes.",
    "body": [
-    "Drivers volunteered their time.",
-    "Families toured Regent Street and other famous spots."
+    "Anyone can leave or listen to messages.",
+    "He was inspired by a stranger's uplifting words."
    ],
-   "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+   "url": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Collage-credit-Good-News-Network.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+    "creditUrl": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-01-f3",
+   "id": "2026-12-02-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏨",
-   "color": "#065f46",
-   "headline": "An old Niagara Falls power plant will become a hotel",
-   "caption": "The Toronto Power Generating Station will be saved from decay.",
+   "emoji": "🎯",
+   "color": "#be123c",
+   "headline": "Target staff turn volunteer hours into $1 million for charities",
+   "caption": "100 employees direct Giving Tuesday grants to causes they choose.",
    "body": [
-    "Ontario broke ground on the project on November 12.",
-    "Guests will get dramatic views of the falls."
+    "Eleven picked $15,000 grants each.",
+    "One went to a Minnesota charity fighting child hunger."
    ],
-   "url": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+   "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-rendering-of-the-Toronto-Power-Generating-Station-as-a-hotel-credit-Pearle-Hospitality-released.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Target-employee-Kerry-Stroh-presenting-her-check-courtesy-of-Target.png",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+    "creditUrl": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-02-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🐟",
+   "color": "#ca8a04",
+   "headline": "A 'one in a million' bright yellow fish turns up in Lake Ontario",
+   "caption": "Biologists caught a burbot with a very rare yellow pigment mutation.",
+   "body": [
+    "These fish are usually drab olive or brown.",
+    "The condition is called xanthochromism."
+   ],
+   "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-FWS.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
     "preview": true
    },
    "embed": true
