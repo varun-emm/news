@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T03:49:33+05:30",
+ "stories": [
+  {
+   "id": "2026-12-02-h1",
+   "section": "health",
+   "source": "The News Mill",
+   "kicker": "Tamil Nadu",
+   "emoji": "🏥",
+   "stat": "600",
+   "statLabel": "beds now open",
+   "headline": "Tiruchy government hospital's 600-bed building finally opens",
+   "body": [
+    "CM Joseph Vijay opened the six-storey, 600-bed building at Tiruchy's MGM Government Hospital on Tuesday.",
+    "It has ICUs, operation theatres, wards and diagnostic services.",
+    "He also launched health cover for seniors over 70."
+   ],
+   "joke": "From 'set to open' to actually open.",
+   "vc": "More public beds ease crowding for patients from nearby districts.",
+   "url": "https://thenewsmill.com/2026/12/vijay-opens-six-storey-600-bed-addition-at-tiruchy-govt-hospital/",
+   "linkLabel": "The News Mill",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-02-h2",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Himachal",
+   "emoji": "🤖",
+   "stat": "1,100+",
+   "statLabel": "robotic surgeries in 15 months",
+   "headline": "Himachal's medical colleges to do robotic surgery seven days a week",
+   "body": [
+    "CM Sukhvinder Singh Sukhu said robotic surgeries will now run every day across the state.",
+    "Doctors have done over 1,100 robotic surgeries in 15 months.",
+    "He praised them as the fastest in the state."
+   ],
+   "joke": "Robots don't need Sundays off.",
+   "vc": "Daily robotic surgery cuts waiting lists at public hospitals.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/himachal-pradesh-cm-directs-medical-colleges-to-conduct-robotic-surgeries-7-days-a-week-184218",
+   "linkLabel": "Medical Dialogues",
+   "color": "#115e59",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-02-h3",
+   "section": "health",
+   "source": "Express Healthcare",
+   "kicker": "Tamil Nadu",
+   "emoji": "🦾",
+   "stat": "₹820 Cr+",
+   "statLabel": "investment over five years",
+   "headline": "Surgical-robot maker Intuitive to build its first India factory in Tamil Nadu",
+   "body": [
+    "Intuitive signed an MoU to set up a plant at the SIPCOT Medical Devices Park in Oragadam.",
+    "It plans to invest over ₹820 crore in five years.",
+    "It may first make its da Vinci 5 surgical robots there."
+   ],
+   "joke": "Made-in-India surgical robots.",
+   "vc": "Local manufacturing could make robotic surgery cheaper for Indian hospitals.",
+   "url": "https://www.expresshealthcare.in/news/intuitive-to-set-up-first-india-manufacturing-facility-in-tn/456065/",
+   "linkLabel": "Express Healthcare",
+   "color": "#0891b2",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/New_Da_Vinci_Xi.jpg/1280px-New_Da_Vinci_Xi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alvarogarciamd / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-02-m1",
+   "section": "money",
+   "source": "FT Unhedged",
+   "kicker": "Markets",
+   "emoji": "🎄",
+   "stat": "Dec 2018",
+   "statLabel": "when a Fed hike sank stocks",
+   "headline": "Unhedged: could a Fed rate rise ruin the December rally?",
+   "body": [
+    "December is usually a calm, rising month for markets, FT's Unhedged notes.",
+    "Katie Martin and Ian Smith ask whether Kevin Warsh's Fed could raise rates and spoil it.",
+    "In December 2018, a Fed hike sent US stocks spiralling."
+   ],
+   "joke": "The Fed: possible Grinch.",
+   "vc": "A surprise rate rise would hit stocks and borrowing costs.",
+   "url": "https://shows.acast.com/unhedged/episodes/will-kevin-warsh-ruin-christmas",
+   "linkLabel": "Unhedged",
+   "color": "#9a3412",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-02-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Funding",
+   "emoji": "💾",
+   "stat": "$7B",
+   "statLabel": "Eon's valuation",
+   "headline": "AI data startup Eon raises $250M at a $7B valuation",
+   "body": [
+    "Eon makes backup and recovery tools that turn data into AI-ready context.",
+    "Georgian led the round; Sequoia and Lightspeed also invested.",
+    "Its valuation rose from $4 billion a year ago."
+   ],
+   "joke": "Backups: suddenly sexy.",
+   "vc": "Investors are paying up for the plumbing behind enterprise AI.",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "linkLabel": "TechCrunch",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-02-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "VC",
+   "emoji": "🏦",
+   "stat": "$6.2B",
+   "statLabel": "across three new funds",
+   "headline": "Khosla Ventures files to raise $6.2 billion",
+   "body": [
+    "Khosla Ventures filed to raise a $4 billion main fund, a $1.5 billion opportunity fund and a $700 million seed fund.",
+    "That beats the $5.5 billion maximum Bloomberg reported this summer.",
+    "It would be the firm's largest raise. (Axios Pro Rata had nothing checkable, so this is TechCrunch's report.)"
+   ],
+   "joke": "Billions in, ideas out.",
+   "vc": "Big new funds mean more money chasing early-stage AI startups.",
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "linkLabel": "TechCrunch",
+   "color": "#4c1d95",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-02-m4",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Space",
+   "emoji": "🛰️",
+   "stat": "$19B",
+   "statLabel": "chips to launch each year",
+   "headline": "SpaceX plans to send $19 billion of chips into space every year",
+   "body": [
+    "Nvidia unveiled 'Kyber Galaxy', a space computer co-designed with SpaceX for its orbital data centres.",
+    "Each system has 72 Vera Rubin GPUs and 36 Vera CPUs.",
+    "SpaceX plans up to a million data-centre satellites. (No new Stratechery post, so this is TechCrunch's report.)"
+   ],
+   "joke": "The cloud, literally in orbit.",
+   "vc": "A huge new market for Nvidia chips, if space data centres work.",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "linkLabel": "TechCrunch",
+   "color": "#334155",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-02-m5",
+   "section": "money",
+   "source": "The Hindu",
+   "kicker": "Aviation",
+   "emoji": "✈️",
+   "stat": "₹23,000 Cr",
+   "statLabel": "Tata Sons' Air India lifeline",
+   "headline": "Tata Sons and Singapore Airlines pump fresh cash into Air India",
+   "body": [
+    "Tata Sons set aside ₹23,000 crore for loss-making Air India, ₹11,500 crore each in FY27 and FY28.",
+    "Singapore Airlines approved up to ₹8,700 crore to keep its 25.1% stake.",
+    "It's part of a ₹30,000 crore equity raise. (No Economist piece was readable, so this is The Hindu's report.)"
+   ],
+   "joke": "Fuel for the turnaround.",
+   "vc": "Fresh capital buys Air India time to fix its finances.",
+   "url": "https://www.thehindu.com/business/Industry/tata-sons-throws-23000-cr-lifeline-to-loss-making-air-india/article71765346.ece",
+   "linkLabel": "The Hindu",
+   "color": "#c2410c",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-02-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Israel",
+   "emoji": "🤝",
+   "stat": "2",
+   "statLabel": "coalition partners signed",
+   "headline": "Eisenkot strikes coalition deal with Bennett and Lapid",
+   "body": [
+    "Gadi Eisenkot's Yashar party reached coalition deals with Naftali Bennett and Yair Lapid.",
+    "He says he is nearly ready to form a government.",
+    "It follows failed talks with Netanyahu's Likud."
+   ],
+   "joke": "Musical chairs, Knesset edition.",
+   "vc": "A stable new government could steady Israel's markets.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e3a8a",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/1280px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Clema12 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-02-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "El Salvador",
+   "emoji": "⚖️",
+   "stat": "563",
+   "statLabel": "defendants in one trial",
+   "headline": "El Salvador puts 563 suspected gang members on trial at once",
+   "body": [
+    "El Salvador began its second mass trial of the year, against alleged Barrio 18 gang leaders.",
+    "They face accusations covering 15,000 crimes since 2012.",
+    "Rights groups say mass trials deny people a fair hearing."
+   ],
+   "joke": "",
+   "vc": "Crime crackdowns have drawn investors but raised rights concerns.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members",
+   "linkLabel": "Al Jazeera",
+   "color": "#374151",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-02-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Turkiye",
+   "emoji": "✈️",
+   "stat": "F-35",
+   "statLabel": "jets back on offer",
+   "headline": "Trump says Turkiye will drop Russian missiles to get F-35 jets",
+   "body": [
+    "Trump says Turkiye agreed to get rid of its Russian S-400 missile system.",
+    "In return, the US would let it buy F-35 fighter jets.",
+    "Turkiye was removed from the F-35 programme in 2019."
+   ],
+   "joke": "Trade-in deal, military edition.",
+   "vc": "An F-35 sale would be a big order for US defence firms.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+   "linkLabel": "Al Jazeera",
+   "color": "#7f1d1d",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/F-35_Heritage_Flight_Team_performs_in_Bell_Fort_Worth_Alliance_AirShow.jpg/1280px-F-35_Heritage_Flight_Team_performs_in_Bell_Fort_Worth_Alliance_AirShow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Airman 1st Class Alexander Cook / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:F-35_Heritage_Flight_Team_performs_in_Bell_Fort_Worth_Alliance_AirShow.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-02-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Markets",
+   "emoji": "📉",
+   "stat": "−538",
+   "statLabel": "Sensex points",
+   "headline": "Sensex falls 538 points after its best month since 2020",
+   "body": [
+    "The Sensex fell 0.63% to 84,483.08 and the Nifty ended at 25,893.25.",
+    "Investors booked profits after a big November rally.",
+    "November was the strongest month for the indices since 2020."
+   ],
+   "joke": "What goes up takes a breather.",
+   "vc": "Profit-taking is normal after a strong run.",
+   "url": "https://www.thehindu.com/business/markets/stock-markets-decline-amid-profit-taking-after-november-rally-sensex-falls-538-points/article71764942.ece",
+   "linkLabel": "The Hindu",
+   "color": "#b91c1c",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1280px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Niyantha Shekhar / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-02-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Autos",
+   "emoji": "🚗",
+   "stat": "~5%",
+   "statLabel": "November car sales growth",
+   "headline": "Car sales growth slows to about 5% as the GST boost fades",
+   "body": [
+    "Passenger vehicle wholesales grew about 5–5.5% in November, to 4.40–4.45 lakh units.",
+    "Last year's GST 2.0 sales surge makes comparisons tough.",
+    "Maruti Suzuki and Tata led, with EVs gaining."
+   ],
+   "joke": "Even cars need a rest after a sprint.",
+   "vc": "Slower growth may bring more discounts for buyers.",
+   "url": "https://www.thehindu.com/business/Industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece",
+   "linkLabel": "The Hindu",
+   "color": "#047857",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2023_Maruti_Suzuki_Wagon_R_CBG.jpg/1280px-2023_Maruti_Suzuki_Wagon_R_CBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "TTTNIS / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2023_Maruti_Suzuki_Wagon_R_CBG.jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-02-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🏛️",
+   "stat": "26",
+   "statLabel": "galleries when it reopens",
+   "headline": "Bengaluru's Government Museum to reopen with 10 new galleries",
+   "body": [
+    "The restoration of the Government Museum on Kasturba Road may finish by April 2027.",
+    "It will reopen with 26 galleries, up from 16.",
+    "18,000 artefacts are being digitised."
+   ],
+   "joke": "Old museum, new tricks.",
+   "vc": "Restored museums boost tourism in the city centre.",
+   "url": "https://www.thehindu.com/news/national/karnataka/restoration-of-government-museum-in-bengaluru-nears-completion-galleries-dedicated-to-lifestyle-and-other-artefacts-planned/article71761009.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Government_Museum_Bangalore_%2848186334876%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Abhiman Singh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Government_Museum_Bangalore_(48186334876).jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-02-v1",
+   "section": "women",
+   "source": "The Hindu",
+   "kicker": "Parliament",
+   "emoji": "🏛️",
+   "stat": "363–166",
+   "statLabel": "Lok Sabha vote",
+   "headline": "Lok Sabha passes bills to bring in 33% reservation for women legislators",
+   "body": [
+    "The Lok Sabha passed the Constitution 132nd Amendment Bill and related bills by 363 to 166.",
+    "They expand the Lok Sabha and put women's reservation into effect, alongside a redrawing of seats.",
+    "PM Modi called it a big day for women; the Opposition objected to the delimitation plan."
+   ],
+   "joke": "",
+   "vc": "More women lawmakers could shift spending priorities.",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
+   "linkLabel": "The Hindu",
+   "color": "#be185d",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-02-v2",
+   "section": "women",
+   "source": "Inc42",
+   "kicker": "Founders",
+   "emoji": "🦈",
+   "stat": "2016",
+   "statLabel": "year she co-founded OZiva",
+   "headline": "OZiva co-founder Aarti Gill joins Shark Tank India as a judge",
+   "body": [
+    "Aarti Gill will be a 'shark' on Shark Tank India season 6.",
+    "She co-founded nutrition brand OZiva, later bought by Hindustan Unilever.",
+    "She invests in startups through her family office, Giga Capital."
+   ],
+   "joke": "New shark in the tank.",
+   "vc": "Women judges on investor shows can widen who pitches and who gets funded.",
+   "url": "https://inc42.com/buzz/ozivas-aarti-gill-joins-shark-tank-india-season-6-as-a-judge/",
+   "linkLabel": "Inc42",
+   "color": "#9d174d",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-02-v3",
+   "section": "women",
+   "source": "The 19th",
+   "kicker": "US",
+   "emoji": "🎓",
+   "stat": "20+",
+   "statLabel": "Democratic senators asking",
+   "headline": "US senators demand answers on campus sexual assault investigations",
+   "body": [
+    "Sen. Patty Murray and over 20 Democrats asked if the Education Department can properly investigate Title IX complaints.",
+    "They cited cases at Cornell, LSU and TCU.",
+    "Democrats take control of Congress in January."
+   ],
+   "joke": "",
+   "vc": "Safe campuses help women finish degrees and build careers.",
+   "url": "https://19thnews.org/2026/12/senators-demand-answers-campus-sexual-assault-title-ix/",
+   "linkLabel": "The 19th",
+   "color": "#a21caf",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-02-t1",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "India bonds",
+   "emoji": "🇮🇳",
+   "stat": "4",
+   "statLabel": "firms in the first trades",
+   "headline": "Tradeweb opens Indian government bond trading to global investors",
+   "body": [
+    "Tradeweb launched trading in Indian government bonds on its platform.",
+    "Investors can pick Indian dealers or international banks on one screen.",
+    "UBS AM SG, Citi, ICICI Securities PD and Standard Chartered did the first trades."
+   ],
+   "joke": "Global money, desi bonds.",
+   "vc": "Easier access could bring more foreign money into India's bond market.",
+   "url": "https://www.thetradenews.com/tradeweb-links-international-investors-with-india-based-dealer-liquidity-in-government-bonds/",
+   "linkLabel": "The TRADE",
+   "color": "#1e1b4b",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-02-t2",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "People",
+   "emoji": "🧮",
+   "stat": "7 years",
+   "statLabel": "his time at JOHCM",
+   "headline": "Ex-JOHCM head of trading joins quant firm Squarepoint",
+   "body": [
+    "Adam Simmons, former head of trading at J O Hambro Capital Management, joined Squarepoint as a quantitative researcher.",
+    "He moved in November, his LinkedIn shows.",
+    "JOHCM outsourced its trading to Northern Trust in September."
+   ],
+   "joke": "Trader turns quant.",
+   "vc": "Quant firms keep hiring traders who know how markets really work.",
+   "url": "https://www.thetradenews.com/former-j-o-hambro-head-of-trading-joins-squarepoint/",
+   "linkLabel": "The TRADE",
+   "color": "#0c4a6e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-02-t3",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "Dealer",
+   "statLabel": "always ready to buy or sell",
+   "headline": "Explainer: What is a 'dealer' in bond trading?",
+   "body": [
+    "Imagine a school shop that always buys and sells stickers, so you can trade any time.",
+    "A shop that's always ready to buy or sell is called a 'dealer'.",
+    "This week, Tradeweb let foreign investors trade Indian government bonds with Indian dealers and global banks on one screen.",
+    "More dealers means more choice of who to trade with.",
+    "That makes it easier to buy or sell when you need to."
+   ],
+   "joke": "Always open for business.",
+   "vc": "Dealers keep markets moving.",
+   "url": "https://www.thetradenews.com/tradeweb-links-international-investors-with-india-based-dealer-liquidity-in-government-bonds/",
+   "linkLabel": "The TRADE",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-02-r1",
+   "section": "f1",
+   "source": "Autosport",
+   "kicker": "Aston Martin",
+   "emoji": "🩺",
+   "stat": "25/57",
+   "statLabel": "laps Stroll completed in Qatar",
+   "headline": "Lance Stroll is a doubt for the Abu Dhabi finale with back pain",
+   "body": [
+    "Stroll retired from the Qatar GP after 25 of 57 laps because of back pain.",
+    "He said racing in Abu Dhabi 'might be difficult', though he doesn't think it's serious.",
+    "He's 22nd in the standings without a point."
+   ],
+   "joke": "",
+   "vc": "A missed finale would cap a tough year for Aston Martin.",
+   "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/",
+   "linkLabel": "Autosport",
+   "color": "#dc2626",
+   "font": "impact"
+  }
+ ]
+}
