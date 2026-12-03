@@ -1,299 +1,299 @@
 {
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T03:47:38+05:30",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T03:46:01+05:30",
  "levels": {
   "basic": [
    {
-    "hi": "Aaj thand zyada hai.",
-    "en": "It's colder today."
+    "hi": "Aaj shukravaar hai!",
+    "en": "It's Friday today!"
    },
    {
-    "hi": "Sweater nikaal lo.",
-    "en": "Take out a sweater."
+    "hi": "Haan, weekend aa gaya.",
+    "en": "Yes, the weekend is here."
    },
    {
-    "hi": "Mera sweater kahan hai?",
-    "en": "Where's my sweater?"
+    "hi": "Kya plan hai?",
+    "en": "What's the plan?"
    },
    {
-    "hi": "Chai banaaun?",
-    "en": "Shall I make tea?"
+    "hi": "Mujhe bhookh lagi hai.",
+    "en": "I'm hungry."
    },
    {
-    "hi": "Haan, adrak waali.",
-    "en": "Yes, with ginger."
+    "hi": "Dosa khaoge?",
+    "en": "Will you eat a dosa?"
    },
    {
-    "hi": "Cheeni kam daalna.",
-    "en": "Put in less sugar."
+    "hi": "Haan, masala dosa.",
+    "en": "Yes, a masala dosa."
    },
    {
-    "hi": "Bus aa gayi kya?",
-    "en": "Has the bus come?"
+    "hi": "Paani garam hai kya?",
+    "en": "Is the water hot?"
    },
    {
-    "hi": "Abhi nahi, paanch minute.",
-    "en": "Not yet, five minutes."
+    "hi": "Nahi, geyser band hai.",
+    "en": "No, the geyser is off."
    },
    {
-    "hi": "Chalo, paidal chalte hain.",
-    "en": "Come on, let's walk."
+    "hi": "Abhi on karta hoon.",
+    "en": "I'll switch it on now."
    },
    {
-    "hi": "Yeh kitne ka hai?",
-    "en": "How much is this?"
+    "hi": "Mera charger kisne liya?",
+    "en": "Who took my charger?"
    },
    {
-    "hi": "Sau rupaye ka.",
-    "en": "A hundred rupees."
+    "hi": "Bhai ke kamre mein hai.",
+    "en": "It's in brother's room."
    },
    {
-    "hi": "Thoda kam karo na.",
-    "en": "Lower it a bit, please."
+    "hi": "Wapas rakh dena.",
+    "en": "Put it back."
    },
    {
-    "hi": "Tum ghar kab pahunchoge?",
-    "en": "When will you reach home?"
+    "hi": "Aaj office jaldi chhuti.",
+    "en": "Office let out early today."
    },
    {
-    "hi": "Shaam ko saat baje.",
-    "en": "At seven in the evening."
+    "hi": "Wah, kitne baje?",
+    "en": "Wow, at what time?"
    },
    {
-    "hi": "Der mat karna.",
-    "en": "Don't be late."
+    "hi": "Chaar baje.",
+    "en": "At four."
    },
    {
-    "hi": "Mujhe neend aa rahi hai.",
-    "en": "I'm feeling sleepy."
+    "hi": "Darwaza band karo.",
+    "en": "Close the door."
    },
    {
-    "hi": "Toh so jao.",
-    "en": "Then go to sleep."
+    "hi": "Bahar thandi hawa hai.",
+    "en": "There's a cold wind outside."
    },
    {
-    "hi": "Light band kar do.",
-    "en": "Switch off the light."
+    "hi": "Khidki bhi band karo.",
+    "en": "Close the window too."
    },
    {
-    "hi": "Bachche school gaye?",
-    "en": "Have the kids gone to school?"
+    "hi": "Mujhe naya joota chahiye.",
+    "en": "I need new shoes."
    },
    {
-    "hi": "Haan, aath baje.",
-    "en": "Yes, at eight."
+    "hi": "Kaunsa rang?",
+    "en": "Which colour?"
    },
    {
-    "hi": "Tiffin le gaye?",
-    "en": "Did they take their tiffin?"
+    "hi": "Safed waala.",
+    "en": "The white one."
    },
    {
-    "hi": "Kya hua, udaas kyun ho?",
-    "en": "What happened, why are you sad?"
+    "hi": "Tum theek ho?",
+    "en": "Are you okay?"
    },
    {
-    "hi": "Kuch nahi, bas thak gaya.",
-    "en": "Nothing, just tired."
+    "hi": "Haan, bilkul theek.",
+    "en": "Yes, totally fine."
    },
    {
-    "hi": "Aaram karo thoda.",
-    "en": "Rest a little."
+    "hi": "Achha, chalo phir.",
+    "en": "Okay, let's go then."
    }
   ],
   "acha": [
    {
-    "hi": "Kal raat itni baarish kyun hui?",
-    "en": "Why did it rain so much last night?"
+    "hi": "Kal raat match kisne jeeta?",
+    "en": "Who won the match last night?"
    },
    {
-    "hi": "Pata nahi, december mein bhi baarish!",
-    "en": "No idea, rain even in December!"
+    "hi": "India ne, aakhri ball pe!",
+    "en": "India, on the last ball!"
    },
    {
-    "hi": "Silk Board pe toh paani bhar gaya tha.",
-    "en": "Silk Board got flooded."
+    "hi": "Main toh so gaya tha, yaar.",
+    "en": "I had fallen asleep, man."
    },
    {
-    "hi": "Tune Spotify Wrapped dekha?",
-    "en": "Did you see your Spotify Wrapped?"
+    "hi": "Is baar Goa chalein kya?",
+    "en": "Shall we go to Goa this time?"
    },
    {
-    "hi": "Haan, saal bhar sirf purane gaane sune.",
-    "en": "Yes, I only listened to old songs all year."
+    "hi": "December mein bahut bheed hogi.",
+    "en": "It'll be very crowded in December."
    },
    {
-    "hi": "Mera bhi wahi haal hai.",
-    "en": "Same with me."
+    "hi": "Toh January mein chalte hain.",
+    "en": "Then let's go in January."
    },
    {
-    "hi": "Aaj lunch mein kya laaya hai?",
-    "en": "What did you bring for lunch today?"
+    "hi": "Tera Swiggy order aaya?",
+    "en": "Did your Swiggy order come?"
    },
    {
-    "hi": "Rajma chawal, mummy ne banaya.",
-    "en": "Rajma rice, Mum made it."
+    "hi": "Haan, par khaana thanda tha.",
+    "en": "Yes, but the food was cold."
    },
    {
-    "hi": "Thoda share karega na?",
-    "en": "You'll share a bit, right?"
+    "hi": "Review mein likh de.",
+    "en": "Write it in the review."
    },
    {
-    "hi": "Naya project kab shuru ho raha hai?",
-    "en": "When is the new project starting?"
+    "hi": "Aaj boss ka mood kaisa hai?",
+    "en": "How's the boss's mood today?"
    },
    {
-    "hi": "Agle hafte se, deadline tight hai.",
-    "en": "From next week, the deadline's tight."
+    "hi": "Subah se gussa hai.",
+    "en": "Angry since morning."
    },
    {
-    "hi": "Phir toh weekend bhi gaya.",
-    "en": "Then the weekend's gone too."
+    "hi": "Phir aaj chhutti maangna mat.",
+    "en": "Then don't ask for leave today."
    },
    {
-    "hi": "Bhaiya, Indiranagar chaloge?",
-    "en": "Bhaiya, will you go to Indiranagar?"
+    "hi": "Tune nayi bike li?",
+    "en": "Did you get a new bike?"
    },
    {
-    "hi": "Meter se chalunga, upar se bees.",
-    "en": "I'll go by meter, plus twenty."
+    "hi": "Haan, EMI pe li hai.",
+    "en": "Yes, on EMI."
    },
    {
-    "hi": "Theek hai, jaldi chalo.",
-    "en": "Okay, go quickly."
+    "hi": "Chal, ek round le chal.",
+    "en": "Come on, take me for a ride."
    },
    {
-    "hi": "Tumne woh nayi series khatam ki?",
-    "en": "Did you finish that new series?"
+    "hi": "Kal shaam ko kya kar rahe ho?",
+    "en": "What are you doing tomorrow evening?"
    },
    {
-    "hi": "Haan, ek hi raat mein.",
-    "en": "Yes, in one night."
+    "hi": "Kuch khaas nahi, ghar pe hoon.",
+    "en": "Nothing special, I'm at home."
    },
    {
-    "hi": "Isliye aaj aankhein laal hain.",
-    "en": "That's why your eyes are red today."
+    "hi": "Toh movie dekhne chalein?",
+    "en": "Then shall we go watch a movie?"
    },
    {
-    "hi": "Shaadi mein kya pehen rahi ho?",
-    "en": "What are you wearing to the wedding?"
+    "hi": "Maine aaj pehli baar khud roti banayi.",
+    "en": "I made roti myself for the first time today."
    },
    {
-    "hi": "Abhi socha nahi, shayad saree.",
-    "en": "Haven't decided, maybe a saree."
+    "hi": "Gol bani ya naksha bana?",
+    "en": "Was it round, or a map?"
    },
    {
-    "hi": "Saree mein tum mast lagogi.",
-    "en": "You'll look great in a saree."
+    "hi": "Haha, India ka naksha bana.",
+    "en": "Haha, it came out like a map of India."
    },
    {
-    "hi": "Gym chhod diya kya?",
-    "en": "Did you quit the gym?"
+    "hi": "Plumber kab aayega?",
+    "en": "When will the plumber come?"
    },
    {
-    "hi": "Nahi yaar, bas do hafte se nahi gaya.",
-    "en": "No man, I just haven't gone for two weeks."
+    "hi": "Bola tha gyaarah baje, ab tak nahi aaya.",
+    "en": "He said eleven, still hasn't come."
    },
    {
-    "hi": "Matlab chhod hi diya.",
-    "en": "So basically you quit."
+    "hi": "Ek baar aur phone karke dekh.",
+    "en": "Try calling once more."
    }
   ],
   "bahut": [
    {
-    "hi": "Itni subah subah kisko phone kar raha hai?",
-    "en": "Who are you calling so early in the morning?"
+    "hi": "Itni jaldi kahan bhaag raha hai, chai toh peeke ja.",
+    "en": "Where are you rushing off to, at least have tea first."
    },
    {
-    "hi": "Landlord ko, paani phir se band hai.",
-    "en": "The landlord, the water's off again."
+    "hi": "Nahi yaar, metro chhoot jaayegi.",
+    "en": "No man, I'll miss the metro."
    },
    {
-    "hi": "Is ghar mein toh roz koi na koi naatak hota hai.",
-    "en": "There's some drama in this house every day."
+    "hi": "Agli waali pakad lena, paanch minute mein aati hai.",
+    "en": "Catch the next one, it comes in five minutes."
    },
    {
-    "hi": "Usne bola tha aayega, par aakhri waqt pe palat gaya.",
-    "en": "He said he'd come but backed out at the last minute."
+    "hi": "Usne itna bada jhooth bola, aur chehre pe shikan tak nahi.",
+    "en": "He told such a big lie, and not even a wrinkle on his face."
    },
    {
-    "hi": "Uska toh yahi kaam hai, haan bolke gaayab ho jaana.",
-    "en": "That's his thing, say yes and disappear."
+    "hi": "Kuch logon ko aadat hoti hai, chhod de.",
+    "en": "Some people are just like that, let it go."
    },
    {
-    "hi": "Agli baar main bulaunga hi nahi.",
-    "en": "Next time I won't even invite him."
+    "hi": "Chhod diya, par yaad toh rahega.",
+    "en": "I've let it go, but I'll remember."
    },
    {
-    "hi": "Traffic mein phans ke aadha din nikal gaya.",
-    "en": "Half the day went stuck in traffic."
+    "hi": "Ghar ka kiraaya phir se badh gaya.",
+    "en": "The rent has gone up again."
    },
    {
-    "hi": "Isse achha toh ghar se kaam kar leta.",
-    "en": "Better to have worked from home."
+    "hi": "Bengaluru mein kiraaya toh aasmaan chhoo raha hai.",
+    "en": "Rents in Bengaluru are touching the sky."
    },
    {
-    "hi": "Manager maane tab na.",
-    "en": "Only if the manager agrees."
+    "hi": "Lagta hai ab shehar ke bahar shift hona padega.",
+    "en": "Looks like I'll have to move out of the city."
    },
    {
-    "hi": "Itna mat soch, jo hoga dekha jaayega.",
-    "en": "Don't overthink it, we'll see what happens."
+    "hi": "Aaj itni mehnat ki, ab bas lambi neend chahiye.",
+    "en": "Worked so hard today, now I just need a long sleep."
    },
    {
-    "hi": "Kehna aasaan hai, jhelna mujhe padta hai.",
-    "en": "Easy to say, I'm the one who has to deal with it."
+    "hi": "Neend se pehle khaana kha le, warna raat ko uthega.",
+    "en": "Eat before sleeping, or you'll wake up at night."
    },
    {
-    "hi": "Chal, ek kadak chai pe baat karte hain.",
-    "en": "Come, let's talk over a strong tea."
+    "hi": "Theek hai maa, jaisa aap kaho.",
+    "en": "Okay Mum, as you say."
    },
    {
-    "hi": "Diwali ki mithaai abhi tak khatam nahi hui.",
-    "en": "The Diwali sweets still aren't finished."
+    "hi": "Shaadi mein itna khaana tha ki plate chhoti pad gayi.",
+    "en": "There was so much food at the wedding the plate fell short."
    },
    {
-    "hi": "Aur tu bolta hai diet chal rahi hai.",
-    "en": "And you say you're on a diet."
+    "hi": "Aur tu do baar line mein laga, maine dekha.",
+    "en": "And you stood in line twice, I saw."
    },
    {
-    "hi": "Diet kal se, aaj toh kaju katli.",
-    "en": "Diet from tomorrow, today it's kaju katli."
+    "hi": "Mauka bhi dastoor bhi, kya karta.",
+    "en": "Right time, right occasion, what could I do."
    },
    {
-    "hi": "Match ka aakhri over dekh ke dil dhak dhak kar raha tha.",
-    "en": "My heart was pounding watching the last over."
+    "hi": "Tujhe pata hai, Rahul ki naukri lag gayi.",
+    "en": "You know, Rahul got a job."
    },
    {
-    "hi": "Chhakka lagte hi poori gali chilla padi.",
-    "en": "The whole street screamed when the six was hit."
+    "hi": "Sach mein? Teen saal se dhoondh raha tha.",
+    "en": "Really? He'd been looking for three years."
    },
    {
-    "hi": "Aise match ke liye hi toh cricket dekhte hain.",
-    "en": "That's exactly why we watch cricket."
+    "hi": "Der aaye durust aaye, party toh banti hai.",
+    "en": "Better late than never, a party is due."
    },
    {
-    "hi": "Naukri badalne ka mann toh hai, par himmat nahi ho rahi.",
-    "en": "I want to switch jobs but can't find the courage."
+    "hi": "Is baar diet ko leke main bilkul serious hoon.",
+    "en": "This time I'm totally serious about the diet."
    },
    {
-    "hi": "Darr ke aage jeet hai, bhai.",
-    "en": "Victory lies beyond fear, bro."
+    "hi": "Pichhli baar bhi yahi bola tha, phir samose kha gaya.",
+    "en": "You said the same last time, then ate samosas."
    },
    {
-    "hi": "Ad wali line mat maar, asli salah de.",
-    "en": "Don't quote an ad, give real advice."
+    "hi": "Woh toh mehmaan ka dil rakhne ke liye tha.",
+    "en": "That was just to keep the guest happy."
    },
    {
-    "hi": "Mummy ne bola hai is baar shaadi ki baat pakki karke hi aana.",
-    "en": "Mum said to come back only after fixing the wedding talk this time."
+    "hi": "Barish ruke toh nikalte hain, warna bheeg jaayenge.",
+    "en": "Let's leave when the rain stops, or we'll get soaked."
    },
    {
-    "hi": "Matlab ghar jaana ab khatre se khaali nahi.",
-    "en": "So going home isn't safe anymore."
+    "hi": "Itne mein toh poori shaam nikal jaayegi.",
+    "en": "The whole evening will be gone by then."
    },
    {
-    "hi": "Haha, bahana bana de, kaam zyada hai.",
-    "en": "Haha, make an excuse, say there's too much work."
+    "hi": "Toh chhatri leke chalte hain, kya farak padta hai.",
+    "en": "Then let's take an umbrella, what difference does it make."
    }
   ]
  }

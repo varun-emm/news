@@ -1,0 +1,542 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T03:47:38+05:30",
+ "stories": [
+  {
+   "id": "2026-12-03-h1",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Bengaluru",
+   "emoji": "🏥",
+   "stat": "275",
+   "statLabel": "beds planned",
+   "headline": "Max Healthcare to open a 275-bed hospital in Bengaluru",
+   "body": [
+    "Max Healthcare's board approved its entry into Bengaluru with a 275-bed super speciality hospital.",
+    "A developer will build it to Max's design on a long lease; it should open by FY31.",
+    "Max will invest about ₹360 crore, and also bought an 8.12-acre hospital plot in Kanpur."
+   ],
+   "joke": "Delhi's big chain finally finds Bengaluru traffic worth it.",
+   "vc": "Leasing instead of building keeps Max's costs low as it enters a crowded market.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/max-healthcare-plans-275-bed-hospital-in-bengaluru-acquires-812-acre-land-in-kanpur-184381",
+   "linkLabel": "Medical Dialogues",
+   "color": "#0369a1",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-03-h2",
+   "section": "health",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🎗️",
+   "stat": "₹500 Cr",
+   "statLabel": "for cancer care at IISc",
+   "headline": "ICICI Foundation gives ₹500 crore for IISc's new hospital",
+   "body": [
+    "ICICI Bank's charity arm will give ₹500 crore to IISc Bengaluru for cancer care and research.",
+    "It will fund 70,000 sq ft at the upcoming campus hospital, including a cancer ward and nuclear medicine unit.",
+    "It will also fund a research centre for genomics, AI and precision cancer medicine."
+   ],
+   "joke": "Science campus, now with a cancer ward.",
+   "vc": "Big CSR grants are helping fund new research hospitals in India.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/icici-foundation-to-give-500-crore-to-iisc-bengaluru-for-cancer-care-and-research/article71768095.ece",
+   "linkLabel": "The Hindu",
+   "color": "#7c2d12",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Main_Building%2C_Indian_Institute_of_Science%2C_Bangalore%2C_Karnataka%2C_India_%282017%29.jpg/1280px-Main_Building%2C_Indian_Institute_of_Science%2C_Bangalore%2C_Karnataka%2C_India_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sayantan Mondal / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Main_Building,_Indian_Institute_of_Science,_Bangalore,_Karnataka,_India_(2017).jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-h3",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Telangana",
+   "emoji": "🏗️",
+   "stat": "1,525 → 2,018",
+   "statLabel": "beds after the move",
+   "headline": "Telangana demands answers on delayed 2,018-bed Warangal hospital",
+   "body": [
+    "Telangana's health minister ordered a report within 48 hours on delays to Warangal's super speciality hospital.",
+    "Four government hospitals with 1,525 beds will move into it, taking it to 2,018 beds.",
+    "The state also plans a regional cancer centre there."
+   ],
+   "joke": "Construction delays: India's longest-running series.",
+   "vc": "Merging four hospitals into one could cut costs and crowding.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/warangal-super-speciality-hospital-delay-telangana-seeks-report-within-48-hours-184336",
+   "linkLabel": "Medical Dialogues",
+   "color": "#115e59",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-03-h4",
+   "section": "health",
+   "source": "Express Healthcare",
+   "kicker": "Punjab",
+   "emoji": "🤝",
+   "stat": "240 → 350",
+   "statLabel": "beds in Ludhiana",
+   "headline": "Ujala Cygnus buys into Ludhiana's Deep Hospital to expand it",
+   "body": [
+    "Ujala Cygnus Hospitals, backed by General Atlantic and Amar Ujala, bought a stake in Deep Hospital.",
+    "The money will take Deep Hospital in Ludhiana from 240+ beds to 350 soon, and to 500 within a few years.",
+    "It will add cancer care, organ transplants and robotic surgery."
+   ],
+   "joke": "From family hospital to growth story.",
+   "vc": "Private equity keeps buying into smaller-city hospitals.",
+   "url": "https://www.expresshealthcare.in/news/deep-hospital-and-ujala-cygnus-announce-strategic-partnership/456061/",
+   "linkLabel": "Express Healthcare",
+   "color": "#0891b2",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-03-m1",
+   "section": "money",
+   "source": "Fox Business",
+   "kicker": "Investing",
+   "emoji": "🕊️",
+   "stat": "96",
+   "statLabel": "Buffett's age",
+   "headline": "Warren Buffett, who built Berkshire Hathaway, dies at 96",
+   "body": [
+    "Warren Buffett died peacefully on Tuesday at 96, Berkshire Hathaway said.",
+    "He turned a struggling textile mill into a giant spanning insurance, energy and railways.",
+    "He had pledged 99% of his wealth to charity. (No Lex or Economist piece was readable, so this is Fox Business's report.)"
+   ],
+   "joke": "",
+   "vc": "Berkshire's next test is investing without its founder's shadow.",
+   "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+   "linkLabel": "Fox Business",
+   "color": "#1f2937",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg/1280px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "USA International Trade Administration / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-03-m2",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "AI",
+   "emoji": "☁️",
+   "stat": "On-prem",
+   "statLabel": "Claude in customers' own data centres",
+   "headline": "Stratechery: AWS's big conference had a clear plan for AI agents",
+   "body": [
+    "Ben Thompson says AWS's re:Invent announcements were strikingly coherent about delivering AI agents.",
+    "AWS also released a new open-weights model.",
+    "TechCrunch reports AWS will let firms run Anthropic's Claude in their own data centres for the first time."
+   ],
+   "joke": "The cloud comes to your basement.",
+   "vc": "Firms wary of sending data to the cloud may now buy AI tools.",
+   "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+   "linkLabel": "Stratechery",
+   "color": "#9a3412",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-03-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Funding",
+   "emoji": "🧠",
+   "stat": "$1.2B",
+   "statLabel": "seed round",
+   "headline": "Jeff Dean's startup Discovery Loop raises a $1.2 billion seed round",
+   "body": [
+    "Former Google chief scientist Jeff Dean's startup raised $1.2 billion in its first round.",
+    "Radical Ventures and Khosla Ventures led, with Alphabet and 200+ angels including Geoffrey Hinton.",
+    "Dean didn't reveal what it will sell. (StrictlyVC had nothing new, so this is TechCrunch's report.)"
+   ],
+   "joke": "Seed round, or whole forest?",
+   "vc": "Star AI researchers can now raise billions before having a product.",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "linkLabel": "TechCrunch",
+   "color": "#4c1d95",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Jeff_Dean_at_Purdue_Engineering_%28May_2024%29_-_img_02.jpg/1280px-Jeff_Dean_at_Purdue_Engineering_%28May_2024%29_-_img_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Purdue Engineering / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jeff_Dean_at_Purdue_Engineering_(May_2024)_-_img_02.jpg",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-03-m4",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Funding",
+   "emoji": "🤖",
+   "stat": "$435M",
+   "statLabel": "Ora's valuation",
+   "headline": "Ora raises $75M to make websites easier for AI agents to use",
+   "body": [
+    "Ora came out of stealth with $75 million from Sequoia, Index and Bessemer.",
+    "It is valued at $435 million just six months after it was founded.",
+    "It builds tools so AI agents can use websites without clicking around like humans."
+   ],
+   "joke": "Websites, now with a robot entrance.",
+   "vc": "If AI agents shop for us, websites need a new front door.",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "linkLabel": "TechCrunch",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-03-m5",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Mobility",
+   "emoji": "🛴",
+   "stat": "Bird + Spin",
+   "statLabel": "scooter brands Bolt is buying into",
+   "headline": "Bolt to buy parts of scooter firms Bird and Spin in North America",
+   "body": [
+    "Estonian ride-hailing firm Bolt agreed to buy Bird and Spin's operations in some North American markets.",
+    "The deal includes their rider apps and technology.",
+    "Bird is pulling out of several US and European cities."
+   ],
+   "joke": "Scooters change hands, not lanes.",
+   "vc": "Consolidation could leave fewer, stronger scooter firms.",
+   "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+   "linkLabel": "TechCrunch",
+   "color": "#c2410c",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bird_Global_scooter_and_bicycle_at_riverfront%2C_Windsor%2C_Ontario%2C_2025-05-30.jpg/1280px-Bird_Global_scooter_and_bicycle_at_riverfront%2C_Windsor%2C_Ontario%2C_2025-05-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Crisco 1492 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bird_Global_scooter_and_bicycle_at_riverfront,_Windsor,_Ontario,_2025-05-30.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Gaza",
+   "emoji": "🌧️",
+   "stat": "20,000",
+   "statLabel": "tents flooded",
+   "headline": "Winter storm floods 20,000 tents in Gaza",
+   "body": [
+    "A severe storm flooded at least 20,000 tents in Gaza, local authorities say.",
+    "Rain forced Nasser Hospital to stop emergency and radiology services.",
+    "A doctor warned meningitis could spread across the strip."
+   ],
+   "joke": "",
+   "vc": "Aid groups say Israel still blocks key supplies, slowing rebuilding.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e3a8a",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_December_2025%2C_Gaza%2C_Palestine._UK-funded_tents_arrive_in_Gaza_-_54958051832.jpg/1280px-1_December_2025%2C_Gaza%2C_Palestine._UK-funded_tents_arrive_in_Gaza_-_54958051832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Foreign, Commonwealth & Development Office / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:1_December_2025,_Gaza,_Palestine._UK-funded_tents_arrive_in_Gaza_-_54958051832.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Ukraine",
+   "emoji": "🚨",
+   "stat": "17",
+   "statLabel": "people killed",
+   "headline": "Russian attacks across Ukraine kill at least 17",
+   "body": [
+    "Russian strikes killed at least eight people in Kyiv and six at a bus station in Kharkiv.",
+    "Zelenskyy said the German embassy in Kyiv was damaged.",
+    "Russia said it shot down 852 Ukrainian drones overnight."
+   ],
+   "joke": "",
+   "vc": "More strikes on energy sites raise Europe's rebuilding bill.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+   "linkLabel": "Al Jazeera",
+   "color": "#7f1d1d",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Maidan_Nezalezhnosti_20190505-2.jpg/1280px-Maidan_Nezalezhnosti_20190505-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Suicasmo / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-2.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Indonesia",
+   "emoji": "🔥",
+   "stat": "17",
+   "statLabel": "dead in Papua unrest",
+   "headline": "Unrest in Indonesia's Papua region leaves 17 dead",
+   "body": [
+    "Mobs burned homes, shops and vehicles in Papua around the anniversary of its 1961 independence declaration.",
+    "Six died in Jayapura and 11 bodies were found in burned shops in Paniai.",
+    "Separatists called the attacks revenge for military operations."
+   ],
+   "joke": "",
+   "vc": "Unrest can slow investment in Papua's mining region.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest",
+   "linkLabel": "Al Jazeera",
+   "color": "#374151",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jayapura_bay_with_islands.jpg/1280px-Jayapura_bay_with_islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vitaium / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jayapura_bay_with_islands.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-i1",
+   "section": "india",
+   "source": "Business Standard",
+   "kicker": "Markets",
+   "emoji": "📉",
+   "stat": "−852",
+   "statLabel": "Sensex points",
+   "headline": "Sensex falls 852 points as high oil prices weigh",
+   "body": [
+    "The Sensex fell 1.01% to 83,630.69 and the Nifty ended at 25,670.",
+    "It was the second straight day of losses.",
+    "IT, FMCG and realty shares fell most; auto and pharma held up better."
+   ],
+   "joke": "Two red days in a row.",
+   "vc": "High oil prices hurt India, which imports most of its oil.",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
+   "linkLabel": "Business Standard",
+   "color": "#b91c1c",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/BSE_building_at_Dalal_Street.JPG/1280px-BSE_building_at_Dalal_Street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "BSEINDIA / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_building_at_Dalal_Street.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-03-i2",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Startups",
+   "emoji": "💰",
+   "stat": "$1.5B",
+   "statLabel": "for AI and chips",
+   "headline": "Azim Premji commits $1.5 billion to a new AI fund",
+   "body": [
+    "Wipro founder Azim Premji committed $1.5 billion to Premji Invest's fifth fund.",
+    "It will back AI, chips, hardware and robotics firms.",
+    "It plans to back about 25 companies and could invest up to $600 million a year, Bloomberg reports."
+   ],
+   "joke": "Bets on the shovels of the AI gold rush.",
+   "vc": "More Indian money is chasing AI hardware, not just apps.",
+   "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+   "linkLabel": "Inc42",
+   "color": "#047857",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Graduation_ceremony_with_Azim_Premji.JPG/1280px-Graduation_ceremony_with_Azim_Premji.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AKS.9955 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Graduation_ceremony_with_Azim_Premji.JPG",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🚇",
+   "stat": "2028",
+   "statLabel": "driverless trains target",
+   "headline": "Bengaluru metro's Yellow and Pink Lines to go driverless by 2028",
+   "body": [
+    "BMRCL plans fully driverless trials on the Yellow Line in early 2028 and the Pink Line later that year.",
+    "The trains can already run without drivers but still carry operators.",
+    "Platform screen doors and a safety clearance are needed first."
+   ],
+   "joke": "Look, no driver!",
+   "vc": "Driverless trains can run more often at lower cost.",
+   "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metros-pink-yellow-line-trains-to-go-fully-driverless-by-2028/article71765849.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Station_display_inside_Namma_metro_train%2C_Bangalore_%282025%29.jpg/1280px-Station_display_inside_Namma_metro_train%2C_Bangalore_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gpkp / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Station_display_inside_Namma_metro_train,_Bangalore_(2025).jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-03-v1",
+   "section": "women",
+   "source": "The 19th",
+   "kicker": "US",
+   "emoji": "⚖️",
+   "stat": "2",
+   "statLabel": "houses passed it",
+   "headline": "Congress passes a second Epstein files bill for survivors",
+   "body": [
+    "The House and Senate passed the Epstein Files Transparency Act II this week.",
+    "It gives survivors and state attorneys general more power to challenge the Justice Department over withheld records.",
+    "Survivors had criticised how little was released under the first law."
+   ],
+   "joke": "",
+   "vc": "Transparency fights can expose powerful people and the firms around them.",
+   "url": "https://19thnews.org/2026/12/epstein-files-bill-congress-vote/",
+   "linkLabel": "The 19th",
+   "color": "#be185d",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Martin Falbisoner / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-03-v2",
+   "section": "women",
+   "source": "Human Rights Watch",
+   "kicker": "Latin America",
+   "emoji": "👧",
+   "stat": "4,920",
+   "statLabel": "Guatemalan girls aged 10–15 gave birth",
+   "headline": "Rights group says girls who survive sexual violence are left behind",
+   "body": [
+    "Human Rights Watch says girls who survive sexual violence often can't get the care they need.",
+    "In Guatemala, 4,920 girls aged 10 to 15 gave birth from January to September.",
+    "It wants governments to include girls in this year's 16 Days campaign."
+   ],
+   "joke": "",
+   "vc": "Early pregnancy cuts girls' schooling and lifetime earnings.",
+   "url": "https://www.hrw.org/news/2026/12/02/protecting-girls-means-ensuring-they-can-choose-their-futures",
+   "linkLabel": "Human Rights Watch",
+   "color": "#9d174d",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-03-v3",
+   "section": "women",
+   "source": "Business Today",
+   "kicker": "Parliament",
+   "emoji": "🗳️",
+   "stat": "163",
+   "statLabel": "votes needed in Rajya Sabha",
+   "headline": "Women's quota bill heads to the Rajya Sabha vote",
+   "body": [
+    "After the Lok Sabha passed it, the Rajya Sabha is set to vote on the women's reservation and delimitation bills.",
+    "The government needs 163 votes if all members vote.",
+    "The NDA reportedly has 171 backers, including the DMK."
+   ],
+   "joke": "Second house, same big question.",
+   "vc": "A third of seats for women could change who shapes budgets.",
+   "url": "https://www.businesstoday.in/india/story/rajya-sabha-showdown-will-delimitation-womens-quota-bills-pass-what-the-numbers-say-570623-2026-12-02",
+   "linkLabel": "Business Today",
+   "color": "#a21caf",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-03-t1",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "FX",
+   "emoji": "💱",
+   "stat": "$5B",
+   "statLabel": "possible LMAX valuation",
+   "headline": "Trading Technologies opens LMAX's currency and crypto markets to its clients",
+   "body": [
+    "Trading Technologies clients can now trade LMAX's spot FX, metals and crypto markets on the TT platform.",
+    "Orders use the same tools and risk controls as their futures trades.",
+    "LMAX is weighing a sale or listing at up to $5 billion."
+   ],
+   "joke": "One screen to trade them all.",
+   "vc": "Joining venues gives fast traders more places to find prices.",
+   "url": "https://www.financemagnates.com/institutional-forex/technology/trading-technologies-opens-lmaxs-fx-metals-and-crypto-markets-to-its-clients/",
+   "linkLabel": "Finance Magnates",
+   "color": "#1e1b4b",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-03-t2",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "People",
+   "emoji": "🧮",
+   "stat": "18 years",
+   "statLabel": "at Goldman Sachs",
+   "headline": "BTIG hires Goldman veteran to lead its algorithmic trading sales",
+   "body": [
+    "BTIG named Kristin Milot head of systematic sales after 18 years at Goldman Sachs.",
+    "She will run sales for electronic, portfolio, ETF and ADR trading.",
+    "The move puts BTIG's algorithmic trading products under one leader."
+   ],
+   "joke": "Algorithms need salespeople too.",
+   "vc": "Brokers are competing hard to sell automated trading to big funds.",
+   "url": "https://www.thetradenews.com/btig-bolsters-electronic-execution-offering-with-senior-goldman-sachs-hire/",
+   "linkLabel": "The TRADE",
+   "color": "#0c4a6e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-03-t3",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "Algo",
+   "statLabel": "a computer's trading recipe",
+   "headline": "Explainer: What is algorithmic trading?",
+   "body": [
+    "Imagine giving a friend a note: 'Buy sweets only when they cost less than ₹10.'",
+    "Your friend follows the rule every time, without you watching.",
+    "When a computer follows rules like this to buy and sell shares, it's called algorithmic trading.",
+    "This week, broker BTIG hired a Goldman Sachs veteran to sell its trading algorithms to big investors.",
+    "Algorithms help them buy lots of shares slowly and cheaply, without pushing prices up."
+   ],
+   "joke": "Rules, not moods.",
+   "vc": "Algorithms now do most trading.",
+   "url": "https://www.thetradenews.com/btig-bolsters-electronic-execution-offering-with-senior-goldman-sachs-hire/",
+   "linkLabel": "The TRADE",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-03-r1",
+   "section": "f1",
+   "source": "BBC Sport",
+   "kicker": "Verstappen",
+   "emoji": "🏁",
+   "stat": "24 hrs",
+   "statLabel": "his Daytona debut",
+   "headline": "Max Verstappen will race the 24 Hours of Daytona in January",
+   "body": [
+    "Max Verstappen will make his US sports car debut at the 24 Hours of Daytona on January 30–31.",
+    "He'll drive a Mercedes-AMG GT3 for his own team, Verstappen Racing.",
+    "A late car problem cost his team a shot at winning the Nürburgring 24 Hours in May."
+   ],
+   "joke": "Off-season? Never heard of it.",
+   "vc": "A star F1 name brings big US TV and sponsor attention to Daytona.",
+   "url": "https://www.bbc.com/sport/formula1/articles/cv4gn9yjxwdro",
+   "linkLabel": "BBC Sport",
+   "color": "#dc2626",
+   "font": "impact",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Daytona-International-Speedway-June-30-2005-Night.jpg/1280px-Daytona-International-Speedway-June-30-2005-Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jake N. / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Daytona-International-Speedway-June-30-2005-Night.jpg",
+    "license": "CC BY 2.0"
+   }
+  }
+ ]
+}
