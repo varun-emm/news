@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T03:46:01+05:30",
+ "stories": [
+  {
+   "id": "2026-12-04-h1",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Chhattisgarh",
+   "emoji": "🏗️",
+   "stat": "700",
+   "statLabel": "beds being built",
+   "headline": "Work starts on a 700-bed hospital block in Raipur",
+   "body": [
+    "Chhattisgarh CM Vishnu Deo Sai launched work on a 700-bed building at Raipur's government Mekahara hospital.",
+    "A 536-bed rest house for patients' families is also being built.",
+    "He also opened the state's first government homoeopathy college and a new nursing college."
+   ],
+   "joke": "A rest house for the people who do all the waiting.",
+   "vc": "More public beds cut the need for costly private care.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/chhattisgarh-cm-vishnu-deo-sai-launches-work-on-700-bed-hospital-in-raipur-184348",
+   "linkLabel": "Medical Dialogues",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-04-h2",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Telangana",
+   "emoji": "🎓",
+   "stat": "₹154 Cr",
+   "statLabel": "for college and ICU block",
+   "headline": "Jangaon gets a new medical college and 50-bed critical care block",
+   "body": [
+    "Telangana ministers opened new government medical college buildings and a 50-bed critical care block in Jangaon.",
+    "Together they cost ₹154 crore.",
+    "The college takes 100 MBBS students a year and has 48 postgraduate seats sanctioned."
+   ],
+   "joke": "Doctors, now made locally.",
+   "vc": "District medical colleges bring specialists to smaller towns.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/jangaon-medical-college-gets-rs-130-crore-infrastructure-boost-184377",
+   "linkLabel": "Medical Dialogues",
+   "color": "#115e59",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Jangaon_Mandal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Jangaonknight / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jangaon_Mandal.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-04-h3",
+   "section": "health",
+   "source": "Express Healthcare",
+   "kicker": "Kerala",
+   "emoji": "🎗️",
+   "stat": "3",
+   "statLabel": "new facilities opened",
+   "headline": "Thodupuzha's Baby Memorial Hospital adds a cancer centre and new theatres",
+   "body": [
+    "Baby Memorial Hospital in Thodupuzha opened a cancer centre, three modular operation theatres and a radiology unit.",
+    "They were inaugurated on November 28.",
+    "The cancer centre aims to offer diagnosis and treatment under one roof."
+   ],
+   "joke": "Upgrade unlocked.",
+   "vc": "Cancer care closer to home saves patients long trips to big cities.",
+   "url": "https://www.expresshealthcare.in/news/bmh-thodupuzha-expands-medical-infrastructure-with-three-new-facilities/456094/",
+   "linkLabel": "Express Healthcare",
+   "color": "#0891b2",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Thodupuzha_Civil_Station.jpg/1280px-Thodupuzha_Civil_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gopikottamuri / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Thodupuzha_Civil_Station.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-04-m1",
+   "section": "money",
+   "source": "FT Unhedged",
+   "kicker": "Investing",
+   "emoji": "🎙️",
+   "stat": "$0",
+   "statLabel": "bad words about him",
+   "headline": "Unhedged asks: was Warren Buffett a great guy or a PR genius?",
+   "body": [
+    "FT's Unhedged looks back at Warren Buffett, who died on Tuesday.",
+    "Katie Martin and Rob Armstrong ask how much his kind reputation helped his huge returns.",
+    "They also ask whether he really wanted to pay more tax."
+   ],
+   "joke": "Even the Oracle had a brand.",
+   "vc": "Trust can be a business asset worth billions.",
+   "url": "https://shows.acast.com/unhedged/episodes/warren-buffett-great-guy-or-pr-genius",
+   "linkLabel": "Unhedged",
+   "color": "#1f2937",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg/1280px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "USA International Trade Administration / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-04-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Funding",
+   "emoji": "💻",
+   "stat": "$48B → $78B",
+   "statLabel": "in three months",
+   "headline": "AI coding startup Cognition is now worth $78 billion",
+   "body": [
+    "Cognition, maker of the coding agent Devin, raised over $3 billion at a $78 billion value.",
+    "That's up from $48 billion just three months ago.",
+    "It says yearly revenue is now running above $1.4 billion. (StrictlyVC had nothing new, so this is TechCrunch's report.)"
+   ],
+   "joke": "Coding agents: writing code and cheques.",
+   "vc": "Investors are betting AI coders will replace big software budgets.",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "linkLabel": "TechCrunch",
+   "color": "#4c1d95",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-04-m3",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "Cloud",
+   "emoji": "☁️",
+   "stat": "AWS",
+   "statLabel": "CEO interview",
+   "headline": "Stratechery interviews AWS boss Matt Garman on building cloud for AI",
+   "body": [
+    "Ben Thompson interviewed AWS CEO Matt Garman.",
+    "They talked about how AWS was built and how it is being rebuilt for AI.",
+    "It follows AWS's big re:Invent conference this week."
+   ],
+   "joke": "Cloud talk, no rain.",
+   "vc": "How AWS sells AI shapes what businesses pay for it.",
+   "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+   "linkLabel": "Stratechery",
+   "color": "#9a3412",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-04-m4",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Nvidia",
+   "emoji": "🏛️",
+   "stat": "Senate",
+   "statLabel": "hearing on China chips",
+   "headline": "Senator Warren grills Nvidia's Jensen Huang over China chip sales",
+   "body": [
+    "Jensen Huang faced the Senate Banking Committee on Thursday.",
+    "Sen. Elizabeth Warren accused Nvidia of putting profits over security and failing to stop chips reaching China.",
+    "Huang earlier admitted some chips were diverted. (No Economist piece was readable, so this is TechCrunch's report.)"
+   ],
+   "joke": "Tough room.",
+   "vc": "Tighter export rules could hit Nvidia's China sales.",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "linkLabel": "TechCrunch",
+   "color": "#334155",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jensen_huang_stanford_2026-04-30_025.jpg/1280px-Jensen_huang_stanford_2026-04-30_025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anders Eidesvik / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-04-m5",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Musk",
+   "emoji": "🚀",
+   "stat": "No deal",
+   "statLabel": "yet on Tesla–SpaceX",
+   "headline": "Tesla says a merger with SpaceX isn't agreed yet",
+   "body": [
+    "Tesla chair Robyn Denholm told shareholders talks with SpaceX are progressing.",
+    "But she said there is no agreement and no guarantee of one.",
+    "SpaceX already merged with xAI and went public."
+   ],
+   "joke": "It's complicated.",
+   "vc": "A merger would create one of the world's most valuable companies.",
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "linkLabel": "TechCrunch",
+   "color": "#c2410c",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-04-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "France",
+   "emoji": "🇫🇷",
+   "stat": "2027",
+   "statLabel": "French presidential vote",
+   "headline": "Le Pen says she would undo France's recognition of Palestine",
+   "body": [
+    "Marine Le Pen said she would reverse France's recognition of a Palestinian state if she wins in 2027.",
+    "She said she backs two states but not while Hamas holds power.",
+    "Polls show her as the frontrunner."
+   ],
+   "joke": "Campaign promises, early edition.",
+   "vc": "A Le Pen win could shift EU policy and markets.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e3a8a",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Marine_Le_Pen_VIVA_24.jpg/1280px-Marine_Le_Pen_VIVA_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vox España / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_VIVA_24.jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-04-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "DR Congo",
+   "emoji": "💉",
+   "stat": "6,000+",
+   "statLabel": "Ebola deaths",
+   "headline": "DR Congo starts testing a vaccine for a rare Ebola strain",
+   "body": [
+    "DR Congo has begun human trials of a vaccine against the Bundibugyo strain of Ebola.",
+    "The outbreak has killed more than 6,000 people among 12,200 cases.",
+    "There is no licensed vaccine or treatment for this strain yet."
+   ],
+   "joke": "",
+   "vc": "Fast vaccine trials can stop outbreaks before they spread.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet",
+   "linkLabel": "Al Jazeera",
+   "color": "#7f1d1d",
+   "font": "serious",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Bunia_Shari_road_PHOTO_DU_JOUR_DU_SAMEDI_13_NOVEMBRE_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "MONUSCO Photos / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bunia_Shari_road_PHOTO_DU_JOUR_DU_SAMEDI_13_NOVEMBRE_2021.jpg",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-04-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Brazil",
+   "emoji": "🌳",
+   "stat": "423",
+   "statLabel": "Amazon cities with gangs",
+   "headline": "Criminal groups now operate in over half of the Brazilian Amazon's cities",
+   "body": [
+    "Criminal groups are active in 423 of 772 cities in the Brazilian Amazon, a report found.",
+    "That number has doubled in three years.",
+    "Drug trafficking and illegal gold mining drive the growth."
+   ],
+   "joke": "",
+   "vc": "Crime in the Amazon threatens forests and investment.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon",
+   "linkLabel": "Al Jazeera",
+   "color": "#14532d",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sunset_at_Amazon_rainforest%2C_Brazil_-_2026.jpg/1280px-Sunset_at_Amazon_rainforest%2C_Brazil_-_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "flowcomm / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Amazon_rainforest,_Brazil_-_2026.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-04-i1",
+   "section": "india",
+   "source": "Business Standard",
+   "kicker": "Markets",
+   "emoji": "📉",
+   "stat": "3",
+   "statLabel": "losing days in a row",
+   "headline": "Sensex slips again ahead of the RBI's rate decision",
+   "body": [
+    "The Sensex fell about 263 points and the Nifty closed near 25,649.",
+    "It was the third straight day of losses.",
+    "Banks fell most as investors waited for Friday's RBI decision."
+   ],
+   "joke": "Markets hold their breath.",
+   "vc": "An RBI rate move would change loan costs for everyone.",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+   "linkLabel": "Business Standard",
+   "color": "#b91c1c",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1280px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Niyantha Shekhar / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-04-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Business",
+   "emoji": "🛒",
+   "stat": "Feb 2027",
+   "statLabel": "when he takes over",
+   "headline": "Rohit Bhagat named CEO of Flipkart Group",
+   "body": [
+    "Flipkart named Rohit Bhagat executive chair and CEO of the group.",
+    "He takes over in late February 2027.",
+    "He has chaired PhonePe's board for nearly six years."
+   ],
+   "joke": "New captain for the cart.",
+   "vc": "A new boss could shape Flipkart's long-awaited IPO.",
+   "url": "https://www.thehindu.com/business/Industry/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group/article71772020.ece",
+   "linkLabel": "The Hindu",
+   "color": "#047857",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Flipkart_Foundation%2C_Embassy_TechVillage%2C_Bengaluru_%282026%29_12.jpg/1280px-Flipkart_Foundation%2C_Embassy_TechVillage%2C_Bengaluru_%282026%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gpkp / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Flipkart_Foundation,_Embassy_TechVillage,_Bengaluru_(2026)_12.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-04-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🏙️",
+   "stat": "₹200 Cr",
+   "statLabel": "municipal bond",
+   "headline": "Bengaluru North civic body gets SEBI nod for ₹200-crore bond",
+   "body": [
+    "Bengaluru North City Corporation got SEBI approval to raise ₹200 crore through bonds.",
+    "It's the first such bond by a Bengaluru civic body in nearly 30 years.",
+    "It has no state guarantee but an AA+ credit rating."
+   ],
+   "joke": "Your city, now on the bond market.",
+   "vc": "Bonds let cities fund roads and drains without waiting for the state.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bengaluru_Skyline_from_Tata_Promont.jpg/1280px-Bengaluru_Skyline_from_Tata_Promont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kushagra140 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bengaluru_Skyline_from_Tata_Promont.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-04-v1",
+   "section": "women",
+   "source": "Business Standard",
+   "kicker": "Parliament",
+   "emoji": "🗳️",
+   "stat": "33%",
+   "statLabel": "seats for women",
+   "headline": "Rajya Sabha clears women's reservation and delimitation bills",
+   "body": [
+    "The Rajya Sabha approved the women's reservation and delimitation bills on Thursday, Business Standard reports.",
+    "It rejected Opposition moves to send them to a committee.",
+    "The aim is 33% of legislature seats for women by the 2029 election."
+   ],
+   "joke": "Both houses, done.",
+   "vc": "More women lawmakers could change spending on health and schooling.",
+   "url": "https://www.business-standard.com/india-news/rajya-sabha-approves-delimitation-women-reservation-bills-with-voice-vote-126120301478_1.html",
+   "linkLabel": "Business Standard",
+   "color": "#be185d",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sansad_Bhavan%2C_Delhi%2C_BNK.jpg/1280px-Sansad_Bhavan%2C_Delhi%2C_BNK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nikhilb239 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-04-v2",
+   "section": "women",
+   "source": "The 19th",
+   "kicker": "Work",
+   "emoji": "🚧",
+   "stat": "Men at Work",
+   "statLabel": "signs being changed",
+   "headline": "More women in hard hats, and fewer 'Men at Work' signs",
+   "body": [
+    "More women are joining the construction industry.",
+    "Girls have led campaigns to replace 'Men at Work' signs, city by city.",
+    "One activist spray-painted signs in Atlanta back in 2008."
+   ],
+   "joke": "Women at work, finally on the sign.",
+   "vc": "Construction faces worker shortages that women can help fill.",
+   "url": "https://19thnews.org/2026/12/men-at-work-signs-women-construction-industry/",
+   "linkLabel": "The 19th",
+   "color": "#9d174d",
+   "font": "editorial"
+  },
+  {
+   "id": "2026-12-04-v3",
+   "section": "women",
+   "source": "Inc42",
+   "kicker": "Founders",
+   "emoji": "👙",
+   "stat": "₹80 Cr",
+   "statLabel": "first-year revenue",
+   "headline": "Kusha Kapila's innerwear brand Underneat makes ₹80 crore in its first year",
+   "body": [
+    "Underneat, co-founded by Kusha Kapila, made ₹79.9 crore in revenue in FY26 and a ₹1.3 crore profit.",
+    "It makes shapewear and innerwear for Indian body types.",
+    "It opened its first store in Gurugram and plans 10–20 more."
+   ],
+   "joke": "Comfort, at scale.",
+   "vc": "Creator-led brands are turning followers into profits.",
+   "url": "https://inc42.com/buzz/kusha-kapilas-underneat-clocks-%e2%82%b980-cr-revenue-in-fy26-posts-%e2%82%b91-3-cr-profit/",
+   "linkLabel": "Inc42",
+   "color": "#a21caf",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-04-t1",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "Speed",
+   "emoji": "⏱️",
+   "stat": "Dec 4",
+   "statLabel": "new MT5 update",
+   "headline": "MetaTrader 5 update lets brokers time slow liquidity providers",
+   "body": [
+    "MetaTrader 5's new build lets brokers measure how long orders take to reach a liquidity provider and get filled.",
+    "Another report logs every change staff make to trades.",
+    "It rolls out on Friday."
+   ],
+   "joke": "Stopwatch for the slowpokes.",
+   "vc": "Retail traders could get faster fills if brokers drop slow providers.",
+   "url": "https://www.financemagnates.com/forex/technology/metatrader-5-gives-brokers-new-tools-to-track-dealer-actions-and-benchmark-slow-liquidity-providers/",
+   "linkLabel": "Finance Magnates",
+   "color": "#1e1b4b",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-04-t2",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "FX",
+   "emoji": "💱",
+   "stat": "2",
+   "statLabel": "new European licences",
+   "headline": "SGX FX wins approval to run trading venues in the UK and Netherlands",
+   "body": [
+    "SGX FX got licences to run regulated trading venues in the UK and the Netherlands.",
+    "Clients can now trade currencies across major European markets under these rules.",
+    "The CEO called it a big step for a global FX marketplace."
+   ],
+   "joke": "Singapore goes Dutch.",
+   "vc": "More regulated venues mean more competition on currency prices.",
+   "url": "https://www.thetradenews.com/sgx-fx-secures-dual-mtf-approval-in-uk-and-netherlands/",
+   "linkLabel": "The TRADE",
+   "color": "#0c4a6e",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-04-t3",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "Latency",
+   "statLabel": "delay before a trade happens",
+   "headline": "Explainer: What is 'latency' in trading?",
+   "body": [
+    "Imagine shouting your ice-cream order, but the shopkeeper hears it a second late and the last cone is gone.",
+    "That delay between asking and getting is called 'latency'.",
+    "This week, MetaTrader 5 gave brokers a tool to time how long orders take to reach the seller and get filled.",
+    "Brokers can then spot slow sellers and switch to faster ones.",
+    "Lower latency means you get the price you saw, not a worse one."
+   ],
+   "joke": "Speed matters.",
+   "vc": "Faster fills, fairer prices.",
+   "url": "https://www.financemagnates.com/forex/technology/metatrader-5-gives-brokers-new-tools-to-track-dealer-actions-and-benchmark-slow-liquidity-providers/",
+   "linkLabel": "Finance Magnates",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-04-r1",
+   "section": "f1",
+   "source": "BBC Sport",
+   "kicker": "Ferrari",
+   "emoji": "🏎️",
+   "stat": "19",
+   "statLabel": "points Hamilton leads Leclerc by",
+   "headline": "Hamilton says he and Leclerc 'can do better' when racing each other",
+   "body": [
+    "Lewis Hamilton says he and Ferrari team-mate Charles Leclerc must avoid more clashes.",
+    "Ferrari banned them from racing each other in Qatar after they collided in Las Vegas.",
+    "Hamilton leads Leclerc by 19 points before the Abu Dhabi finale."
+   ],
+   "joke": "Team-mates: the original frenemies.",
+   "vc": "Team crashes cost Ferrari points and prize money.",
+   "url": "https://www.bbc.com/sport/formula1/articles/cmj4rl8k8g8wo",
+   "linkLabel": "BBC Sport",
+   "color": "#dc2626",
+   "font": "impact",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2026_Chinese_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg/1280px-2026_Chinese_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Liauzh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg",
+    "license": "CC BY 4.0"
+   }
+  }
+ ]
+}

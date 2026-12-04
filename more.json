@@ -1,69 +1,27 @@
 {
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T03:46:01+05:30",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T03:47:34+05:30",
  "stories": [
   {
-   "id": "2026-12-04-x1",
-   "section": "india",
-   "source": "Inc42",
-   "kicker": "AI",
-   "emoji": "🧪",
-   "stat": "Early 2027",
-   "statLabel": "lab opens",
-   "headline": "Anthropic to set up an applied AI lab in India",
+   "id": "2026-12-05-x1",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Nvidia",
+   "emoji": "🌀",
+   "stat": "Bigger",
+   "statLabel": "not smaller",
+   "headline": "Analysis: Jensen Huang's testimony made Nvidia's problems bigger",
    "body": [
-    "Anthropic plans an applied frontier AI lab in India by early 2027.",
-    "Local engineers will work with government, startups and non-profits on health, farming, cyber defence and citizen services.",
-    "It opened its Bengaluru office in February."
+    "TechCrunch argues Huang's Capitol Hill testimony failed to contain Nvidia's chip-smuggling story.",
+    "Instead, it says, the scandal keeps growing as people find more problems.",
+    "Huang admitted this week that some chips reached China."
    ],
-   "joke": "Building with India, it says.",
-   "vc": "Global AI firms are investing in Indian talent and public services.",
-   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
-   "linkLabel": "Inc42",
+   "joke": "Damage control, uncontrolled.",
+   "vc": "A long scandal can weigh on Nvidia's stock.",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "linkLabel": "TechCrunch",
    "color": "#065f46",
    "font": "tech"
-  },
-  {
-   "id": "2026-12-04-x2",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Vatican",
-   "emoji": "⛪",
-   "stat": "24,000",
-   "statLabel": "abuse cases reported last year",
-   "headline": "Vatican report finds 'many' nuns and friars abused by superiors",
-   "body": [
-    "A Vatican commission says many nuns and friars worldwide suffered sexual or spiritual abuse by superiors.",
-    "It accused the Church of 'gaslighting' victims.",
-    "About 24,000 abuse cases were reported last year."
-   ],
-   "joke": "",
-   "vc": "Abuse cases bring large legal costs for the Church.",
-   "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report",
-   "linkLabel": "Al Jazeera",
-   "color": "#831843",
-   "font": "serious"
-  },
-  {
-   "id": "2026-12-04-x3",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Gaza",
-   "emoji": "⛽",
-   "stat": "Dec 2",
-   "statLabel": "fuel deliveries suspended",
-   "headline": "Gaza hospitals warn of a fuel crisis as deliveries stop",
-   "body": [
-    "Fuel deliveries to Gaza's hospitals were suspended on December 2.",
-    "Hospitals rely on generators for care such as dialysis.",
-    "Patients fear treatment will be cut again."
-   ],
-   "joke": "",
-   "vc": "Hospital shutdowns raise aid needs and costs.",
-   "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
-   "linkLabel": "Al Jazeera",
-   "color": "#374151",
-   "font": "serious"
   }
  ]
 }
