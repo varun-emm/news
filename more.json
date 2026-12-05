@@ -1,24 +1,24 @@
 {
- "date": "2026-12-05",
- "generatedAt": "2026-12-05T03:47:34+05:30",
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T03:46:58+05:30",
  "stories": [
   {
-   "id": "2026-12-05-x1",
+   "id": "2026-12-06-x1",
    "section": "money",
    "source": "TechCrunch",
-   "kicker": "Nvidia",
-   "emoji": "🌀",
-   "stat": "Bigger",
-   "statLabel": "not smaller",
-   "headline": "Analysis: Jensen Huang's testimony made Nvidia's problems bigger",
+   "kicker": "Gadgets",
+   "emoji": "💍",
+   "stat": "$75",
+   "statLabel": "ring price",
+   "headline": "Pebble's $75 ring records voice notes for AI",
    "body": [
-    "TechCrunch argues Huang's Capitol Hill testimony failed to contain Nvidia's chip-smuggling story.",
-    "Instead, it says, the scandal keeps growing as people find more problems.",
-    "Huang admitted this week that some chips reached China."
+    "Pebble's Index 01 ring has a button, a microphone and not much else.",
+    "TechCrunch's reviewer says it works as advertised and weighs about 5 grams.",
+    "There's no charging port or case."
    ],
-   "joke": "Damage control, uncontrolled.",
-   "vc": "A long scandal can weigh on Nvidia's stock.",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "joke": "Lord of the voice notes.",
+   "vc": "Cheap, simple AI gadgets may sell better than fancy ones.",
+   "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
    "linkLabel": "TechCrunch",
    "color": "#065f46",
    "font": "tech"

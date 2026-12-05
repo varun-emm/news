@@ -1,0 +1,533 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T03:47:34+05:30",
+ "stories": [
+  {
+   "id": "2026-12-05-h1",
+   "section": "health",
+   "source": "Pratidin Time",
+   "kicker": "Assam",
+   "emoji": "🏥",
+   "stat": "1,033",
+   "statLabel": "beds in the new building",
+   "headline": "Assam opens a ₹526-crore, 1,033-bed building at Gauhati Medical College",
+   "body": [
+    "CM Himanta Biswa Sarma opened GMCH's new building on the MMCH campus in Guwahati on Friday.",
+    "It has 1,033 beds, including 120 ICU beds, and cost about ₹526 crore.",
+    "Seven departments have already moved in from the old building."
+   ],
+   "joke": "Moving day, hospital edition.",
+   "vc": "Big public hospitals cut the need to travel out of state for care.",
+   "url": "https://www.pratidintime.com/guwahati-news-breaking-latest/new-gmch-building-inaugurated-at-mmch-campus-1033-beds-and-120-icu-facilities-added-12867081",
+   "linkLabel": "Pratidin Time",
+   "color": "#0369a1",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/GAUHATI_MEDICAL_COLLEGE.JPG/1280px-GAUHATI_MEDICAL_COLLEGE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sardar Hironjyoti Beshra / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:GAUHATI_MEDICAL_COLLEGE.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-05-h2",
+   "section": "health",
+   "source": "ThePrint (ANI/PNN)",
+   "kicker": "Punjab",
+   "emoji": "🤝",
+   "stat": "4,440",
+   "statLabel": "beds across 18 hospitals",
+   "headline": "Park Group opens its newly bought 150-bed hospital in Zirakpur",
+   "body": [
+    "Park Group of Hospitals has started running the 150+ bed Mehar Hospital in Zirakpur, near Chandigarh, as a Park Hospital.",
+    "It bought the hospital for ₹107 crore and finished the deal on November 26.",
+    "The group now has 18 hospitals and plans to reach 6,590 beds by December 2028."
+   ],
+   "joke": "Bought, rebranded, open in four months.",
+   "vc": "Chains buying smaller hospitals is the fastest way to add beds.",
+   "url": "https://theprint.in/ani-press-releases/park-group-of-hospitals-commissions-mehar-hospital-in-zirakpur-strengthening-the-tricity-cluster-to-850-beds/3114363/",
+   "linkLabel": "ThePrint",
+   "color": "#115e59",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-05-h3",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Kerala",
+   "emoji": "❤️",
+   "stat": "44 of 45",
+   "statLabel": "pilgrim deaths were cardiac",
+   "headline": "Kerala High Court orders a heart-care centre at Sabarimala",
+   "body": [
+    "The Kerala High Court told the Travancore Devaswom Board to give space for a cardiac centre with a cath lab at Sabarimala.",
+    "Last pilgrimage season saw 243 heart attacks, including 63 cardiac arrests.",
+    "Of 45 deaths at Sabarimala, 44 were from heart problems."
+   ],
+   "joke": "",
+   "vc": "Emergency heart care on the hill could save pilgrims' lives.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/kerala-hc-directs-devaswom-board-to-provide-space-for-advanced-cardiac-care-centre-in-sabrimala-184556",
+   "linkLabel": "Medical Dialogues",
+   "color": "#9f1239",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Shabarimala.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "AnjanaMenon at Malayalam Wikipedia / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Shabarimala.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-05-m1",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Chips",
+   "emoji": "🏭",
+   "stat": "+$100B",
+   "statLabel": "more for Arizona",
+   "headline": "TSMC adds another $100 billion to its Arizona chip campus",
+   "body": [
+    "TSMC will invest another $100 billion in its Arizona chip-making campus.",
+    "It announced this at the groundbreaking of the site's fifth factory.",
+    "The world's top maker of advanced chips says demand is huge. (No Economist piece was readable, so this is TechCrunch's report.)"
+   ],
+   "joke": "Everyone's thirsty for chips.",
+   "vc": "More US chip plants reduce reliance on Taiwan for AI hardware.",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "linkLabel": "TechCrunch",
+   "color": "#334155",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/231105-1_TSMC_Fab_21_construction.jpg/1280px-231105-1_TSMC_Fab_21_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hunter Trick (TrickHunter) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-m2",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "IPO",
+   "emoji": "💳",
+   "stat": "₹2,700 Cr",
+   "statLabel": "IPO size",
+   "headline": "Razorpay files updated papers for a ₹2,700 crore IPO",
+   "body": [
+    "Fintech firm Razorpay filed updated draft papers for its ₹2,700 crore IPO.",
+    "Investors including Tiger Global, Ribbit Capital and Z47 will sell some shares.",
+    "Tiger Global is its biggest shareholder with about 20.8%. (StrictlyVC had nothing new, so this is Inc42's report.)"
+   ],
+   "joke": "Payments firm, now paying out investors.",
+   "vc": "A strong listing would boost India's fintech IPO pipeline.",
+   "url": "https://inc42.com/buzz/razorpay-files-udrhp-i-for-%e2%82%b92700-cr-ipo-tiger-global-to-sell-11-45-cr-shares/",
+   "linkLabel": "Inc42",
+   "color": "#4c1d95",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/231105-1_TSMC_Fab_21_construction.jpg/1280px-231105-1_TSMC_Fab_21_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hunter Trick (TrickHunter) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-m3",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "IPO",
+   "emoji": "🏨",
+   "stat": "+49.7%",
+   "statLabel": "FY26 revenue growth",
+   "headline": "OYO's parent PRISM plans to launch its IPO next week",
+   "body": [
+    "PRISM, OYO's parent, plans to launch its IPO next week, earlier than planned.",
+    "It may raise up to ₹3,350 crore in new shares, with no existing investors selling.",
+    "Its FY26 revenue grew 49.7% to ₹9,358 crore, and profit rose over four times to ₹994 crore."
+   ],
+   "joke": "Check-in time for public investors.",
+   "vc": "A busy IPO month tests how much appetite Indian investors have.",
+   "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/",
+   "linkLabel": "Inc42",
+   "color": "#c2410c",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Oyo_Hotel_Interior.jpg/1280px-Oyo_Hotel_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Microrao / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Oyo_Hotel_Interior.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-m4",
+   "section": "money",
+   "source": "Finance Magnates",
+   "kicker": "Brokers",
+   "emoji": "📉",
+   "stat": "−$15B",
+   "statLabel": "margin loans in November",
+   "headline": "Interactive Brokers clients cut their borrowing by a record $15 billion",
+   "body": [
+    "Interactive Brokers clients paid back $15 billion of margin loans in November.",
+    "That's the biggest monthly drop in the broker's published history.",
+    "It came during a sharp sell-off in US tech stocks, though clients traded more. (Axios Pro Rata wasn't readable, so this is Finance Magnates' report.)"
+   ],
+   "joke": "Less borrowed bravado.",
+   "vc": "Less borrowing means lower interest income for brokers.",
+   "url": "https://www.financemagnates.com/forex/brokers/interactive-brokers-clients-cut-margin-loans-by-15-billion-in-november/",
+   "linkLabel": "Finance Magnates",
+   "color": "#0f766e",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Interactive_Brokers_War_Room.jpg/1280px-Interactive_Brokers_War_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ɱ / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interactive_Brokers_War_Room.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-m5",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "Weekly",
+   "emoji": "📰",
+   "stat": "Week 49",
+   "statLabel": "of 2026",
+   "headline": "Stratechery's week: AI agents, Amazon's full stack and politics",
+   "body": [
+    "Ben Thompson's weekly roundup covers questions about AI agents.",
+    "It also looks at Amazon's 'full stack' approach to AI after AWS re:Invent.",
+    "Other pieces cover online commerce and politics. (Only the summary is public.)"
+   ],
+   "joke": "Homework for the weekend.",
+   "vc": "How Amazon bundles AI shapes what businesses pay.",
+   "url": "https://stratechery.com/2026/agent-questions/",
+   "linkLabel": "Stratechery",
+   "color": "#9a3412",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Oyo_Hotel_Interior.jpg/1280px-Oyo_Hotel_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Microrao / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Oyo_Hotel_Interior.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "US",
+   "emoji": "⚖️",
+   "stat": "6 months",
+   "statLabel": "prison sentence",
+   "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "body": [
+    "A US judge sentenced John Bolton to six months for mishandling classified documents.",
+    "Bolton, who pleaded guilty in June, told the court he was wrong but never meant to help enemies.",
+    "Prosecutors had asked for five years."
+   ],
+   "joke": "",
+   "vc": "High-profile cases test trust in US institutions.",
+   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e3a8a",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/John_Bolton_and_Zandanshatar_-_2019.jpg/1280px-John_Bolton_and_Zandanshatar_-_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Office of U.S. National Security Advisor / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:John_Bolton_and_Zandanshatar_-_2019.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-05-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Cuba",
+   "emoji": "✈️",
+   "stat": "Havana",
+   "statLabel": "leaflets fell from a jet",
+   "headline": "Mystery jet drops leaflets over Havana calling for free elections",
+   "body": [
+    "A low-flying jet dropped pro-democracy leaflets over Cuba's capital.",
+    "President Miguel Diaz-Canel called it a 'flagrant violation' of Cuban airspace.",
+    "The US denied involvement."
+   ],
+   "joke": "Airmail, but make it political.",
+   "vc": "Tension with Cuba can affect tourism and trade.",
+   "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+   "linkLabel": "Al Jazeera",
+   "color": "#374151",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/1280px-AvMalecon-LaHabanaCuba-04735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ezarate\n\n\n\n\n\n\nThis  is a retouched picture, which means that / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Gulf",
+   "emoji": "🛢️",
+   "stat": "1/5",
+   "statLabel": "of world oil once passed through",
+   "headline": "Attacks rise in the Strait of Hormuz as US and Iran trade blockades",
+   "body": [
+    "Iran has stepped up attacks on ships in the Strait of Hormuz, analysts say.",
+    "It wants to break a US naval blockade without starting a full war.",
+    "A June deal to reopen the strait fell apart."
+   ],
+   "joke": "",
+   "vc": "Trouble in Hormuz keeps oil prices, and India's import bill, high.",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+   "linkLabel": "Al Jazeera",
+   "color": "#7f1d1d",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/STS004-37-716_-_Strait_of_Hormuz.jpg/1280px-STS004-37-716_-_Strait_of_Hormuz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "NASA / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-05-i1",
+   "section": "india",
+   "source": "Forbes India",
+   "kicker": "RBI",
+   "emoji": "🏦",
+   "stat": "5.5% → 6%",
+   "statLabel": "repo rate",
+   "headline": "RBI raises the repo rate by a sharp 50 points to 6%",
+   "body": [
+    "The RBI raised its key lending rate to 6%, more than the 0.25-point rise most economists expected.",
+    "October inflation hit 6.09%, above the RBI's 6% upper limit.",
+    "The Sensex still rose about 430 points to 83,797 on Friday."
+   ],
+   "joke": "Your EMI just felt that.",
+   "vc": "Home and car loans will likely get costlier.",
+   "url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352",
+   "linkLabel": "Forbes India",
+   "color": "#b91c1c",
+   "font": "finance",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Reserve_bank_of_India_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Soham Banerjee / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Reserve_bank_of_India_Headquarters.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-05-i2",
+   "section": "india",
+   "source": "TechCrunch",
+   "kicker": "Tax",
+   "emoji": "📜",
+   "stat": "$1.6B",
+   "statLabel": "Tiger Global's Flipkart sale",
+   "headline": "India clarifies tax rules for foreign startup investors",
+   "body": [
+    "India spelled out which documents foreign investors need to claim tax treaty benefits.",
+    "The rules also limit tax officials' power to demand more proof.",
+    "It follows Tiger Global losing a Supreme Court tax case over its Flipkart stake sale."
+   ],
+   "joke": "Paperwork, finally on paper.",
+   "vc": "Clearer rules could bring more foreign VC money to Indian startups.",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "linkLabel": "TechCrunch",
+   "color": "#047857",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-05-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🚇",
+   "stat": "2",
+   "statLabel": "new route options",
+   "headline": "Hebbal–Silk Board tunnel to skip Lalbagh after protests",
+   "body": [
+    "Bengaluru's planned Hebbal–Silk Board tunnel road will no longer have a shaft inside Lalbagh.",
+    "It may go through a KSRTC depot in Shantinagar or land at the chest diseases hospital near NIMHANS.",
+    "The change could make the tunnel longer and costlier."
+   ],
+   "joke": "Lalbagh wins this round.",
+   "vc": "Route changes can push up costs and delay the project.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/with-lalbagh-dropped-hebbalsilk-board-tunnel-may-be-routed-through-shanthinagar-or-rgicd/article71773757.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Indian_Independence_day_celebration_216th_flower_show_2024%2C_Lalbagh%2C_Bangalore_129.jpg/1280px-Indian_Independence_day_celebration_216th_flower_show_2024%2C_Lalbagh%2C_Bangalore_129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gpkp / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Indian_Independence_day_celebration_216th_flower_show_2024,_Lalbagh,_Bangalore_129.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-v1",
+   "section": "women",
+   "source": "Al Jazeera",
+   "kicker": "Uzbekistan",
+   "emoji": "🏛️",
+   "stat": "42",
+   "statLabel": "her age",
+   "headline": "Uzbek president's daughter elected leader of the ruling party",
+   "body": [
+    "Saida Mirziyoyeva was elected leader of Uzbekistan's governing party, the party says.",
+    "She is the daughter of President Shavkat Mirziyoyev and already his chief of staff.",
+    "The party did not say if anyone else ran."
+   ],
+   "joke": "Family business, national edition.",
+   "vc": "Her rise signals who may steer Uzbekistan's economy next.",
+   "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader",
+   "linkLabel": "Al Jazeera",
+   "color": "#be185d",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Allamjonov%2C_Bachelet_and_Mirziyoyeva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ubaydullaev.kh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Allamjonov,_Bachelet_and_Mirziyoyeva.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-05-v2",
+   "section": "women",
+   "source": "The 19th",
+   "kicker": "US",
+   "emoji": "🏅",
+   "stat": "56%",
+   "statLabel": "of voters backed the rule",
+   "headline": "Judge blocks Washington rule requiring sex checks for girls' school sports",
+   "body": [
+    "A Washington state judge temporarily blocked a new law barring transgender girls from girls' school teams.",
+    "It would have required every girl athlete to verify her sex through tests or a physical exam.",
+    "Voters approved it in November with about 56% support."
+   ],
+   "joke": "",
+   "vc": "Legal fights over school sports rules can be long and costly.",
+   "url": "https://19thnews.org/2026/12/washington-law-transgender-athletes-girls-sports/",
+   "linkLabel": "The 19th",
+   "color": "#9d174d",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-05-v3",
+   "section": "women",
+   "source": "Medical Dialogues",
+   "kicker": "Health",
+   "emoji": "🩺",
+   "stat": "28",
+   "statLabel": "trials reviewed",
+   "headline": "Vaginal laser treatments show no clear benefit for menopause symptoms",
+   "body": [
+    "A Cochrane review found vaginal laser treatments didn't clearly help most menopause symptoms compared with fake treatment.",
+    "It looked at 28 trials with 1,306 women.",
+    "These devices are widely sold at private clinics."
+   ],
+   "joke": "Expensive beams, little gain.",
+   "vc": "Women may save money by asking for proven treatments first.",
+   "url": "https://medicaldialogues.in/obstetrics-gynaecology/news/vaginal-laser-devices-for-menopause-symptoms-show-no-clear-benefit-suggests-study-184596",
+   "linkLabel": "Medical Dialogues",
+   "color": "#a21caf",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-05-t1",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Market structure",
+   "emoji": "🌙",
+   "stat": "23/5",
+   "statLabel": "trading from Dec 6",
+   "headline": "Cboe hires a market structure chief as 23-hour stock trading begins",
+   "body": [
+    "Cboe named Geoff Bernard head of US equities execution consulting and market structure.",
+    "Cboe's EDGX exchange starts trading US stocks 23 hours a day, five days a week, on Sunday.",
+    "Bernard has over 20 years in electronic trading."
+   ],
+   "joke": "Markets that barely sleep.",
+   "vc": "Near-round-the-clock trading changes how fast firms react to news.",
+   "url": "https://www.thetradenews.com/cboe-appoints-new-head-of-us-equities-execution-consulting-and-market-structure/",
+   "linkLabel": "The TRADE",
+   "color": "#1e1b4b",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-05-t2",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "People",
+   "emoji": "🧮",
+   "stat": "16 years",
+   "statLabel": "at Citi",
+   "headline": "Millennium hires a Citi electronic trading veteran in London",
+   "body": [
+    "Hedge fund Millennium hired Hermen Rossey as a trader in London.",
+    "He spent almost 16 years at Citi in electronic and high-touch equity sales trading.",
+    "It's Millennium's latest trading hire after another in October."
+   ],
+   "joke": "Desk swap.",
+   "vc": "Big multi-strategy funds keep competing for electronic trading talent.",
+   "url": "https://www.thetradenews.com/millennium-bolsters-london-trading-team-with-citi-hire/",
+   "linkLabel": "The TRADE",
+   "color": "#0c4a6e",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-05-t3",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "23/5",
+   "statLabel": "trading almost all day",
+   "headline": "Explainer: What is '23/5' stock trading?",
+   "body": [
+    "Imagine your school shop staying open almost all day and night, closing for just one hour.",
+    "You could buy a pencil at midnight instead of waiting for morning.",
+    "When an exchange lets people trade shares 23 hours a day, five days a week, it's called '23/5' trading.",
+    "This Sunday, Cboe's EDGX exchange starts doing this for US stocks.",
+    "It lets people react to news straight away, even at night."
+   ],
+   "joke": "Night owls welcome.",
+   "vc": "News moves prices sooner.",
+   "url": "https://www.thetradenews.com/cboe-appoints-new-head-of-us-equities-execution-consulting-and-market-structure/",
+   "linkLabel": "The TRADE",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-05-r1",
+   "section": "f1",
+   "source": "BBC Sport",
+   "kicker": "Abu Dhabi",
+   "emoji": "⏱️",
+   "stat": "0.141s",
+   "statLabel": "Norris ahead of Verstappen",
+   "headline": "Norris edges Verstappen in Abu Dhabi practice",
+   "body": [
+    "Lando Norris was fastest in Friday practice for the season finale, 0.141 seconds ahead of Max Verstappen.",
+    "Both were well clear of the rest.",
+    "McLaren and Red Bull are tied for third in the team standings."
+   ],
+   "joke": "Last dance, fast feet.",
+   "vc": "About $10 million in prize money rides on third place.",
+   "url": "https://www.bbc.com/sport/formula1/articles/cm3vgey1evpxo",
+   "linkLabel": "BBC Sport",
+   "color": "#dc2626",
+   "font": "impact",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg/1280px-North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "TravelPhotosNL / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

@@ -1,230 +1,252 @@
 {
- "date": "2026-12-05",
- "generatedAt": "2026-12-05T03:47:34+05:30",
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T03:46:58+05:30",
  "items": [
   {
-   "id": "2026-12-05-fw1",
-   "type": "fashion",
-   "source": "GQ",
-   "emoji": "🥾",
-   "color": "#7c2d12",
-   "headline": "Viberg and Gauthier Borsarello remake a WWI-era boot",
-   "caption": "The Modèle 1917 may be the most covetable boot of 2026.",
-   "body": [
-    "Borsarello is a vintage workwear expert.",
-    "Viberg is a renowned Canadian bootmaker.",
-    "How to wear it: with sturdy wool trousers."
-   ],
-   "url": "https://www.gq.com/story/viberg-gauthier-borsarello-boots-11-24-2026",
-   "linkLabel": "GQ",
-   "image": {
-    "url": "https://media.gq.com/photos/6b05d12c82fea772b3ad5aa8/16:9/w_1280,c_limit/gauthier_viberg__022-hr.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/viberg-gauthier-borsarello-boots-11-24-2026",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-05-fw2",
-   "type": "fashion",
-   "source": "GQ",
-   "emoji": "🧥",
-   "color": "#1e3a8a",
-   "headline": "Jensen Huang swaps his leather jacket for a cotton zip-up",
-   "caption": "Nvidia's returning CEO chose a modest new look.",
-   "body": [
-    "The leather jacket was his signature.",
-    "He returned to a big welcome from staff.",
-    "Style lesson: a new chapter can mean a new uniform."
-   ],
-   "url": "https://www.gq.com/story/jensen-huang-dior-cotton-jacket-nvidia-reinstated",
-   "linkLabel": "GQ",
-   "image": {
-    "url": "https://media.gq.com/photos/6b05cb6fed5a25de5d75bfd0/16:9/w_1280,c_limit/2279157035",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/jensen-huang-dior-cotton-jacket-nvidia-reinstated",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-05-fw3",
-   "type": "fashion",
-   "source": "Highsnobiety",
-   "emoji": "🎧",
-   "color": "#14532d",
-   "headline": "Underground rappers are fashion's hottest faces",
-   "caption": "Yeat fronts UGG's holiday campaign; Drain Gang leads Supreme x The North Face.",
-   "body": [
-    "Fakemink and Xaviersobased also appear for UGG.",
-    "Brands are chasing underground cool.",
-    "Style lesson: look to music for what's next."
-   ],
-   "url": "https://www.highsnobiety.com/p/yeat-fakemink-xaviersobased-ugg-underground-rappers/",
-   "linkLabel": "Highsnobiety",
-   "image": {
-    "url": "https://www.highsnobiety.com/static-assets/dato/1795622984-large-f26-ch3-holiday-yeat-m-thayden-luxefluff-jacket-1172192-blk-fl-v.jpg",
-    "credit": "Highsnobiety",
-    "creditUrl": "https://www.highsnobiety.com/p/yeat-fakemink-xaviersobased-ugg-underground-rappers/",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-05-fw4",
+   "id": "2026-12-06-fw1",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🏠",
-   "color": "#581c87",
-   "headline": "Inside Carolina Herrera designer Wes Gordon's New York home",
-   "caption": "It's full of family heirlooms and collected antiques.",
+   "emoji": "🖼️",
+   "color": "#7c2d12",
+   "headline": "Inside Erdem's 20th-anniversary exhibition in Doha",
+   "caption": "'About Time, About Her' is more imagination than retrospective.",
    "body": [
-    "He shares it with his husband and two children.",
-    "It's anything but minimalist.",
-    "Style lesson: collect what you love."
+    "It's at M7 in Doha.",
+    "Dresses are part of a larger mood.",
+    "Style lesson: clothes tell stories."
    ],
-   "url": "https://www.vogue.com/article/objects-of-affection-wes-gordon",
+   "url": "https://www.vogue.com/article/inside-erdems-sensitive-sensorial-and-atmospheric-exhibition-in-doha",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b0d8e7f901589a5683cb096/16:9/w_1280,c_limit/vogue-objects-of-affection-wes-gordon.jpeg",
+    "url": "https://assets.vogue.com/photos/6b0edcbdda7a52577b2e1fcf/16:9/w_1280,c_limit/ERDEM%20About%20Time,%20About%20Her%20at%20M7,%20Photographed%20by%20Dmitry%20Kostyukov16.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/objects-of-affection-wes-gordon",
+    "creditUrl": "https://www.vogue.com/article/inside-erdems-sensitive-sensorial-and-atmospheric-exhibition-in-doha",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-05-fw5",
+   "id": "2026-12-06-fw2",
    "type": "fashion",
-   "source": "Robb Report",
-   "emoji": "🔨",
+   "source": "GQ UK",
+   "emoji": "🎁",
+   "color": "#1e3a8a",
+   "headline": "Blind boxes were fun. Then fashion got involved",
+   "caption": "Mystery boxes moved from toys to sneakers and luxury watches.",
+   "body": [
+    "You don't know what you get until you open it.",
+    "GQ asks why we can't just buy what we want.",
+    "Style lesson: choose your clothes, don't gamble on them."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/why-is-everything-a-blind-box-28-11-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b073bc87d4fa1acfe948040/16:9/w_1280,c_limit/Kobe.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/why-is-everything-a-blind-box-28-11-26",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw3",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🖤",
+   "color": "#14532d",
+   "headline": "Shannon Abloh opens up about Virgil's legacy",
+   "caption": "A Virgil Abloh exhibition, 'The Codes', comes to New York's The Shed in December.",
+   "body": [
+    "She rarely gives interviews.",
+    "The family marks his birthday with vanilla cupcakes.",
+    "Style lesson: legacy is in the details."
+   ],
+   "url": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6aff183419c1774b180337ba/16:9/w_1280,c_limit/VOGUE_SHANNON_ABLOH_SHOT_06_168.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw4",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "👓",
+   "color": "#581c87",
+   "headline": "Remember Michael Caine for his glasses, too",
+   "caption": "The actor, who died at 93, made glasses a style statement.",
+   "body": [
+    "He rose to fame in an era of sharp, severe looks.",
+    "His frames became part of his identity.",
+    "Style lesson: the right glasses become your signature."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/michael-caine-glasses",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b0f0783c9fe973209b9130e/16:9/w_1280,c_limit/53178481",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/michael-caine-glasses",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw5",
+   "type": "fashion",
+   "source": "Highsnobiety",
+   "emoji": "📘",
    "color": "#9f1239",
-   "headline": "The watches experts are eyeing at December's big auctions",
-   "caption": "Robb Report asked insiders for favourite lots at Christie's, Sotheby's and Phillips.",
+   "headline": "What's left to learn from Virgil Abloh?",
+   "caption": "Five years after his death, a book he conceived brings new urgency.",
    "body": [
-    "December is a big month for watch auctions.",
-    "Rare pieces are expected.",
-    "Style lesson: research before you bid."
+    "He founded Off-White and died at 41.",
+    "Christina Paik collaborated on the book.",
+    "Style lesson: ideas outlast trends."
    ],
-   "url": "https://robbreport.com/style/watch-collector/watches-insiders-december-blockbuster-auctions-1238846757/",
-   "linkLabel": "Robb Report",
+   "url": "https://www.highsnobiety.com/p/virgil-abloh-legacy/",
+   "linkLabel": "Highsnobiety",
    "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/11/patek-philippe-dual-time-reference-3452_1.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/watch-collector/watches-insiders-december-blockbuster-auctions-1238846757/",
+    "url": "https://www.highsnobiety.com/static-assets/dato/1795797475-virgil-abloh-02.jpg",
+    "credit": "Highsnobiety",
+    "creditUrl": "https://www.highsnobiety.com/p/virgil-abloh-legacy/",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-05-fw6",
-   "type": "fashion",
-   "source": "Esquire",
-   "emoji": "🦹",
-   "color": "#0f766e",
-   "headline": "Citizen makes a Doctor Doom watch for 'Avengers: Doomsday'",
-   "caption": "It celebrates Robert Downey Jr.'s new Marvel villain.",
-   "body": [
-    "Citizen also just did a Star Wars Death Star watch.",
-    "Marvel and Star Wars fans get collector pieces.",
-    "Style lesson: wear your fandom on your wrist."
-   ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74533338/citizen-doctor-doom-watch-avengers-doomsday/",
-   "linkLabel": "Esquire",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/7fff98f0-ea77-458c-b569-99355905f862.jpeg?crop=1.00xw:0.667xh;0,0.226xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74533338/citizen-doctor-doom-watch-avengers-doomsday/",
-    "preview": true
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-05-fw7",
+   "id": "2026-12-06-fw6",
    "type": "fashion",
    "source": "WWD",
-   "emoji": "🏛️",
-   "color": "#78350f",
-   "headline": "Prada Group renames itself 1913 Group",
-   "caption": "The new name covers Prada, Miu Miu, Versace, Church's and more.",
+   "emoji": "🧦",
+   "color": "#0f766e",
+   "headline": "Roads Daily wants to be the Ford F-150 of men's socks",
+   "caption": "Three best friends built a dependable, solid-colour sock.",
    "body": [
-    "It follows the Versace acquisition.",
-    "The change is effective immediately.",
-    "Style lesson: big groups, distinct brands."
+    "The 2020s are about plain socks, not novelty ones.",
+    "Think scrunched white socks with loafers.",
+    "How to wear it: white socks, loafers, cropped trousers."
    ],
-   "url": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334/",
+   "url": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2024/01/Miuccia-Prada-galleryGettyImages-1392908878.jpg?crop=0px%2C114px%2C683px%2C382px&resize=1000%2C563",
+    "url": "https://wwd.com/wp-content/uploads/2026/11/Pro-Capture-One-0482.jpg?crop=0px%2C35px%2C2000px%2C1119px&resize=1000%2C563",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920/",
     "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-05-f1",
+   "id": "2026-12-06-fw7",
+   "type": "fashion",
+   "source": "Robb Report",
+   "emoji": "🕰️",
+   "color": "#78350f",
+   "headline": "Corum's 34-year-old CEO wants to revive the cult watch brand",
+   "caption": "Haso Mehmedovic has spent 15 years immersed in its heritage.",
+   "body": [
+    "He has plans for 2027 and beyond.",
+    "Corum fell into limbo before.",
+    "Style lesson: cult brands make great conversation pieces."
+   ],
+   "url": "https://robbreport.com/style/watch-collector/corum-watch-revival-1238859763/",
+   "linkLabel": "Robb Report",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/11/corum-admiral-collection.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/watch-collector/corum-watch-revival-1238859763/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🍪",
-   "color": "#a16207",
-   "headline": "A class's runaway gingerbread man is getting letters from far away",
-   "caption": "Kindergartners' gingerbread man 'Jerry' vanished, and people everywhere are writing to say where he's been.",
+   "emoji": "🐦",
+   "color": "#15803d",
+   "headline": "One of the world's rarest birds gets a fourth chick",
+   "caption": "A captive breeding centre has reared a fourth Fatu Hiva monarch, a bird with only 22 left.",
    "body": [
-    "The Missouri class has received 50 letters so far.",
-    "Sightings range from a ballpark to Arctic Norway."
+    "It lives on one island in French Polynesia.",
+    "The chick fledged at 22 days old and is doing well."
    ],
-   "url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
+   "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-supplied-to-GNN-by-Stacey-Young-2-e1796375947627.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Feeding-Fatu-Hiva-monarch-bird-hatchling-Photo-credit-copyright-SOP-Manu.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
+    "creditUrl": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-05-f2",
+   "id": "2026-12-06-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🔥",
+   "emoji": "🍺",
    "color": "#b45309",
-   "headline": "A teen ran into his burning home to save his family",
-   "caption": "Tennessee senior Quentin Ward got his seven siblings, grandmother and pets out safely.",
+   "headline": "A pub turned its car-crash hole into a Christmas joke",
+   "caption": "The Anchor Inn in Essex put up a festive banner over the boarding where a car hit it in July.",
    "body": [
-    "He then tried to fight the flames himself.",
-    "He suffered serious burns."
+    "Nobody was seriously hurt.",
+    "The pub was pulling pints again the next day."
    ],
-   "url": "https://www.goodnewsnetwork.org/tennessee-teen-saves-family-house-fire/",
+   "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-2.27.14-PM.png",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Car-accident-and-Christmas-banner-mashup-via-The-Anchor-Inn-via-SWNS.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/tennessee-teen-saves-family-house-fire/",
+    "creditUrl": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-05-f3",
+   "id": "2026-12-06-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🚙",
-   "color": "#1e40af",
-   "headline": "A 15-year-old and his family pushed an SUV off a trapped neighbour",
-   "caption": "Raylan Drake saw his neighbour pinned under a rolling Chevy Tahoe and called for help.",
+   "emoji": "🎁",
+   "color": "#be185d",
+   "headline": "A 27-year-old boss is giving his staff a car for Christmas",
+   "caption": "Benjy Leslie's 60 employees are winning iPhones, spa trips and a London shopping spree on his card.",
    "body": [
-    "He couldn't move it alone, so he fetched his parents.",
-    "Together they freed the man."
+    "It's the fourth year he's done it.",
+    "This year's top prize is a car."
    ],
-   "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
+   "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-supplied-to-WHIO.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Office-party-from-Benjy-Leslie-by-SWNS.jpeg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
+    "creditUrl": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-06-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🍲",
+   "color": "#1e40af",
+   "headline": "A NYC restaurant owner feeds strangers every Wednesday",
+   "caption": "Ali Riza Dogan hands out hot meals to New Yorkers in need, every week for five years.",
+   "body": [
+    "Years ago, as a new dishwasher, he got lost in the city one cold night.",
+    "This week the meal had turkey."
+   ],
+   "url": "https://www.goodnewsnetwork.org/for-this-nyc-restaurant-owner-thanksgiving-comes-every-wednesday/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/11/turkey-tribune-video-permission.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/for-this-nyc-restaurant-owner-thanksgiving-comes-every-wednesday/",
     "preview": true
    },
    "embed": true
