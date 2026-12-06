@@ -1,27 +1,60 @@
 {
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T03:46:58+05:30",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T03:46:53+05:30",
  "stories": [
   {
-   "id": "2026-12-06-x1",
-   "section": "money",
-   "source": "TechCrunch",
-   "kicker": "Gadgets",
-   "emoji": "💍",
-   "stat": "$75",
-   "statLabel": "ring price",
-   "headline": "Pebble's $75 ring records voice notes for AI",
+   "id": "2026-12-07-x1",
+   "section": "india",
+   "source": "Al Jazeera",
+   "kicker": "Delhi",
+   "emoji": "🌫️",
+   "stat": "242",
+   "statLabel": "December's average AQI",
+   "headline": "Delhi doctors link toxic air to problems in newborn babies",
    "body": [
-    "Pebble's Index 01 ring has a button, a microphone and not much else.",
-    "TechCrunch's reviewer says it works as advertised and weighs about 5 grams.",
-    "There's no charging port or case."
+    "Doctors in New Delhi are raising concerns about birth defects and other problems in newborns, pointing to air pollution as a possible cause.",
+    "Delhi's average AQI was 204 in November and 242 so far in December.",
+    "A reading under 50 is considered healthy."
    ],
-   "joke": "Lord of the voice notes.",
-   "vc": "Cheap, simple AI gadgets may sell better than fancy ones.",
-   "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-   "linkLabel": "TechCrunch",
-   "color": "#065f46",
-   "font": "tech"
+   "joke": "",
+   "vc": "Cleaner air would save on long-term health costs.",
+   "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air",
+   "linkLabel": "Al Jazeera",
+   "color": "#57534e",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg/1280px-Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sumita Roy Dutta / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-x2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Sweden",
+   "emoji": "🇸🇪",
+   "stat": "New",
+   "statLabel": "foreign minister",
+   "headline": "Sweden names pro-Israel Ebba Busch as foreign minister",
+   "body": [
+    "Christian Democrats leader Ebba Busch is Sweden's new foreign minister.",
+    "Her predecessor, Maria Malmer Stenergard, quit politics after calling for EU sanctions on violent Israeli settlers.",
+    "Busch has backed recognising Jerusalem as Israel's capital."
+   ],
+   "joke": "New minister, very different playlist.",
+   "vc": "Could shift Sweden's stance on EU sanctions.",
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e40af",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ebba_Busch_Thor_19_%2819318955795%29.jpg/1280px-Ebba_Busch_Thor_19_%2819318955795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Per Pettersson from Stockholm, Sweden / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ebba_Busch_Thor_19_(19318955795).jpg",
+    "license": "CC BY 2.0"
+   }
   }
  ]
 }

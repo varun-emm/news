@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T03:46:58+05:30",
+ "items": [
+  {
+   "id": "2026-12-06-fw1",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🖼️",
+   "color": "#7c2d12",
+   "headline": "Inside Erdem's 20th-anniversary exhibition in Doha",
+   "caption": "'About Time, About Her' is more imagination than retrospective.",
+   "body": [
+    "It's at M7 in Doha.",
+    "Dresses are part of a larger mood.",
+    "Style lesson: clothes tell stories."
+   ],
+   "url": "https://www.vogue.com/article/inside-erdems-sensitive-sensorial-and-atmospheric-exhibition-in-doha",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b0edcbdda7a52577b2e1fcf/16:9/w_1280,c_limit/ERDEM%20About%20Time,%20About%20Her%20at%20M7,%20Photographed%20by%20Dmitry%20Kostyukov16.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/inside-erdems-sensitive-sensorial-and-atmospheric-exhibition-in-doha",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🎁",
+   "color": "#1e3a8a",
+   "headline": "Blind boxes were fun. Then fashion got involved",
+   "caption": "Mystery boxes moved from toys to sneakers and luxury watches.",
+   "body": [
+    "You don't know what you get until you open it.",
+    "GQ asks why we can't just buy what we want.",
+    "Style lesson: choose your clothes, don't gamble on them."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/why-is-everything-a-blind-box-28-11-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b073bc87d4fa1acfe948040/16:9/w_1280,c_limit/Kobe.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/why-is-everything-a-blind-box-28-11-26",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw3",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🖤",
+   "color": "#14532d",
+   "headline": "Shannon Abloh opens up about Virgil's legacy",
+   "caption": "A Virgil Abloh exhibition, 'The Codes', comes to New York's The Shed in December.",
+   "body": [
+    "She rarely gives interviews.",
+    "The family marks his birthday with vanilla cupcakes.",
+    "Style lesson: legacy is in the details."
+   ],
+   "url": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6aff183419c1774b180337ba/16:9/w_1280,c_limit/VOGUE_SHANNON_ABLOH_SHOT_06_168.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw4",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "👓",
+   "color": "#581c87",
+   "headline": "Remember Michael Caine for his glasses, too",
+   "caption": "The actor, who died at 93, made glasses a style statement.",
+   "body": [
+    "He rose to fame in an era of sharp, severe looks.",
+    "His frames became part of his identity.",
+    "Style lesson: the right glasses become your signature."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/michael-caine-glasses",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b0f0783c9fe973209b9130e/16:9/w_1280,c_limit/53178481",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/michael-caine-glasses",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw5",
+   "type": "fashion",
+   "source": "Highsnobiety",
+   "emoji": "📘",
+   "color": "#9f1239",
+   "headline": "What's left to learn from Virgil Abloh?",
+   "caption": "Five years after his death, a book he conceived brings new urgency.",
+   "body": [
+    "He founded Off-White and died at 41.",
+    "Christina Paik collaborated on the book.",
+    "Style lesson: ideas outlast trends."
+   ],
+   "url": "https://www.highsnobiety.com/p/virgil-abloh-legacy/",
+   "linkLabel": "Highsnobiety",
+   "image": {
+    "url": "https://www.highsnobiety.com/static-assets/dato/1795797475-virgil-abloh-02.jpg",
+    "credit": "Highsnobiety",
+    "creditUrl": "https://www.highsnobiety.com/p/virgil-abloh-legacy/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw6",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "🧦",
+   "color": "#0f766e",
+   "headline": "Roads Daily wants to be the Ford F-150 of men's socks",
+   "caption": "Three best friends built a dependable, solid-colour sock.",
+   "body": [
+    "The 2020s are about plain socks, not novelty ones.",
+    "Think scrunched white socks with loafers.",
+    "How to wear it: white socks, loafers, cropped trousers."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/11/Pro-Capture-One-0482.jpg?crop=0px%2C35px%2C2000px%2C1119px&resize=1000%2C563",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-fw7",
+   "type": "fashion",
+   "source": "Robb Report",
+   "emoji": "🕰️",
+   "color": "#78350f",
+   "headline": "Corum's 34-year-old CEO wants to revive the cult watch brand",
+   "caption": "Haso Mehmedovic has spent 15 years immersed in its heritage.",
+   "body": [
+    "He has plans for 2027 and beyond.",
+    "Corum fell into limbo before.",
+    "Style lesson: cult brands make great conversation pieces."
+   ],
+   "url": "https://robbreport.com/style/watch-collector/corum-watch-revival-1238859763/",
+   "linkLabel": "Robb Report",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/11/corum-admiral-collection.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/watch-collector/corum-watch-revival-1238859763/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-06-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🐦",
+   "color": "#15803d",
+   "headline": "One of the world's rarest birds gets a fourth chick",
+   "caption": "A captive breeding centre has reared a fourth Fatu Hiva monarch, a bird with only 22 left.",
+   "body": [
+    "It lives on one island in French Polynesia.",
+    "The chick fledged at 22 days old and is doing well."
+   ],
+   "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Feeding-Fatu-Hiva-monarch-bird-hatchling-Photo-credit-copyright-SOP-Manu.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-06-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🍺",
+   "color": "#b45309",
+   "headline": "A pub turned its car-crash hole into a Christmas joke",
+   "caption": "The Anchor Inn in Essex put up a festive banner over the boarding where a car hit it in July.",
+   "body": [
+    "Nobody was seriously hurt.",
+    "The pub was pulling pints again the next day."
+   ],
+   "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Car-accident-and-Christmas-banner-mashup-via-The-Anchor-Inn-via-SWNS.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-06-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎁",
+   "color": "#be185d",
+   "headline": "A 27-year-old boss is giving his staff a car for Christmas",
+   "caption": "Benjy Leslie's 60 employees are winning iPhones, spa trips and a London shopping spree on his card.",
+   "body": [
+    "It's the fourth year he's done it.",
+    "This year's top prize is a car."
+   ],
+   "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Office-party-from-Benjy-Leslie-by-SWNS.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-06-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🍲",
+   "color": "#1e40af",
+   "headline": "A NYC restaurant owner feeds strangers every Wednesday",
+   "caption": "Ali Riza Dogan hands out hot meals to New Yorkers in need, every week for five years.",
+   "body": [
+    "Years ago, as a new dishwasher, he got lost in the city one cold night.",
+    "This week the meal had turkey."
+   ],
+   "url": "https://www.goodnewsnetwork.org/for-this-nyc-restaurant-owner-thanksgiving-comes-every-wednesday/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/11/turkey-tribune-video-permission.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/for-this-nyc-restaurant-owner-thanksgiving-comes-every-wednesday/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}
