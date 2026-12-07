@@ -41,7 +41,7 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 
 /* stage: a scrolling feed; each story (three cards) is one screen tall */
 .stage{position:relative;flex:1;min-height:0;margin:0 0 calc(env(safe-area-inset-bottom) + 12px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
-  -webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:none;user-select:none;-webkit-user-select:none}
 .stage::-webkit-scrollbar{display:none}
 .story{position:relative;height:var(--sh,100%);display:flex;flex-direction:column;gap:10px;padding:0 12px;background:var(--band,transparent)}
 /* a thin line between stories, so it's clear where one ends */
@@ -467,7 +467,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   const SECTIONS = [["all","All"],["health","Hospitals"],["money","Money Desk"],["world","World"],["india","India"],["women","Women"],["hft","HFT"],["f1","F1"],["hindi","🗣️ Hindi"],["saved","🔖 Saved"]];
   const LABEL = {world:"World", india:"India", money:"Money Desk", women:"Women", health:"Hospitals", hft:"HFT", f1:"F1"};
   const SEC_ICON = {world:"🌍", india:"🇮🇳", money:"💰", women:"♀️", health:"🏥", hft:"⚡", f1:"🏎️"};
-  const VERSION = '4.9'; // bump on every change to this page, so it's easy to tell which copy you have
+  const VERSION = '4.10'; // bump on every change to this page, so it's easy to tell which copy you have
   // deck order: Hospitals first, then Money Desk, then everything else
   const SEC_RANK = {health:0, money:1, world:2, india:3, women:4, hft:5, f1:6};
   const BANDS = ['#0f0f10', '#1b1b1d', '#27272a', '#333336']; // four dark greys, one per section in turn
@@ -824,18 +824,17 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     });
   }, {passive: true});
   window.addEventListener('resize', () => { const keep = idx; sizeStories(); scrollToPos(keep); });
-  // a slow, soft snap: once you stop scrolling, glide gently to the nearest story
-  let touching = false, settleT = 0, glide = 0;
+  // ---- paging: one swipe (or one wheel/trackpad gesture) moves exactly one story, then glides softly into place ----
+  let glide = 0, dragP = null, dragged = false, wheelBusy = false, wheelIdle = 0, wheelAcc = 0;
+  const topOf = p => { const el = stage.querySelector(`.story[data-pos="${p}"]`); return el ? Math.min(el.offsetTop, stage.scrollHeight - stage.clientHeight) : 0; };
   const stopGlide = () => { if(glide){ cancelAnimationFrame(glide); glide = 0; } };
-  function settle(){
-    if(touching || glide) return;
-    const top = stage.scrollTop, stories = stage.querySelectorAll('.story');
-    let best = null, bd = Infinity;
-    stories.forEach(el => { const dd = Math.abs(el.offsetTop - top); if(dd < bd){ bd = dd; best = el; } });
-    if(!best || bd < 2) return;
-    const from = top, to = Math.min(best.offsetTop, stage.scrollHeight - stage.clientHeight), dur = motionOK ? 650 : 0, t0 = performance.now();
-    if(!dur){ stage.scrollTop = to; return; }
-    const ease = k => 1 - Math.pow(1 - k, 3);
+  function glideTo(p){
+    p = Math.max(0, Math.min(list.length, p));
+    stopGlide();
+    const from = stage.scrollTop, to = topOf(p), dist = Math.abs(to - from);
+    setCurrent(p);
+    if(!motionOK || dist < 2){ stage.scrollTop = to; return; }
+    const dur = Math.min(620, 320 + dist * .35), t0 = performance.now(), ease = k => 1 - Math.pow(1 - k, 3);
     const step = now => {
       const k = Math.min(1, (now - t0) / dur);
       stage.scrollTop = from + (to - from) * ease(k);
@@ -843,15 +842,42 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     };
     glide = requestAnimationFrame(step);
   }
-  const queueSettle = () => { clearTimeout(settleT); if(!glide) settleT = setTimeout(settle, 160); };
-  stage.addEventListener('scroll', queueSettle, {passive: true});
-  stage.addEventListener('touchstart', () => { touching = true; stopGlide(); clearTimeout(settleT); }, {passive: true});
-  const touchEnd = () => { touching = false; queueSettle(); };
-  stage.addEventListener('touchend', touchEnd, {passive: true});
-  stage.addEventListener('touchcancel', touchEnd, {passive: true});
-  stage.addEventListener('wheel', stopGlide, {passive: true});
-  stage.addEventListener('pointerdown', stopGlide, {passive: true});
-  function go(d){ const p = idx + d; if(p < 0 || p > list.length) return; scrollToPos(p); setCurrent(p); }
+  stage.addEventListener('pointerdown', e => {
+    if(e.button > 0 || !list.length) return;
+    stopGlide();
+    dragP = {id: e.pointerId, y0: e.clientY, x0: e.clientX, top0: stage.scrollTop, start: idx, t0: performance.now(), moved: false};
+    dragged = false;
+  });
+  stage.addEventListener('pointermove', e => {
+    if(!dragP || e.pointerId !== dragP.id) return;
+    const dy = e.clientY - dragP.y0;
+    if(!dragP.moved && Math.abs(dy) > 8 && Math.abs(dy) > Math.abs(e.clientX - dragP.x0)){ dragP.moved = true; try{ stage.setPointerCapture(dragP.id); }catch(_){} }
+    if(dragP.moved){
+      const lo = topOf(Math.max(0, dragP.start - 1)), hi = topOf(Math.min(list.length, dragP.start + 1));
+      stage.scrollTop = Math.max(lo, Math.min(hi, dragP.top0 - dy)); // the finger can only pull in the neighbouring story
+    }
+  });
+  const endPage = e => {
+    if(!dragP || (e && e.pointerId !== dragP.id)) return;
+    const d = dragP; dragP = null;
+    if(!d.moved) return; // a tap: the click handler takes it
+    dragged = true; setTimeout(() => dragged = false, 0);
+    const dy = e ? e.clientY - d.y0 : 0, v = dy / Math.max(1, performance.now() - d.t0);
+    const dir = dy < -60 || (v < -.35 && dy < -20) ? 1 : dy > 60 || (v > .35 && dy > 20) ? -1 : 0;
+    glideTo(d.start + dir);
+  };
+  stage.addEventListener('pointerup', endPage);
+  stage.addEventListener('pointercancel', endPage);
+  // mouse wheel and trackpad: one gesture = one story; wait for the wheel to go quiet before the next
+  stage.addEventListener('wheel', e => {
+    e.preventDefault();
+    clearTimeout(wheelIdle);
+    wheelIdle = setTimeout(() => { wheelBusy = false; wheelAcc = 0; }, 220);
+    if(wheelBusy) return;
+    wheelAcc += e.deltaY;
+    if(Math.abs(wheelAcc) > 40){ wheelBusy = true; glideTo(idx + Math.sign(wheelAcc)); wheelAcc = 0; }
+  }, {passive: false});
+  function go(d){ const p = idx + d; if(p < 0 || p > list.length) return; glideTo(p); }
   function renderBars(){} // the top progress bar was removed; the element only keeps the safe-area gap
 
   // count numeric stats up from zero
@@ -872,7 +898,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
 
   // ---- taps: the feed scrolls natively; a tap opens, a double-tap saves ----
   let lastTap = 0, tapTimer = null;
-  stage.addEventListener('click', e => tap(e));
+  stage.addEventListener('click', e => { if(!dragged) tap(e); });
 
   function tap(e){
     const pos = storyAt(e.target), s = list[pos];
