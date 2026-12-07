@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NEWS</title>
-<meta name="description" content="Varun's daily news: one story at a time, in three cards.">
+<meta name="description" content="Varun's daily news: every story in three cards, in one scrolling feed.">
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
@@ -39,9 +39,14 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .iconbtn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--fg)}
 .iconbtn svg{width:21px;height:21px}
 
-/* stage: one story (three cards) at a time */
-.stage{position:relative;flex:1;margin:0 12px calc(env(safe-area-inset-bottom) + 12px);perspective:1400px;touch-action:none;user-select:none;-webkit-user-select:none}
-.story{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px}
+/* stage: a scrolling feed; each story (three cards) is one screen tall */
+.stage{position:relative;flex:1;min-height:0;margin:0 12px calc(env(safe-area-inset-bottom) + 12px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stage::-webkit-scrollbar{display:none}
+.story{position:relative;height:var(--sh,100%);display:flex;flex-direction:column;gap:10px}
+/* a thin line between stories, so it's clear where one ends */
+.sep{height:37px;display:flex;align-items:center;padding:0 14px}
+.sep::before{content:"";flex:1;height:1px;background:var(--line)}
 /* the headline card never shrinks; the photo gives way first, then the graphic */
 .story > .c-text{flex:none}
 .story > .c-photo{flex:1.15 1 0;min-height:88px}
@@ -76,7 +81,7 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .c-funphoto .img{background-position:center 22%}
 .photocredit{position:absolute;right:12px;bottom:10px;z-index:2;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,.45);color:rgba(255,255,255,.85);font-size:10.5px;font-weight:600}
 .funtag{position:absolute;top:14px;left:14px;z-index:2;padding:7px 12px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-.c{position:relative;min-height:0;border-radius:var(--r);overflow:hidden;cursor:pointer;will-change:transform;backface-visibility:hidden}
+.c{position:relative;min-height:0;border-radius:var(--r);overflow:hidden;cursor:pointer}
 
 /* card: headline on the story's colour */
 .c-text{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 88%,white),var(--c) 45%,color-mix(in srgb,var(--c) 80%,black));
@@ -412,7 +417,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     </button>
   </header>
-  <main class="stage" id="stage" aria-live="polite"></main>
+  <main class="stage" id="stage"></main>
 </div>
 
 <div class="scrim" id="scrim"></div>
@@ -448,7 +453,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   <div class="group">
     <button id="updateBtn">Check for updates <small id="updateNote">↻</small></button>
   </div>
-  <p style="font-size:12px;color:var(--muted);margin:auto 4px 0">Swipe up for the next story, down to go back. Tap a card to read the full story, double-tap to save. Photos from Wikimedia Commons, Unsplash and the publishers credited.<br><br><span id="version"></span></p>
+  <p style="font-size:12px;color:var(--muted);margin:auto 4px 0">Scroll down for the next story. Tap a card to read the full story, double-tap to save. Photos from Wikimedia Commons, Unsplash and the publishers credited.<br><br><span id="version"></span></p>
 </aside>
 <div class="toast" id="toast"></div>
 
@@ -462,7 +467,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   const SECTIONS = [["all","All"],["health","Hospitals"],["money","Money Desk"],["world","World"],["india","India"],["women","Women"],["hft","HFT"],["f1","F1"],["hindi","🗣️ Hindi"],["saved","🔖 Saved"]];
   const LABEL = {world:"World", india:"India", money:"Money Desk", women:"Women", health:"Hospitals", hft:"HFT", f1:"F1"};
   const SEC_ICON = {world:"🌍", india:"🇮🇳", money:"💰", women:"♀️", health:"🏥", hft:"⚡", f1:"🏎️"};
-  const VERSION = '4.6'; // bump on every change to this page, so it's easy to tell which copy you have
+  const VERSION = '4.7'; // bump on every change to this page, so it's easy to tell which copy you have
   // deck order: Hospitals first, then Money Desk, then everything else
   const SEC_RANK = {health:0, money:1, world:2, india:3, women:4, hft:5, f1:6};
   const motionOK = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -759,69 +764,61 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     return el;
   }
 
-  // ---- transitions: a random one each swipe ----
-  const rand = (a, b) => a + Math.random() * (b - a);
-  const FX = {
-    rise:    { out:(i,d)=>`translateY(${-d*115}%) scale(.92)`,                     in:(i,d)=>`translateY(${d*70}%) scale(.92)`, stagger:55 },
-    fan:     { out:(i,d)=>`translateX(${i%2?120:-120}%) rotate(${i%2?14:-14}deg)`, in:(i,d)=>`translateX(${i%2?-120:120}%) rotate(${i%2?-12:12}deg)`, stagger:70 },
-    flip:    { out:(i,d)=>`rotateX(${d*85}deg) translateY(${-d*12}%)`,              in:(i,d)=>`rotateX(${-d*85}deg) translateY(${d*12}%)`, stagger:65, fade:true },
-    zoom:    { out:()=>`scale(.78)`,                                                 in:()=>`scale(1.14)`, stagger:40, fade:true },
-    scatter: { out:(i,d)=>`translate(${rand(-70,70)}%,${-d*rand(90,140)}%) rotate(${rand(-28,28)}deg)`, in:(i,d)=>`translate(${rand(-50,50)}%,${d*rand(60,110)}%) rotate(${rand(-22,22)}deg)`, stagger:45 },
-    cascade: { out:()=>`translateX(-115%) rotate(-4deg)`,                            in:()=>`translateX(115%) rotate(4deg)`, stagger:80 },
-    turn:    { out:()=>`rotateY(-90deg)`,                                            in:()=>`rotateY(90deg)`, stagger:70, fade:true, origin:['0% 50%','100% 50%'] },
-    drop:    { out:(i,d)=>`translateY(${-d*20}%) scale(.6)`,                         in:(i,d)=>`translateY(${-d*130}%) rotate(${rand(-6,6)}deg)`, stagger:90, fade:true }
-  };
-  const GENTLE = ['rise','zoom','flip'];
-  let lastFx = '', busy = false;
-  function pickFx(calm){
-    const pool = (calm ? GENTLE : Object.keys(FX)).filter(k => k !== lastFx);
-    return lastFx = pool[Math.floor(Math.random() * pool.length)];
+  // ---- the feed: every story stacked, one screen tall each, with a divider between them ----
+  let busy = false, io = null;
+  const storyAt = el => { const st = el && el.closest('.story'); return st ? +st.dataset.pos : -1; };
+  function sizeStories(){ stage.style.setProperty('--sh', stage.clientHeight + 'px'); }
+  function scrollToPos(p){
+    const el = stage.querySelector(`.story[data-pos="${p}"]`);
+    stage.scrollTop = el ? el.offsetTop : 0;
   }
-
-  const current = () => stage.querySelector('.story:not(.leaving)');
   function show(p, d, instant){
     list = visible();
-    stage.querySelectorAll('.empty').forEach(e => e.remove());
+    if(io) io.disconnect();
+    stage.innerHTML = '';
     if(!list.length){
-      stage.querySelectorAll('.story').forEach(e => e.remove());
       stage.insertAdjacentHTML('beforeend', `<div class="empty"><div><div style="font-size:44px">${filter==='saved'?'🔖':'🗞️'}</div><p>${filter==='saved'?'Nothing saved yet. Double-tap a story to save it.':'No stories here.'}</p></div></div>`);
       idx = 0; renderBars(); return;
     }
+    sizeStories();
     p = Math.max(0, Math.min(list.length, p));
-    const old = current(), next = p < list.length ? storyEl(list[p]) : doneEl();
+    const frag = document.createDocumentFragment();
+    for(let i = 0; i <= list.length; i++){
+      if(i) frag.appendChild(Object.assign(document.createElement('div'), {className: 'sep', ariaHidden: 'true'}));
+      const el = i < list.length ? storyEl(list[i]) : doneEl();
+      el.dataset.pos = i;
+      frag.appendChild(el);
+    }
+    stage.appendChild(frag);
+    scrollToPos(p);
+    setCurrent(p);
+    // play a story's graphic when it scrolls into view, and note which story you're on
+    io = new IntersectionObserver(es => es.forEach(en => {
+      const el = en.target;
+      if(en.intersectionRatio >= .35){ if(!el.classList.contains('on')){ el.classList.add('on'); countUp(el); } }
+      else if(!en.isIntersecting) el.classList.remove('on');
+    }), {root: stage, threshold: [0, .35]});
+    stage.querySelectorAll('.story').forEach(el => io.observe(el));
+  }
+  function setCurrent(p){
+    if(p < 0) return;
     idx = p; renderBars();
     if(data && list[p] && filter === 'all') store.set('pos_' + data.date, list[p].id);
     if(data && list[p] && !isArchive) markSeen(list[p]);
-    stage.appendChild(next);
-    if(instant || !old || !motionOK || !next.animate){
-      stage.querySelectorAll('.story').forEach(e => { if(e !== next) e.remove(); });
-      next.classList.add('on'); countUp(next); busy = false; return;
-    }
-    busy = true; buzz();
-    const s = list[p], fx = FX[pickFx(s && isCalm(s))];
-    old.classList.add('leaving');
-    const outCards = [...old.children], inCards = [...next.children], n = outCards.length;
-    outCards.forEach((c, i) => {
-      const j = d > 0 ? i : n - 1 - i;
-      if(fx.origin) c.style.transformOrigin = fx.origin[0];
-      c.animate([{transform: c.style.transform || 'none', opacity: 1}, {transform: fx.out(i, d), opacity: fx.fade ? 0 : .9}],
-        {duration: 360, delay: j * fx.stagger, easing: 'cubic-bezier(.55,0,.8,.3)', fill: 'forwards'});
-    });
-    setTimeout(() => old.remove(), 400 + (n - 1) * fx.stagger);
-    let finished = 0;
-    inCards.forEach((c, i) => {
-      const j = d > 0 ? i : inCards.length - 1 - i;
-      if(fx.origin) c.style.transformOrigin = fx.origin[1];
-      const a = c.animate([{transform: fx.in(i, d), opacity: 0}, {transform: 'none', opacity: 1}],
-        {duration: 560, delay: 150 + j * fx.stagger, easing: 'cubic-bezier(.18,.9,.25,1.12)', fill: 'backwards'});
-      a.onfinish = () => { c.style.transformOrigin = ''; if(++finished === inCards.length){ next.classList.add('on'); countUp(next); busy = false; } };
-    });
   }
-  function go(d){ if(busy) return; const p = idx + d; if(p < 0 || p > list.length) return bounce(d); show(p, d); }
-  function bounce(d){
-    const cur = current(); if(!cur || !cur.animate) return;
-    [...cur.children].forEach((c, i) => c.animate([{transform:'none'},{transform:`translateY(${-d*(14 - i*3)}px)`},{transform:'none'}], {duration: 380, delay: i*30, easing:'ease-out'}));
-  }
+  // the story covering the middle of the screen is the current one
+  let scrollRaf = 0;
+  stage.addEventListener('scroll', () => {
+    if(scrollRaf) return;
+    scrollRaf = requestAnimationFrame(() => {
+      scrollRaf = 0;
+      const r = stage.getBoundingClientRect();
+      const p = storyAt(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+      if(p >= 0 && p !== idx) setCurrent(p);
+    });
+  }, {passive: true});
+  window.addEventListener('resize', () => { const keep = idx; sizeStories(); scrollToPos(keep); });
+  function go(d){ const p = idx + d; if(p < 0 || p > list.length) return; scrollToPos(p); setCurrent(p); }
   function renderBars(){} // the top progress bar was removed; the element only keeps the safe-area gap
 
   // count numeric stats up from zero
@@ -840,43 +837,14 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     requestAnimationFrame(step);
   }
 
-  // ---- gestures: drag the cards, release to fly ----
-  let drag = null, lastTap = 0, tapTimer = null;
-  stage.addEventListener('pointerdown', e => {
-    if(busy || e.button > 0) return;
-    const cur = current(); if(!cur) return;
-    drag = { y0: e.clientY, x0: e.clientX, t0: performance.now(), dy: 0, moved: false, cards: [...cur.children], id: e.pointerId };
-  });
-  stage.addEventListener('pointermove', e => {
-    if(!drag || e.pointerId !== drag.id) return;
-    drag.dy = e.clientY - drag.y0;
-    if(!drag.moved && Math.abs(drag.dy) > 8 && Math.abs(drag.dy) > Math.abs(e.clientX - drag.x0)){ drag.moved = true; try{ stage.setPointerCapture(drag.id); }catch(_){} }
-    if(drag.moved){
-      const dy = drag.dy, n = drag.cards.length;
-      drag.cards.forEach((c, i) => {
-        const lag = dy < 0 ? 1 - i * .14 : 1 - (n - 1 - i) * .14; // the leading card moves first, the others trail
-        c.style.transform = `translateY(${dy * .55 * lag}px) scale(${1 - Math.min(.06, Math.abs(dy) / 4000)}) rotate(${dy * .004 * (i - 1)}deg)`;
-      });
-    }
-  });
-  const endDrag = e => {
-    if(!drag) return;
-    const dr = drag; drag = null;
-    if(!dr.moved){ if(e.type === 'pointerup') tap(e); return; }
-    const v = dr.dy / Math.max(1, performance.now() - dr.t0);
-    const d = dr.dy < -70 || (v < -.45 && dr.dy < -25) ? 1 : dr.dy > 70 || (v > .45 && dr.dy > 25) ? -1 : 0;
-    const p = idx + d;
-    if(d && p >= 0 && p <= list.length) return show(p, d);
-    dr.cards.forEach((c, i) => {
-      const from = c.style.transform; c.style.transform = '';
-      if(c.animate) c.animate([{transform: from || 'none'}, {transform: 'none'}], {duration: 420, delay: i * 25, easing: 'cubic-bezier(.2,1.4,.4,1)'});
-    });
-  };
-  stage.addEventListener('pointerup', endDrag);
-  stage.addEventListener('pointercancel', endDrag);
+  // ---- taps: the feed scrolls natively; a tap opens, a double-tap saves ----
+  let lastTap = 0, tapTimer = null;
+  stage.addEventListener('click', e => tap(e));
 
   function tap(e){
-    const act = e.target.closest('[data-act]'), s = list[idx];
+    const pos = storyAt(e.target), s = list[pos];
+    if(pos >= 0 && pos !== idx) setCurrent(pos);
+    const act = e.target.closest('[data-act]');
     if(act){
       const a = act.dataset.act;
       if(a === 'save') toggleSave(s);
@@ -888,7 +856,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     }
     const rv = e.target.closest('[data-reveal]');
     if(rv){ rv.classList.toggle('shown'); return; } // tapping the blurred English shows it
-    if(!s || idx >= list.length) return;
+    if(!s || pos >= list.length) return;
     if(isHindi(s)) return; // the Hindi card has no write-up to open
     const now = Date.now();
     if(now - lastTap < 300){ // double-tap saves
@@ -904,19 +872,14 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     tapTimer = setTimeout(() => onPhoto ? openWeb(s) : openSheet(s), 290);
   }
 
-  let wheelLock = 0, wheelSum = 0;
-  stage.addEventListener('wheel', e => {
-    e.preventDefault();
-    if(busy || Date.now() < wheelLock) return;
-    wheelSum += e.deltaY;
-    if(Math.abs(wheelSum) > 50){ const d = Math.sign(wheelSum); wheelSum = 0; wheelLock = Date.now() + 700; go(d); }
-  }, {passive:false});
-
   async function share(s){
-    const url = location.origin + location.pathname + `?day=${encodeURIComponent((s.id||'').slice(0,10))}#${encodeURIComponent(s.id)}`;
+    if(!s) return;
+    let title = s.headline || 'NEWS', text, url = '';
+    if(isHindi(s)) text = (s.phrases || []).map(x => `${x.hi} (${x.en})`).join('\n'); // Hindi cards: share the phrases
+    else { text = s.headline || ''; url = s.url && /^https?:\/\//.test(s.url) ? s.url : ''; }
     try{
-      if(navigator.share) { await navigator.share({title: s.headline, text: s.headline, url}); return; }
-      await navigator.clipboard.writeText(url); toast('Link copied 🔗');
+      if(navigator.share) { await navigator.share(url ? {title, text, url} : {title, text}); return; }
+      await navigator.clipboard.writeText(url ? `${text}\n${url}` : text); toast('Link copied 🔗');
     }catch(e){ if(e && e.name !== 'AbortError') toast('Could not share'); }
   }
 
@@ -1339,7 +1302,7 @@ Rules:
     const resume = hash || store.get('pos_' + d.date, ''); // a shared link wins; otherwise pick up where you left off
     const start = resume ? Math.max(0, visible().findIndex(s => s.id === resume)) : 0;
     show(start, 1, true);
-    if(!store.get('hinted', false)){ store.set('hinted', true); setTimeout(() => toast('Swipe up for the next story · tap to read', 3000), 700); }
+    if(!store.get('hinted', false)){ store.set('hinted', true); setTimeout(() => toast('Scroll down for more stories · tap to read', 3000), 700); }
     fetch('archive/index.json?t='+Date.now()).then(r=>r.ok?r.json():null).then(a=>{
       if(!a||!a.days) return;
       $('#archiveList').innerHTML = (isArchive?`<a href="./">← Today <small>›</small></a>`:'') + (a.days.length ? '' : '<a>No past days yet <small>first one tomorrow</small></a>') + a.days.map(x=>`<a href="?day=${esc(x)}">${new Date(x+'T00:00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})} <small>›</small></a>`).join('');
