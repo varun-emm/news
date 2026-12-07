@@ -1,237 +1,259 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T03:46:53+05:30",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T03:47:20+05:30",
  "items": [
   {
-   "id": "2026-12-07-fw1",
-   "type": "fashion",
-   "source": "GQ UK",
-   "emoji": "🔧",
-   "color": "#7c2d12",
-   "headline": "Roger W Smith makes £500,000 watches on the Isle of Man",
-   "caption": "His waiting list runs to seven years.",
-   "body": [
-    "The 56-year-old from Bolton works with a tiny team.",
-    "Each watch takes enormous handwork.",
-    "Style lesson: patience is part of luxury."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/roger-smith-25th-anniversary-interview-26-11-2026",
-   "linkLabel": "GQ UK",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b06d1783a69c2881dd024e6/16:9/w_1280,c_limit/GQ-WATCHES2026_ONLINE_ROGER%20SMITH_Header.jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/roger-smith-25th-anniversary-interview-26-11-2026",
-    "preview": true,
-    "bg": "#d78866"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-07-fw2",
-   "type": "fashion",
-   "source": "Highsnobiety",
-   "emoji": "🎨",
-   "color": "#1e3a8a",
-   "headline": "Nick Cave and other Black artists on their studio workwear",
-   "caption": "Highsnobiety talks to artists from a new book about their work clothes.",
-   "body": [
-    "Derrick Adams and Shinique Smith also feature.",
-    "The book is 'Another View'.",
-    "Style lesson: workwear that works, looks best."
-   ],
-   "url": "https://www.highsnobiety.com/p/another-view-black-artists-interview/",
-   "linkLabel": "Highsnobiety",
-   "image": {
-    "url": "https://www.highsnobiety.com/static-assets/dato/1795606469-030-1-derrick-adams.jpg",
-    "credit": "Highsnobiety",
-    "creditUrl": "https://www.highsnobiety.com/p/another-view-black-artists-interview/",
-    "preview": true,
-    "bg": "#b7b8b9"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-07-fw3",
+   "id": "2026-12-08-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "📖",
-   "color": "#14532d",
-   "headline": "Vintage watch experts pick their six favourite timepieces",
-   "caption": "Eric Wind and Charlie Dunne just published a book for collectors.",
+   "emoji": "🎮",
+   "color": "#7c2d12",
+   "headline": "GTA VI players can't stop sharing fit pics",
+   "caption": "The game's huge wardrobe has players inventing their own menswear looks.",
    "body": [
-    "GQ's Box + Papers shares picks from its pages.",
-    "Unlike art, you can wear a grail watch to a bar.",
-    "Style lesson: buy the watch you'll actually wear."
+    "One fan admits Jason's short shorts won him over.",
+    "Fit pics are spreading two weeks after launch.",
+    "Style lesson: try a look in-game first."
    ],
-   "url": "https://www.gq.com/story/vintage-watches-modern-guide-box-papers-11-27-26",
+   "url": "https://www.gq.com/story/gta-vi-fit-pics-12-01-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b087331f86d549516f681d0/16:9/w_1280,c_limit/DSCF3334-Enhanced-NR-Edit.jpg",
+    "url": "https://media.gq.com/photos/6b0df6c8a2954a86b6a651de/16:9/w_1280,c_limit/z9vkz059qf3i1.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/vintage-watches-modern-guide-box-papers-11-27-26",
+    "creditUrl": "https://www.gq.com/story/gta-vi-fit-pics-12-01-2026",
     "preview": true,
-    "bg": "#362c18"
+    "bg": "#778697"
    },
    "embed": false
   },
   {
-   "id": "2026-12-07-fw4",
+   "id": "2026-12-08-fw2",
+   "type": "fashion",
+   "source": "Highsnobiety",
+   "emoji": "🧷",
+   "color": "#1e3a8a",
+   "headline": "Japanese streetwear's crust-punk shoe collab",
+   "caption": "Beams, Blackmeans and Northwave team up on a boro-style shoe.",
+   "body": [
+    "Boro is the Japanese art of patching fabric.",
+    "Undercover's 2003 'SCAB' collection explored it.",
+    "How to wear it: with patched denim."
+   ],
+   "url": "https://www.highsnobiety.com/p/beams-crust-punk-new/",
+   "linkLabel": "Highsnobiety",
+   "image": {
+    "url": "https://www.highsnobiety.com/static-assets/dato/1796079920-hero-scabs-copy.jpg",
+    "credit": "Highsnobiety",
+    "creditUrl": "https://www.highsnobiety.com/p/beams-crust-punk-new/",
+    "preview": true,
+    "bg": "#e3e7ea"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-08-fw3",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🎀",
-   "color": "#581c87",
-   "headline": "Oscar Ouyang is dressing a new generation of dandies",
-   "caption": "The London designer launched his online shop.",
+   "emoji": "🎩",
+   "color": "#14532d",
+   "headline": "Emma Corrin's subversive suiting on the Pride and Prejudice tour",
+   "caption": "Cool, slightly '90s tailoring with stylist Harry Lambert.",
    "body": [
-    "He works from the Sarabande Foundation in east London.",
-    "He's exploring origami folds for clothes.",
-    "Style lesson: a little play in tailoring goes far."
+    "The pair always pick forward-thinking looks.",
+    "Remember the pantless Miu Miu at Venice?",
+    "Style lesson: tailoring can be playful."
    ],
-   "url": "https://www.vogue.com/article/oscar-ouyang-is-dressing-himself-and-a-new-generation-of-dandies",
+   "url": "https://www.vogue.com/article/emma-corrin-suiting-style-pride-and-prejudice-2026-11-25",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b0c55d55809c20248b74476/16:9/w_1280,c_limit/261011_OSCAR_OUYANG_01_SHOT_0209.jpg",
+    "url": "https://assets.vogue.com/photos/6b0c44912b18b554439f0522/16:9/w_1280,c_limit/BGUS_3749735_002.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/oscar-ouyang-is-dressing-himself-and-a-new-generation-of-dandies",
+    "creditUrl": "https://www.vogue.com/article/emma-corrin-suiting-style-pride-and-prejudice-2026-11-25",
     "preview": true,
-    "bg": "#d6e3ea"
+    "bg": "#f8fcfe"
    },
    "embed": false
   },
   {
-   "id": "2026-12-07-fw5",
+   "id": "2026-12-08-fw4",
    "type": "fashion",
-   "source": "Esquire",
-   "emoji": "🤠",
-   "color": "#9f1239",
-   "headline": "Can a cowboy hat get you better treatment at the airport?",
-   "caption": "Yuketen founder Yuki Matsuda swears by his 1970s Mexican hat.",
+   "source": "Vogue",
+   "emoji": "🪩",
+   "color": "#581c87",
+   "headline": "The 2026 Fashion Awards celebrated craft and British eccentricity",
+   "caption": "Winners included Matthieu Blazy, Simone Rocha and Louise Trotter.",
    "body": [
-    "He bought it in Pátzcuaro, Mexico, in 1995.",
-    "It hangs on his bedroom wall when not worn.",
-    "Style lesson: one great vintage hat lasts decades."
+    "Tilda Swinton and Pamela Anderson walked the carpet.",
+    "It poured, as usual.",
+    "Style lesson: a little eccentricity is very British."
    ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74076281/yuki-matsuda-monitaly-yuketen-cowboy-hat/",
-   "linkLabel": "Esquire",
+   "url": "https://www.vogue.com/article/the-fashion-awards-2026-london-report",
+   "linkLabel": "Vogue",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/8CB0AC1D-192F-417C-A62A610E71809F6B.jpg?crop=0.722xw:0.274xh;0.105xw,0.024xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74076281/yuki-matsuda-monitaly-yuketen-cowboy-hat/",
+    "url": "https://assets.vogue.com/photos/6b0e1d61c30695c6dd803fb2/16:9/w_1280,c_limit/(2026)%20BFA%20WINNERS%20ROOM_DESIGNER%20OF%20THE%20YEAR_0053.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/the-fashion-awards-2026-london-report",
     "preview": true,
-    "bg": "#c3a997"
+    "bg": "#d3dbc8"
    },
    "embed": false
   },
   {
-   "id": "2026-12-07-fw6",
+   "id": "2026-12-08-fw5",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#9f1239",
+   "headline": "The best watch of 2026 might be a Casio",
+   "caption": "You don't need five or six figures to excite watch fans.",
+   "body": [
+    "Rolex, Cartier and Van Cleef had big years.",
+    "A cheap Casio still won hearts.",
+    "Style lesson: great design beats price."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/casio-gmc-2500d-1-12-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b0d63567f117144d8e2fd01/16:9/w_1280,c_limit/114-Gshock-Best-of-26.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/casio-gmc-2500d-1-12-26",
+    "preview": true,
+    "bg": "#fafafa"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-08-fw6",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🫀",
+   "emoji": "🏆",
    "color": "#0f766e",
-   "headline": "Briah Artemis: the New York designer Charli xcx found",
-   "caption": "Charli's stylist picked her SS25 collection for a Coachella afterparty look.",
+   "headline": "Macy Grimshaw wins the H&M Design Award 2026",
+   "caption": "She beat seven finalists from schools in Tokyo, London, Paris and more.",
    "body": [
-    "Designer Briah Taubman explores ideas of success.",
-    "Her pieces are bold and personal.",
-    "Style lesson: wear the piece with a story."
+    "The French-British womenswear designer was stunned.",
+    "The shortlist spanned six fashion cities.",
+    "Style lesson: watch the student designers."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71408/1/briah-artemis-taubman-ss27-new-york-designer-on-the-rise",
+   "url": "https://www.dazeddigital.com/fashion/article/71407/1/what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1195/0-217-1195-797/azure/dazed-prod/1460/0/1460215.jpeg",
+    "url": "https://images-prod.dazeddigital.com/1200/0-533-2000-1333/azure/dazed-prod/1460/0/1460098.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71408/1/briah-artemis-taubman-ss27-new-york-designer-on-the-rise",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71407/1/what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw",
     "preview": true,
-    "bg": "#23221c"
+    "bg": "#f8f8f8"
    },
    "embed": true
   },
   {
-   "id": "2026-12-07-fw7",
+   "id": "2026-12-08-fw7",
    "type": "fashion",
-   "source": "The Cut",
-   "emoji": "🎩",
+   "source": "Dazed",
+   "emoji": "🤝",
    "color": "#78350f",
-   "headline": "Everyone wants to be an 'expert-level' hat person",
-   "caption": "Statement hats are a break from the algorithm-driven fashion sameness.",
+   "headline": "November's biggest fashion collaborations",
+   "caption": "Dazed rounds up the month's hottest team-ups.",
    "body": [
-    "One Londoner wears sculptural and wide-brimmed hats.",
-    "It's a reaction to all-black uniforms.",
-    "How to wear it: one bold hat, simple clothes."
+    "The year is nearly over.",
+    "Collabs kept coming all month.",
+    "Style lesson: one collab piece is enough."
    ],
-   "url": "https://www.thecut.com/article/in-2026-everyone-wants-to-be-an-expert-level-hat-person.html",
-   "linkLabel": "The Cut",
+   "url": "https://www.dazeddigital.com/fashion/article/71446/1/the-biggest-of-fashion-collaborations-november-supreme-elliott-smith-palace-",
+   "linkLabel": "Dazed",
    "image": {
-    "url": "https://pyxis.nymag.com/v1/imgs/0e7/8b9/c27f68d38977883ffc68a229c13cef64c3-hats-lede-2.1x.rsocial.w1200.jpg",
-    "credit": "The Cut",
-    "creditUrl": "https://www.thecut.com/article/in-2026-everyone-wants-to-be-an-expert-level-hat-person.html",
+    "url": "https://images-prod.dazeddigital.com/1200/0-278-2250-1500/azure/dazed-prod/1460/0/1460571.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71446/1/the-biggest-of-fashion-collaborations-november-supreme-elliott-smith-palace-",
     "preview": true,
-    "bg": "#f87a4b"
+    "bg": "#025a89"
    },
    "embed": true
   },
   {
-   "id": "2026-12-07-f1",
+   "id": "2026-12-08-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🎄",
+   "emoji": "♿",
    "color": "#15803d",
-   "headline": "An Amazon driver's doorbell-cam carol earns him a holiday bonus",
-   "caption": "A Georgia family invited drivers to sing for their camera, and 'Jackson' melted hearts.",
+   "headline": "Neighbours pay to pave a road so a mum in a wheelchair can reach the school bus",
+   "caption": "Neighbours Lee Burns and his wife paid about $20,000 of their own money to pave Sutton Drive in Travis County, Texas.",
    "body": [
-    "They planned a $500 bonus for him.",
-    "A GoFundMe for him has raised over $4,000."
+    "Potholes had made the road unsafe for Danielle Tyler, who uses a wheelchair.",
+    "'I never imagined that our neighbors would help us in this way,' she said."
    ],
-   "url": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
+   "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jackson-the-singing-Amazon-delivery-driver-The-Dunns.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-8.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
+    "creditUrl": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-07-f2",
+   "id": "2026-12-08-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🎮",
+   "emoji": "🐈",
    "color": "#7c3aed",
-   "headline": "A teen made £20,000 fixing old game consoles",
-   "caption": "Zeeshan Naveed, 19, taught himself repairs on YouTube and resold the consoles.",
+   "headline": "The woman who rehomed 2,000+ stray cats is CNN's Hero of the Year",
+   "caption": "Jaina Spagis runs Cats of San Bernardino.",
    "body": [
-    "It started with a cheap controller with 'stick drift'.",
-    "He earned it in four months after his exams."
+    "She has helped rescue and rehome more than 2,000 cats.",
+    "She was named the 2026 CNN Hero of the Year."
    ],
-   "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
+   "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Zeeshan-Naveed-circuit-board-via-SWNS.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jaina-credit-released-via-CNN-Pressroom.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
+    "creditUrl": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-07-f3",
+   "id": "2026-12-08-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏠",
-   "color": "#b45309",
-   "headline": "San Diego breaks ground on 124 affordable homes",
-   "caption": "Father Joe's Villages is building an eight-storey timber block for lower-income families.",
+   "emoji": "🦪",
+   "color": "#0369a1",
+   "headline": "Oysters are breeding in a Scottish firth for the first time in 100 years",
+   "caption": "The DEEP project put 140,000 oysters back into the Dornoch Firth.",
    "body": [
-    "Mass timber cut costs by $150,000 per home.",
-    "It should be finished by March 2028."
+    "Scientists from Heriot-Watt University found young oysters born there.",
+    "Wild oysters had vanished from the area over a century ago."
    ],
-   "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
+   "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-rendering-of-the-mass-timber-affordable-housing-project-16th-Street-and-Island-–Image-courtesy-of-Father-Joes-Villages.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-project-member-adds-oysters-to-the-Dornoch-Firth-reefs-Heriot-Watt-University-e1796630398794.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
+    "creditUrl": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-08-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏡",
+   "color": "#b45309",
+   "headline": "A Maine fishing town limits absentee rentals and gains new residents",
+   "caption": "Stonington capped rentals by owners who don't live there.",
+   "body": [
+    "Out-of-town owners have fallen, and over three dozen new permanent residents have arrived.",
+    "The town has a lucrative lobster fishery and a working waterfront."
+   ],
+   "url": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lobster-Haven-Stonington-credit-Chris-Ford-CC-2.0.-via-Flickr.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/",
     "preview": true
    },
    "embed": true

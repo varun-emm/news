@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T03:46:53+05:30",
+ "stories": [
+  {
+   "id": "2026-12-07-h1",
+   "section": "health",
+   "source": "ET HealthWorld",
+   "kicker": "Maharashtra",
+   "emoji": "🏥",
+   "stat": "900 → 1,500",
+   "statLabel": "beds at AIIMS Nagpur",
+   "headline": "AIIMS Nagpur gets approval for 600 more beds",
+   "body": [
+    "A finance committee led by the Union health secretary approved 600 extra beds for AIIMS Nagpur, taking it to about 1,500.",
+    "The hospital has over 900 working beds but still runs short.",
+    "Union minister Nitin Gadkari said the goal is 2,000 beds, and a 50-acre plot next door has been sought."
+   ],
+   "joke": "Built for 1,000, wanted by everyone.",
+   "vc": "Patients in the region won't need to travel to Mumbai or Delhi.",
+   "url": "https://health.economictimes.indiatimes.com/news/hospitals/aiims-nagpur-set-for-expansion-bed-strength-to-reach-1500/136494849",
+   "linkLabel": "ET HealthWorld",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-07-h2",
+   "section": "health",
+   "source": "Feedzop",
+   "kicker": "Karnataka",
+   "emoji": "🚑",
+   "stat": "50",
+   "statLabel": "critical-care beds",
+   "headline": "Kodagu's medical college is about to open a 50-bed critical care block",
+   "body": [
+    "KIMS Madikeri's ₹36.9-crore critical care block should open by late December or January.",
+    "It has ICUs, two modular operation theatres, isolation wards, scans and a dialysis unit.",
+    "It could cut patient referrals to Mysuru, Bengaluru and Mangaluru by about half, though it still needs staff."
+   ],
+   "joke": "Fewer ghat-road ambulance dashes.",
+   "vc": "Local ICU beds save the golden hour for accident victims.",
+   "url": "https://www.feedzop.com/en-in/news/health/kodagu-hospitals-critical-care-block-nears-opening",
+   "linkLabel": "Feedzop",
+   "color": "#115e59",
+   "font": "finance",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Streets_of_Madikeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Dasprevailz / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Madikeri.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-07-h3",
+   "section": "health",
+   "source": "Medical Buyer",
+   "kicker": "Deal",
+   "emoji": "🤝",
+   "stat": "4,800",
+   "statLabel": "beds across 24 hospitals",
+   "headline": "KKR completes its €1.2 billion buyout of Medicover Hospitals India",
+   "body": [
+    "KKR now owns all of Medicover Hospitals India, after the deal closed on November 25.",
+    "The chain has 24 hospitals and about 4,800 beds, mostly in southern and western India.",
+    "The price is about 5.1 times the chain's yearly revenue of €220.5 million."
+   ],
+   "joke": "Big money still loves a hospital bed.",
+   "vc": "Global buyout firms are betting big on India's hospital growth.",
+   "url": "https://medicalbuyer.co.in/kkr-completes-e1-2b-acquisition-of-medicover-hospitals-india/",
+   "linkLabel": "Medical Buyer",
+   "color": "#1e3a8a",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-07-m1",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Startups",
+   "emoji": "🛑",
+   "stat": "$100M",
+   "statLabel": "valuation a year ago",
+   "headline": "Vibe-coding startup Anything shuts down a year after a $100M valuation",
+   "body": [
+    "Anything, a San Francisco startup that built apps from plain-English prompts, is shutting its app builder.",
+    "Its editor turns off on December 11 and hosting ends on January 4, 2027.",
+    "It is telling customers to move to rival Replit. (StrictlyVC had nothing new, so this is TechCrunch's report.)"
+   ],
+   "joke": "Vibes were not enough.",
+   "vc": "The crowded AI app-builder market is starting to shake out.",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "linkLabel": "TechCrunch",
+   "color": "#b91c1c",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-07-m2",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "IPO",
+   "emoji": "💳",
+   "stat": "₹750 Cr",
+   "statLabel": "fresh issue",
+   "headline": "Lender Fibe's IPO opens on December 10",
+   "body": [
+    "Fibe, formerly EarlySalary, opens its IPO on December 10, with a ₹750-crore fresh issue plus shares sold by investors.",
+    "Its half-year profit rose 78.5% to ₹224.6 crore.",
+    "It plans to list on December 17. (Axios couldn't be read, so this is Inc42's report.)"
+   ],
+   "joke": "Early salary, earlier listing.",
+   "vc": "Year-end IPOs give startup investors a way to cash out.",
+   "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
+   "linkLabel": "Inc42",
+   "color": "#6d28d9",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-07-m3",
+   "section": "money",
+   "source": "The Hindu (PTI)",
+   "kicker": "IPOs",
+   "emoji": "📊",
+   "stat": "7",
+   "statLabel": "IPOs next week",
+   "headline": "Seven IPOs aim to raise about ₹6,000 crore next week",
+   "body": [
+    "Seven companies, including InCred Holdings and Veritas Finance, open IPOs next week.",
+    "Gujarat Victory Forgings goes first on December 7; InCred and Veritas open on December 9.",
+    "(No new Unhedged piece was out, so this is The Hindu's report.)"
+   ],
+   "joke": "Dalal Street's busiest checkout queue.",
+   "vc": "Lots of IPOs means plenty of money is still chasing new shares.",
+   "url": "https://www.thehindu.com/business/markets/seven-ipos-to-hit-primary-market-next-week-to-raise-6000-crore/article71783224.ece",
+   "linkLabel": "The Hindu",
+   "color": "#15803d",
+   "font": "finance",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/National_Stock_Exchange_of_India_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "zadeus / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange_of_India_2.jpg",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-07-m4",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Nvidia",
+   "emoji": "⚖️",
+   "stat": "0",
+   "statLabel": "crimes, says the attorney general",
+   "headline": "US Attorney General says he sees no evidence Nvidia broke the law",
+   "body": [
+    "Todd Blanche said on Sunday TV shows that he has seen no evidence Nvidia committed crimes.",
+    "Lawmakers had grilled CEO Jensen Huang this week over chips reaching China.",
+    "Blanche said the Justice Department is still investigating how servers got there. (Stratechery had nothing new, so this is TechCrunch's report.)"
+   ],
+   "joke": "Case closed, investigation open.",
+   "vc": "Easing legal fears could steady Nvidia's share price.",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "linkLabel": "TechCrunch",
+   "color": "#065f46",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nvidia_HQ.jpg/1280px-Nvidia_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kevin McCarthy / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_HQ.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-07-m5",
+   "section": "money",
+   "source": "The Hindu (PTI)",
+   "kicker": "Markets",
+   "emoji": "🌏",
+   "stat": "₹12,733 Cr",
+   "statLabel": "FPI buying in 4 days",
+   "headline": "Foreign investors keep buying Indian shares in December",
+   "body": [
+    "Foreign portfolio investors put ₹12,733 crore into Indian shares in December's first four trading days.",
+    "That follows a record ₹1.56 lakh crore in November.",
+    "They had pulled out money in September and October. (No Economist piece was readable, so this is The Hindu's report.)"
+   ],
+   "joke": "From exit door to revolving door.",
+   "vc": "Foreign buying usually lifts the Sensex and the rupee.",
+   "url": "https://www.thehindu.com/business/Industry/fpis-invest-12733-crore-in-indian-equities-in-first-four-trading-days-of-december/article71783426.ece",
+   "linkLabel": "The Hindu",
+   "color": "#a16207",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dalal_Street_sign.jpg/1280px-Dalal_Street_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nick Gray / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dalal_Street_sign.jpg",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-07-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Israel",
+   "emoji": "🏛️",
+   "stat": "46",
+   "statLabel": "confirmed backers so far",
+   "headline": "Eisenkot says he has formed a government to replace Netanyahu",
+   "body": [
+    "Gadi Eisenkot told President Herzog late on Sunday that he had formed an 'emergency government'.",
+    "He now has one week to win a confidence vote in the 120-seat Knesset.",
+    "Only 46 lawmakers back him so far, and the ultra-Orthodox UTJ party's seven votes are uncertain."
+   ],
+   "joke": "Government first, majority later.",
+   "vc": "A new government could change Israel's war and economic policy.",
+   "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+   "linkLabel": "Al Jazeera",
+   "color": "#334155",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Doron_Amir_and_Gadi_Eisenkot_at_the_Cyber_Negev_competition_2022-04-05.jpg/1280px-Doron_Amir_and_Gadi_Eisenkot_at_the_Cyber_Negev_competition_2022-04-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CyTaka company employee / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Doron_Amir_and_Gadi_Eisenkot_at_the_Cyber_Negev_competition_2022-04-05.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Brazil",
+   "emoji": "⚖️",
+   "stat": "27 years",
+   "statLabel": "Bolsonaro's current sentence",
+   "headline": "Brazil's top court backs a law that could cut Bolsonaro's sentence",
+   "body": [
+    "Six of Brazil's 10 Supreme Court justices voted to uphold the 'Dosimetry Law'.",
+    "It changes how sentences are counted for crimes against democracy, and could shorten Bolsonaro's 27-year term for plotting a coup.",
+    "The other justices have until December 15 to vote."
+   ],
+   "joke": "Maths, but for prison terms.",
+   "vc": "Political uncertainty can weigh on Brazil's markets.",
+   "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+   "linkLabel": "Al Jazeera",
+   "color": "#166534",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Supreme_Federal_Court_-_Statue.jpg/1280px-Supreme_Federal_Court_-_Statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dasfour2022 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Federal_Court_-_Statue.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "The Gambia",
+   "emoji": "🗳️",
+   "stat": "39%",
+   "statLabel": "Barrow's vote share",
+   "headline": "Adama Barrow wins a third term as The Gambia's president",
+   "body": [
+    "Results on Sunday gave Barrow about 39% of the vote, ahead of Ousainou Darboe's 34%.",
+    "He was praised for building roads but criticised for running again after promising a two-term limit.",
+    "About 1.15 million people were registered to vote."
+   ],
+   "joke": "Term limits: a promise with an expiry date.",
+   "vc": "Stability may help aid and investment keep flowing.",
+   "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+   "linkLabel": "Al Jazeera",
+   "color": "#c2410c",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/52nd_Independence_Anniversary_Celebrations_and_Inauguration_of_His_Excellency_Mr._Adama_Barrow_President_of_the_Republic_of_The_Gambia_Saturday_18th_February_2017.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chrisroberts-192 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:52nd_Independence_Anniversary_Celebrations_and_Inauguration_of_His_Excellency_Mr._Adama_Barrow_President_of_the_Republic_of_The_Gambia_Saturday_18th_February_2017.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-i1",
+   "section": "india",
+   "source": "The Hindu (Reuters)",
+   "kicker": "Aviation",
+   "emoji": "✈️",
+   "stat": "₹705 Cr",
+   "statLabel": "March-quarter loss",
+   "headline": "SpiceJet's auditors refuse to sign off as the airline posts a big loss",
+   "body": [
+    "SpiceJet's auditors said they couldn't give an opinion because they lacked reliable information to check its accounts.",
+    "The airline reported a ₹705-crore loss for the March quarter on ₹1,362 crore of revenue.",
+    "It has also suspended flights amid a cash crunch."
+   ],
+   "joke": "Even the auditors couldn't find the boarding pass.",
+   "vc": "A shakier SpiceJet means fewer seats and possibly higher fares.",
+   "url": "https://www.thehindu.com/business/Industry/spicejet-auditors-flag-concerns-as-airline-posts-76-million-loss/article71783282.ece",
+   "linkLabel": "The Hindu",
+   "color": "#9f1239",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-07-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🚇",
+   "stat": "96%",
+   "statLabel": "underground work done",
+   "headline": "Namma Metro's Pink Line starts underground trial runs",
+   "body": [
+    "Trial runs on the Pink Line's underground stretch began on Saturday, with a train reaching Shivajinagar from S.G. Palya.",
+    "BMRCL says 96% of the underground civil work is done.",
+    "The elevated part of the line opened recently."
+   ],
+   "joke": "Bengaluru traffic, now with a bypass underground.",
+   "vc": "More metro cuts commute times and road jams in the city.",
+   "url": "https://www.thehindu.com/news/national/karnataka/namma-metro-pink-line-underground-trial-runs-begin/article71781324.ece",
+   "linkLabel": "The Hindu",
+   "color": "#be185d",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-07-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Aviation",
+   "emoji": "💸",
+   "stat": "Surge",
+   "statLabel": "in airfares",
+   "headline": "Aviation minister says the Centre is nudging airlines over high fares",
+   "body": [
+    "Civil Aviation Minister Rammohan Naidu said the Centre is trying to 'sensitise' airlines about surging fares.",
+    "It wants them to add flights on busy routes.",
+    "He spoke in Guwahati at the launch of a hub-and-spoke service linking the city to the world via Delhi."
+   ],
+   "joke": "Sensitise: the politest word for 'please'.",
+   "vc": "More seats on busy routes would ease fares for travellers.",
+   "url": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2025-11-10_Kinjarapu_Ram_Mohan_Naidu_meets_Mohamed_Muizzu_%285%29.jpg/1280px-2025-11-10_Kinjarapu_Ram_Mohan_Naidu_meets_Mohamed_Muizzu_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "The President's Office, Maldives / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2025-11-10_Kinjarapu_Ram_Mohan_Naidu_meets_Mohamed_Muizzu_(5).jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-v1",
+   "section": "women",
+   "source": "Al Jazeera",
+   "kicker": "Iran",
+   "emoji": "🏍️",
+   "stat": "1st",
+   "statLabel": "motorcycle licences for women",
+   "headline": "Iran will now give women motorcycle licences, with a hijab rule",
+   "body": [
+    "Iran's police chief said on Sunday there is 'no longer any legal prohibition' on women getting motorcycle licences.",
+    "Women riders must wear a hijab, and female officers will train and test them.",
+    "Before, only men got licences, leaving women riders in a legal grey area."
+   ],
+   "joke": "Freedom, with a dress code.",
+   "vc": "Licences let women ride legally and get insurance, opening work options.",
+   "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab",
+   "linkLabel": "Al Jazeera",
+   "color": "#7c2d12",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-07-v2",
+   "section": "women",
+   "source": "Al Jazeera",
+   "kicker": "UN",
+   "emoji": "🌐",
+   "stat": "11 of 15",
+   "statLabel": "council 'encourage' votes for Grynspan",
+   "headline": "Two women lead the race to be the next UN secretary-general",
+   "body": [
+    "Costa Rica's Rebeca Grynspan and the UAE's Lana Nusseibeh are top contenders to replace Antonio Guterres.",
+    "Grynspan leads with 11 'encourage' votes but faces two 'discourage' votes, which can block her.",
+    "Nusseibeh gained ground in Monday's straw poll."
+   ],
+   "joke": "The UN may finally get a madam secretary-general.",
+   "vc": "A first woman in the top UN job would be a historic signal.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights",
+   "linkLabel": "Al Jazeera",
+   "color": "#86198f",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jakub Hałun / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-v3",
+   "section": "women",
+   "source": "The Hindu",
+   "kicker": "India",
+   "emoji": "🔥",
+   "stat": "1 in 3",
+   "statLabel": "LPG homes are on Ujjwala",
+   "headline": "Minister says Ujjwala gas connections freed women from smoky kitchens",
+   "body": [
+    "Petroleum Minister Hardeep Singh Puri said PM-Ujjwala helped women move to cleaner LPG cooking.",
+    "About a third of India's 33.4 crore LPG households are in the scheme.",
+    "He said PM-Awas homes are registered in women's names."
+   ],
+   "joke": "Out with the smoke, in with the title deed.",
+   "vc": "Clean fuel and property rights give women health and financial security.",
+   "url": "https://www.thehindu.com/business/Economy/pm-ujjwala-empowered-women-by-facilitating-transition-to-cleaner-fuels-petroleum-minister/article71783353.ece",
+   "linkLabel": "The Hindu",
+   "color": "#4c1d95",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-07-t1",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Hiring",
+   "emoji": "🧮",
+   "stat": "18 yrs",
+   "statLabel": "at Goldman Sachs",
+   "headline": "BTIG hires Goldman's Kristin Milot to lead systematic sales",
+   "body": [
+    "BTIG, owned by U.S. Bancorp, named Kristin Milot head of systematic sales.",
+    "She spent 18 years at Goldman Sachs, last leading Americas macro sales trading.",
+    "She will put BTIG's algorithm and programme trading products under one client lead."
+   ],
+   "joke": "Algorithms, now with a human face.",
+   "vc": "Banks are competing hard for big funds' electronic trading business.",
+   "url": "https://www.thetradenews.com/btig-bolsters-electronic-execution-offering-with-senior-goldman-sachs-hire/",
+   "linkLabel": "The TRADE",
+   "color": "#0f766e",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/U.S._Bancorp_Tower_in_fog.jpg/1280px-U.S._Bancorp_Tower_in_fog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Yampupata / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:U.S._Bancorp_Tower_in_fog.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-t2",
+   "section": "hft",
+   "source": "Finance Magnates",
+   "kicker": "Rules",
+   "emoji": "🏈",
+   "stat": "60 days",
+   "statLabel": "until the rule takes effect",
+   "headline": "US regulator calls sports contracts 'gaming' but stops short of a ban",
+   "body": [
+    "The CFTC approved a final rule on December 4 classing sports contests as 'gaming'.",
+    "Instead of banning sports prediction markets, it will review contracts one by one and block those against the public interest.",
+    "In-game events seen as easier to rig face tougher checks."
+   ],
+   "joke": "Not a ban, just a very long referee review.",
+   "vc": "Market makers in event contracts get clearer rules.",
+   "url": "https://www.financemagnates.com/fintech/cftc-calls-sports-event-contracts-gaming-but-rejects-blanket-ban/",
+   "linkLabel": "Finance Magnates",
+   "color": "#475569",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Commodity_Futures_Trading_Commission_entrance_Washington_DC_2026-03-15_08-47-48.jpg/1280px-Commodity_Futures_Trading_Commission_entrance_Washington_DC_2026-03-15_08-47-48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G. Edward Johnson / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Commodity_Futures_Trading_Commission_entrance_Washington_DC_2026-03-15_08-47-48.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-07-t3",
+   "section": "hft",
+   "source": "The TRADE",
+   "kicker": "Explainer",
+   "emoji": "🎓",
+   "stat": "Basket",
+   "statLabel": "of many shares at once",
+   "headline": "Explainer: What is 'portfolio trading'?",
+   "body": [
+    "Imagine buying a whole box of mixed sweets in one go instead of picking each sweet one by one.",
+    "It's quicker, and the shopkeeper may give you one fair price for the box.",
+    "Big investors do this with shares and bonds, trading a whole basket in one deal; this is called 'portfolio trading'.",
+    "BTIG just hired Kristin Milot to sell its portfolio and electronic trading services.",
+    "It matters because it saves time and cuts costs for funds."
+   ],
+   "joke": "One box, one price.",
+   "vc": "Cheaper trading helps funds.",
+   "url": "https://www.thetradenews.com/btig-bolsters-electronic-execution-offering-with-senior-goldman-sachs-hire/",
+   "linkLabel": "The TRADE",
+   "color": "#312e81",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-07-r1",
+   "section": "f1",
+   "source": "BBC Sport",
+   "kicker": "Abu Dhabi",
+   "emoji": "🏆",
+   "stat": "1 pt",
+   "statLabel": "Red Bull's edge over McLaren",
+   "headline": "Verstappen wins Abu Dhabi as Red Bull snatch third by one point",
+   "body": [
+    "Max Verstappen passed four cars late on, overtaking Oscar Piastri with two laps left to win the season finale.",
+    "A five-second penalty for Lando Norris dropped McLaren to fourth in the team standings, one point behind Red Bull.",
+    "McLaren has said it may appeal."
+   ],
+   "joke": "Decided in the stewards' room, as tradition demands.",
+   "vc": "Third place is worth about $10m more in prize money.",
+   "url": "https://www.bbc.com/sport/formula1/articles/cwzr5054zd7xo",
+   "linkLabel": "BBC Sport",
+   "color": "#1d4ed8",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg/1280px-2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Liauzh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg",
+    "license": "CC BY 4.0"
+   }
+  }
+ ]
+}

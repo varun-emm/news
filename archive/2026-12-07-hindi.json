@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T03:46:53+05:30",
+ "levels": {
+  "basic": [
+   {
+    "hi": "Phir se Somvaar aa gaya.",
+    "en": "Monday is here again."
+   },
+   {
+    "hi": "Uthne ka mann nahi.",
+    "en": "I don't feel like getting up."
+   },
+   {
+    "hi": "Paanch minute aur.",
+    "en": "Five more minutes."
+   },
+   {
+    "hi": "Mera laptop bag kahan hai?",
+    "en": "Where's my laptop bag?"
+   },
+   {
+    "hi": "Sofe ke paas.",
+    "en": "Near the sofa."
+   },
+   {
+    "hi": "Mil gaya, thanks.",
+    "en": "Found it, thanks."
+   },
+   {
+    "hi": "Auto mil raha hai?",
+    "en": "Are you getting an auto?"
+   },
+   {
+    "hi": "Nahi, sab busy hain.",
+    "en": "No, they're all busy."
+   },
+   {
+    "hi": "Metro se chalo.",
+    "en": "Take the metro."
+   },
+   {
+    "hi": "Meeting kitne baje hai?",
+    "en": "What time is the meeting?"
+   },
+   {
+    "hi": "Das baje.",
+    "en": "At ten."
+   },
+   {
+    "hi": "Main pahunch jaunga.",
+    "en": "I'll get there."
+   },
+   {
+    "hi": "Aaj lunch saath mein?",
+    "en": "Lunch together today?"
+   },
+   {
+    "hi": "Haan, ek baje.",
+    "en": "Yes, at one."
+   },
+   {
+    "hi": "Canteen mein milte hain.",
+    "en": "Let's meet in the canteen."
+   },
+   {
+    "hi": "Bahut kaam hai aaj.",
+    "en": "There's a lot of work today."
+   },
+   {
+    "hi": "Main madad karoon?",
+    "en": "Shall I help?"
+   },
+   {
+    "hi": "Haan, please.",
+    "en": "Yes, please."
+   },
+   {
+    "hi": "Ghar kab aaoge?",
+    "en": "When will you come home?"
+   },
+   {
+    "hi": "Saadhe aath tak.",
+    "en": "By eight thirty."
+   },
+   {
+    "hi": "Doodh le aana.",
+    "en": "Bring some milk."
+   },
+   {
+    "hi": "Aaj thoda thak gaya.",
+    "en": "I'm a bit tired today."
+   },
+   {
+    "hi": "Jaldi so jao.",
+    "en": "Sleep early."
+   },
+   {
+    "hi": "Shubh raatri.",
+    "en": "Good night."
+   }
+  ],
+  "acha": [
+   {
+    "hi": "Kal ki race dekhi tune?",
+    "en": "Did you watch yesterday's race?"
+   },
+   {
+    "hi": "Haan, aakhri do lap mein kamaal ho gaya.",
+    "en": "Yes, the last two laps were amazing."
+   },
+   {
+    "hi": "Main toh beech mein so gaya tha.",
+    "en": "I fell asleep in the middle."
+   },
+   {
+    "hi": "Weekend itni jaldi kaise khatam ho gaya?",
+    "en": "How did the weekend end so fast?"
+   },
+   {
+    "hi": "Pata nahi, abhi toh Shukravaar tha.",
+    "en": "No idea, it was just Friday."
+   },
+   {
+    "hi": "Agle weekend pakka kahin chalenge.",
+    "en": "Next weekend we'll definitely go somewhere."
+   },
+   {
+    "hi": "Aaj office mein kaun kaun aaya hai?",
+    "en": "Who all has come to the office today?"
+   },
+   {
+    "hi": "Aadhe log ghar se kaam kar rahe hain.",
+    "en": "Half the people are working from home."
+   },
+   {
+    "hi": "Toh lunch mein bheed nahi hogi.",
+    "en": "Then lunch won't be crowded."
+   },
+   {
+    "hi": "Tera naya phone kab aayega?",
+    "en": "When is your new phone arriving?"
+   },
+   {
+    "hi": "Bola tha Somvaar tak, dekhte hain.",
+    "en": "They said by Monday, let's see."
+   },
+   {
+    "hi": "Tracking pe toh abhi Mumbai dikha raha hai.",
+    "en": "The tracking still shows Mumbai."
+   },
+   {
+    "hi": "Is mahine ka budget bana liya?",
+    "en": "Did you make this month's budget?"
+   },
+   {
+    "hi": "Haan, par shaadiyon ne sab bigaad diya.",
+    "en": "Yes, but the weddings ruined it all."
+   },
+   {
+    "hi": "December mein toh yahi hota hai.",
+    "en": "That's what happens in December."
+   },
+   {
+    "hi": "Aaj se main subah walk karunga.",
+    "en": "From today I'll go for a morning walk."
+   },
+   {
+    "hi": "Thand mein? Dekhte hain kitne din.",
+    "en": "In the cold? Let's see how many days."
+   },
+   {
+    "hi": "Tu bas dekhta reh.",
+    "en": "Just you watch."
+   },
+   {
+    "hi": "Bhaiya, chai mein adrak zyada daalna.",
+    "en": "Bhaiya, put extra ginger in the tea."
+   },
+   {
+    "hi": "Aur biscuit bhi de do do.",
+    "en": "And give two biscuits too."
+   },
+   {
+    "hi": "Aaj toh nashta yahin ho gaya.",
+    "en": "Breakfast is done right here today."
+   },
+   {
+    "hi": "Tumhari flight kab hai?",
+    "en": "When is your flight?"
+   },
+   {
+    "hi": "Shukravaar ko, par kiraya bahut badh gaya.",
+    "en": "Friday, but the fare has gone way up."
+   },
+   {
+    "hi": "Train dekh le, sasti padegi.",
+    "en": "Check trains, it'll be cheaper."
+   }
+  ],
+  "bahut": [
+   {
+    "hi": "Somvaar subah ka traffic dekh ke lagta hai poora shehar ek saath nikla hai.",
+    "en": "Seeing Monday morning traffic, it feels like the whole city left at once."
+   },
+   {
+    "hi": "Isiliye main saat baje hi nikal jaata hoon.",
+    "en": "That's why I leave by seven itself."
+   },
+   {
+    "hi": "Tu toh saadhu ban gaya hai, itni subah kaun uthta hai.",
+    "en": "You've become a monk, who wakes up so early."
+   },
+   {
+    "hi": "Kal raat race itni zabardast thi ki neend hi ud gayi.",
+    "en": "Last night's race was so great it chased my sleep away."
+   },
+   {
+    "hi": "Aur aaj office mein aankhein band ho rahi hongi.",
+    "en": "And today your eyes must be closing at the office."
+   },
+   {
+    "hi": "Do coffee pee chuka hoon, teesri ki taiyaari hai.",
+    "en": "Had two coffees already, getting ready for the third."
+   },
+   {
+    "hi": "Naye saal se pehle saare pending kaam khatam karne hain.",
+    "en": "I have to finish all pending work before the new year."
+   },
+   {
+    "hi": "Har saal yahi sankalp leta hai tu.",
+    "en": "You make this same resolution every year."
+   },
+   {
+    "hi": "Is baar list bana li hai, likhit mein.",
+    "en": "This time I've made a list, in writing."
+   },
+   {
+    "hi": "Hawai jahaaz ka kiraya dekh ke toh hosh ud gaye.",
+    "en": "Seeing the airfare blew my mind."
+   },
+   {
+    "hi": "Tyohaar ke mausam mein yeh log mauke ka faayda uthate hain.",
+    "en": "In festive season these people take advantage."
+   },
+   {
+    "hi": "Is baar train se jaayenge, safar ka maza bhi aayega.",
+    "en": "This time we'll take the train, we'll enjoy the journey too."
+   },
+   {
+    "hi": "Mere dost ka startup band ho gaya, bechara bahut udaas hai.",
+    "en": "My friend's startup shut down, the poor guy is very sad."
+   },
+   {
+    "hi": "Girna bhi zaroori hai, tabhi toh uthna seekhega.",
+    "en": "Falling is necessary too, that's how he'll learn to rise."
+   },
+   {
+    "hi": "Yeh baat usse abhi mat bolna, gussa ho jaayega.",
+    "en": "Don't tell him that right now, he'll get angry."
+   },
+   {
+    "hi": "Bachchon ke exam aa rahe hain, ghar mein curfew laga hai.",
+    "en": "The kids' exams are coming, there's a curfew at home."
+   },
+   {
+    "hi": "TV band, phone band, sirf kitaabein khuli hain.",
+    "en": "TV off, phones off, only books are open."
+   },
+   {
+    "hi": "Aur mummy chowkidaar ban ke ghoom rahi hain.",
+    "en": "And Mum is walking around like a security guard."
+   },
+   {
+    "hi": "Itni thand mein bhi woh roz thande paani se nahaata hai.",
+    "en": "Even in this cold he bathes in cold water every day."
+   },
+   {
+    "hi": "Kehta hai isse immunity badhti hai.",
+    "en": "He says it boosts immunity."
+   },
+   {
+    "hi": "Immunity ka pata nahi, himmat toh badi hai.",
+    "en": "Not sure about immunity, but he's got guts."
+   },
+   {
+    "hi": "Shaam ko ghar aake bas apni chai aur shanti chahiye.",
+    "en": "After coming home in the evening, I just want my tea and some peace."
+   },
+   {
+    "hi": "Shanti toh mil jaayegi, chai khud banani padegi.",
+    "en": "You'll get the peace, but you'll have to make the tea yourself."
+   },
+   {
+    "hi": "Yeh toh seedha dil pe laga, yaar.",
+    "en": "That one hit right in the heart, man."
+   }
+  ]
+ }
+}
