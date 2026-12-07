@@ -1,7 +1,7 @@
 # Helpers for the daily NEWS refresh (run from the repo root).
 # usage: python3 fashionday.py DATE [fun.json] — copies DATE's items from fashion-week.json into fun.json
 # (replacing any fashion items already there). Good-news items in fun.json are kept.
-import json, sys
+import json, sys, subprocess, os
 day = sys.argv[1]; path = sys.argv[2] if len(sys.argv) > 2 else "fun.json"
 week = json.load(open("fashion-week.json"))
 picks = [dict((k, v) for k, v in x.items() if k not in ("day", "published", "category")) for x in week["items"] if x["day"] == day]
@@ -17,3 +17,6 @@ for x in picks:  # keep colours unique within the day's fun deck
 fun["items"] = picks + good
 json.dump(fun, open(path, "w"), ensure_ascii=False, indent=1); open(path, "a").write("\n")
 print(f"{day}: {len(picks)} fashion items from {len({x['source'] for x in picks})} publishers + {len(good)} good-news items")
+# whole-photo fashion cards need the picture's edge colour to fill the space around it
+if any(not (x.get("image") or {}).get("bg") for x in picks):
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "imgbg.py"), path])

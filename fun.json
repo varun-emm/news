@@ -21,7 +21,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b06d1783a69c2881dd024e6/16:9/w_1280,c_limit/GQ-WATCHES2026_ONLINE_ROGER%20SMITH_Header.jpg",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/roger-smith-25th-anniversary-interview-26-11-2026",
-    "preview": true
+    "preview": true,
+    "bg": "#d78866"
    },
    "embed": false
   },
@@ -44,7 +45,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1795606469-030-1-derrick-adams.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/another-view-black-artists-interview/",
-    "preview": true
+    "preview": true,
+    "bg": "#b7b8b9"
    },
    "embed": false
   },
@@ -67,7 +69,8 @@
     "url": "https://media.gq.com/photos/6b087331f86d549516f681d0/16:9/w_1280,c_limit/DSCF3334-Enhanced-NR-Edit.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/vintage-watches-modern-guide-box-papers-11-27-26",
-    "preview": true
+    "preview": true,
+    "bg": "#362c18"
    },
    "embed": false
   },
@@ -90,7 +93,8 @@
     "url": "https://assets.vogue.com/photos/6b0c55d55809c20248b74476/16:9/w_1280,c_limit/261011_OSCAR_OUYANG_01_SHOT_0209.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/oscar-ouyang-is-dressing-himself-and-a-new-generation-of-dandies",
-    "preview": true
+    "preview": true,
+    "bg": "#d6e3ea"
    },
    "embed": false
   },
@@ -113,7 +117,8 @@
     "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/8CB0AC1D-192F-417C-A62A610E71809F6B.jpg?crop=0.722xw:0.274xh;0.105xw,0.024xh&resize=1200:*",
     "credit": "Esquire",
     "creditUrl": "https://www.esquire.com/style/mens-accessories/a74076281/yuki-matsuda-monitaly-yuketen-cowboy-hat/",
-    "preview": true
+    "preview": true,
+    "bg": "#c3a997"
    },
    "embed": false
   },
@@ -136,7 +141,8 @@
     "url": "https://images-prod.dazeddigital.com/1195/0-217-1195-797/azure/dazed-prod/1460/0/1460215.jpeg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71408/1/briah-artemis-taubman-ss27-new-york-designer-on-the-rise",
-    "preview": true
+    "preview": true,
+    "bg": "#23221c"
    },
    "embed": true
   },
@@ -159,7 +165,8 @@
     "url": "https://pyxis.nymag.com/v1/imgs/0e7/8b9/c27f68d38977883ffc68a229c13cef64c3-hats-lede-2.1x.rsocial.w1200.jpg",
     "credit": "The Cut",
     "creditUrl": "https://www.thecut.com/article/in-2026-everyone-wants-to-be-an-expert-level-hat-person.html",
-    "preview": true
+    "preview": true,
+    "bg": "#f87a4b"
    },
    "embed": true
   },

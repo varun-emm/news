@@ -25,7 +25,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1795454994-haven-20th-anniversary-interview-01.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/haven-20th-anniversary-interview/",
-    "preview": true
+    "preview": true,
+    "bg": "#c5cac8"
    }
   },
   {
@@ -50,7 +51,8 @@
     "url": "https://media.gq.com/photos/6b0d8f26756c023fb81f221c/16:9/w_1280,c_limit/Main-Story-Header-v2.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/fall-style-undershirt-layering",
-    "preview": true
+    "preview": true,
+    "bg": "#f63232"
    }
   },
   {
@@ -75,7 +77,8 @@
     "url": "https://media.gq.com/photos/6b0708a805dfddd1a40432ae/16:9/w_1280,c_limit/2611-GQ_Vegas_Canon_01363.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/2026-f1-las-vegas-grand-prix-photo-diary",
-    "preview": true
+    "preview": true,
+    "bg": "#0e0a09"
    }
   },
   {
@@ -100,7 +103,8 @@
     "url": "https://assets.vogue.com/photos/6b060b7e110fd5c5e0147104/16:9/w_1280,c_limit/Artboard%201.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/fashion-news-year-in-review-2026",
-    "preview": true
+    "preview": true,
+    "bg": "#0c1515"
    }
   },
   {
@@ -125,7 +129,8 @@
     "url": "https://images-prod.dazeddigital.com/1200/0-75-1995-1330/azure/dazed-prod/1460/0/1460528.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed",
-    "preview": true
+    "preview": true,
+    "bg": "#651826"
    }
   },
   {
@@ -150,7 +155,8 @@
     "url": "https://wwd.com/wp-content/uploads/2026/10/Dunhill-Resized.jpg?crop=0px%2C0px%2C2250px%2C1261px&resize=1000%2C563",
     "credit": "WWD",
     "creditUrl": "https://wwd.com/menswear-news/mens-fashion/mens-retailers-quality-over-quantity-buying-outerwear-joor-1239464007/",
-    "preview": true
+    "preview": true,
+    "bg": "#0d0c06"
    }
   },
   {
@@ -175,7 +181,8 @@
     "url": "https://images-prod.dazeddigital.com/1185/33-140-1185-790/azure/dazed-prod/1460/0/1460564.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71442/1/haunted-starbucks-more-than-a-meme-james-wallace-interview",
-    "preview": true
+    "preview": true,
+    "bg": "#fdfcf7"
    }
   },
   {
@@ -200,7 +207,8 @@
     "url": "https://hips.hearstapps.com/hmg-prod/images/d37a6440-de79-41a0-9e29-24a874e2e7bc.jpg?crop=1xw:0.7994011976047904xh;center,top&resize=1200:*",
     "credit": "Esquire",
     "creditUrl": "https://www.esquire.com/style/mens-accessories/a74531981/omega-swatch-moonswatch-silver-snowflake/",
-    "preview": true
+    "preview": true,
+    "bg": "#030303"
    }
   },
   {
@@ -225,7 +233,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1796151550-hero_lockset.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/lockset-new/",
-    "preview": true
+    "preview": true,
+    "bg": "#141925"
    }
   },
   {
@@ -250,7 +259,8 @@
     "url": "https://assets.vogue.com/photos/6b0d8a44393ea99a519db3e4/16:9/w_1280,c_limit/IMAGE%2011:30%201.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/the-story-behind-rihanna-fashion-filled-homecoming-in-barbados",
-    "preview": true
+    "preview": true,
+    "bg": "#030303"
    }
   },
   {
@@ -275,7 +285,8 @@
     "url": "https://assets.vogue.com/photos/6b0eefe462777e20d5c62af5/16:9/w_1280,c_limit/(2026)%20BFA%20WINNERS%20ROOM_SPECIAL%20RECOGNITION%20AWARD%20-%20POSTHUMOUS_0230-1.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/kate-moss-2026-fashion-awards-mcqueen-gown",
-    "preview": true
+    "preview": true,
+    "bg": "#0d151a"
    }
   },
   {
@@ -300,7 +311,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b0e91cc47e3c6e41ebd0ffa/16:9/w_1280,c_limit/Ncuti_Gatwa_GQ_GRWM_@SAMLORT_0003.jpg",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/ncuti-gatwa-fashion-awards-interview-1-11-26",
-    "preview": true
+    "preview": true,
+    "bg": "#948685"
    }
   },
   {
@@ -325,7 +337,8 @@
     "url": "https://media.gq.com/photos/6b0f0162e41c31af622556d2/16:9/w_1280,c_limit/Yohji-Yamamoto-Drawings-Lede.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/yohji-yamamoto-drawings-interview-12-01-2026",
-    "preview": true
+    "preview": true,
+    "bg": "#fbf9f4"
    }
   },
   {
@@ -350,7 +363,8 @@
     "url": "https://images-prod.dazeddigital.com/1200/0-713-2250-1500/azure/dazed-prod/1460/0/1460289.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71373/1/dazed-winter-2026-issue-feel-the-fantasy-guilherme-vieira-toariki-dexter",
-    "preview": true
+    "preview": true,
+    "bg": "#553a36"
    }
   },
   {
@@ -375,7 +389,8 @@
     "url": "https://pyxis.nymag.com/v1/imgs/28c/127/eeddb1f4bbca19ea94009b672ee4176cf1-moncler.1x.rsocial.w1200.jpg",
     "credit": "The Cut",
     "creditUrl": "https://www.thecut.com/article/moncler-grenoble-beyond-performance-fw26-campaign.html",
-    "preview": true
+    "preview": true,
+    "bg": "#f0d8bc"
    }
   },
   {
@@ -400,7 +415,8 @@
     "url": "https://pyxis.nymag.com/v1/imgs/65f/09e/fc228d9a46706cab20027d50fee8bbfd12-Portrait-Virginia-Burlina---Pascal-Gamba.1x.rsocial.w1200.jpg",
     "credit": "The Cut",
     "creditUrl": "https://www.thecut.com/article/who-is-virginia-burlina-mcqueens-new-creative-director.html",
-    "preview": true
+    "preview": true,
+    "bg": "#d5d5d7"
    }
   },
   {
@@ -425,7 +441,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b082ef05e13240656a776ba/16:9/w_1280,c_limit/Blade%20Runner%202.jpg",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/blade-runner-2099-stone-island-27-11-26",
-    "preview": true
+    "preview": true,
+    "bg": "#da8629"
    }
   },
   {
@@ -450,7 +467,8 @@
     "url": "https://assets.vogue.com/photos/6b0ed887d9994d703b841e34/16:9/w_1280,c_limit/2307586543",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/zendaya-timothee-chalamet-coordinate-knitwear-dune-part-three-2026-12-01",
-    "preview": true
+    "preview": true,
+    "bg": "#0b0908"
    }
   },
   {
@@ -475,7 +493,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1795692132-rains_kickoff_1177.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/rains-invited-us-to-its-internal-launch/",
-    "preview": true
+    "preview": true,
+    "bg": "#c4b5a8"
    }
   },
   {
@@ -500,7 +519,8 @@
     "url": "https://media.gq.com/photos/6b0da7a0e90ca8faae46f2b5/16:9/w_1280,c_limit/UFP25_R2_Rec709_2p4gamma_6188x3240_20260818.0191897_R1-(1).jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/cliff-booth-costume-designer-interview",
-    "preview": true
+    "preview": true,
+    "bg": "#0a0c04"
    }
   },
   {
@@ -525,7 +545,8 @@
     "url": "https://hips.hearstapps.com/hmg-prod/images/367f0251-5776-4c60-95e0-e515c3d1fa6a.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
     "credit": "Esquire",
     "creditUrl": "https://www.esquire.com/style/mens-fashion/a74579886/richard-permin-moncler-grenoble-ski-freeride-interview/",
-    "preview": true
+    "preview": true,
+    "bg": "#f7f8fa"
    }
   },
   {
@@ -550,7 +571,8 @@
     "url": "https://images-prod.dazeddigital.com/1200/479-202-1775-1183/azure/dazed-prod/1460/0/1460471.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71432/1/neon-so-hot-right-now-tyla-hunter-schafer",
-    "preview": true
+    "preview": true,
+    "bg": "#55432b"
    }
   },
   {
@@ -575,7 +597,8 @@
     "url": "https://hips.hearstapps.com/hmg-prod/images/9c2fdd28-2f03-4a99-9d2b-c15323160ecb.jpg?crop=0.984xw:0.738xh;0.00962xw,0.0553xh&resize=1200:*",
     "credit": "Esquire UK",
     "creditUrl": "https://www.esquire.com/uk/style/grooming/a74473928/how-to-get-wavy-hair/",
-    "preview": true
+    "preview": true,
+    "bg": "#877976"
    }
   },
   {
@@ -600,7 +623,8 @@
     "url": "https://images-prod.dazeddigital.com/1200/0-442-1440-960/azure/dazed-prod/1460/0/1460154.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71374/1/bhavitha-mandava-model-interview-diya-joukani-designer-conversation-india",
-    "preview": true
+    "preview": true,
+    "bg": "#faecec"
    }
   },
   {
@@ -625,7 +649,8 @@
     "url": "https://media.gq.com/photos/6b05d12c82fea772b3ad5aa8/16:9/w_1280,c_limit/gauthier_viberg__022-hr.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/viberg-gauthier-borsarello-boots-11-24-2026",
-    "preview": true
+    "preview": true,
+    "bg": "#375977"
    }
   },
   {
@@ -650,7 +675,8 @@
     "url": "https://media.gq.com/photos/6b05cb6fed5a25de5d75bfd0/16:9/w_1280,c_limit/2279157035",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/jensen-huang-dior-cotton-jacket-nvidia-reinstated",
-    "preview": true
+    "preview": true,
+    "bg": "#050504"
    }
   },
   {
@@ -675,7 +701,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1795622984-large-f26-ch3-holiday-yeat-m-thayden-luxefluff-jacket-1172192-blk-fl-v.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/yeat-fakemink-xaviersobased-ugg-underground-rappers/",
-    "preview": true
+    "preview": true,
+    "bg": "#f9f6f2"
    }
   },
   {
@@ -700,7 +727,8 @@
     "url": "https://assets.vogue.com/photos/6b0d8e7f901589a5683cb096/16:9/w_1280,c_limit/vogue-objects-of-affection-wes-gordon.jpeg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/objects-of-affection-wes-gordon",
-    "preview": true
+    "preview": true,
+    "bg": "#050204"
    }
   },
   {
@@ -725,7 +753,8 @@
     "url": "https://robbreport.com/wp-content/uploads/2026/11/patek-philippe-dual-time-reference-3452_1.jpg?w=681&h=383&crop=1",
     "credit": "Robb Report",
     "creditUrl": "https://robbreport.com/style/watch-collector/watches-insiders-december-blockbuster-auctions-1238846757/",
-    "preview": true
+    "preview": true,
+    "bg": "#e9d2bb"
    }
   },
   {
@@ -750,7 +779,8 @@
     "url": "https://hips.hearstapps.com/hmg-prod/images/7fff98f0-ea77-458c-b569-99355905f862.jpeg?crop=1.00xw:0.667xh;0,0.226xh&resize=1200:*",
     "credit": "Esquire",
     "creditUrl": "https://www.esquire.com/style/mens-accessories/a74533338/citizen-doctor-doom-watch-avengers-doomsday/",
-    "preview": true
+    "preview": true,
+    "bg": "#363626"
    }
   },
   {
@@ -775,7 +805,8 @@
     "url": "https://wwd.com/wp-content/uploads/2024/01/Miuccia-Prada-galleryGettyImages-1392908878.jpg?crop=0px%2C114px%2C683px%2C382px&resize=1000%2C563",
     "credit": "WWD",
     "creditUrl": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334/",
-    "preview": true
+    "preview": true,
+    "bg": "#271c18"
    }
   },
   {
@@ -800,7 +831,8 @@
     "url": "https://assets.vogue.com/photos/6b0edcbdda7a52577b2e1fcf/16:9/w_1280,c_limit/ERDEM%20About%20Time,%20About%20Her%20at%20M7,%20Photographed%20by%20Dmitry%20Kostyukov16.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/inside-erdems-sensitive-sensorial-and-atmospheric-exhibition-in-doha",
-    "preview": true
+    "preview": true,
+    "bg": "#090705"
    }
   },
   {
@@ -825,7 +857,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b073bc87d4fa1acfe948040/16:9/w_1280,c_limit/Kobe.jpg",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/why-is-everything-a-blind-box-28-11-26",
-    "preview": true
+    "preview": true,
+    "bg": "#d8d9e5"
    }
   },
   {
@@ -850,7 +883,8 @@
     "url": "https://assets.vogue.com/photos/6aff183419c1774b180337ba/16:9/w_1280,c_limit/VOGUE_SHANNON_ABLOH_SHOT_06_168.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
-    "preview": true
+    "preview": true,
+    "bg": "#c7c5b9"
    }
   },
   {
@@ -875,7 +909,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b0f0783c9fe973209b9130e/16:9/w_1280,c_limit/53178481",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/michael-caine-glasses",
-    "preview": true
+    "preview": true,
+    "bg": "#272727"
    }
   },
   {
@@ -900,7 +935,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1795797475-virgil-abloh-02.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/virgil-abloh-legacy/",
-    "preview": true
+    "preview": true,
+    "bg": "#020100"
    }
   },
   {
@@ -925,7 +961,8 @@
     "url": "https://wwd.com/wp-content/uploads/2026/11/Pro-Capture-One-0482.jpg?crop=0px%2C35px%2C2000px%2C1119px&resize=1000%2C563",
     "credit": "WWD",
     "creditUrl": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920/",
-    "preview": true
+    "preview": true,
+    "bg": "#e3ebed"
    }
   },
   {
@@ -950,7 +987,8 @@
     "url": "https://robbreport.com/wp-content/uploads/2026/11/corum-admiral-collection.jpg?w=681&h=383&crop=1",
     "credit": "Robb Report",
     "creditUrl": "https://robbreport.com/style/watch-collector/corum-watch-revival-1238859763/",
-    "preview": true
+    "preview": true,
+    "bg": "#171716"
    }
   },
   {
@@ -975,7 +1013,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b06d1783a69c2881dd024e6/16:9/w_1280,c_limit/GQ-WATCHES2026_ONLINE_ROGER%20SMITH_Header.jpg",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/roger-smith-25th-anniversary-interview-26-11-2026",
-    "preview": true
+    "preview": true,
+    "bg": "#d78866"
    }
   },
   {
@@ -1000,7 +1039,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1795606469-030-1-derrick-adams.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/another-view-black-artists-interview/",
-    "preview": true
+    "preview": true,
+    "bg": "#b7b8b9"
    }
   },
   {
@@ -1025,7 +1065,8 @@
     "url": "https://media.gq.com/photos/6b087331f86d549516f681d0/16:9/w_1280,c_limit/DSCF3334-Enhanced-NR-Edit.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/vintage-watches-modern-guide-box-papers-11-27-26",
-    "preview": true
+    "preview": true,
+    "bg": "#362c18"
    }
   },
   {
@@ -1050,7 +1091,8 @@
     "url": "https://assets.vogue.com/photos/6b0c55d55809c20248b74476/16:9/w_1280,c_limit/261011_OSCAR_OUYANG_01_SHOT_0209.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/oscar-ouyang-is-dressing-himself-and-a-new-generation-of-dandies",
-    "preview": true
+    "preview": true,
+    "bg": "#d6e3ea"
    }
   },
   {
@@ -1075,7 +1117,8 @@
     "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/8CB0AC1D-192F-417C-A62A610E71809F6B.jpg?crop=0.722xw:0.274xh;0.105xw,0.024xh&resize=1200:*",
     "credit": "Esquire",
     "creditUrl": "https://www.esquire.com/style/mens-accessories/a74076281/yuki-matsuda-monitaly-yuketen-cowboy-hat/",
-    "preview": true
+    "preview": true,
+    "bg": "#c3a997"
    }
   },
   {
@@ -1100,7 +1143,8 @@
     "url": "https://images-prod.dazeddigital.com/1195/0-217-1195-797/azure/dazed-prod/1460/0/1460215.jpeg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71408/1/briah-artemis-taubman-ss27-new-york-designer-on-the-rise",
-    "preview": true
+    "preview": true,
+    "bg": "#23221c"
    }
   },
   {
@@ -1125,7 +1169,8 @@
     "url": "https://pyxis.nymag.com/v1/imgs/0e7/8b9/c27f68d38977883ffc68a229c13cef64c3-hats-lede-2.1x.rsocial.w1200.jpg",
     "credit": "The Cut",
     "creditUrl": "https://www.thecut.com/article/in-2026-everyone-wants-to-be-an-expert-level-hat-person.html",
-    "preview": true
+    "preview": true,
+    "bg": "#f87a4b"
    }
   },
   {
@@ -1150,7 +1195,8 @@
     "url": "https://media.gq.com/photos/6b0df6c8a2954a86b6a651de/16:9/w_1280,c_limit/z9vkz059qf3i1.jpg",
     "credit": "GQ",
     "creditUrl": "https://www.gq.com/story/gta-vi-fit-pics-12-01-2026",
-    "preview": true
+    "preview": true,
+    "bg": "#778697"
    }
   },
   {
@@ -1175,7 +1221,8 @@
     "url": "https://www.highsnobiety.com/static-assets/dato/1796079920-hero-scabs-copy.jpg",
     "credit": "Highsnobiety",
     "creditUrl": "https://www.highsnobiety.com/p/beams-crust-punk-new/",
-    "preview": true
+    "preview": true,
+    "bg": "#e3e7ea"
    }
   },
   {
@@ -1200,7 +1247,8 @@
     "url": "https://assets.vogue.com/photos/6b0c44912b18b554439f0522/16:9/w_1280,c_limit/BGUS_3749735_002.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/emma-corrin-suiting-style-pride-and-prejudice-2026-11-25",
-    "preview": true
+    "preview": true,
+    "bg": "#f8fcfe"
    }
   },
   {
@@ -1225,7 +1273,8 @@
     "url": "https://assets.vogue.com/photos/6b0e1d61c30695c6dd803fb2/16:9/w_1280,c_limit/(2026)%20BFA%20WINNERS%20ROOM_DESIGNER%20OF%20THE%20YEAR_0053.jpg",
     "credit": "Vogue",
     "creditUrl": "https://www.vogue.com/article/the-fashion-awards-2026-london-report",
-    "preview": true
+    "preview": true,
+    "bg": "#d3dbc8"
    }
   },
   {
@@ -1250,7 +1299,8 @@
     "url": "https://media.gq-magazine.co.uk/photos/6b0d63567f117144d8e2fd01/16:9/w_1280,c_limit/114-Gshock-Best-of-26.jpg",
     "credit": "GQ UK",
     "creditUrl": "https://www.gq-magazine.co.uk/article/casio-gmc-2500d-1-12-26",
-    "preview": true
+    "preview": true,
+    "bg": "#fafafa"
    }
   },
   {
@@ -1275,7 +1325,8 @@
     "url": "https://images-prod.dazeddigital.com/1200/0-533-2000-1333/azure/dazed-prod/1460/0/1460098.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71407/1/what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw",
-    "preview": true
+    "preview": true,
+    "bg": "#f8f8f8"
    }
   },
   {
@@ -1300,7 +1351,8 @@
     "url": "https://images-prod.dazeddigital.com/1200/0-278-2250-1500/azure/dazed-prod/1460/0/1460571.jpg",
     "credit": "Dazed",
     "creditUrl": "https://www.dazeddigital.com/fashion/article/71446/1/the-biggest-of-fashion-collaborations-november-supreme-elliott-smith-palace-",
-    "preview": true
+    "preview": true,
+    "bg": "#025a89"
    }
   }
  ]
