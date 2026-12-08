@@ -1,54 +1,52 @@
 {
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T03:47:20+05:30",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T03:51:55+05:30",
  "stories": [
   {
-   "id": "2026-12-08-x1",
-   "section": "money",
-   "source": "TechCrunch",
-   "kicker": "Security",
-   "emoji": "🔓",
-   "stat": "273M+",
-   "statLabel": "customers affected",
-   "headline": "DoorDash breach leaks over 273 million users' addresses",
+   "id": "2026-12-09-x1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Energy",
+   "emoji": "🛢️",
+   "stat": "6 months",
+   "statLabel": "temporary relaxation",
+   "headline": "India lets state refiners hire Chinese ships for Gulf oil and gas",
    "body": [
-    "Have I Been Pwned says a November breach at DoorDash affected more than 273 million customers.",
-    "The leaked data includes names, emails, phone numbers and delivery addresses.",
-    "DoorDash said hackers 'used AI tools' to get in, and it has patched the affected systems."
+    "India will let state refiners charter Chinese and Hong Kong ships to import crude oil, LPG and LNG.",
+    "It lasts six months or until the Middle East crisis ends, easing 2020 rules on border countries."
    ],
-   "joke": "Your biryani knows where you live, and now so do hackers.",
-   "vc": "Watch for scam calls and emails using leaked details.",
-   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-   "linkLabel": "TechCrunch",
+   "joke": "Any ship in a storm.",
+   "vc": "More ships can keep fuel supplies steady.",
+   "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+   "linkLabel": "The Hindu",
    "color": "#57534e",
-   "font": "tech",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Volodymyr_Zelenskyy_Presented_Ukraine%27s_Internal_Resilience_Plan_on_19_november_2024_-_9.jpg/1280px-Volodymyr_Zelenskyy_Presented_Ukraine%27s_Internal_Resilience_Plan_on_19_november_2024_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "President Of Ukraine / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_Presented_Ukraine%27s_Internal_Resilience_Plan_on_19_november_2024_-_9.jpg",
-    "license": "CC0"
-   }
+   "font": "finance"
   },
   {
-   "id": "2026-12-08-x2",
+   "id": "2026-12-09-x2",
    "section": "india",
-   "source": "Inc42",
-   "kicker": "Grocery",
-   "emoji": "🥛",
-   "stat": "18",
-   "statLabel": "cities losing bbDaily",
-   "headline": "BigBasket shuts its bbDaily milk subscription in 18 cities",
+   "source": "The Hindu",
+   "kicker": "Scams",
+   "emoji": "🚨",
+   "stat": "New",
+   "statLabel": "WhatsApp scam alert",
+   "headline": "SEBI and Meta launch a WhatsApp alert against investment scams",
    "body": [
-    "BigBasket will stop bbDaily, its early-morning milk and essentials subscription, across 18 cities from December 11.",
-    "Bengaluru, Chennai, Delhi NCR, Mumbai and Ahmedabad are among those affected.",
-    "The Tata Digital-owned company is focusing on quick commerce instead."
+    "SEBI and Meta launched a 'Scam Alert' on WhatsApp that flags suspicious messages from unknown numbers.",
+    "It shows a warning before you reply, to fight fake trading tips and impersonation."
    ],
-   "joke": "The milkman has been replaced by a 10-minute app.",
-   "vc": "Subscribers will need another morning milk option.",
-   "url": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/",
-   "linkLabel": "Inc42",
+   "joke": "Your uncle's stock tips now come with a warning label.",
+   "vc": "Fewer scams protect small investors' savings.",
+   "url": "https://www.thehindu.com/business/markets/sebi-meta-roll-out-whatsapp-scam-alert-to-shield-investors/article71792384.ece",
+   "linkLabel": "The Hindu",
    "color": "#1e40af",
-   "font": "finance"
+   "font": "finance",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "microsiervos / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+    "license": "CC BY 2.0"
+   }
   }
  ]
 }

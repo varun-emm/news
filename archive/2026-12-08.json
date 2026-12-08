@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T03:47:20+05:30",
+ "stories": [
+  {
+   "id": "2026-12-08-h1",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Delhi",
+   "emoji": "🏥",
+   "stat": "2,000+",
+   "statLabel": "robotic surgeries since Nov 2024",
+   "headline": "AIIMS Delhi gets the nod for a new OPD block at its Masjid Moth campus",
+   "body": [
+    "AIIMS Delhi has received approval to build a new outpatient (OPD) block at its Masjid Moth campus.",
+    "Its Surgery Block has done more than 2,000 robotic surgeries since November 2024.",
+    "867 of those were in the past year alone."
+   ],
+   "joke": "More doors, hopefully shorter queues.",
+   "vc": "A new OPD block can ease crowding at India's busiest public hospital.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/aiims-delhi-gets-nod-for-new-opd-block-at-masjid-moth-campus-184748",
+   "linkLabel": "Medical Dialogues",
+   "color": "#0369a1",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/All_India_Institute_of_Medical_Science_New_Delhi_during_COVID-19_pandemic_in_Delhi_IMG_20210316_092102.jpg/1280px-All_India_Institute_of_Medical_Science_New_Delhi_during_COVID-19_pandemic_in_Delhi_IMG_20210316_092102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sumita Roy Dutta / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:All_India_Institute_of_Medical_Science_New_Delhi_during_COVID-19_pandemic_in_Delhi_IMG_20210316_092102.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-08-h2",
+   "section": "health",
+   "source": "The Hindu",
+   "kicker": "Deal",
+   "emoji": "🤝",
+   "stat": "₹2,182 Cr",
+   "statLabel": "for 99.2% of Gleneagles India",
+   "headline": "Fortis to buy Gleneagles Healthcare India, adding Chennai and Hyderabad",
+   "body": [
+    "Fortis Healthcare will buy 99.2% of Gleneagles Healthcare India for ₹2,182 crore from Northern TK Venture, an IHH unit.",
+    "It will pay in Fortis shares, and the deal gives Fortis an entry into Hyderabad and Chennai.",
+    "Separately, Fortis plans to raise ₹2,000 crore."
+   ],
+   "joke": "Paying for hospitals with shares, not cash.",
+   "vc": "Bigger chains may mean more beds in southern cities, but less competition.",
+   "url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+   "linkLabel": "The Hindu",
+   "color": "#115e59",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Fortis_Hospital_Noida_-_panoramio.jpg/1280px-Fortis_Hospital_Noida_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ali Rizvi / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Fortis_Hospital_Noida_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-08-h3",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Andhra Pradesh",
+   "emoji": "🧠",
+   "stat": "₹40,000",
+   "statLabel": "clot-buster injection, free",
+   "headline": "Andhra Pradesh adds six more government hospitals to free stroke care",
+   "body": [
+    "Andhra Pradesh is expanding its free stroke treatment network to six more government hospitals.",
+    "The hub-and-spoke system will have seven hubs and seven spokes.",
+    "Patients get clot-dissolving injections that cost about ₹40,000 each, free of charge."
+   ],
+   "joke": "Time is brain, now closer to home.",
+   "vc": "Free stroke drugs save families a big, sudden bill.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/andhra-pradesh-to-expand-free-stroke-treatment-to-more-government-hospitals-184865",
+   "linkLabel": "Medical Dialogues",
+   "color": "#1e3a8a",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/King_George_Hospital%2C_Visakhapatnam.jpg/1280px-King_George_Hospital%2C_Visakhapatnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "డా. గన్నవరపు నరసింహమూర్తి / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:King_George_Hospital,_Visakhapatnam.jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-08-m1",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "Encryption",
+   "emoji": "🔐",
+   "stat": "NSA",
+   "statLabel": "gaining a privileged position",
+   "headline": "Ben Thompson on encryption, AI and the NSA",
+   "body": [
+    "Stratechery's new piece is a primer on cryptography, including elliptic-curve cryptography.",
+    "It covers what is and isn't known about recent breakthroughs.",
+    "Ben Thompson argues the NSA's privileged position is fundamentally changing."
+   ],
+   "joke": "Locks, keys and the people with the master key.",
+   "vc": "Encryption keeps online payments and banking safe.",
+   "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+   "linkLabel": "Stratechery",
+   "color": "#065f46",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "National Security Agency / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-08-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Space",
+   "emoji": "🚀",
+   "stat": "$140B+",
+   "statLabel": "valuation",
+   "headline": "Blue Origin raises over $10 billion in its first outside funding round",
+   "body": [
+    "Jeff Bezos's Blue Origin raised more than $10 billion at a valuation above $140 billion.",
+    "Coatue and Bezos led the round, with Nvidia, OpenAI and Amazon joining.",
+    "The money will help ramp up its New Glenn rocket. (StrictlyVC had nothing new, so this is TechCrunch's report.)"
+   ],
+   "joke": "Even billionaires take outside money sometimes.",
+   "vc": "Huge space rounds show investors still back long-term tech bets.",
+   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+   "linkLabel": "TechCrunch",
+   "color": "#b91c1c",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg/1280px-Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Space Force photo by Senior Airman Samuel Becker / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_Rocket_Successful_Launch_(9387524).jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-08-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Media",
+   "emoji": "🎬",
+   "stat": "$330M",
+   "statLabel": "in cash",
+   "headline": "The New York Times buys film app Letterboxd for $330 million",
+   "body": [
+    "The New York Times is buying Letterboxd, the film-logging social app, for $330 million in cash.",
+    "Letterboxd has over 35 million members, up from 3 million in January 2021, and more than half are under 35.",
+    "It is already profitable. (Axios couldn't be read, so this is TechCrunch's report.)"
+   ],
+   "joke": "Four and a half stars from the board.",
+   "vc": "Publishers are buying apps that young people actually use.",
+   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+   "linkLabel": "TechCrunch",
+   "color": "#6d28d9",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Letterboxd_homepage-2665570083.jpg/1280px-Letterboxd_homepage-2665570083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Paul Asbah / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Letterboxd_homepage-2665570083.jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-08-m4",
+   "section": "money",
+   "source": "The Hindu (PTI)",
+   "kicker": "Markets",
+   "emoji": "📈",
+   "stat": "+681",
+   "statLabel": "Sensex points",
+   "headline": "Sensex jumps 681 points as IT stocks lead a second day of gains",
+   "body": [
+    "The Sensex rose 681.19 points to 84,478.13 and the Nifty gained 222.30 to 25,921.20.",
+    "IT stocks led, with Tech Mahindra up 5.48%.",
+    "Investors are watching the US Federal Reserve's next move. (No new Unhedged piece was out, so this is The Hindu's report.)"
+   ],
+   "joke": "IT stocks: back from their winter nap.",
+   "vc": "Rising markets lift mutual fund and SIP balances.",
+   "url": "https://www.thehindu.com/business/markets/markets-rally-for-2nd-day-on-buying-in-it-stocks-sensex-jumps-681-points/article71786718.ece",
+   "linkLabel": "The Hindu",
+   "color": "#15803d",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1280px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Niyantha Shekhar / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-08-m5",
+   "section": "money",
+   "source": "The Hindu",
+   "kicker": "Fintech",
+   "emoji": "🛡️",
+   "stat": "₹58 Cr+",
+   "statLabel": "lost to cyber breaches",
+   "headline": "Razorpay's IPO papers reveal over ₹58 crore lost to cyber breaches",
+   "body": [
+    "Razorpay's updated draft IPO papers show more than ₹58 crore lost to cybersecurity breaches.",
+    "Its Malaysian unit Curlec lost MYR 21.67 million (about ₹50.9 crore) in October 2026, and ₹7.44 crore was lost in 2022.",
+    "(No Economist piece was readable, so this is The Hindu's report.)"
+   ],
+   "joke": "The IPO prospectus: where every secret comes out.",
+   "vc": "Payment firms' security matters for every business that uses them.",
+   "url": "https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece",
+   "linkLabel": "The Hindu",
+   "color": "#a16207",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-08-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Mexico",
+   "emoji": "💵",
+   "stat": "10.5%",
+   "statLabel": "minimum wage rise for 2027",
+   "headline": "Mexico raises its minimum wage 10.5% and trims the work week",
+   "body": [
+    "Mexico's monthly minimum wage will rise to 10,588.65 pesos ($534) in 2027.",
+    "The work week drops from 48 to 46 hours, and the northern border zone gets an extra 5%.",
+    "President Sheinbaum says the minimum wage has risen 173% in real terms since 2018."
+   ],
+   "joke": "Fewer hours, more pesos.",
+   "vc": "Higher wages boost spending but raise costs for factories.",
+   "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027",
+   "linkLabel": "Al Jazeera",
+   "color": "#166534",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Claudia_Sheinbaum_%2849544839282%29.jpg/1280px-Claudia_Sheinbaum_%2849544839282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Secretaría de Cultura Ciudad de México from México / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(49544839282).jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-08-w2",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Germany",
+   "emoji": "🏛️",
+   "stat": "1st",
+   "statLabel": "state the AfD could govern",
+   "headline": "Germany's far-right AfD is set to take power in a state for the first time",
+   "body": [
+    "The AfD is poised to govern Saxony-Anhalt this week, with Ulrich Siegmund expected to lead.",
+    "It would be the first time the far-right party runs a German state.",
+    "Resistance from other parties and the public is growing."
+   ],
+   "joke": "A political first that many hoped wouldn't come.",
+   "vc": "Political shifts in Germany can affect EU policy and markets.",
+   "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+   "linkLabel": "NPR",
+   "color": "#334155",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/00_1582_Landtag_Sachsen-Anhalt.jpg/1280px-00_1582_Landtag_Sachsen-Anhalt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "W. Bulach / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:00_1582_Landtag_Sachsen-Anhalt.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-08-w3",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Malaysia",
+   "emoji": "🚢",
+   "stat": "1,450",
+   "statLabel": "people deported",
+   "headline": "Malaysia deports 1,450 Myanmar nationals, including children",
+   "body": [
+    "Malaysia sent 1,450 Myanmar nationals home on three Myanmar navy ships.",
+    "They included 1,265 men, 152 women, 26 boys and 7 girls.",
+    "The UN and rights groups criticised the move over safety fears."
+   ],
+   "joke": "",
+   "vc": "Deportations raise questions for migrant workers in the region.",
+   "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+   "linkLabel": "NPR",
+   "color": "#c2410c",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-08-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Trade",
+   "emoji": "🇪🇺",
+   "stat": "€118B",
+   "statLabel": "India–EU goods trade in 2025",
+   "headline": "India and the EU will sign a free trade deal during Modi's Brussels visit",
+   "body": [
+    "India and the EU plan to sign their free trade agreement when PM Modi visits Brussels on December 16–17.",
+    "Goods trade between them was worth €118 billion in 2025.",
+    "India will also join Horizon Europe, the EU's €93.5-billion research programme."
+   ],
+   "joke": "Twenty years of talks, one signature.",
+   "vc": "Lower tariffs could cut prices on European goods and lift Indian exports.",
+   "url": "https://www.thehindu.com/news/national/india-eu-to-sign-free-trade-pact-during-modis-visit-to-brussels/article71788642.ece",
+   "linkLabel": "The Hindu",
+   "color": "#1e40af",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-08-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Coffee",
+   "emoji": "☕",
+   "stat": "+22%",
+   "statLabel": "coffee exports",
+   "headline": "India's coffee exports jump 22% on robusta and instant demand",
+   "body": [
+    "India exported 4.28 lakh tonnes of coffee from January to November, up 22%, worth ₹19,339 crore.",
+    "Robusta exports rose 18.26% and arabica 35%.",
+    "Europe is the biggest buyer."
+   ],
+   "joke": "The world wakes up to Indian coffee.",
+   "vc": "Better exports mean better prices for growers in Karnataka.",
+   "url": "https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece",
+   "linkLabel": "The Hindu",
+   "color": "#7c2d12",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg/1280px-Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "This Photo was taken by Timothy A. Gonsalves.  Feel free to  / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-08-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Defence",
+   "emoji": "🛩️",
+   "stat": "48th",
+   "statLabel": "HAL's global rank",
+   "headline": "HAL, BEL and MDL stay in the world's top 100 arms makers but slip",
+   "body": [
+    "SIPRI's list puts HAL at 48th, BEL at 62nd and MDL at 96th, down from 45th, 59th and 92nd.",
+    "Their combined arms sales were about $8 billion, up 7.7%.",
+    "India has 1% of the total, against China's 13% and the US's 46%."
+   ],
+   "joke": "Growing, just not as fast as everyone else.",
+   "vc": "Defence firms' growth matters for 'Make in India' jobs.",
+   "url": "https://www.thehindu.com/news/national/hal-bel-mdl-among-worlds-top-100-arms-producers-despite-slip-in-rankings/article71787611.ece",
+   "linkLabel": "The Hindu",
+   "color": "#0e7490",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-08-a1",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Google",
+   "emoji": "🍌",
+   "stat": "Layers",
+   "statLabel": "for pro-style editing",
+   "headline": "Google's Nano Banana 3 can split any image into editable layers",
+   "body": [
+    "Google released Nano Banana 3, an image model that can break a picture into separate layers.",
+    "You can pick any object by tapping, sketching or typing, then change its colour or font without touching the rest.",
+    "It can also export SVG files, and every image carries a SynthID watermark."
+   ],
+   "joke": "Photoshop just felt a chill.",
+   "vc": "AI image tools are moving into paid professional design software's turf.",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "linkLabel": "TechCrunch",
+   "color": "#4338ca",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-08-a2",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Speech AI",
+   "emoji": "🎙️",
+   "stat": "450M",
+   "statLabel": "parameters in the Nano model",
+   "headline": "Cohere's new open speech model runs on everyday devices",
+   "body": [
+    "Cohere launched Transcribe 2, a 2-billion-parameter speech-to-text model with fewer word errors than before.",
+    "A new Nano version, at 450 million parameters, is small enough to run on consumer devices.",
+    "Cohere says it is the top open model on Hugging Face's OpenASR leaderboard and copes with background noise and echo."
+   ],
+   "joke": "Finally, a note-taker that hears through the office chatter.",
+   "vc": "Free, on-device transcription undercuts paid dictation services.",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "linkLabel": "TechCrunch",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-08-a3",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Inference",
+   "emoji": "⚡",
+   "stat": "$45M",
+   "statLabel": "raised by six-month-old Inco",
+   "headline": "Startup Inco uses AI agents to make other AI run faster and cheaper",
+   "body": [
+    "Inco, a six-month-old startup, raised $45 million to cut the computing power AI tasks need.",
+    "It relies on 'speculative decoding': a small, fast model guesses the next few words and a bigger model checks them.",
+    "Its research is free to use, so it is betting its engineering know-how keeps it ahead."
+   ],
+   "joke": "AI hiring AI to make AI cheaper.",
+   "vc": "Cheaper inference is the key cost for every company deploying AI agents.",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "linkLabel": "TechCrunch",
+   "color": "#b45309",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-08-r1",
+   "section": "f1",
+   "source": "BBC Sport",
+   "kicker": "Aston Martin",
+   "emoji": "👋",
+   "stat": "~5 yrs",
+   "statLabel": "at Aston Martin",
+   "headline": "Mike Krack leaves Aston Martin after nearly five years",
+   "body": [
+    "Mike Krack, 54, is leaving Aston Martin after almost five years with the team.",
+    "He became team principal in 2022 and later moved to chief trackside officer.",
+    "Jonathan Wheatley has been linked with a role at the team."
+   ],
+   "joke": "Off the pit wall, onto the next chapter.",
+   "vc": "Leadership changes can reshape a team's 2027 plans.",
+   "url": "https://www.bbc.com/sport/formula1/articles/cwvg23rdemr1o",
+   "linkLabel": "BBC Sport",
+   "color": "#1d4ed8",
+   "font": "news"
+  }
+ ]
+}
