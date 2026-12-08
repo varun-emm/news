@@ -357,161 +357,66 @@
    "font": "news"
   },
   {
-   "id": "2026-12-08-v1",
-   "section": "women",
-   "source": "The Hindu",
-   "kicker": "IAF",
-   "emoji": "🚁",
-   "stat": "4,200+",
-   "statLabel": "flying hours",
-   "headline": "Wing Cdr Khushboo Gupta becomes the first woman to command an IAF flying unit",
+   "id": "2026-12-08-a1",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Google",
+   "emoji": "🍌",
+   "stat": "Layers",
+   "statLabel": "for pro-style editing",
+   "headline": "Google's Nano Banana 3 can split any image into editable layers",
    "body": [
-    "Wing Commander Khushboo Gupta is the first woman to command an operational flying unit of the Indian Air Force.",
-    "She leads a frontline helicopter unit.",
-    "Commissioned in 2007, she has logged more than 4,200 flying hours."
+    "Google released Nano Banana 3, an image model that can break a picture into separate layers.",
+    "You can pick any object by tapping, sketching or typing, then change its colour or font without touching the rest.",
+    "It can also export SVG files, and every image carries a SynthID watermark."
    ],
-   "joke": "Commander, pilot, record-breaker.",
-   "vc": "Women in command roles open doors for more women in defence careers.",
-   "url": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
-   "linkLabel": "The Hindu",
-   "color": "#86198f",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/J4045_HAL_Dhruv_Indian_Air_Force_%288414593380%29.jpg/1280px-J4045_HAL_Dhruv_Indian_Air_Force_%288414593380%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Aeroprints.com / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:J4045_HAL_Dhruv_Indian_Air_Force_(8414593380).jpg",
-    "license": "CC BY-SA 3.0"
-   }
+   "joke": "Photoshop just felt a chill.",
+   "vc": "AI image tools are moving into paid professional design software's turf.",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "linkLabel": "TechCrunch",
+   "color": "#4338ca",
+   "font": "tech"
   },
   {
-   "id": "2026-12-08-v2",
-   "section": "women",
-   "source": "The Hindu",
-   "kicker": "Supreme Court",
-   "emoji": "⚖️",
-   "stat": "Heard",
-   "statLabel": "the victim must be",
-   "headline": "Supreme Court lets Bilkis Bano oppose two convicts' appeals",
+   "id": "2026-12-08-a2",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Speech AI",
+   "emoji": "🎙️",
+   "stat": "450M",
+   "statLabel": "parameters in the Nano model",
+   "headline": "Cohere's new open speech model runs on everyday devices",
    "body": [
-    "The Supreme Court allowed Bilkis Bano to join the case to contest appeals by two convicts in her gangrape case.",
-    "The court said 'the victim has to be heard'.",
-    "The two convicts were granted bail on October 28."
+    "Cohere launched Transcribe 2, a 2-billion-parameter speech-to-text model with fewer word errors than before.",
+    "A new Nano version, at 450 million parameters, is small enough to run on consumer devices.",
+    "Cohere says it is the top open model on Hugging Face's OpenASR leaderboard and copes with background noise and echo."
    ],
-   "joke": "",
-   "vc": "Giving victims a voice in appeals strengthens trust in courts.",
-   "url": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece",
-   "linkLabel": "The Hindu",
-   "color": "#4c1d95",
-   "font": "serious",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Supreme_Court_of_India%2C_inside_buildings_02.jpg/1280px-Supreme_Court_of_India%2C_inside_buildings_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Pinakpani / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-08-v3",
-   "section": "women",
-   "source": "The 19th",
-   "kicker": "US",
-   "emoji": "🗳️",
-   "stat": "29",
-   "statLabel": "Latinas in the next Congress",
-   "headline": "A record 29 Latinas will serve in the US Congress",
-   "body": [
-    "29 Latina women will be seated in the 120th Congress, beating the record of 20, says the Center for American Women and Politics.",
-    "They will make up about half the Congressional Hispanic Caucus.",
-    "Latinas are still underrepresented, and most of them are Democrats."
-   ],
-   "joke": "Twenty was the record. Was.",
-   "vc": "More diverse lawmakers can shape policy on wages and healthcare.",
-   "url": "https://19thnews.org/2026/12/new-record-latinas-us-congress/",
-   "linkLabel": "The 19th",
-   "color": "#9f1239",
-   "font": "serious",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Martin Falbisoner / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "2026-12-08-t1",
-   "section": "hft",
-   "source": "Finance Magnates",
-   "kicker": "Markets",
-   "emoji": "🌙",
-   "stat": "23 hrs",
-   "statLabel": "of trading a day",
-   "headline": "Five US exchanges launch 23-hour trading, but nights are quiet",
-   "body": [
-    "Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X opened 23-hour trading on Sunday.",
-    "Overnight trading is under 1% of volume, about 144.6 million shares a day in August.",
-    "Most of it happens on Blue Ocean ATS."
-   ],
-   "joke": "The market never sleeps; traders still do.",
-   "vc": "Overnight sessions give fast traders new hours to hunt for price gaps.",
-   "url": "https://www.financemagnates.com/institutional-forex/exchanges/five-us-exchanges-open-for-23-hour-trading-but-nights-draw-under-1-of-volume/",
-   "linkLabel": "Finance Magnates",
+   "joke": "Finally, a note-taker that hears through the office chatter.",
+   "vc": "Free, on-device transcription undercuts paid dictation services.",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "linkLabel": "TechCrunch",
    "color": "#0f766e",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nasdaq_MarketSite_%2851494550508%29.jpg/1280px-Nasdaq_MarketSite_%2851494550508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "ajay_suresh / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg",
-    "license": "CC BY 2.0"
-   }
+   "font": "tech"
   },
   {
-   "id": "2026-12-08-t2",
-   "section": "hft",
-   "source": "Finance Magnates",
-   "kicker": "Futures",
-   "emoji": "♾️",
-   "stat": "8 hrs",
-   "statLabel": "between funding payments",
-   "headline": "NinjaTrader launches crypto-style perpetual futures on US stocks",
+   "id": "2026-12-08-a3",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Inference",
+   "emoji": "⚡",
+   "stat": "$45M",
+   "statLabel": "raised by six-month-old Inco",
+   "headline": "Startup Inco uses AI agents to make other AI run faster and cheaper",
    "body": [
-    "NinjaTrader and Tradovate, owned by Payward, launched single-stock perpetual futures on December 7.",
-    "They trade on a CFTC-regulated exchange, 24 hours a day, five days a week.",
-    "Funding is paid every 8 hours and there are no expiry dates to roll."
+    "Inco, a six-month-old startup, raised $45 million to cut the computing power AI tasks need.",
+    "It relies on 'speculative decoding': a small, fast model guesses the next few words and a bigger model checks them.",
+    "Its research is free to use, so it is betting its engineering know-how keeps it ahead."
    ],
-   "joke": "Futures that forgot to have a future date.",
-   "vc": "Crypto-style products are moving into regulated US markets.",
-   "url": "https://www.financemagnates.com/forex/ninjatrader-brings-crypto-style-stock-perpetuals-to-us-futures-traders/",
-   "linkLabel": "Finance Magnates",
-   "color": "#475569",
-   "font": "finance",
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chicago_Board_of_Trade_and_Continental_and_Commercial_Bank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Wynn Diancin / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Board_of_Trade_and_Continental_and_Commercial_Bank.jpg",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "2026-12-08-t3",
-   "section": "hft",
-   "source": "Finance Magnates",
-   "kicker": "Explainer",
-   "emoji": "🎓",
-   "stat": "No end",
-   "statLabel": "date on the deal",
-   "headline": "Explainer: What is a 'perpetual future'?",
-   "body": [
-    "Imagine you and a friend bet on how many stickers a shop will have, but the bet never ends.",
-    "To keep it fair, whoever is winning pays the other a small amount every few hours if the guess drifts too far from the real number.",
-    "A 'perpetual future' works like this with a share price, and it never runs out.",
-    "NinjaTrader just started offering these on US stocks, with payments every 8 hours.",
-    "It matters because traders don't need to keep renewing their bets."
-   ],
-   "joke": "A bet with no last day.",
-   "vc": "Fewer renewals, lower costs.",
-   "url": "https://www.financemagnates.com/forex/ninjatrader-brings-crypto-style-stock-perpetuals-to-us-futures-traders/",
-   "linkLabel": "Finance Magnates",
-   "color": "#312e81",
+   "joke": "AI hiring AI to make AI cheaper.",
+   "vc": "Cheaper inference is the key cost for every company deploying AI agents.",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "linkLabel": "TechCrunch",
+   "color": "#b45309",
    "font": "tech"
   },
   {
