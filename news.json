@@ -1,188 +1,423 @@
 {
- "date": "2026-12-09",
- "generatedAt": "2026-12-09T03:51:55+05:30",
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T03:47:08+05:30",
  "stories": [
   {
-   "id": "2026-12-09-h1",
+   "id": "2026-12-10-h1",
    "section": "health",
-   "source": "Express Healthcare",
-   "kicker": "Maharashtra",
+   "source": "Medical Dialogues",
+   "kicker": "Haryana",
    "emoji": "🏥",
-   "stat": "100",
-   "statLabel": "beds in Nagpur",
-   "headline": "Healthwyn adds a 100-bed hospital in Nagpur to its network",
+   "stat": "400",
+   "statLabel": "beds planned",
+   "headline": "Sarvodaya to build a 400-bed hospital in Faridabad",
    "body": [
-    "Healthwyn Hospitals has brought the 100-bed Shankara Hospital in Nagpur's Dhantoli onto its platform.",
-    "A new building is being commissioned next door, and radiotherapy, PET-CT and robotic surgery are planned.",
-    "Healthwyn aims to build a 1,000-bed network across Central India."
+    "Sarvodaya Healthcare will build a 400-bed hospital next to its existing one in Faridabad, at a cost of up to ₹350 crore.",
+    "It will have centres for orthopaedics, neurosciences and gastroenterology, a children's hospital and a liver transplant programme.",
+    "The group is aiming for about 1,600 beds and is open to private equity investment next year."
    ],
-   "joke": "Small hospital, big ambitions.",
-   "vc": "Regional chains are racing to bring advanced care to smaller cities.",
-   "url": "https://www.expresshealthcare.in/news/shankara-hospitals-joins-healthwyn-platform-to-expand-specialist-care-in-vidarbha/456123/",
-   "linkLabel": "Express Healthcare",
+   "joke": "Faridabad's skyline gets a new neighbour.",
+   "vc": "More beds near Delhi should ease the rush for specialist care.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/sarvodaya-healthcare-to-set-up-400-bed-hospital-in-faridabad-at-rs-350-crore-185010",
+   "linkLabel": "Medical Dialogues",
    "color": "#0369a1",
    "font": "news",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Zero_Mile_The_Geographical_Center_of_India.jpg/1280px-Zero_Mile_The_Geographical_Center_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Rajatchakks / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Zero_Mile_The_Geographical_Center_of_India.jpg",
-    "license": "CC BY-SA 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Faridabad_Street.JPG/1280px-Faridabad_Street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JJ Harrison (https://www.jjharrison.com.au/) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Faridabad_Street.JPG",
+    "license": "CC BY-SA 3.0"
    }
   },
   {
-   "id": "2026-12-09-h2",
+   "id": "2026-12-10-h2",
    "section": "health",
    "source": "Medical Dialogues",
-   "kicker": "West Bengal",
-   "emoji": "🩸",
-   "stat": "2nd",
-   "statLabel": "state college with this department",
-   "headline": "North Bengal Medical College gets a new blood-disorders department",
+   "kicker": "Tamil Nadu",
+   "emoji": "🎗️",
+   "stat": "₹198 cr",
+   "statLabel": "sanctioned",
+   "headline": "Tamil Nadu more than doubles the budget for Madurai's cancer centre",
    "body": [
-    "The West Bengal health department approved a new Immuno-Haematology department at North Bengal Medical College in Siliguri.",
-    "Only Kolkata Medical College among state-run colleges had one before.",
-    "The blood bank will also get an apheresis machine, which hospital staff had sought for years."
+    "Tamil Nadu sanctioned ₹198 crore for a regional cancer care centre at Government Rajaji Hospital, Madurai, up from the first estimate of ₹84 crore.",
+    "The building grows from 8 floors to ground plus 11, and the land from 126 to 210 cents.",
+    "It will have bone marrow, haemato-oncology, onco-pathology and nuclear medicine departments."
    ],
-   "joke": "Finally, the blood bank gets its upgrade.",
-   "vc": "More specialists in north Bengal means fewer trips to Kolkata.",
-   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/nbmch-set-for-major-upgrade-with-new-immuno-haematology-department-184892",
+   "joke": "From eight floors to twelve, before the first brick.",
+   "vc": "Southern Tamil Nadu patients may no longer need to travel to Chennai for cancer care.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/madurai-govt-hospital-to-get-integrated-regional-cancer-care-centre-at-rs-198-crore-184961",
    "linkLabel": "Medical Dialogues",
    "color": "#115e59",
-   "font": "news",
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/NBMCH_Main_gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Subhamay Das / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:NBMCH_Main_gate.jpg",
-    "license": "CC BY-SA 4.0"
-   }
+   "font": "news"
   },
   {
-   "id": "2026-12-09-h3",
+   "id": "2026-12-10-h3",
    "section": "health",
-   "source": "Express Healthcare",
-   "kicker": "Mumbai",
-   "emoji": "🧠",
-   "stat": "Hub",
-   "statLabel": "at J.J. Hospital",
-   "headline": "Maharashtra and Medtronic team up to speed up stroke care",
+   "source": "ET HealthWorld",
+   "kicker": "Kerala",
+   "emoji": "🏨",
+   "stat": "454",
+   "statLabel": "beds",
+   "headline": "Aster to open a 454-bed hospital in Thiruvananthapuram",
    "body": [
-    "Maharashtra signed an agreement with Medtronic to build a hub-and-spoke stroke network across government hospitals.",
-    "Grant Medical College and Sir J.J. Group of Hospitals in Mumbai will be the first hub, linked to hospitals in Mumbai and Alibag.",
-    "Medtronic will train staff so more patients can get clot-removal treatment in time."
+    "Aster will invest ₹555 crore in a 454-bed hospital in Thiruvananthapuram covering 6.16 lakh sq ft.",
+    "It is due to open in February next year.",
+    "It will offer advanced care in neurosciences, orthopaedics and cardiac sciences."
    ],
-   "joke": "Faster referrals, fewer lost minutes.",
-   "vc": "Quicker stroke care cuts long-term disability costs for families.",
-   "url": "https://www.expresshealthcare.in/news/government-of-maharashtra-join-hands-with-medtronic-to-strengthen-stroke-care-pathways-across-the-state/456164/",
-   "linkLabel": "Express Healthcare",
+   "joke": "Kerala's capital gets a big new address.",
+   "vc": "Complex surgeries closer to home save patients long trips.",
+   "url": "https://health.economictimes.indiatimes.com/news/hospitals/aster-to-open-454-bed-hospital-in-thiruvananthapuram-with-555-cr-investment/136577786",
+   "linkLabel": "ET HealthWorld",
    "color": "#1e3a8a",
    "font": "news",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/JJ_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Unknown / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:JJ_Hospital.jpg",
-    "license": "Public domain"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Waiting_buses_at_Trivandrum.jpg/1280px-Waiting_buses_at_Trivandrum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arunpnair 787 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Waiting_buses_at_Trivandrum.jpg",
+    "license": "CC BY-SA 4.0"
    }
   },
   {
-   "id": "2026-12-09-m1",
+   "id": "2026-12-10-m1",
    "section": "money",
-   "source": "FT Unhedged",
-   "kicker": "Nvidia",
-   "emoji": "🎙️",
-   "stat": "260",
-   "statLabel": "'I don't know's in testimony",
-   "headline": "Unhedged: markets aren't impressed with Nvidia's Jensen Huang",
+   "source": "Al Jazeera",
+   "kicker": "Fed",
+   "emoji": "🏦",
+   "stat": "4–4.25%",
+   "statLabel": "new US rate range",
+   "headline": "The Fed raises rates again despite White House pressure",
    "body": [
-    "On FT's Unhedged podcast, Katie Martin and Rob Armstrong discuss Nvidia's rough week.",
-    "Huang said 'I do not recall' or 'I don't know' 260 times in his congressional testimony, and Nvidia missed a mandatory quarterly filing.",
-    "The hosts fear the AI sell-off hasn't turned the corner yet."
+    "The US Federal Reserve raised its key rate by 0.25 points to 4–4.25%, in its last meeting of the year.",
+    "It is the second hike of 2026, after one in September.",
+    "Markets had expected it: CME FedWatch put the odds at about 95%. (Al Jazeera's report, standing in for Unhedged.)"
    ],
-   "joke": "Memory loss: not a great look for a chip company.",
-   "vc": "Nvidia's troubles weigh on AI stocks and the wider market.",
-   "url": "https://shows.acast.com/unhedged/episodes/market-huangst",
-   "linkLabel": "FT Unhedged",
+   "joke": "The White House asked nicely. The Fed said no.",
+   "vc": "Higher US rates can pull money out of India and weaken the rupee.",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+   "linkLabel": "Al Jazeera",
    "color": "#065f46",
    "font": "finance",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jensen_huang_stanford_2026-04-30_025.jpg/1280px-Jensen_huang_stanford_2026-04-30_025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Anders Eidesvik / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg",
-    "license": "CC BY 4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AgnosticPreachersKid / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+    "license": "CC BY-SA 3.0"
    }
   },
   {
-   "id": "2026-12-09-m2",
+   "id": "2026-12-10-m2",
    "section": "money",
    "source": "TechCrunch",
-   "kicker": "Startups",
-   "emoji": "🏍️",
-   "stat": "$1.2B",
-   "statLabel": "Mottu's new valuation",
-   "headline": "Uber backs Brazil's motorbike rental startup Mottu, a new unicorn",
+   "kicker": "Exa",
+   "emoji": "🔎",
+   "stat": "$7B",
+   "statLabel": "valuation",
+   "headline": "Exa, a search engine for AI agents, triples its value in 7 months",
    "body": [
-    "Uber led a $125 million investment in Mottu, valuing the six-year-old startup at $1.2 billion.",
-    "Uber drivers and couriers will get easier access to Mottu's fleet of about 250,000 rental motorbikes.",
-    "The deal targets Brazil and Mexico. (Axios couldn't be read, so this is TechCrunch's report.)"
+    "Exa raised $500M in a Series D at a $7 billion valuation, led by Menlo Ventures.",
+    "Seven months ago it raised $250M at $2.2 billion in a round led by a16z.",
+    "It says it has grown over 10x in each of the last three years and has passed $100M in annual revenue. (TechCrunch's report, standing in for Axios.)"
    ],
-   "joke": "Uber found a fleet without buying a single bike.",
-   "vc": "Partnering locally lets Uber grow without owning vehicles.",
-   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "joke": "Even robots need a good search engine.",
+   "vc": "Investors are betting AI agents will be the web's biggest users.",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
    "linkLabel": "TechCrunch",
    "color": "#b91c1c",
    "font": "tech",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Mototaxis.jpg/1280px-Mototaxis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mototaxis.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Downtown_Menlo_Park_California.jpg/1280px-Downtown_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LPS.1 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Menlo_Park_California.jpg",
     "license": "CC0"
    }
   },
   {
-   "id": "2026-12-09-m3",
+   "id": "2026-12-10-m3",
    "section": "money",
-   "source": "Inc42",
-   "kicker": "Fintech",
-   "emoji": "🏦",
-   "stat": "$570M",
-   "statLabel": "valuation",
-   "headline": "slice raises $100 million to build an 'AI-native bank'",
+   "source": "TechCrunch",
+   "kicker": "Nvidia",
+   "emoji": "💵",
+   "stat": "$1",
+   "statLabel": "Jensen Huang's salary",
+   "headline": "Nvidia cuts Jensen Huang's salary to $1",
    "body": [
-    "Small finance bank slice raised $100 million, led by Goodwater Capital and Neo Group, at a $570 million valuation.",
-    "The first part closed in September at a $450 million valuation.",
-    "It expects the money to nearly double its net worth. (StrictlyVC had nothing new, so this is Inc42's report.)"
+    "Nvidia's filing says Huang's salary will be $1 through fiscal 2028, with no cash bonus or new stock awards in the March 2027 round.",
+    "Four other executives, including Colette Kress and Tim Teter, got $15M in stock.",
+    "Nvidia's earnings report has also been delayed. (TechCrunch's report, standing in for StrictlyVC.)"
    ],
-   "joke": "From credit card app to bank to AI bank.",
-   "vc": "More capital lets slice lend more and grow faster.",
-   "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
-   "linkLabel": "Inc42",
+   "joke": "He'll have to manage on his Nvidia shares.",
+   "vc": "A $1 salary is symbolic: CEOs like Huang are paid mainly through stock.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "linkLabel": "TechCrunch",
    "color": "#6d28d9",
    "font": "finance",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bengaluru_Skyline_from_Tata_Promont.jpg/1280px-Bengaluru_Skyline_from_Tata_Promont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Kushagra140 / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bengaluru_Skyline_from_Tata_Promont.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jensen_huang_stanford_2026-04-30_018.jpg/1280px-Jensen_huang_stanford_2026-04-30_018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anders Eidesvik / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_018.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-10-m4",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "Apple",
+   "emoji": "📱",
+   "stat": "iOS",
+   "statLabel": "needs a rethink",
+   "headline": "Stratechery: AI could turn apps inside out on the iPhone",
+   "body": [
+    "Ben Thompson looks at Mark Gurman's argument that iOS needs to be rethought for AI.",
+    "He agrees, and says Apple's software position is more dire than anyone, Apple included, understands."
+   ],
+   "joke": "The home screen may need a new home.",
+   "vc": "If AI assistants replace apps, the App Store's money machine is at risk.",
+   "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+   "linkLabel": "Stratechery",
+   "color": "#15803d",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
     "license": "CC BY-SA 4.0"
    }
   },
   {
-   "id": "2026-12-09-m4",
+   "id": "2026-12-10-m5",
    "section": "money",
-   "source": "Stratechery",
-   "kicker": "Nvidia",
-   "emoji": "🔗",
-   "stat": "Trade-offs",
-   "statLabel": "Nvidia critics ignore",
-   "headline": "Ben Thompson on Nvidia, Mellanox and the NYT's Letterboxd buy",
+   "source": "The Hindu",
+   "kicker": "Banks",
+   "emoji": "🌾",
+   "stat": "12–18",
+   "statLabel": "months of rising bad loans",
+   "headline": "Moody's warns bad loans at Indian banks will rise",
    "body": [
-    "Stratechery's new update looks at the Nvidia-Mellanox story.",
-    "Ben Thompson argues it is about trade-offs that Nvidia's critics deny.",
-    "He also calls the New York Times' purchase of Letterboxd a smart move."
+    "Moody's says Indian banks' asset quality is at a multi-year best, but bad loans will rise over the next 12–18 months.",
+    "It blames the weak monsoon's hit to farms and small businesses, and higher inflation squeezing households.",
+    "It praised the RBI's inflation targeting. (The Hindu's report, standing in for the Economist.)"
    ],
-   "joke": "Every chip comes with a catch.",
-   "vc": "How investors judge Nvidia's choices moves the whole AI market.",
-   "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-   "linkLabel": "Stratechery",
-   "color": "#15803d",
+   "joke": "Good times, with a rain cloud.",
+   "vc": "Rising bad loans can make banks slower to lend.",
+   "url": "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece",
+   "linkLabel": "The Hindu",
+   "color": "#a16207",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ploughing_paddy_field_with_oxen%2C_Umaria_district%2C_MP%2C_India.jpg/1280px-Ploughing_paddy_field_with_oxen%2C_Umaria_district%2C_MP%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Yann (talk) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ploughing_paddy_field_with_oxen,_Umaria_district,_MP,_India.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-10-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Israel",
+   "emoji": "🗳️",
+   "stat": "38th",
+   "statLabel": "government, if approved",
+   "headline": "Israel's Knesset votes on Eisenkot's new government",
+   "body": [
+    "The Knesset votes on Thursday on Gadi Eisenkot's emergency government, which would be Israel's 38th.",
+    "The vote could come down to a single member.",
+    "It comes four days before Monday's deadline."
+   ],
+   "joke": "Every single seat counts.",
+   "vc": "A new Israeli government could change the region's war and peace talks.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e40af",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/1280px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Clema12 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-10-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "United States",
+   "emoji": "🏛️",
+   "stat": "344–74",
+   "statLabel": "House vote",
+   "headline": "US House passes a stopgap bill to avoid a shutdown",
+   "body": [
+    "The House voted 344–74 to fund the government through March, ahead of Friday's shutdown deadline.",
+    "The bill puts no limits on funding for the Iran war.",
+    "It is not clear if the Senate will pass it."
+   ],
+   "joke": "Washington kicks the can to March.",
+   "vc": "A shutdown would freeze many US services and pay cheques.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+   "linkLabel": "Al Jazeera",
+   "color": "#166534",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Martin Falbisoner / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-10-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Sweden",
+   "emoji": "🇸🇪",
+   "stat": "17.5%",
+   "statLabel": "far-right vote share",
+   "headline": "Sweden voted left, but the far right still holds the keys",
+   "body": [
+    "The Sweden Democrats fell from 20.5% to 17.5%, their first-ever drop.",
+    "But the Centre Party switched sides, keeping Ulf Kristersson's centre-right minority government in power.",
+    "That government still relies on the Sweden Democrats' support."
+   ],
+   "joke": "Lost votes, kept power.",
+   "vc": "Who governs Sweden shapes Europe's line on migration and Ukraine.",
+   "url": "https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys",
+   "linkLabel": "Al Jazeera",
+   "color": "#334155",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riksdagshuset_Parliament_House_Kungliga_Operan_Stockholm_2016_02.jpg/1280px-Riksdagshuset_Parliament_House_Kungliga_Operan_Stockholm_2016_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Julian Herzog (Website) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Riksdagshuset_Parliament_House_Kungliga_Operan_Stockholm_2016_02.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-10-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Retail",
+   "emoji": "🏪",
+   "stat": "18.5 lakh",
+   "statLabel": "kiranas at risk by 2031",
+   "headline": "Retailers say quick commerce could shut 18.5 lakh kirana stores",
+   "body": [
+    "A Federation of Retail Traders Welfare Association paper says 4.5 lakh kirana stores shut or were displaced in 2025-26.",
+    "It projects 9.8 lakh by 2027-28 and 18.5 lakh by 2030-31.",
+    "Stores report 20–30% fewer customers, and platforms charge 15–25% commission."
+   ],
+   "joke": "10-minute delivery, 10-year-old shop gone.",
+   "vc": "Kiranas give credit and jobs that apps don't.",
+   "url": "https://www.thehindu.com/business/185-lakh-kirana-stores-will-shut-down-by-2030-31-due-to-quick-commerce-warns-retailers-association/article71795220.ece",
+   "linkLabel": "The Hindu",
+   "color": "#9f1239",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kirana_shop.jpg/1280px-Kirana_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Renzilde / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kirana_shop.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-10-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Aviation",
+   "emoji": "✈️",
+   "stat": "1st",
+   "statLabel": "A350-1000 in India",
+   "headline": "Air India gets India's first Airbus A350-1000",
+   "body": [
+    "Air India's first A350-1000 flew non-stop from Toulouse to Delhi.",
+    "It is the airline's 7th A350, after six A350-900s, out of 50 ordered."
+   ],
+   "joke": "Bigger plane, same fight for the armrest.",
+   "vc": "More long-range jets mean more direct flights from India.",
+   "url": "https://www.thehindu.com/business/air-india-receives-first-airbus-a350-1000-aircraft-marks-india-debut/article71794293.ece",
+   "linkLabel": "The Hindu",
+   "color": "#7c2d12",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Airbus_A350-1000_F-WMIL_15.jpg/1280px-Airbus_A350-1000_F-WMIL_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "New York-air / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350-1000_F-WMIL_15.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-10-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🏍️",
+   "stat": "124",
+   "statLabel": "bike taxis seized",
+   "headline": "Bengaluru seizes 124 bike taxis on day two of a crackdown",
+   "body": [
+    "The transport department seized 124 bike taxis on December 9, after about 120 the day before.",
+    "It checked 375 vehicles and collected ₹90,700 in fines.",
+    "Only yellow-plate bikes are allowed, but Karnataka has no policy to register them yet, though the Supreme Court upheld the order allowing bike taxis."
+   ],
+   "joke": "Allowed, but not registrable. Classic.",
+   "vc": "Thousands of riders and commuters depend on cheap bike taxis.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/transport-department-seizes-124-bike-taxis-across-bengaluru-on-day-2-of-enforcement-drive/article71796268.ece",
+   "linkLabel": "The Hindu",
+   "color": "#be185d",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bangalore_India_traffic.jpg/1280px-Bangalore_India_traffic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eirik Refsdal from Trondheim, NORWAY / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_India_traffic.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-10-a1",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Google",
+   "emoji": "🤖",
+   "stat": "New",
+   "statLabel": "AI helpers in Workspace",
+   "headline": "Google launches Gemini 'minis', small AI helpers for work",
+   "body": [
+    "Google launched Gemini minis, small assistants inside Workspace that do tasks for you.",
+    "They act with your own account permissions.",
+    "They follow similar helpers from Meta (Muse) and OpenAI (Dots)."
+   ],
+   "joke": "Everyone gets an intern now.",
+   "vc": "AI that acts inside your email and documents can save hours of busywork.",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "linkLabel": "TechCrunch",
+   "color": "#4338ca",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Googleplex_with_Pride_colors_2015.gk.jpg/1280px-Googleplex_with_Pride_colors_2015.gk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Grendelkhan / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Googleplex_with_Pride_colors_2015.gk.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-10-a2",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Research",
+   "emoji": "🧠",
+   "stat": "Short notes",
+   "statLabel": "beat huge memory",
+   "headline": "Nvidia researchers say giant AI context windows are a dead end",
+   "body": [
+    "Nvidia researchers argue that making AI models read ever more text at once isn't the way forward.",
+    "Regular summaries plus keyword search usually matched full-context results, at a fraction of the cost.",
+    "They propose models that work from short notes instead."
+   ],
+   "joke": "Turns out AI also does better with a to-do list.",
+   "vc": "Cheaper memory could make AI tools much less expensive to run.",
+   "url": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
+   "linkLabel": "The Decoder",
+   "color": "#0f766e",
    "font": "tech",
    "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -192,277 +427,46 @@
    }
   },
   {
-   "id": "2026-12-09-m5",
-   "section": "money",
-   "source": "The Hindu",
-   "kicker": "Airlines",
-   "emoji": "✈️",
-   "stat": "-36%",
-   "statLabel": "airline profits in 2027",
-   "headline": "Airlines face a record $438 billion fuel bill in 2027, IATA says",
-   "body": [
-    "The airline body IATA expects global airline profits to fall 35.6% to $13.9 billion in 2027.",
-    "Fuel costs will hit a record $438 billion, and profit margins will shrink to 1.1% from 1.8%.",
-    "(No Economist piece was readable, so this is The Hindu's report.)"
-   ],
-   "joke": "Flying high, earning low.",
-   "vc": "Costlier fuel usually means costlier tickets.",
-   "url": "https://www.thehindu.com/business/Industry/airlines-face-a-turbulent-2027-as-fuel-bill-hits-record-438-billion-profits-plunge-36-iata/article71792275.ece",
-   "linkLabel": "The Hindu",
-   "color": "#a16207",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lufthansa_Airbus_A320-211_D-AIQT_01.jpg/1280px-Lufthansa_Airbus_A320-211_D-AIQT_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Julian Herzog (Website) / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A320-211_D-AIQT_01.jpg",
-    "license": "CC BY 4.0"
-   }
-  },
-  {
-   "id": "2026-12-09-w1",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "France",
-   "emoji": "🇫🇷",
-   "stat": "No-confidence",
-   "statLabel": "vote filed",
-   "headline": "France's government faces a no-confidence vote over its budget",
-   "body": [
-    "France's Socialist Party filed a no-confidence vote after PM Sébastien Lecornu forced next year's budget through without a vote.",
-    "Far-right leader Marine Le Pen hinted her party, the largest in the lower house, could back the government.",
-    "Lecornu agreed to keep pensions linked to inflation."
-   ],
-   "joke": "Budget by shortcut, politics by brinkmanship.",
-   "vc": "A government collapse could rattle French bonds and the euro.",
-   "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision",
-   "linkLabel": "Al Jazeera",
-   "color": "#1e40af",
-   "font": "news"
-  },
-  {
-   "id": "2026-12-09-w2",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Syria",
-   "emoji": "🇸🇾",
-   "stat": "2 yrs",
-   "statLabel": "since Assad fell",
-   "headline": "Syrians celebrate two years since the fall of Assad",
-   "body": [
-    "Thousands gathered in Damascus and other cities to mark the second anniversary of Bashar al-Assad's fall.",
-    "President Ahmed al-Sharaa says more than three million displaced Syrians have returned home.",
-    "But poverty is widespread, and promised investment has not arrived."
-   ],
-   "joke": "",
-   "vc": "Rebuilding Syria needs money that hasn't come yet.",
-   "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
-   "linkLabel": "Al Jazeera",
-   "color": "#166534",
-   "font": "news"
-  },
-  {
-   "id": "2026-12-09-w3",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "US",
-   "emoji": "⚖️",
-   "stat": "~30,000",
-   "statLabel": "migrants sent to third countries",
-   "headline": "US Supreme Court hears a challenge to 'third-country' deportations",
-   "body": [
-    "The Supreme Court hears arguments on Wednesday about deporting migrants to countries that aren't their own.",
-    "Four migrants want a fair chance to object if they could face persecution there.",
-    "Rights groups say close to 30,000 migrants have been sent to third countries."
-   ],
-   "joke": "",
-   "vc": "The ruling could affect workers and families across the US.",
-   "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal",
-   "linkLabel": "Al Jazeera",
-   "color": "#334155",
-   "font": "serious"
-  },
-  {
-   "id": "2026-12-09-i1",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Trade",
-   "emoji": "🇨🇦",
-   "stat": "Dec 11–12",
-   "statLabel": "Modi's Canada visit",
-   "headline": "India–Canada trade deal may miss Modi's visit, but signing is 'highly likely'",
-   "body": [
-    "Last-minute issues could push the India–Canada trade deal past Modi's December 11–12 visit, government sources say.",
-    "It is his first bilateral visit to Canada since 2015.",
-    "He goes on to the G20 summit in Miami."
-   ],
-   "joke": "Ninety-nine percent done, the hardest one percent left.",
-   "vc": "A deal would cut tariffs for Indian exporters to Canada.",
-   "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
-   "linkLabel": "The Hindu",
-   "color": "#9f1239",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Saffron Blaze / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "2026-12-09-i2",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Deals",
-   "emoji": "🏗️",
-   "stat": "₹16,755 Cr",
-   "statLabel": "open offer",
-   "headline": "Tata Steel will make a ₹16,755-crore open offer for APL Apollo Tubes",
-   "body": [
-    "Tata Steel's open offer for another 26% of APL Apollo Tubes starts on January 15.",
-    "It is offering ₹2,301.40 a share, about 47% above the current price of ₹1,567.",
-    "It also plans to buy over 16% from the promoters."
-   ],
-   "joke": "Steel buys the pipes.",
-   "vc": "APL Apollo shareholders get a big premium to sell.",
-   "url": "https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
-   "linkLabel": "The Hindu",
-   "color": "#7c2d12",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tata_Steel_Jamshedpur_3.jpg/1280px-Tata_Steel_Jamshedpur_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Kharbaan Ghaltaan / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tata_Steel_Jamshedpur_3.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-09-i3",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Karnataka",
-   "emoji": "🎓",
-   "stat": "2",
-   "statLabel": "Bills passed",
-   "headline": "Karnataka passes a Bill to set up an AI university",
-   "body": [
-    "Karnataka's Legislative Council passed the Karnataka Artificial Intelligence University Bill, 2026.",
-    "It also passed an amendment to the Karnataka Innovation Authority law.",
-    "Minister Priyank Kharge tabled them; both had already cleared the Assembly."
-   ],
-   "joke": "Bengaluru gets a degree in AI.",
-   "vc": "A dedicated AI university could deepen Bengaluru's tech talent pool.",
-   "url": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
-   "linkLabel": "The Hindu",
-   "color": "#be185d",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Suvarna_Vidhana_Soudha.jpg/1280px-Suvarna_Vidhana_Soudha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Amankumarsingh002 / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Suvarna_Vidhana_Soudha.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-09-a1",
+   "id": "2026-12-10-a3",
    "section": "ai",
-   "source": "The Decoder",
-   "kicker": "Anthropic",
-   "emoji": "🔐",
-   "stat": "<0.006%",
-   "statLabel": "of Opus sessions affected",
-   "headline": "Anthropic bans using Claude to crack encryption",
+   "source": "Inc42",
+   "kicker": "Chips",
+   "emoji": "🔌",
+   "stat": "Mar 2027",
+   "statLabel": "first commercial shipments",
+   "headline": "Chennai chip startup Mindgrove plans its first shipments by March",
    "body": [
-    "Anthropic now bars using Claude to break widely used encryption, after reports that AI models found a weakness in it.",
-    "It says its filters may also block some number-theory research.",
-    "Meanwhile, its mathematician Levent Alpöge plans to publish a series of new AI-assisted proofs."
+    "Mindgrove, a Chennai chip design startup, plans commercial shipments in January–March 2027.",
+    "It hopes to ship 1.5–5 lakh chips in FY27.",
+    "Its FY26 loss was ₹9.8 crore, and CEO Shashwath TR says it has 20 months of cash."
    ],
-   "joke": "AI got too good at maths, so now there's a no-go zone.",
-   "vc": "Safer encryption protects every online payment and bank login.",
-   "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-   "linkLabel": "The Decoder",
-   "color": "#4338ca",
-   "font": "tech",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Enigma_Machine_A16672_open_close.agr.jpg/1280px-Enigma_Machine_A16672_open_close.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "ArnoldReinhold / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Enigma_Machine_A16672_open_close.agr.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-09-a2",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "Longevity",
-   "emoji": "🧬",
-   "stat": "65 billion",
-   "statLabel": "virtual molecules screened",
-   "headline": "AI screens 65 billion molecules in the hunt for anti-ageing pills",
-   "body": [
-    "Harvard geneticist David Sinclair says longevity research is having its 'ChatGPT moment'.",
-    "His lab used AI to screen 65 billion virtual molecules in a few weeks instead of 160 years.",
-    "But proof is still missing, and Sinclair is controversial and has financial ties to the industry."
-   ],
-   "joke": "Forever young, pending peer review.",
-   "vc": "Faster drug searches could cut the cost of new medicines.",
-   "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-   "linkLabel": "The Decoder",
-   "color": "#0f766e",
-   "font": "tech",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/UN_AI_for_Good_Summit_2025_-_David_Sinclair_03.jpg/1280px-UN_AI_for_Good_Summit_2025_-_David_Sinclair_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Xuthoria / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:UN_AI_for_Good_Summit_2025_-_David_Sinclair_03.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-09-a3",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "Safety",
-   "emoji": "🗣️",
-   "stat": "80,000+",
-   "statLabel": "people in the studies",
-   "headline": "AI out-persuades champion debaters and fundraisers, UK review finds",
-   "body": [
-    "The UK's AI Security Institute reviewed two years of research on AI influence with more than 80,000 participants.",
-    "Language models beat world champion debaters and professional fundraisers.",
-    "A 10-minute chat with an AI doubled the share of people who signed a petition."
-   ],
-   "joke": "Never argue with a chatbot.",
-   "vc": "Persuasive AI is a big opportunity for marketing, and a big risk.",
-   "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-   "linkLabel": "The Decoder",
+   "joke": "Made in Chennai, inside your gadgets.",
+   "vc": "Home-grown chips cut India's reliance on imports.",
+   "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+   "linkLabel": "Inc42",
    "color": "#b45309",
    "font": "tech"
   },
   {
-   "id": "2026-12-09-r1",
+   "id": "2026-12-10-r1",
    "section": "f1",
    "source": "BBC Sport",
-   "kicker": "McLaren",
-   "emoji": "📜",
-   "stat": "$10m",
-   "statLabel": "prize money at stake",
-   "headline": "McLaren try to overturn Norris's Abu Dhabi penalty",
+   "kicker": "2027",
+   "emoji": "🏁",
+   "stat": "10",
+   "statLabel": "sprint weekends",
+   "headline": "What's new in F1 in 2027: more sprints, including Monaco",
    "body": [
-    "McLaren asked for a 'right of review' of Lando Norris's five-second penalty for leaving the track and gaining an advantage.",
-    "The penalty cost him two points, and McLaren lost third in the team standings to Red Bull by one point.",
-    "They must show a significant new piece of evidence."
+    "Sprints rise from 6 to 10, including Monaco's first, Bahrain, Australia, Japan and Abu Dhabi.",
+    "Turkey and Portugal return to the 24-race calendar, while Barcelona and Zandvoort drop off.",
+    "Engines get tweaked, with more electric power to recover energy faster."
    ],
-   "joke": "One point, ten million reasons to appeal.",
-   "vc": "Third place is worth about $10m more in prize money.",
-   "url": "https://www.bbc.com/sport/formula1/articles/cr62p68j4ve0o",
+   "joke": "A sprint in Monaco: overtaking still optional.",
+   "vc": "More sprints mean more races to watch each weekend.",
+   "url": "https://www.bbc.com/sport/formula1/articles/c574pje0p2v8o",
    "linkLabel": "BBC Sport",
    "color": "#1d4ed8",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2025_Singapore_GP_-_McLaren_-_Lando_Norris_-_FP2.jpg/1280px-2025_Singapore_GP_-_McLaren_-_Lando_Norris_-_FP2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Liauzh / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:2025_Singapore_GP_-_McLaren_-_Lando_Norris_-_FP2.jpg",
-    "license": "CC BY-SA 4.0"
-   }
+   "font": "news"
   }
  ]
 }

@@ -1,51 +1,57 @@
 {
- "date": "2026-12-09",
- "generatedAt": "2026-12-09T03:51:55+05:30",
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T03:47:08+05:30",
  "stories": [
   {
-   "id": "2026-12-09-x1",
+   "id": "2026-12-10-x1",
    "section": "india",
-   "source": "The Hindu",
-   "kicker": "Energy",
-   "emoji": "🛢️",
-   "stat": "6 months",
-   "statLabel": "temporary relaxation",
-   "headline": "India lets state refiners hire Chinese ships for Gulf oil and gas",
+   "source": "Al Jazeera",
+   "kicker": "Health",
+   "emoji": "🦇",
+   "stat": "400+",
+   "statLabel": "people quarantined",
+   "headline": "Telangana quarantines over 400 people after Nipah deaths",
    "body": [
-    "India will let state refiners charter Chinese and Hong Kong ships to import crude oil, LPG and LNG.",
-    "It lasts six months or until the Middle East crisis ends, easing 2020 rules on border countries."
+    "At least four people died of Nipah in Telangana's first outbreak, likely linked to contaminated palm toddy at a gathering in Jagtial district.",
+    "Residents are told to avoid fruit bitten by bats or other animals."
    ],
-   "joke": "Any ship in a storm.",
-   "vc": "More ships can keep fuel supplies steady.",
-   "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
-   "linkLabel": "The Hindu",
+   "joke": "",
+   "vc": "Nipah kills 40–75% of those infected, so fast tracing matters.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths",
+   "linkLabel": "Al Jazeera",
    "color": "#57534e",
-   "font": "finance"
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Polynesian_flying_fox_%28Pteropus_tonganus%29_in_flight_Taveuni.jpg/1280px-Polynesian_flying_fox_%28Pteropus_tonganus%29_in_flight_Taveuni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Charles J. Sharp / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Polynesian_flying_fox_(Pteropus_tonganus)_in_flight_Taveuni.jpg",
+    "license": "CC BY-SA 4.0"
+   }
   },
   {
-   "id": "2026-12-09-x2",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Scams",
-   "emoji": "🚨",
-   "stat": "New",
-   "statLabel": "WhatsApp scam alert",
-   "headline": "SEBI and Meta launch a WhatsApp alert against investment scams",
+   "id": "2026-12-10-x2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Spotify",
+   "emoji": "🎧",
+   "stat": "400",
+   "statLabel": "jobs cut",
+   "headline": "Spotify lays off 400 people, about 5% of staff",
    "body": [
-    "SEBI and Meta launched a 'Scam Alert' on WhatsApp that flags suspicious messages from unknown numbers.",
-    "It shows a warning before you reply, to fight fake trading tips and impersonation."
+    "Spotify is cutting 400 jobs and reshaping its leadership to move faster and lower costs.",
+    "It will close its Netherlands office and may affect 250 more roles next year."
    ],
-   "joke": "Your uncle's stock tips now come with a warning label.",
-   "vc": "Fewer scams protect small investors' savings.",
-   "url": "https://www.thehindu.com/business/markets/sebi-meta-roll-out-whatsapp-scam-alert-to-shield-investors/article71792384.ece",
-   "linkLabel": "The Hindu",
+   "joke": "Skip.",
+   "vc": "Even profitable tech firms are cutting staff.",
+   "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+   "linkLabel": "TechCrunch",
    "color": "#1e40af",
    "font": "finance",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "microsiervos / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
-    "license": "CC BY 2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Spotify_HQ.jpg/1280px-Spotify_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Erik Stattin / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Spotify_HQ.jpg",
+    "license": "CC BY-SA 2.0"
    }
   }
  ]
