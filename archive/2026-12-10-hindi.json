@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T03:47:08+05:30",
+ "levels": {
+  "basic": [
+   {
+    "hi": "Aaj Guruvaar hai.",
+    "en": "Today is Thursday."
+   },
+   {
+    "hi": "Kal Shukravaar hai.",
+    "en": "Tomorrow is Friday."
+   },
+   {
+    "hi": "Thand badh gayi hai.",
+    "en": "It has got colder."
+   },
+   {
+    "hi": "Sweater pehen lo.",
+    "en": "Wear a sweater."
+   },
+   {
+    "hi": "Woh neela wala kahan gaya?",
+    "en": "Where did the blue one go?"
+   },
+   {
+    "hi": "Almaari mein dekho.",
+    "en": "Look in the cupboard."
+   },
+   {
+    "hi": "Chai mein adrak daalo.",
+    "en": "Put ginger in the tea."
+   },
+   {
+    "hi": "Thodi kam cheeni.",
+    "en": "A little less sugar."
+   },
+   {
+    "hi": "Bus late hai.",
+    "en": "The bus is late."
+   },
+   {
+    "hi": "Auto le lete hain.",
+    "en": "Let's take an auto."
+   },
+   {
+    "hi": "Meter se chalo, bhaiya.",
+    "en": "Go by the meter, brother."
+   },
+   {
+    "hi": "Yahan rok do.",
+    "en": "Stop here."
+   },
+   {
+    "hi": "Khulle paise hain?",
+    "en": "Do you have change?"
+   },
+   {
+    "hi": "Sirf paanch sau ka note hai.",
+    "en": "I only have a five hundred note."
+   },
+   {
+    "hi": "UPI kar doon?",
+    "en": "Shall I pay by UPI?"
+   },
+   {
+    "hi": "Haan, scan karo.",
+    "en": "Yes, scan it."
+   },
+   {
+    "hi": "Mera phone kahan rakha?",
+    "en": "Where did I keep my phone?"
+   },
+   {
+    "hi": "Charger bhi chahiye.",
+    "en": "I need the charger too."
+   },
+   {
+    "hi": "Battery khatam ho gayi.",
+    "en": "The battery is dead."
+   },
+   {
+    "hi": "Main thak gaya hoon.",
+    "en": "I'm tired."
+   },
+   {
+    "hi": "Aaj jaldi letunga.",
+    "en": "I will lie down early today."
+   },
+   {
+    "hi": "Subah jaldi uthna hai.",
+    "en": "I have to wake up early."
+   },
+   {
+    "hi": "Alarm laga diya.",
+    "en": "I set the alarm."
+   },
+   {
+    "hi": "Kal subah baat karenge.",
+    "en": "We will talk tomorrow morning."
+   }
+  ],
+  "acha": [
+   {
+    "hi": "Office mein aaj kaun kaun aaya hai?",
+    "en": "Who all came to the office today?"
+   },
+   {
+    "hi": "Aadhe log toh ghar se kaam kar rahe hain.",
+    "en": "Half the people are working from home."
+   },
+   {
+    "hi": "Meeting teen baje shift ho gayi.",
+    "en": "The meeting moved to three o'clock."
+   },
+   {
+    "hi": "Mujhe kisi ne bataya hi nahi.",
+    "en": "Nobody even told me."
+   },
+   {
+    "hi": "Calendar invite check kar le.",
+    "en": "Check the calendar invite."
+   },
+   {
+    "hi": "Slide abhi tak taiyaar nahi hui.",
+    "en": "The slides aren't ready yet."
+   },
+   {
+    "hi": "Lunch ke baad bana dunga.",
+    "en": "I'll make them after lunch."
+   },
+   {
+    "hi": "Canteen mein aaj biryani hai.",
+    "en": "There's biryani in the canteen today."
+   },
+   {
+    "hi": "Line bahut lambi hogi.",
+    "en": "The line will be very long."
+   },
+   {
+    "hi": "Chal, pehle chalte hain.",
+    "en": "Come on, let's go first."
+   },
+   {
+    "hi": "Weekend ka kya plan hai?",
+    "en": "What's the plan for the weekend?"
+   },
+   {
+    "hi": "Shayad dosto ke saath trek par jaayein.",
+    "en": "Maybe we'll go on a trek with friends."
+   },
+   {
+    "hi": "Nandi Hills subah paanch baje nikalna padega.",
+    "en": "For Nandi Hills we'll have to leave at five in the morning."
+   },
+   {
+    "hi": "Itni subah? Rehne de bhai.",
+    "en": "That early? Forget it, bro."
+   },
+   {
+    "hi": "Sunrise dekhne ke liye utna toh banta hai.",
+    "en": "For the sunrise that much is worth it."
+   },
+   {
+    "hi": "Theek hai, par gaadi tu chalayega.",
+    "en": "Okay, but you'll drive."
+   },
+   {
+    "hi": "Maine naya phone order kiya hai.",
+    "en": "I've ordered a new phone."
+   },
+   {
+    "hi": "Kab tak aa jaayega?",
+    "en": "When will it arrive?"
+   },
+   {
+    "hi": "Kal sham tak delivery hai.",
+    "en": "Delivery is by tomorrow evening."
+   },
+   {
+    "hi": "Purane wale ka kya karega?",
+    "en": "What will you do with the old one?"
+   },
+   {
+    "hi": "Mummy ko de dunga.",
+    "en": "I'll give it to Mom."
+   },
+   {
+    "hi": "Unko WhatsApp sikhana padega phir se.",
+    "en": "I'll have to teach her WhatsApp again."
+   },
+   {
+    "hi": "Yeh kaam toh tera hi hai.",
+    "en": "That job is all yours."
+   },
+   {
+    "hi": "Chal, baad mein baat karte hain.",
+    "en": "Okay, let's talk later."
+   }
+  ],
+  "bahut": [
+   {
+    "hi": "Guruvaar ko dimaag already weekend mode mein chala jaata hai.",
+    "en": "On Thursday the mind already slips into weekend mode."
+   },
+   {
+    "hi": "Par boss ka dimaag abhi bhi Somvaar mein atka hai.",
+    "en": "But the boss's mind is still stuck on Monday."
+   },
+   {
+    "hi": "Unhone shaam chhe baje 'quick call' rakhi hai.",
+    "en": "He's set up a 'quick call' at six in the evening."
+   },
+   {
+    "hi": "Quick call kabhi quick hoti hai kya?",
+    "en": "Is a quick call ever quick?"
+   },
+   {
+    "hi": "Pichhli baar wali toh dedh ghante chali thi.",
+    "en": "The last one went on for an hour and a half."
+   },
+   {
+    "hi": "Main camera band karke khana kha lunga.",
+    "en": "I'll turn the camera off and eat."
+   },
+   {
+    "hi": "Mute karna mat bhoolna, pichhli baar sabne sun liya tha.",
+    "en": "Don't forget to mute, last time everyone heard."
+   },
+   {
+    "hi": "Woh mera sabse sharmnaak din tha.",
+    "en": "That was my most embarrassing day."
+   },
+   {
+    "hi": "Waise aaj kal sab AI se email likhwa rahe hain.",
+    "en": "By the way, these days everyone gets AI to write their emails."
+   },
+   {
+    "hi": "Phir doosri taraf AI hi unhe padh ke summary deta hai.",
+    "en": "Then on the other side AI reads them and gives a summary."
+   },
+   {
+    "hi": "Matlab insaan beech mein sirf send button dabata hai.",
+    "en": "So the human in the middle just presses send."
+   },
+   {
+    "hi": "Kuch saal mein woh bhi AI kar lega.",
+    "en": "In a few years AI will do that too."
+   },
+   {
+    "hi": "Tab hum kya karenge?",
+    "en": "Then what will we do?"
+   },
+   {
+    "hi": "Chai peeyenge aur shikayat karenge, jaise abhi karte hain.",
+    "en": "We'll drink tea and complain, like we do now."
+   },
+   {
+    "hi": "Bengaluru ka traffic toh koi AI theek nahi kar sakta.",
+    "en": "No AI can fix Bengaluru's traffic."
+   },
+   {
+    "hi": "Silk Board pe toh Google Maps bhi haar maan leta hai.",
+    "en": "At Silk Board even Google Maps gives up."
+   },
+   {
+    "hi": "Isliye main ab metro se aata hoon.",
+    "en": "That's why I come by metro now."
+   },
+   {
+    "hi": "Metro mein bhi itni bheed hai ki saans lena mushkil hai.",
+    "en": "Even the metro is so crowded it's hard to breathe."
+   },
+   {
+    "hi": "Kam se kam time pe toh pahunchta hai.",
+    "en": "At least it gets there on time."
+   },
+   {
+    "hi": "Chal, ab kaam pe dhyaan de, warna call pe pakda jaayega.",
+    "en": "Okay, focus on work now, or you'll get caught on the call."
+   },
+   {
+    "hi": "Haan haan, bas yeh reel khatam kar loon.",
+    "en": "Yes yes, let me just finish this reel."
+   },
+   {
+    "hi": "Yahi reel teen ghante pehle bhi dekh raha tha tu.",
+    "en": "You were watching this same reel three hours ago."
+   },
+   {
+    "hi": "Achhi cheez baar baar dekhni chahiye.",
+    "en": "Good things should be watched again and again."
+   },
+   {
+    "hi": "Tera kuch nahi ho sakta.",
+    "en": "There's no hope for you."
+   }
+  ]
+ }
+}

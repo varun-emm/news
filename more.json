@@ -1,57 +1,57 @@
 {
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T03:47:08+05:30",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T03:47:43+05:30",
  "stories": [
   {
-   "id": "2026-12-10-x1",
-   "section": "india",
+   "id": "2026-12-11-x1",
+   "section": "world",
    "source": "Al Jazeera",
-   "kicker": "Health",
-   "emoji": "🦇",
-   "stat": "400+",
-   "statLabel": "people quarantined",
-   "headline": "Telangana quarantines over 400 people after Nipah deaths",
+   "kicker": "Climate",
+   "emoji": "🌡️",
+   "stat": "2°C",
+   "statLabel": "above pre-industrial, first month ever",
+   "headline": "November was the first month ever more than 2°C hotter than pre-industrial times",
    "body": [
-    "At least four people died of Nipah in Telangana's first outbreak, likely linked to contaminated palm toddy at a gathering in Jagtial district.",
-    "Residents are told to avoid fruit bitten by bats or other animals."
+    "The EU's Copernicus service says November 2026 was the warmest month on record by a big margin.",
+    "There is over a 70% chance 2026 will match or beat 2024 as the hottest year."
    ],
    "joke": "",
-   "vc": "Nipah kills 40–75% of those infected, so fast tracing matters.",
-   "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths",
+   "vc": "Hotter years raise costs for farming, health and insurance.",
+   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
    "linkLabel": "Al Jazeera",
    "color": "#57534e",
    "font": "serious",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Polynesian_flying_fox_%28Pteropus_tonganus%29_in_flight_Taveuni.jpg/1280px-Polynesian_flying_fox_%28Pteropus_tonganus%29_in_flight_Taveuni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Charles J. Sharp / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Polynesian_flying_fox_(Pteropus_tonganus)_in_flight_Taveuni.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%2820260628_132637884%29_Berlin_heatwave_39_C.jpg/1280px-%2820260628_132637884%29_Berlin_heatwave_39_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Roy Zuo / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:(20260628_132637884)_Berlin_heatwave_39_C.jpg",
     "license": "CC BY-SA 4.0"
    }
   },
   {
-   "id": "2026-12-10-x2",
-   "section": "money",
-   "source": "TechCrunch",
-   "kicker": "Spotify",
-   "emoji": "🎧",
-   "stat": "400",
-   "statLabel": "jobs cut",
-   "headline": "Spotify lays off 400 people, about 5% of staff",
+   "id": "2026-12-11-x2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Oceans",
+   "emoji": "🌊",
+   "stat": "65%",
+   "statLabel": "of the ocean is 'high seas'",
+   "headline": "India ratifies the 'High Seas' Treaty",
    "body": [
-    "Spotify is cutting 400 jobs and reshaping its leadership to move faster and lower costs.",
-    "It will close its Netherlands office and may affect 250 more roles next year."
+    "The Union Cabinet ratified the treaty that governs ocean areas beyond any country's control.",
+    "It allows marine protected areas and sharing of benefits from sea life resources."
    ],
-   "joke": "Skip.",
-   "vc": "Even profitable tech firms are cutting staff.",
-   "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-   "linkLabel": "TechCrunch",
+   "joke": "Even the ocean is getting paperwork.",
+   "vc": "India gets a say in how distant ocean resources are used.",
+   "url": "https://www.thehindu.com/news/national/india-ratifies-high-seas-treaty-to-govern-marine-resources/article71800259.ece",
+   "linkLabel": "The Hindu",
    "color": "#1e40af",
-   "font": "finance",
+   "font": "news",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Spotify_HQ.jpg/1280px-Spotify_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Erik Stattin / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Spotify_HQ.jpg",
-    "license": "CC BY-SA 2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cloudscape_Over_the_Philippine_Sea.jpg/1280px-Cloudscape_Over_the_Philippine_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "NASA / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cloudscape_Over_the_Philippine_Sea.jpg",
+    "license": "Public domain"
    }
   }
  ]

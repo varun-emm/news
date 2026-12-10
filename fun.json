@@ -1,279 +1,237 @@
 {
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T03:47:08+05:30",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T03:47:43+05:30",
  "items": [
   {
-   "id": "2026-12-10-fw1",
+   "id": "2026-12-11-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "🛒",
-   "color": "#0f766e",
-   "headline": "You can now buy $60 Barneys sweaters at Costco",
-   "caption": "The famous New York department store now has a kiosk inside the big-box chain.",
+   "emoji": "🏃",
+   "color": "#0369a1",
+   "headline": "Nike revives Gyakusou, the running line that looked good off the track",
+   "caption": "The cult label with Undercover's Jun Takahashi first launched in 2010.",
    "body": [
-    "The stand sells Barneys New York cashmere sweaters and socks.",
-    "Barneys was founded in Manhattan in 1923 and was once a shopping spot for Warhol and JFK Jr.",
-    "Style lesson: a good cashmere crewneck is worth having, wherever you buy it."
+    "Takahashi, a keen runner, believed running gear should look as good as it performs.",
+    "Its technical fabrics could pass as everyday clothes, with unexpected colours.",
+    "How to wear it: a technical running jacket works over a sweatshirt on cold days."
    ],
-   "url": "https://www.gq.com/story/barneys-is-at-costco-now-12-8-2026",
+   "url": "https://www.gq.com/story/nike-gyakusou-jun-takahashi-revival-12-8-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b182e8cb3c2b8de8412e4f4/16:9/w_1280,c_limit/costco-barneys.jpg",
+    "url": "https://media.gq.com/photos/6b16d61c58d4572e115a9523/16:9/w_1280,c_limit/nike_1024.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/barneys-is-at-costco-now-12-8-2026",
+    "creditUrl": "https://www.gq.com/story/nike-gyakusou-jun-takahashi-revival-12-8-2026",
     "preview": true,
-    "bg": "#e2e2e2"
+    "bg": "#c7d9da"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-fw2",
+   "id": "2026-12-11-fw2",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "💎",
-   "color": "#b91c1c",
-   "headline": "Lewis Hamilton saves his flashiest watch for Abu Dhabi",
-   "caption": "Hamilton swapped his usual Richard Mille for a diamond-set RM 037.",
+   "emoji": "💚",
+   "color": "#047857",
+   "headline": "Robert Downey Jr's glowing green watch steals the 'Avengers' show",
+   "caption": "He wore a special Gerald Charles Masterlink at the 'Avengers: Doomsday' event in London.",
    "body": [
-    "His go-to has been the RM 74-02 Automatic Tourbillon.",
-    "In Abu Dhabi he wore an RM 037 in rose gold with a pavé diamond case on a yellow rubber strap.",
-    "Style lesson: a bright rubber strap makes even a dressy watch feel sporty."
+    "The green nods to Doctor Doom, his character in the film.",
+    "Gerald Charles shapes owe a debt to legendary designer Gerald Genta, and the dials are hand-hammered.",
+    "Style lesson: one bold coloured watch can be the whole outfit's statement."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/lewis-hamilton-richard-mille-8-12-2026",
+   "url": "https://www.gq-magazine.co.uk/article/robert-downey-jr-gerald-charles-watch-8-12-2026",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b16db5e1248f455aed43eb2/16:9/w_1280,c_limit/020-Lews-Hamilton.jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b17e2ec1e3ec84a5ba56121/16:9/w_1280,c_limit/022-RJR-watch.png",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/lewis-hamilton-richard-mille-8-12-2026",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/robert-downey-jr-gerald-charles-watch-8-12-2026",
     "preview": true,
-    "bg": "#fdfdfd"
+    "bg": "#020302"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-fw3",
+   "id": "2026-12-11-fw3",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🖤",
-   "color": "#1f2937",
-   "headline": "Olivia Rodrigo revives a 2001 Prada look first worn by Sarah Jessica Parker",
-   "caption": "The singer wore archival Prada from spring 2001 to a Variety brunch.",
+   "emoji": "🏁",
+   "color": "#57534e",
+   "headline": "Kim Kardashian wears Rick Owens to watch Lewis Hamilton in Abu Dhabi",
+   "caption": "She brought three of her children, all dressed in white, to the Yas Marina Circuit.",
    "body": [
-    "Her stylists sourced the embroidered black tube top and skirt from My Runway Archive.",
-    "Sarah Jessica Parker wore the same pieces to the SAG Awards in 2001.",
-    "Style lesson: vintage looks feel new when you add small modern touches."
+    "Kardashian wore a custom grey halter gown by Rick Owens.",
+    "Hamilton finished fifth in the season's final race.",
+    "Style lesson: a single-colour outfit looks calm and confident in a crowd."
    ],
-   "url": "https://www.vogue.com/article/olivia-rodrigo-2001-prada-variety-brunch-2026-12-06",
+   "url": "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b1584a0efca6b4a7a2e01c2/16:9/w_1280,c_limit/GettyImages-2307889667-1.jpg",
+    "url": "https://assets.vogue.com/photos/6b159e7612d51b9992c19ef6/16:9/w_1280,c_limit/GettyImages-2308515971.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/olivia-rodrigo-2001-prada-variety-brunch-2026-12-06",
+    "creditUrl": "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
     "preview": true,
-    "bg": "#a96767"
+    "bg": "#24272b"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-fw4",
+   "id": "2026-12-11-fw4",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🐆",
-   "color": "#a16207",
-   "headline": "Dakota Johnson takes the season's opera coat trend to the floor",
-   "caption": "She wore a floor-length leopard Valentino coat to present an award to Rosalía.",
+   "emoji": "🫒",
+   "color": "#4d7c0f",
+   "headline": "Hailey Bieber wears a draped olive Alaïa dress",
+   "caption": "Her slinky spring 2027 look gave the party-season thigh slit an artful twist.",
    "body": [
-    "The chenille coat used Valentino's archival leopard print in marigold and black.",
-    "It had chocolate-brown shearling cuffs.",
-    "How to wear it: one dramatic long coat can make a simple outfit look dressed up."
+    "The sleeveless dress had a high ruched neckline and a dramatically draped skirt.",
+    "Fabric was rolled and gathered at the hips to frame a high slit.",
+    "Style lesson: a high neckline balances a daring cut elsewhere."
    ],
-   "url": "https://www.vogue.com/article/dakota-johnson-does-the-viral-opera-coat-her-way-2026-12-06",
+   "url": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b1496dc2f6431c244d33b22/16:9/w_1280,c_limit/2307834485",
+    "url": "https://assets.vogue.com/photos/6b149459f173e848b49de1c4/16:9/w_1280,c_limit/2307860468",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/dakota-johnson-does-the-viral-opera-coat-her-way-2026-12-06",
+    "creditUrl": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
     "preview": true,
-    "bg": "#271707"
+    "bg": "#43251a"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-fw5",
+   "id": "2026-12-11-fw5",
    "type": "fashion",
    "source": "Esquire UK",
-   "emoji": "🎭",
-   "color": "#4c1d95",
-   "headline": "Mr Darcy's coat in Netflix's new 'Pride and Prejudice' began as curtains",
-   "caption": "Costume designer Charlotte Walter explains how she made a familiar story look new.",
+   "emoji": "🎬",
+   "color": "#9a3412",
+   "headline": "Ted Lasso's Toheeb Jimoh on the actor who inspired him",
+   "caption": "Jimoh found acting at 16 through a youth scheme at London's Young Vic.",
    "body": [
-    "Emma Corrin plays Elizabeth Bennet and Jack Lowden plays Mr Darcy in the six-part series.",
-    "Walter wanted the show to feel like 'a new production' through colour palettes for each character.",
-    "Style lesson: colour tells people who you are before you say a word."
+    "There he watched Colman Domingo on stage, and later told him so at the Emmys.",
+    "He has since built a career from Ted Lasso to Henry IV.",
+    "Style lesson: your heroes can shape your taste as much as your career."
    ],
-   "url": "https://www.esquire.com/uk/style/a74630882/pride-and-prejudice-costumes/",
+   "url": "https://www.esquire.com/uk/style/a74627678/toheeb-jimoh-interview/",
    "linkLabel": "Esquire UK",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/02aaa6b5-ea6c-4d79-9da9-ffd8161d37ae.jpg?crop=1.00xw:0.893xh;0,0.0116xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/ceaa2a08-79fd-46e4-90bc-6896fb86ed83.jpg?crop=1.00xw:0.335xh;0,0.186xh&resize=1200:*",
     "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74630882/pride-and-prejudice-costumes/",
+    "creditUrl": "https://www.esquire.com/uk/style/a74627678/toheeb-jimoh-interview/",
     "preview": true,
-    "bg": "#46544c"
+    "bg": "#002828"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-fw6",
+   "id": "2026-12-11-fw6",
    "type": "fashion",
-   "source": "Esquire UK",
-   "emoji": "🌸",
-   "color": "#831843",
-   "headline": "Balenciaga launches three rich new perfumes",
-   "caption": "Les Extraits are Vanilla XXL, Pink Oud and Amber Crush.",
+   "source": "Esquire",
+   "emoji": "🏆",
+   "color": "#854d0e",
+   "headline": "Stephen Graham keeps winning awards wearing the same Rolex",
+   "caption": "The 'Adolescence' star's Rolex Daytona has been at the Emmys and the Golden Globes.",
    "body": [
-    "Esquire calls them among the richest, most memorable scents out right now.",
-    "They are inspired by founder Cristóbal Balenciaga's couture craft.",
-    "Style lesson: rich extraits last longer, so a little goes a long way."
+    "The Daytona was introduced in 1963 with racing drivers in mind.",
+    "Graham also buys his favourite Grenson shoes in several colours.",
+    "Style lesson: find what works, then wear it everywhere."
    ],
-   "url": "https://www.esquire.com/uk/style/a74610956/balenciaga-les-extraits/",
-   "linkLabel": "Esquire UK",
+   "url": "https://www.esquire.com/style/mens-accessories/a74632358/stephen-graham-rolex-daytona-awards-watch/",
+   "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/68d41445-7481-4a90-b4ad-8c6f565ddf9c.jpg?crop=1xw:0.8888888888888888xh;center,top&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74610956/balenciaga-les-extraits/",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/c9346588-39ad-4d3d-b2ed-d11f876d1518.jpeg?crop=1xw:0.75xh;0xw,0.041xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74632358/stephen-graham-rolex-daytona-awards-watch/",
     "preview": true,
-    "bg": "#1a1814"
+    "bg": "#583c38"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-fw7",
-   "type": "fashion",
-   "source": "Robb Report",
-   "emoji": "🔨",
-   "color": "#155e75",
-   "headline": "Collectibles auction house Goldin holds its first watch sale",
-   "caption": "The 'King of Collectibles' auction house offers 85 lots, with bidding open until December 9.",
-   "body": [
-    "Highlights include a Jacob & Co. watch with a working roulette wheel and a c. 1982 Rolex GMT-Master 'Pepsi'.",
-    "A Hublot 'Diego Maradona' comes with a signed Argentina jersey.",
-    "Style lesson: a watch with a story is worth more than one with just a logo."
-   ],
-   "url": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
-   "linkLabel": "Robb Report",
-   "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/goldin-gmt-rolex-pepsi.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
-    "preview": true,
-    "bg": "#f5f5f6"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-10-fw8",
+   "id": "2026-12-11-fw7",
    "type": "fashion",
    "source": "WWD",
-   "emoji": "🩳",
-   "color": "#166534",
-   "headline": "Orlebar Brown makes swim shorts inspired by a London hotel pool",
-   "caption": "The special Bulldog shorts come in green inspired by 45 Park Lane's spa mosaic.",
+   "emoji": "🤠",
+   "color": "#92400e",
+   "headline": "Western surf brand Seager hires big names to grow",
+   "caption": "Seager mixes surf, outdoors and cowboy style, and has hired ex-Converse marketing chief Rodney Rambo.",
    "body": [
-    "They have an embroidered '45' on the back pocket.",
-    "They go on sale only at the hotel from February 17.",
-    "How to wear it: tailored swim shorts work at the pool and with a linen shirt at lunch."
+    "Founders Elliott Shaw and Mattson Smith started in 2014 by putting in $250 each for T-shirts and hats.",
+    "It sells graphic tees, caps, hoodies and camo jackets.",
+    "How to wear it: a Western-style cap and graphic tee keeps weekend looks easy."
    ],
-   "url": "https://wwd.com/menswear-news/mens-lifestyle/orlebar-brown-new-bulldog-swim-shorts-45-park-lane-hotel-1239483884/",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/ORLEBAR-BROWN-BULLDOG-45-PARK-LANE-BAYLEAF-GREEN_283552_FRONT_OB-Resized.jpg?crop=0px%2C609px%2C2399px%2C1345px&resize=1000%2C563",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Seager.jpg?w=1000&h=563&crop=1",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-lifestyle/orlebar-brown-new-bulldog-swim-shorts-45-park-lane-hotel-1239483884/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
     "preview": true,
-    "bg": "#fbfaf5"
+    "bg": "#a8b4b5"
    },
    "embed": false
   },
   {
-   "id": "2026-12-10-f1",
+   "id": "2026-12-11-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🥚",
+   "emoji": "🌳",
    "color": "#15803d",
-   "headline": "A 14-year-old sells eggs to fund school supplies in Zimbabwe",
-   "caption": "Masimba Nathan Masenda, 14, of Fort Worth, turned his chicken coop into a school fund.",
+   "headline": "A fundraiser saves one of Lithuania's last old-growth oak forests",
+   "caption": "Activists bought the Balbieriškis forest, home to oaks aged 130–140 years.",
    "body": [
-    "The money from his egg sales goes to students in Zimbabwe."
+    "The Primeval Forests Fund led the campaign.",
+    "Only 0.009% of Lithuania's forests have trees older than 200 years."
    ],
-   "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
+   "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/chicken-coop-23441280253648vsmi-1.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-forest-in-Kaunas-Lithuania-credit-unsplash-e1796916476966.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
+    "creditUrl": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-10-f2",
+   "id": "2026-12-11-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🛟",
-   "color": "#0369a1",
-   "headline": "A man saves two women from the canal where he saved two men in 2024",
-   "caption": "Francisco Casas, 39, pulled a mother and daughter from the Canal de Las Pilas in Sonora, Mexico.",
-   "body": [
-    "Two years ago he rescued two men from the same canal."
-   ],
-   "url": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/",
-   "linkLabel": "GNN",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/canal-ditch-irrigation-credit-unsplash.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-10-f3",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🎸",
-   "color": "#7c3aed",
-   "headline": "Jelly Roll gives $500,000 to St. Jude in a young patient's name",
-   "caption": "The singer made the gift in honour of Faith, 17, who has Ewing sarcoma.",
-   "body": [
-    "The gift went to St. Jude in Faith's name."
-   ],
-   "url": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/",
-   "linkLabel": "GNN",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/workspaceartifactsimagine_images4c35cfb2-e8d1-4524-b122-6100eec0-2-1.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-10-f4",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "❤️",
+   "emoji": "🐘",
    "color": "#b45309",
-   "headline": "An Atlanta hospital is the first in the US to do 1,000 transplants in a year",
-   "caption": "Emory University Hospital reached the milestone with a kidney transplant.",
+   "headline": "Rangers rescue an elephant calf stuck in a rocky crack",
+   "caption": "The calf was wedged in a 1.2-metre crevice in Thailand while its herd called for help.",
    "body": [
-    "Jarquavis Goober was the 1,000th patient, operated on by Dr William Kitchens."
+    "Rangers at Phu Wua Wildlife Sanctuary freed her in about 30 minutes.",
+    "She was taken back to her mother."
    ],
-   "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+   "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Image-from-the-Department-of-National-Parks-Wildlife-and-Plant-Conservation-3.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+    "creditUrl": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-11-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏀",
+   "color": "#7c3aed",
+   "headline": "Michael Jordan gives $20 million to help former NBA players",
+   "caption": "The gift, called 'The Jordan Assist', goes to the NBA Players Legacy Fund.",
+   "body": [
+    "It adds health screenings and mental health support for retired players.",
+    "The fund has already helped about 500 former players."
+   ],
+   "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-10.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/",
     "preview": true
    },
    "embed": true
