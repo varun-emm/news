@@ -1,237 +1,258 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T03:47:43+05:30",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T03:45:49+05:30",
  "items": [
   {
-   "id": "2026-12-11-fw1",
+   "id": "2026-12-12-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "🏃",
-   "color": "#0369a1",
-   "headline": "Nike revives Gyakusou, the running line that looked good off the track",
-   "caption": "The cult label with Undercover's Jun Takahashi first launched in 2010.",
+   "emoji": "⛷️",
+   "color": "#1e40af",
+   "headline": "What to wear on a ski trip, on the slopes or in the lodge bar",
+   "caption": "GQ's guide covers everything from Big Sky runs to cider in the lodge.",
    "body": [
-    "Takahashi, a keen runner, believed running gear should look as good as it performs.",
-    "Its technical fabrics could pass as everyday clothes, with unexpected colours.",
-    "How to wear it: a technical running jacket works over a sweatshirt on cold days."
+    "For a casual ski-bum trip, GQ suggests a technical overshirt with some 'dirtbag charm'.",
+    "It works off-piste and later at the bar.",
+    "How to wear it: pack one technical layer that also looks good off the slopes."
    ],
-   "url": "https://www.gq.com/story/nike-gyakusou-jun-takahashi-revival-12-8-2026",
+   "url": "https://www.gq.com/story/ski-trip-fits-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b16d61c58d4572e115a9523/16:9/w_1280,c_limit/nike_1024.jpg",
+    "url": "https://media.gq.com/photos/6b11aa03d869d027c5391efb/16:9/w_1280,c_limit/1207-Ski-Trip-The-Invite-Lede.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/nike-gyakusou-jun-takahashi-revival-12-8-2026",
+    "creditUrl": "https://www.gq.com/story/ski-trip-fits-2026",
     "preview": true,
-    "bg": "#c7d9da"
+    "bg": "#f8f8f9"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-fw2",
+   "id": "2026-12-12-fw2",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "💚",
-   "color": "#047857",
-   "headline": "Robert Downey Jr's glowing green watch steals the 'Avengers' show",
-   "caption": "He wore a special Gerald Charles Masterlink at the 'Avengers: Doomsday' event in London.",
+   "emoji": "🕶️",
+   "color": "#18181b",
+   "headline": "Pep Guardiola's 'Gen Z' sunglasses at the Abu Dhabi Grand Prix",
+   "caption": "The football manager watched Max Verstappen win wearing Gentle Monster shades.",
    "body": [
-    "The green nods to Doctor Doom, his character in the film.",
-    "Gerald Charles shapes owe a debt to legendary designer Gerald Genta, and the dials are hand-hammered.",
-    "Style lesson: one bold coloured watch can be the whole outfit's statement."
+    "He paired them with a dark grey T-shirt and baggy khaki trousers.",
+    "GQ calls him the Premier League's best-dressed manager to date.",
+    "How to wear it: fun sunglasses lift the most basic tee and trousers."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/robert-downey-jr-gerald-charles-watch-8-12-2026",
+   "url": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b17e2ec1e3ec84a5ba56121/16:9/w_1280,c_limit/022-RJR-watch.png",
+    "url": "https://media.gq-magazine.co.uk/photos/6b16888b441f8f37115f54dd/16:9/w_1280,c_limit/2308525179",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/robert-downey-jr-gerald-charles-watch-8-12-2026",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
     "preview": true,
-    "bg": "#020302"
+    "bg": "#fde7d9"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-fw3",
+   "id": "2026-12-12-fw3",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🏁",
-   "color": "#57534e",
-   "headline": "Kim Kardashian wears Rick Owens to watch Lewis Hamilton in Abu Dhabi",
-   "caption": "She brought three of her children, all dressed in white, to the Yas Marina Circuit.",
+   "emoji": "🍝",
+   "color": "#1d4ed8",
+   "headline": "Meghan Markle lunches in Rome in a cropped Zara jacket",
+   "caption": "She ate at Pommidoro, a historic trattoria in Rome's San Lorenzo area.",
    "body": [
-    "Kardashian wore a custom grey halter gown by Rick Owens.",
-    "Hamilton finished fifth in the season's final race.",
-    "Style lesson: a single-colour outfit looks calm and confident in a crowd."
+    "Her navy double-breasted jacket was from Zara.",
+    "She stuck to her winter colour palette.",
+    "Style lesson: high-street pieces look polished in a tight colour scheme."
    ],
-   "url": "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
+   "url": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b159e7612d51b9992c19ef6/16:9/w_1280,c_limit/GettyImages-2308515971.jpg",
+    "url": "https://assets.vogue.com/photos/6b15531d7f9d44568d0ad26c/16:9/w_1280,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
+    "creditUrl": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
     "preview": true,
-    "bg": "#24272b"
+    "bg": "#dac6b7"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-fw4",
+   "id": "2026-12-12-fw4",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🫒",
-   "color": "#4d7c0f",
-   "headline": "Hailey Bieber wears a draped olive Alaïa dress",
-   "caption": "Her slinky spring 2027 look gave the party-season thigh slit an artful twist.",
+   "emoji": "🥤",
+   "color": "#0e7490",
+   "headline": "'The Body' stars dress down at an LA farmers market",
+   "caption": "Sofia Wylie, Bella Neuspiel and Kristina Bogic swapped costumes for baggy jeans and sunglasses.",
    "body": [
-    "The sleeveless dress had a high ruched neckline and a dramatically draped skirt.",
-    "Fabric was rolled and gathered at the hips to frame a high slit.",
-    "Style lesson: a high neckline balances a daring cut elsewhere."
+    "Wylie wore low-slung brown trousers with a thick leather belt and a cropped navy tee.",
+    "She added a denim jacket, outdoorsy shoes and sporty wraparound sunglasses.",
+    "How to wear it: a chunky belt makes baggy trousers look deliberate."
    ],
-   "url": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
+   "url": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b149459f173e848b49de1c4/16:9/w_1280,c_limit/2307860468",
+    "url": "https://assets.vogue.com/photos/6b16e04fc4ad0d4eb1f29406/16:9/w_1280,c_limit/BGUS_3755357_011.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
+    "creditUrl": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
     "preview": true,
-    "bg": "#43251a"
+    "bg": "#b6c6d8"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-fw5",
+   "id": "2026-12-12-fw5",
    "type": "fashion",
    "source": "Esquire UK",
-   "emoji": "🎬",
-   "color": "#9a3412",
-   "headline": "Ted Lasso's Toheeb Jimoh on the actor who inspired him",
-   "caption": "Jimoh found acting at 16 through a youth scheme at London's Young Vic.",
+   "emoji": "💈",
+   "color": "#0f172a",
+   "headline": "Every James Bond haircut, and how to ask your barber for one",
+   "caption": "With Robert Pattinson named the next Bond, Esquire looks at 007's hair.",
    "body": [
-    "There he watched Colman Domingo on stage, and later told him so at the Emmys.",
-    "He has since built a career from Ted Lasso to Henry IV.",
-    "Style lesson: your heroes can shape your taste as much as your career."
+    "Bond's hair has always been part of the uniform, from poker tables to plane jumps.",
+    "The guide explains exactly what to ask for in the chair.",
+    "Style lesson: a neat, classic cut ages better than a trend."
    ],
-   "url": "https://www.esquire.com/uk/style/a74627678/toheeb-jimoh-interview/",
+   "url": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
    "linkLabel": "Esquire UK",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/ceaa2a08-79fd-46e4-90bc-6896fb86ed83.jpg?crop=1.00xw:0.335xh;0,0.186xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/04c028ce-12c0-476a-8adb-a3187db7287f.jpeg?crop=1.00xw:0.763xh;0,0.0780xh&resize=1200:*",
     "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74627678/toheeb-jimoh-interview/",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
     "preview": true,
-    "bg": "#002828"
+    "bg": "#b4bac8"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-fw6",
+   "id": "2026-12-12-fw6",
    "type": "fashion",
-   "source": "Esquire",
-   "emoji": "🏆",
-   "color": "#854d0e",
-   "headline": "Stephen Graham keeps winning awards wearing the same Rolex",
-   "caption": "The 'Adolescence' star's Rolex Daytona has been at the Emmys and the Golden Globes.",
+   "source": "Robb Report",
+   "emoji": "💰",
+   "color": "#713f12",
+   "headline": "An $8.8 million F.P. Journe leads a record US watch auction",
+   "caption": "Phillips' two-day New York sale made $110 million, a US record.",
    "body": [
-    "The Daytona was introduced in 1963 with racing drivers in mind.",
-    "Graham also buys his favourite Grenson shoes in several colours.",
-    "Style lesson: find what works, then wear it everywhere."
+    "The top lot was a Souscription Tourbillon Souverain, F.P. Journe's first model from 1999.",
+    "All 24 Journe watches beat their high estimates, and 22 watches sold for over $1 million.",
+    "Style lesson: a watch's history can matter as much as its looks."
    ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74632358/stephen-graham-rolex-daytona-awards-watch/",
-   "linkLabel": "Esquire",
+   "url": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
+   "linkLabel": "Robb Report",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/c9346588-39ad-4d3d-b2ed-d11f876d1518.jpeg?crop=1xw:0.75xh;0xw,0.041xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74632358/stephen-graham-rolex-daytona-awards-watch/",
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/Phillips-New-York-Saleroom.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
     "preview": true,
-    "bg": "#583c38"
+    "bg": "#030202"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-fw7",
+   "id": "2026-12-12-fw7",
    "type": "fashion",
    "source": "WWD",
-   "emoji": "🤠",
-   "color": "#92400e",
-   "headline": "Western surf brand Seager hires big names to grow",
-   "caption": "Seager mixes surf, outdoors and cowboy style, and has hired ex-Converse marketing chief Rodney Rambo.",
+   "emoji": "🏈",
+   "color": "#365314",
+   "headline": "Nike's Army-Navy uniform honours the 4th Infantry Division",
+   "caption": "The two teams meet for the 127th time at MetLife Stadium this Saturday.",
    "body": [
-    "Founders Elliott Shaw and Mattson Smith started in 2014 by putting in $250 each for T-shirts and hats.",
-    "It sells graphic tees, caps, hoodies and camo jackets.",
-    "How to wear it: a Western-style cap and graphic tee keeps weekend looks easy."
+    "Nike has made special Army uniforms for 11 years.",
+    "Designer Jason Cochran, who leads the Army uniform, is a Marine Corps veteran.",
+    "Style lesson: clothes that tell a real story mean more."
    ],
-   "url": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/Seager.jpg?w=1000&h=563&crop=1",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Nikes-uniform-for-the-2026-Army-Navy-game.jpg?w=1000&h=563&crop=1",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
     "preview": true,
-    "bg": "#a8b4b5"
+    "bg": "#080607"
    },
    "embed": false
   },
   {
-   "id": "2026-12-11-f1",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🌳",
-   "color": "#15803d",
-   "headline": "A fundraiser saves one of Lithuania's last old-growth oak forests",
-   "caption": "Activists bought the Balbieriškis forest, home to oaks aged 130–140 years.",
+   "id": "2026-12-12-fw8",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🧊",
+   "color": "#6d28d9",
+   "headline": "Rapper fakemink fronts Stone Island's colour-changing jacket",
+   "caption": "The 'luxury and dirty' rapper stars in Stone Island's new AW26/27 campaign.",
    "body": [
-    "The Primeval Forests Fund led the campaign.",
-    "Only 0.009% of Lithuania's forests have trees older than 200 years."
+    "He wears the 3-PHASE REACTIVE jacket, which shifts between three colours with temperature.",
+    "It builds on the brand's famous Ice Jacket.",
+    "How to wear it: let one tech-heavy jacket be the star over plain layers."
    ],
-   "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
-   "linkLabel": "GNN",
+   "url": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+   "linkLabel": "Dazed",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-forest-in-Kaunas-Lithuania-credit-unsplash-e1796916476966.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
-    "preview": true
+    "url": "https://images-prod.dazeddigital.com/1200/0-0-2400-1600/azure/dazed-prod/1460/0/1460932.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+    "preview": true,
+    "bg": "#fefefe"
    },
    "embed": true
   },
   {
-   "id": "2026-12-11-f2",
+   "id": "2026-12-12-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🐘",
+   "emoji": "🦬",
    "color": "#b45309",
-   "headline": "Rangers rescue an elephant calf stuck in a rocky crack",
-   "caption": "The calf was wedged in a 1.2-metre crevice in Thailand while its herd called for help.",
+   "headline": "Rescuers pull nine bison out of a sinking swamp",
+   "caption": "Nine European bison got stuck up to their horns in mud in western Poland.",
    "body": [
-    "Rangers at Phu Wua Wildlife Sanctuary freed her in about 30 minutes.",
-    "She was taken back to her mother."
+    "Firefighters, foresters and a nature group spent three hours winching them out one by one."
    ],
-   "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
+   "url": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Image-from-the-Department-of-National-Parks-Wildlife-and-Plant-Conservation-3.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-13.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
+    "creditUrl": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-11-f3",
+   "id": "2026-12-12-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏀",
+   "emoji": "🫘",
    "color": "#7c3aed",
-   "headline": "Michael Jordan gives $20 million to help former NBA players",
-   "caption": "The gift, called 'The Jordan Assist', goes to the NBA Players Legacy Fund.",
+   "headline": "One Facebook post leads to two kidney transplants",
+   "caption": "A Florida teacher with kidney disease shared her story, and a near-stranger from her school district got tested.",
    "body": [
-    "It adds health screenings and mental health support for retired players.",
-    "The fund has already helped about 500 former players."
+    "Through a paired exchange, two patients now get kidneys instead of one."
    ],
-   "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/",
+   "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-10.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-11.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/",
+    "creditUrl": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-12-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎵",
+   "color": "#0369a1",
+   "headline": "Streaming services crack down on fully AI-made music",
+   "caption": "Tidal found about 27 million fully AI-generated tracks, 6.3% of its catalogue.",
+   "body": [
+    "It is removing them and rejecting new ones, while still allowing AI-assisted music."
+   ],
+   "url": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/unsplash.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
     "preview": true
    },
    "embed": true

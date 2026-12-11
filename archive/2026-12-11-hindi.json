@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T03:47:43+05:30",
+ "levels": {
+  "basic": [
+   {
+    "hi": "Hafte ka aakhri din hai.",
+    "en": "It is the last working day of the week."
+   },
+   {
+    "hi": "Weekend aa gaya.",
+    "en": "The weekend is here."
+   },
+   {
+    "hi": "Aaj office jaldi chhodenge.",
+    "en": "We'll leave the office early today."
+   },
+   {
+    "hi": "Raat ko kya khaana hai?",
+    "en": "What's for dinner tonight?"
+   },
+   {
+    "hi": "Pizza mangwa lein?",
+    "en": "Shall we order pizza?"
+   },
+   {
+    "hi": "Nahi, ghar ka khaana.",
+    "en": "No, home food."
+   },
+   {
+    "hi": "Mummy ne kheer banayi.",
+    "en": "Mom made kheer."
+   },
+   {
+    "hi": "Wah, maza aa gaya.",
+    "en": "Wow, that's lovely."
+   },
+   {
+    "hi": "Ek katori aur do.",
+    "en": "Give me one more bowl."
+   },
+   {
+    "hi": "Kal kahin chalein?",
+    "en": "Shall we go somewhere tomorrow?"
+   },
+   {
+    "hi": "Mall chalte hain.",
+    "en": "Let's go to the mall."
+   },
+   {
+    "hi": "Bahut bheed hogi.",
+    "en": "It will be very crowded."
+   },
+   {
+    "hi": "Paas wale park chalo.",
+    "en": "Let's go to the nearby park."
+   },
+   {
+    "hi": "Subah daudne chalein?",
+    "en": "Shall we go running in the morning?"
+   },
+   {
+    "hi": "Saat baje theek hai.",
+    "en": "Seven o'clock is fine."
+   },
+   {
+    "hi": "Joote taiyaar rakhna.",
+    "en": "Keep your shoes ready."
+   },
+   {
+    "hi": "Aaj kapde dhone hain.",
+    "en": "I have to wash clothes today."
+   },
+   {
+    "hi": "Machine chala do.",
+    "en": "Start the machine."
+   },
+   {
+    "hi": "Dhoop nikli hai.",
+    "en": "The sun is out."
+   },
+   {
+    "hi": "Kapde chhat par daal do.",
+    "en": "Hang the clothes on the terrace."
+   },
+   {
+    "hi": "Nani ka phone aaya.",
+    "en": "Grandma called."
+   },
+   {
+    "hi": "Unse baat karo.",
+    "en": "Talk to her."
+   },
+   {
+    "hi": "Woh kab aa rahi hain?",
+    "en": "When is she coming?"
+   },
+   {
+    "hi": "Agle mahine.",
+    "en": "Next month."
+   }
+  ],
+  "acha": [
+   {
+    "hi": "Is weekend koi movie dekhne chalein?",
+    "en": "Shall we go see a movie this weekend?"
+   },
+   {
+    "hi": "Kaunsi lagi hai abhi theatre mein?",
+    "en": "Which one is playing in theatres now?"
+   },
+   {
+    "hi": "Ek nayi Kannada film aayi hai, sab tareef kar rahe hain.",
+    "en": "A new Kannada film has come out, everyone is praising it."
+   },
+   {
+    "hi": "Subtitles honge na? Meri Kannada kamzor hai.",
+    "en": "There will be subtitles, right? My Kannada is weak."
+   },
+   {
+    "hi": "Haan, English subtitles ke saath dikha rahe hain.",
+    "en": "Yes, they're showing it with English subtitles."
+   },
+   {
+    "hi": "Theek hai, tickets tu book kar le.",
+    "en": "Okay, you book the tickets."
+   },
+   {
+    "hi": "Kal raat kitni der tak jaage the?",
+    "en": "How late were you up last night?"
+   },
+   {
+    "hi": "Do baje tak series dekhta raha.",
+    "en": "I kept watching the series till two."
+   },
+   {
+    "hi": "Isliye aaj aankhen laal hain.",
+    "en": "That's why your eyes are red today."
+   },
+   {
+    "hi": "Aaj raat pakka jaldi so jaaunga.",
+    "en": "I'll definitely sleep early tonight."
+   },
+   {
+    "hi": "Tu yeh har Shukravaar bolta hai.",
+    "en": "You say this every Friday."
+   },
+   {
+    "hi": "Aur har Shukravaar jhooth nikalta hai.",
+    "en": "And every Friday it turns out to be a lie."
+   },
+   {
+    "hi": "Bhaiya, sabzi kitne ki di?",
+    "en": "Brother, how much did you sell the vegetables for?"
+   },
+   {
+    "hi": "Tamatar aaj sasta hai, chaalis rupaye kilo.",
+    "en": "Tomatoes are cheap today, forty rupees a kilo."
+   },
+   {
+    "hi": "Pichhle hafte toh assi tha.",
+    "en": "Last week it was eighty."
+   },
+   {
+    "hi": "Do kilo de do phir.",
+    "en": "Then give me two kilos."
+   },
+   {
+    "hi": "Thoda dhaniya muft mein daal dena.",
+    "en": "Throw in a little coriander for free."
+   },
+   {
+    "hi": "Aap har baar yahi bolti ho, didi.",
+    "en": "You say this every time, sister."
+   },
+   {
+    "hi": "Cricket ka score kya hua?",
+    "en": "What happened with the cricket score?"
+   },
+   {
+    "hi": "India ne pehle batting li, abhi tak teen wicket gire.",
+    "en": "India batted first, three wickets have fallen so far."
+   },
+   {
+    "hi": "Kohli khel raha hai abhi?",
+    "en": "Is Kohli still batting?"
+   },
+   {
+    "hi": "Haan, pachaas ke paas hai.",
+    "en": "Yes, he's close to fifty."
+   },
+   {
+    "hi": "Chal, highlights shaam ko dekhenge.",
+    "en": "Okay, we'll watch the highlights in the evening."
+   },
+   {
+    "hi": "Mujhe spoiler mat dena.",
+    "en": "Don't give me spoilers."
+   }
+  ],
+  "bahut": [
+   {
+    "hi": "Shukravaar ki shaam ka mood hi alag hota hai yaar.",
+    "en": "Friday evening has a whole different mood, man."
+   },
+   {
+    "hi": "Laptop band karte hi lagta hai jaise jail se chhoote.",
+    "en": "The moment you shut the laptop it feels like getting out of jail."
+   },
+   {
+    "hi": "Par phir Somvaar ko wahi jail, wahi kaidi.",
+    "en": "But then on Monday it's the same jail, same prisoners."
+   },
+   {
+    "hi": "Itna negative mat ho, weekend toh enjoy kar.",
+    "en": "Don't be so negative, at least enjoy the weekend."
+   },
+   {
+    "hi": "Plan yeh hai ki kuch plan hi nahi hai.",
+    "en": "The plan is that there is no plan."
+   },
+   {
+    "hi": "Sabse badhiya plan wahi hota hai.",
+    "en": "That's the best plan there is."
+   },
+   {
+    "hi": "Waise Indiranagar mein ek naya cafe khula hai.",
+    "en": "By the way, a new cafe has opened in Indiranagar."
+   },
+   {
+    "hi": "Wahan ki filter coffee ke liye log line laga rahe hain.",
+    "en": "People are queuing up for its filter coffee."
+   },
+   {
+    "hi": "Coffee ke liye line? Bengaluru waale bhi kamaal hain.",
+    "en": "A queue for coffee? Bengaluru people are something else."
+   },
+   {
+    "hi": "Arre, yahan coffee dharm hai, mazaak nahi.",
+    "en": "Hey, here coffee is a religion, not a joke."
+   },
+   {
+    "hi": "Theek hai, Shanivaar subah chalte hain, bheed se pehle.",
+    "en": "Okay, let's go Saturday morning, before the crowd."
+   },
+   {
+    "hi": "Subah ka matlab gyarah baje, saat nahi.",
+    "en": "Morning means eleven o'clock, not seven."
+   },
+   {
+    "hi": "Mujhe pata tha tu yahi kahega.",
+    "en": "I knew you'd say exactly that."
+   },
+   {
+    "hi": "Aur haan, is baar bill tu bharega.",
+    "en": "And yes, this time you're paying the bill."
+   },
+   {
+    "hi": "Pichhli baar maine diya tha, yaad hai na?",
+    "en": "I paid last time, remember?"
+   },
+   {
+    "hi": "Yaaddasht kamzor hai meri, umar ho gayi.",
+    "en": "My memory is weak, I'm getting old."
+   },
+   {
+    "hi": "Umar nahi, kanjoosi ho gayi hai tujhe.",
+    "en": "Not old age, you've become a miser."
+   },
+   {
+    "hi": "Chal, aadha aadha kar lenge, khush?",
+    "en": "Okay, we'll split it half and half, happy?"
+   },
+   {
+    "hi": "Bilkul, dosti mein hisaab saaf hona chahiye.",
+    "en": "Absolutely, in friendship accounts should be clear."
+   },
+   {
+    "hi": "Sunday ko ghar pe rishtedaar aa rahe hain.",
+    "en": "Relatives are coming home on Sunday."
+   },
+   {
+    "hi": "Phir toh shaadi kab karoge waala sawaal aayega.",
+    "en": "Then the 'when will you get married' question will come."
+   },
+   {
+    "hi": "Main us din bimaar padne ka natak karunga.",
+    "en": "I'll pretend to be sick that day."
+   },
+   {
+    "hi": "Woh bhi pakad lenge, unka experience zyada hai.",
+    "en": "They'll catch that too, they have more experience."
+   },
+   {
+    "hi": "Tera weekend toh shuru hone se pehle hi khatam.",
+    "en": "Your weekend is over before it even began."
+   }
+  ]
+ }
+}

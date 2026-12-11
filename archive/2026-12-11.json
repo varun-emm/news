@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T03:47:43+05:30",
+ "stories": [
+  {
+   "id": "2026-12-11-h1",
+   "section": "health",
+   "source": "BioSpectrum",
+   "kicker": "Uttar Pradesh",
+   "emoji": "🎗️",
+   "stat": "50",
+   "statLabel": "cancer beds",
+   "headline": "Ujala Cygnus buys a cancer hospital in Moradabad",
+   "body": [
+    "Ujala Cygnus Hospitals has bought Crest Galaxy Cancer Institute on Moradabad's Kanth Road, now renamed Ujala Cygnus Cancer Hospital.",
+    "The 50-bed hospital adds radiation treatment with a LINAC machine, so medical, surgical and radiation cancer care sit under one roof.",
+    "The group also plans to add PET-CT scans."
+   ],
+   "joke": "A new name on the door, and a big new machine inside.",
+   "vc": "Patients in western Uttar Pradesh may no longer need to travel to Delhi for cancer care.",
+   "url": "https://www.biospectrumindia.com/news/101/28985/ujala-cygnus-hospitals-acquires-crest-galaxy-cancer-institute-in-moradabad.html",
+   "linkLabel": "BioSpectrum",
+   "color": "#0369a1",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Moradabad_Junction_railway_station_Platform_4-5.jpg/1280px-Moradabad_Junction_railway_station_Platform_4-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ravi Dwivedi / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Moradabad_Junction_railway_station_Platform_4-5.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-h2",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Delhi",
+   "emoji": "❤️",
+   "stat": "1st",
+   "statLabel": "angiography at new cath lab",
+   "headline": "Guru Harkishan Hospital opens a heart cath lab in Delhi",
+   "body": [
+    "Guru Harkishan Hospital, in Delhi's Gurdwara Bala Sahib complex, did its first angiography at a newly opened cath lab.",
+    "Angiography uses X-rays and dye to look for blockages in heart arteries.",
+    "Hindalco, part of the Aditya Birla Group, set up the facility, which the Delhi Sikh Gurdwara Management Committee inaugurated."
+   ],
+   "joke": "The heart of the gurdwara gets a heart lab.",
+   "vc": "Corporate-funded hospital upgrades bring advanced heart tests to more patients.",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/guru-harkishan-hospital-performs-first-angiography-at-newly-set-up-cath-lab-185080",
+   "linkLabel": "Medical Dialogues",
+   "color": "#115e59",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-11-h3",
+   "section": "health",
+   "source": "Pragativadi",
+   "kicker": "Odisha",
+   "emoji": "🏗️",
+   "stat": "100 → 150",
+   "statLabel": "planned beds",
+   "headline": "Odisha pushes the Centre to speed up a 100-bed ESI hospital in Paradip",
+   "body": [
+    "Odisha minister Sampad Chandra Swain asked Union Labour Minister Mansukh Mandaviya to speed up the long-delayed ESI hospital in Paradip.",
+    "It is planned with 100 beds at first, expandable to 150.",
+    "Mandaviya said the work would be treated as a priority and sped up."
+   ],
+   "joke": "Long-awaited, now officially 'priority'.",
+   "vc": "Thousands of industrial workers and their families in Paradip would get insured care nearby.",
+   "url": "https://pragativadi.com/odisha-minister-urges-centre-to-fast-track-100-bed-esi-hospital-in-paradip/",
+   "linkLabel": "Pragativadi",
+   "color": "#1e3a8a",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Paradip_Port_Authority_Administrative_Building.jpg/1280px-Paradip_Port_Authority_Administrative_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Subrat 7775 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Paradip_Port_Authority_Administrative_Building.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-m1",
+   "section": "money",
+   "source": "FT Unhedged",
+   "kicker": "2026 review",
+   "emoji": "🎙️",
+   "stat": "2026",
+   "statLabel": "the year in markets",
+   "headline": "Unhedged Live looks back at a wild year in markets",
+   "body": [
+    "In a live show at the FT's Global Boardroom, Katie Martin and Rob Armstrong review 2026's surprises.",
+    "They cover Fed chair Kevin Warsh turning out to be a hawk, oil shrugging off the closing of the Strait of Hormuz, and Nvidia's governance troubles.",
+    "The aim: better predictions for 2027."
+   ],
+   "joke": "Hindsight: the only 100% accurate market forecast.",
+   "vc": "Knowing what surprised experts this year helps you doubt confident forecasts next year.",
+   "url": "https://shows.acast.com/unhedged/episodes/unhedged-live-lessons-from-2026",
+   "linkLabel": "Unhedged",
+   "color": "#065f46",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/View_of_the_Financial_Times_Building_from_the_South_Bank_-_geograph.org.uk_-_5146909.jpg/1280px-View_of_the_Financial_Times_Building_from_the_South_Bank_-_geograph.org.uk_-_5146909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Robert Lamb / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Financial_Times_Building_from_the_South_Bank_-_geograph.org.uk_-_5146909.jpg",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-11-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Rogo",
+   "emoji": "🏦",
+   "stat": "$3.75B",
+   "statLabel": "valuation",
+   "headline": "AI tool for bankers Rogo hits a $3.75B valuation",
+   "body": [
+    "Rogo, which makes AI analysis tools for investment banks, raised $400M at a $3.75 billion valuation, co-led by Bessemer and General Catalyst.",
+    "It was valued at about $2 billion in April.",
+    "It says it has passed $100M in yearly revenue, and 29 of the world's top 30 banks are customers. (TechCrunch's report, standing in for Axios.)"
+   ],
+   "joke": "The junior analyst's spreadsheet just got automated.",
+   "vc": "Banks paying for AI shows the tools are making real money, not just hype.",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "linkLabel": "TechCrunch",
+   "color": "#b91c1c",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arild Vågen / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Conduct",
+   "emoji": "🧩",
+   "stat": "4.5x",
+   "statLabel": "valuation jump in 6 months",
+   "headline": "Ex-Palantir founders' startup Conduct is now worth $1.35B",
+   "body": [
+    "Conduct raised $100M led by Iconiq at a $1.35 billion valuation, up from $300M less than six months ago.",
+    "Founded in London in 2024, it uses AI to help big companies work out what to change in old software.",
+    "Its CEO says writing code is only 10–20% of the work. (TechCrunch's report, standing in for StrictlyVC.)"
+   ],
+   "joke": "The hard part of coding was never the coding.",
+   "vc": "Old company software is a huge, slow market that AI investors now want a piece of.",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "linkLabel": "TechCrunch",
+   "color": "#6d28d9",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-11-m4",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "Apple",
+   "emoji": "🍎",
+   "stat": "Agents",
+   "statLabel": "Apple's blind spot",
+   "headline": "Stratechery: is Apple too focused on apps for the AI agent era?",
+   "body": [
+    "Ben Thompson interviews Bloomberg's Mark Gurman about covering Apple.",
+    "They discuss Apple's caution and why its focus on apps may make it miss the shift to AI agents.",
+    "They also talk about the big job ahead for John Ternus."
+   ],
+   "joke": "There's an app for that. Maybe not for long.",
+   "vc": "If AI agents replace apps, Apple's App Store income is at risk.",
+   "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+   "linkLabel": "Stratechery",
+   "color": "#15803d",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-m5",
+   "section": "money",
+   "source": "Al Jazeera",
+   "kicker": "US economy",
+   "emoji": "🛒",
+   "stat": "3.8% → 3.7%",
+   "statLabel": "US inflation",
+   "headline": "US inflation eases a little to 3.7%, but stays high",
+   "body": [
+    "US consumer prices rose 3.7% in November from a year earlier, down from 3.8% in October.",
+    "Energy prices fell 4.6% in the month as oil and gas got cheaper.",
+    "Inflation is still far above the Fed's 2% target, a day after it raised rates. (Al Jazeera's report, standing in for the Economist.)"
+   ],
+   "joke": "Down a whisker. Pop the cheapest champagne.",
+   "vc": "Sticky US inflation means rates may stay high, which affects money flows into India.",
+   "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
+   "linkLabel": "Al Jazeera",
+   "color": "#a16207",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_interior_of_a_Smith%27s_supermarket_in_Las_Vegas%2C_Nevada.jpg/1280px-The_interior_of_a_Smith%27s_supermarket_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Harrison Keely / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_a_Smith%27s_supermarket_in_Las_Vegas,_Nevada.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-w1",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Israel",
+   "emoji": "🗳️",
+   "stat": "58–50",
+   "statLabel": "confidence vote",
+   "headline": "Israel approves Eisenkot's government, ending the Netanyahu era",
+   "body": [
+    "Israel's parliament approved a new government led by former army chief Gadi Eisenkot by 58 votes to 50.",
+    "Benjamin Netanyahu, prime minister for 19 of the last 30 years, becomes opposition leader, and far-right ministers lose their posts.",
+    "The coalition joins six parties, though Eisenkot's party won only 21 of 120 seats."
+   ],
+   "joke": "Six parties, one thin majority, what could go wrong?",
+   "vc": "A new Israeli government could change the course of the region's wars.",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+   "linkLabel": "NPR",
+   "color": "#1e40af",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/1280px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Clema12 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Canada",
+   "emoji": "🕵️",
+   "stat": "1st",
+   "statLabel": "foreign spy service",
+   "headline": "Canada will launch its own foreign spy service",
+   "body": [
+    "Prime Minister Mark Carney says Canada will create a foreign intelligence service.",
+    "Canada is the only G7 country without one; its current agency mainly tracks threats at home.",
+    "Carney said recruiting and deploying officers abroad is now in place."
+   ],
+   "joke": "Licence to spy, eh.",
+   "vc": "Better intelligence on trade and diplomacy could help Canada in tough deals with the US.",
+   "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service",
+   "linkLabel": "Al Jazeera",
+   "color": "#166534",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Reuni%C3%B3n_bilateral_-_Guido_Sandleris_y_Mark_Carney_%2844303351270%29.jpg/1280px-Reuni%C3%B3n_bilateral_-_Guido_Sandleris_y_Mark_Carney_%2844303351270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G20 Argentina / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_bilateral_-_Guido_Sandleris_y_Mark_Carney_(44303351270).jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-11-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Russia",
+   "emoji": "🎤",
+   "stat": "~4 hours",
+   "statLabel": "year-end press conference",
+   "headline": "Putin says Russia aims to take all of Donetsk by spring",
+   "body": [
+    "In his yearly televised news conference, Vladimir Putin claimed Russia is advancing in Ukraine's Donetsk region.",
+    "He set spring as a target for full control.",
+    "He gave no timeline for ending the war and did not mention the US-led peace talks."
+   ],
+   "joke": "",
+   "vc": "A longer war keeps energy and grain markets on edge.",
+   "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+   "linkLabel": "Al Jazeera",
+   "color": "#334155",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Putin_at_Russian_Chapel%2C_Vr%C5%A1i%C4%8D.jpg/1280px-Putin_at_Russian_Chapel%2C_Vr%C5%A1i%C4%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Russian President’s official website / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Putin_at_Russian_Chapel,_Vr%C5%A1i%C4%8D.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-i1",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Telecom",
+   "emoji": "📱",
+   "stat": "Jan 1",
+   "statLabel": "rule that's now dropped",
+   "headline": "Government drops the rule tying WhatsApp to your SIM card",
+   "body": [
+    "The Centre has withdrawn its SIM binding rule, which would have locked messaging accounts to the phone with the user's active SIM from January 1.",
+    "Apps must instead follow a 'graded' approach, like warning users about suspicious accounts.",
+    "Indians lost ₹22,495 crore to cyber fraud in 2025."
+   ],
+   "joke": "Your WhatsApp Web lives to see another day.",
+   "vc": "Dropping the rule spares millions who use one account on several devices.",
+   "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/",
+   "linkLabel": "Inc42",
+   "color": "#9f1239",
+   "font": "tech",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "microsiervos / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-11-i2",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Markets",
+   "emoji": "📈",
+   "stat": "₹2,313 cr",
+   "statLabel": "Groww shares sold",
+   "headline": "Peak XV sells ₹2,313 crore of Groww shares",
+   "body": [
+    "Peak XV Partners sold 10 crore Groww shares at ₹231.30 each in block deals.",
+    "That is about 10% of its holding; it remains Groww's biggest institutional shareholder.",
+    "HDFC Mutual Fund was the top buyer, with Goldman Sachs and Norway's wealth fund also buying."
+   ],
+   "joke": "Early investors cashing in: the startup dream, realised.",
+   "vc": "Big funds buying shows confidence in India's listed startups.",
+   "url": "https://inc42.com/buzz/peak-xv-partners-sells-groww-shares-worth-%e2%82%b92313-cr/",
+   "linkLabel": "Inc42",
+   "color": "#7c2d12",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1280px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Niyantha Shekhar / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-11-i3",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🗳️",
+   "stat": "Dec 13",
+   "statLabel": "deadline for ECI's answer",
+   "headline": "Supreme Court pushes for Bengaluru's long-delayed civic polls",
+   "body": [
+    "The Supreme Court asked the Election Commission to share Bengaluru's revised voter list with Karnataka's poll body.",
+    "That would let the long-overdue city elections go ahead.",
+    "A bench led by Chief Justice Surya Kant wants an answer by December 13."
+   ],
+   "joke": "Bengaluru: great at waiting in traffic, and for elections.",
+   "vc": "Elected councillors would answer for roads, water and garbage in the city.",
+   "url": "https://www.thehindu.com/news/national/supreme-court-asks-eci-to-share-revised-voter-list-for-conducting-bengaluru-civic-polls/article71800971.ece",
+   "linkLabel": "The Hindu",
+   "color": "#be185d",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_photo_of_a_city_scene_in_Bengaluru.jpg/1280px-A_photo_of_a_city_scene_in_Bengaluru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Matthew T Rader / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:A_photo_of_a_city_scene_in_Bengaluru.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-a1",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Space",
+   "emoji": "🪐",
+   "stat": "700–900 km",
+   "statLabel": "wide, about ⅓ of Pluto",
+   "headline": "AI helps a researcher find a possible new dwarf planet",
+   "body": [
+    "A researcher used Anthropic's Claude to find a dwarf planet candidate in public telescope data in under five hours.",
+    "Claude wrote code that stacked images along up to 25,000 possible paths to reveal a faint moving object, later confirmed in other archives.",
+    "An MIT team found the same object on its own."
+   ],
+   "joke": "Pluto, meet your new AI-discovered cousin.",
+   "vc": "AI that mines old data could make space research faster and cheaper.",
+   "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "linkLabel": "The Decoder",
+   "color": "#4338ca",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg/1280px-Pluto-01_Stern_03_Pluto_Color_TXT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "NASA / Johns Hopkins University Applied Physics Laboratory / / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-11-a2",
+   "section": "ai",
+   "source": "The Verge",
+   "kicker": "Google",
+   "emoji": "🎧",
+   "stat": "8 hours",
+   "statLabel": "of audio in one go",
+   "headline": "Google launches new Gemini models for transcribing speech",
+   "body": [
+    "Google released Gemini Transcribe 1 and Gemini Transcribe Live 1, built into the Gemini app.",
+    "Transcribe 1 handles up to 8 hours of audio with word-level timestamps and is about 30% faster than its predecessor.",
+    "The Live model is tuned for phone calls and voice agents; users can add up to 1,000 custom terms."
+   ],
+   "joke": "Finally, someone to take the meeting notes.",
+   "vc": "Cheaper, more accurate transcription powers call centres and captioning.",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "linkLabel": "The Verge",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-11-a3",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Robotics",
+   "emoji": "🦾",
+   "stat": "$30M",
+   "statLabel": "pre-seed round",
+   "headline": "New lab World Mechanics wants to see inside robot brains",
+   "body": [
+    "World Mechanics launched with $30M led by a16z to study how AI models that control robots actually 'think'.",
+    "This kind of research, called interpretability, has mostly focused on chatbots.",
+    "Its founders previously worked at Meta AI and Anthropic."
+   ],
+   "joke": "Before the robot lifts your box, it explains itself.",
+   "vc": "Understanding robot AI is key to proving machines are safe to deploy.",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "linkLabel": "TechCrunch",
+   "color": "#b45309",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg/1280px-KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Oleg Yunakov / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-11-r1",
+   "section": "f1",
+   "source": "Autosport",
+   "kicker": "Engines",
+   "emoji": "🔊",
+   "stat": "V8",
+   "statLabel": "back in 2030",
+   "headline": "F1 officially brings back V8 engines from 2030",
+   "body": [
+    "The FIA's World Motor Sport Council approved F1's switch to V8 engines in 2030, a year earlier than planned.",
+    "They will be 2.1-litre turbocharged V8s on sustainable fuel, with about 100 kW of electric power plus a 100 kW overtake boost.",
+    "Many technical details are still to be settled."
+   ],
+   "joke": "Earplugs back on the shopping list.",
+   "vc": "Simpler, cheaper engines could attract new carmakers to F1.",
+   "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/",
+   "linkLabel": "Autosport",
+   "color": "#1d4ed8",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cosworth_V8_F1_engine_Brabham_BT49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Tom from Oud Turnhout, Belgium / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cosworth_V8_F1_engine_Brabham_BT49.jpg",
+    "license": "CC BY-SA 2.0"
+   }
+  }
+ ]
+}

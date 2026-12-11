@@ -1,58 +1,26 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T03:47:43+05:30",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T03:45:49+05:30",
  "stories": [
   {
-   "id": "2026-12-11-x1",
+   "id": "2026-12-12-x1",
    "section": "world",
    "source": "Al Jazeera",
-   "kicker": "Climate",
-   "emoji": "🌡️",
-   "stat": "2°C",
-   "statLabel": "above pre-industrial, first month ever",
-   "headline": "November was the first month ever more than 2°C hotter than pre-industrial times",
+   "kicker": "Haiti",
+   "emoji": "🏚️",
+   "stat": "Dec 2",
+   "statLabel": "offensive began",
+   "headline": "Residents trapped as Haiti's forces battle gangs in Carrefour",
    "body": [
-    "The EU's Copernicus service says November 2026 was the warmest month on record by a big margin.",
-    "There is over a 70% chance 2026 will match or beat 2024 as the hottest year."
+    "Hundreds of people are trying to flee Carrefour, on the edge of Port-au-Prince, as troops and police fight armed gangs.",
+    "The UN says civilians are struggling to escape and supplies are running low."
    ],
    "joke": "",
-   "vc": "Hotter years raise costs for farming, health and insurance.",
-   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
+   "vc": "Gang violence keeps Haiti's economy and aid routes cut off.",
+   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
    "linkLabel": "Al Jazeera",
    "color": "#57534e",
-   "font": "serious",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%2820260628_132637884%29_Berlin_heatwave_39_C.jpg/1280px-%2820260628_132637884%29_Berlin_heatwave_39_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Roy Zuo / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:(20260628_132637884)_Berlin_heatwave_39_C.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-11-x2",
-   "section": "india",
-   "source": "The Hindu",
-   "kicker": "Oceans",
-   "emoji": "🌊",
-   "stat": "65%",
-   "statLabel": "of the ocean is 'high seas'",
-   "headline": "India ratifies the 'High Seas' Treaty",
-   "body": [
-    "The Union Cabinet ratified the treaty that governs ocean areas beyond any country's control.",
-    "It allows marine protected areas and sharing of benefits from sea life resources."
-   ],
-   "joke": "Even the ocean is getting paperwork.",
-   "vc": "India gets a say in how distant ocean resources are used.",
-   "url": "https://www.thehindu.com/news/national/india-ratifies-high-seas-treaty-to-govern-marine-resources/article71800259.ece",
-   "linkLabel": "The Hindu",
-   "color": "#1e40af",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cloudscape_Over_the_Philippine_Sea.jpg/1280px-Cloudscape_Over_the_Philippine_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "NASA / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cloudscape_Over_the_Philippine_Sea.jpg",
-    "license": "Public domain"
-   }
+   "font": "serious"
   }
  ]
 }
