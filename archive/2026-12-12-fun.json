@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T03:45:49+05:30",
+ "items": [
+  {
+   "id": "2026-12-12-fw1",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "⛷️",
+   "color": "#1e40af",
+   "headline": "What to wear on a ski trip, on the slopes or in the lodge bar",
+   "caption": "GQ's guide covers everything from Big Sky runs to cider in the lodge.",
+   "body": [
+    "For a casual ski-bum trip, GQ suggests a technical overshirt with some 'dirtbag charm'.",
+    "It works off-piste and later at the bar.",
+    "How to wear it: pack one technical layer that also looks good off the slopes."
+   ],
+   "url": "https://www.gq.com/story/ski-trip-fits-2026",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b11aa03d869d027c5391efb/16:9/w_1280,c_limit/1207-Ski-Trip-The-Invite-Lede.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/ski-trip-fits-2026",
+    "preview": true,
+    "bg": "#f8f8f9"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🕶️",
+   "color": "#18181b",
+   "headline": "Pep Guardiola's 'Gen Z' sunglasses at the Abu Dhabi Grand Prix",
+   "caption": "The football manager watched Max Verstappen win wearing Gentle Monster shades.",
+   "body": [
+    "He paired them with a dark grey T-shirt and baggy khaki trousers.",
+    "GQ calls him the Premier League's best-dressed manager to date.",
+    "How to wear it: fun sunglasses lift the most basic tee and trousers."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b16888b441f8f37115f54dd/16:9/w_1280,c_limit/2308525179",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
+    "preview": true,
+    "bg": "#fde7d9"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw3",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🍝",
+   "color": "#1d4ed8",
+   "headline": "Meghan Markle lunches in Rome in a cropped Zara jacket",
+   "caption": "She ate at Pommidoro, a historic trattoria in Rome's San Lorenzo area.",
+   "body": [
+    "Her navy double-breasted jacket was from Zara.",
+    "She stuck to her winter colour palette.",
+    "Style lesson: high-street pieces look polished in a tight colour scheme."
+   ],
+   "url": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b15531d7f9d44568d0ad26c/16:9/w_1280,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
+    "preview": true,
+    "bg": "#dac6b7"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw4",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🥤",
+   "color": "#0e7490",
+   "headline": "'The Body' stars dress down at an LA farmers market",
+   "caption": "Sofia Wylie, Bella Neuspiel and Kristina Bogic swapped costumes for baggy jeans and sunglasses.",
+   "body": [
+    "Wylie wore low-slung brown trousers with a thick leather belt and a cropped navy tee.",
+    "She added a denim jacket, outdoorsy shoes and sporty wraparound sunglasses.",
+    "How to wear it: a chunky belt makes baggy trousers look deliberate."
+   ],
+   "url": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b16e04fc4ad0d4eb1f29406/16:9/w_1280,c_limit/BGUS_3755357_011.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
+    "preview": true,
+    "bg": "#b6c6d8"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw5",
+   "type": "fashion",
+   "source": "Esquire UK",
+   "emoji": "💈",
+   "color": "#0f172a",
+   "headline": "Every James Bond haircut, and how to ask your barber for one",
+   "caption": "With Robert Pattinson named the next Bond, Esquire looks at 007's hair.",
+   "body": [
+    "Bond's hair has always been part of the uniform, from poker tables to plane jumps.",
+    "The guide explains exactly what to ask for in the chair.",
+    "Style lesson: a neat, classic cut ages better than a trend."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
+   "linkLabel": "Esquire UK",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/04c028ce-12c0-476a-8adb-a3187db7287f.jpeg?crop=1.00xw:0.763xh;0,0.0780xh&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
+    "preview": true,
+    "bg": "#b4bac8"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw6",
+   "type": "fashion",
+   "source": "Robb Report",
+   "emoji": "💰",
+   "color": "#713f12",
+   "headline": "An $8.8 million F.P. Journe leads a record US watch auction",
+   "caption": "Phillips' two-day New York sale made $110 million, a US record.",
+   "body": [
+    "The top lot was a Souscription Tourbillon Souverain, F.P. Journe's first model from 1999.",
+    "All 24 Journe watches beat their high estimates, and 22 watches sold for over $1 million.",
+    "Style lesson: a watch's history can matter as much as its looks."
+   ],
+   "url": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
+   "linkLabel": "Robb Report",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/Phillips-New-York-Saleroom.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
+    "preview": true,
+    "bg": "#030202"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw7",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "🏈",
+   "color": "#365314",
+   "headline": "Nike's Army-Navy uniform honours the 4th Infantry Division",
+   "caption": "The two teams meet for the 127th time at MetLife Stadium this Saturday.",
+   "body": [
+    "Nike has made special Army uniforms for 11 years.",
+    "Designer Jason Cochran, who leads the Army uniform, is a Marine Corps veteran.",
+    "Style lesson: clothes that tell a real story mean more."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Nikes-uniform-for-the-2026-Army-Navy-game.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
+    "preview": true,
+    "bg": "#080607"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-12-fw8",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🧊",
+   "color": "#6d28d9",
+   "headline": "Rapper fakemink fronts Stone Island's colour-changing jacket",
+   "caption": "The 'luxury and dirty' rapper stars in Stone Island's new AW26/27 campaign.",
+   "body": [
+    "He wears the 3-PHASE REACTIVE jacket, which shifts between three colours with temperature.",
+    "It builds on the brand's famous Ice Jacket.",
+    "How to wear it: let one tech-heavy jacket be the star over plain layers."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/0-0-2400-1600/azure/dazed-prod/1460/0/1460932.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+    "preview": true,
+    "bg": "#fefefe"
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-12-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🦬",
+   "color": "#b45309",
+   "headline": "Rescuers pull nine bison out of a sinking swamp",
+   "caption": "Nine European bison got stuck up to their horns in mud in western Poland.",
+   "body": [
+    "Firefighters, foresters and a nature group spent three hours winching them out one by one."
+   ],
+   "url": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-13.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-12-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🫘",
+   "color": "#7c3aed",
+   "headline": "One Facebook post leads to two kidney transplants",
+   "caption": "A Florida teacher with kidney disease shared her story, and a near-stranger from her school district got tested.",
+   "body": [
+    "Through a paired exchange, two patients now get kidneys instead of one."
+   ],
+   "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-11.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-12-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎵",
+   "color": "#0369a1",
+   "headline": "Streaming services crack down on fully AI-made music",
+   "caption": "Tidal found about 27 million fully AI-generated tracks, 6.3% of its catalogue.",
+   "body": [
+    "It is removing them and rejecting new ones, while still allowing AI-assisted music."
+   ],
+   "url": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/unsplash.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}

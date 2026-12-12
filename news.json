@@ -1,405 +1,108 @@
 {
- "date": "2026-12-12",
- "generatedAt": "2026-12-12T03:45:49+05:30",
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T03:45:29+05:30",
  "stories": [
   {
-   "id": "2026-12-12-h1",
+   "id": "2026-12-13-h1",
    "section": "health",
-   "source": "The Hindu",
-   "kicker": "Chennai",
+   "source": "Medical Buyer",
+   "kicker": "Karnataka",
    "emoji": "🏥",
-   "stat": "613",
-   "statLabel": "beds planned",
-   "headline": "Land found for a 613-bed government hospital in Chennai's Perambur",
+   "stat": "12 → 10",
+   "statLabel": "super-speciality done, cancer hospitals coming",
+   "headline": "Karnataka plans a super-speciality and cancer hospital in every district",
    "body": [
-    "Tamil Nadu has identified 5.68 acres in Perambur for a new government multi super-speciality hospital.",
-    "The 15-storey hospital will cost an estimated ₹574 crore and have 613 beds, plus parking for 474 cars.",
-    "Health Minister K.G. Arunraj inspected the site on Thursday."
+    "Medical Education Minister Sharan Prakash Patil says Karnataka will build a super-speciality hospital, cancer hospital and trauma centre in each district.",
+    "Twelve super-speciality hospitals are done and 10 cancer hospitals are in the pipeline.",
+    "Mysuru's cancer hospital, offering free treatment, should open within three months, with Mandya and Tumakuru soon after."
    ],
-   "joke": "North Chennai gets a 15-storey promise.",
-   "vc": "A big public hospital nearby saves north Chennai families long trips for specialist care.",
-   "url": "https://www.thehindu.com/news/cities/chennai/land-identified-for-proposed-perambur-multi-super-speciality-hospital/article71800096.ece",
-   "linkLabel": "The Hindu",
+   "joke": "Every district, every speciality: big promise.",
+   "vc": "Free cancer care close to home spares families long, costly trips to Bengaluru.",
+   "url": "https://medicalbuyer.co.in/karnataka-plans-to-establish-super-speciality-cancer-hospitals-in-each-district/",
+   "linkLabel": "Medical Buyer",
    "color": "#0369a1",
    "font": "news",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Entrance_Nameboard_at_%27Perambur_Railway_Station%27%2C_Perambur%2C_Chennai%2C_Tamil_Nadu%2C_India.jpg/1280px-Entrance_Nameboard_at_%27Perambur_Railway_Station%27%2C_Perambur%2C_Chennai%2C_Tamil_Nadu%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Helppublic / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Nameboard_at_%27Perambur_Railway_Station%27,_Perambur,_Chennai,_Tamil_Nadu,_India.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mysore_Medical_College.jpg/1280px-Mysore_Medical_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christopher J. Fynn / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Medical_College.jpg",
     "license": "CC BY-SA 4.0"
    }
   },
   {
-   "id": "2026-12-12-h2",
+   "id": "2026-12-13-h2",
    "section": "health",
-   "source": "Express Healthcare",
-   "kicker": "Bengaluru",
-   "emoji": "👁️",
-   "stat": "400 → 1,000",
-   "statLabel": "daily outpatients",
-   "headline": "Sankara Eye Hospital opens a ₹40 crore expansion in Bengaluru",
+   "source": "Sahi",
+   "kicker": "Uttar Pradesh",
+   "emoji": "🏗️",
+   "stat": "500",
+   "statLabel": "beds planned",
+   "headline": "Paras Healthcare gets land for a 500-bed hospital in Varanasi",
    "body": [
-    "Sankara Eye Hospital opened a new 50,000 sq ft facility at its Kundalahalli centre in Bengaluru, costing ₹40 crore.",
-    "It should raise daily outpatient capacity from 400 to up to 1,000.",
-    "It adds an eye research centre, a diagnostic lab and a 300-seat teaching centre."
+    "Paras Healthcare received approval for a 21,237 sq m plot in Varanasi's Vasundhara Colony from the Rail Land Development Authority.",
+    "It will build and run a 500-bed super-speciality hospital there on a 60-year lease.",
+    "The move expands its network across eastern Uttar Pradesh."
    ],
-   "joke": "More eyes on more eyes.",
-   "vc": "The hospital is known for free eye surgeries, so more capacity helps poorer patients most.",
-   "url": "https://www.expresshealthcare.in/news/sankara-eye-hospital-invest-rs-40-crore-in-new-bengaluru-facility/456202/",
-   "linkLabel": "Express Healthcare",
+   "joke": "Railway land, now on the health track.",
+   "vc": "Private chains are betting on fast-growing Tier-2 cities for new hospitals.",
+   "url": "https://sahi.com/news/paras-healthcare-gets-approval-for-21-237-sq-meters-land-in-varanasi-for-500-bed-hospital",
+   "linkLabel": "Sahi",
    "color": "#115e59",
    "font": "news",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sankara_Eye_Hospital_8-1-2010_4-51-27_PM.JPG/1280px-Sankara_Eye_Hospital_8-1-2010_4-51-27_PM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Amol.Gaitonde / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sankara_Eye_Hospital_8-1-2010_4-51-27_PM.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Varanasi_Munshi_Ghat3.jpg/1280px-Varanasi_Munshi_Ghat3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marcin Białek / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Varanasi_Munshi_Ghat3.jpg",
     "license": "CC BY-SA 3.0"
    }
   },
   {
-   "id": "2026-12-12-h3",
+   "id": "2026-12-13-h3",
    "section": "health",
-   "source": "BioSpectrum",
-   "kicker": "Hyderabad",
-   "emoji": "🔬",
-   "stat": "1,000–1,200+",
-   "statLabel": "beds planned",
-   "headline": "A ₹2,700 crore research hospital and university planned in Hyderabad",
+   "source": "ET HealthWorld",
+   "kicker": "Delhi",
+   "emoji": "🏢",
+   "stat": "10,000+",
+   "statLabel": "patients a day",
+   "headline": "AIIMS Delhi's new OPD block will handle over 10,000 patients a day",
    "body": [
-    "Global University Foundation signed an agreement with Telangana to build a research university and a super-speciality training hospital near Hyderabad's airport.",
-    "The hospital, planned in three phases, should grow to 1,000–1,200+ beds.",
-    "10% of beds are reserved for patients on government health schemes."
+    "AIIMS Delhi's new outpatient block, approved by the health ministry on November 16, is designed to handle more than 10,000 patients daily.",
+    "It will cover about 78,210 sq m.",
+    "The building will have three basement levels, a ground floor and nine upper floors."
    ],
-   "joke": "Hospital, university and lab, all in one airport drive.",
-   "vc": "The project is expected to create over 11,000 jobs.",
-   "url": "https://www.biospectrumindia.com/news/101/28997/global-university-foundation-to-build-rs-2700-cr-translational-research-ecosystem-in-hyderabad.html",
-   "linkLabel": "BioSpectrum",
+   "joke": "The queue finally gets a bigger room.",
+   "vc": "Faster outpatient care at India's busiest public hospital helps patients from across the country.",
+   "url": "https://health.economictimes.indiatimes.com/news/hospitals/new-aiims-opd-block-to-handle-10k-patients-daily/136640603",
+   "linkLabel": "ET HealthWorld",
    "color": "#1e3a8a",
    "font": "news",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/RGIA_26112021_2.jpg/1280px-RGIA_26112021_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Nikhil B / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:RGIA_26112021_2.jpg",
-    "license": "CC BY 3.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/All_India_Institute_of_Medical_Science_New_Delhi_during_COVID-19_pandemic_in_Delhi_IMG_20210316_092102.jpg/1280px-All_India_Institute_of_Medical_Science_New_Delhi_during_COVID-19_pandemic_in_Delhi_IMG_20210316_092102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sumita Roy Dutta / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:All_India_Institute_of_Medical_Science_New_Delhi_during_COVID-19_pandemic_in_Delhi_IMG_20210316_092102.jpg",
+    "license": "CC BY-SA 4.0"
    }
   },
   {
-   "id": "2026-12-12-m1",
-   "section": "money",
-   "source": "Al Jazeera",
-   "kicker": "Markets",
-   "emoji": "📉",
-   "stat": "-5.4%",
-   "statLabel": "South Korea's Kospi",
-   "headline": "Asian stocks plunge on AI and interest rate fears",
-   "body": [
-    "Asian markets tumbled on Friday, led by Taiwan's Taiex (-5.3%) and South Korea's Kospi (-5.4%).",
-    "Chipmakers SK Hynix, Samsung and TSMC fell 4.7–8.1%, and Japan's Nikkei dropped 3.8%.",
-    "Investors are worried about the AI boom and the US Fed's rate hikes. (Al Jazeera's report, standing in for Unhedged, which had no new episode.)"
-   ],
-   "joke": "The AI bubble talk is getting louder.",
-   "vc": "A chip sell-off can spill into Indian tech and market sentiment.",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-   "linkLabel": "Al Jazeera",
-   "color": "#065f46",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg/1280px-Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "玄史生 / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor,_Taipei_101_20160422.jpg",
-    "license": "CC0"
-   }
-  },
-  {
-   "id": "2026-12-12-m2",
+   "id": "2026-12-13-m1",
    "section": "money",
    "source": "TechCrunch",
-   "kicker": "Karman",
-   "emoji": "❄️",
-   "stat": "$1.6B",
-   "statLabel": "valuation",
-   "headline": "Rocket-tech heat pump startup Karman raises $320M to cool data centres",
-   "body": [
-    "Karman Industries raised $320M at a $1.6 billion valuation after switching from industrial heat to data centre cooling.",
-    "Its cooling unit uses rocket-style turbo machinery and can move 10 megawatts of heat.",
-    "Karman says one unit replaces five chillers, using 10% less power and 80% less space. (TechCrunch's report, standing in for Axios.)"
-   ],
-   "joke": "AI's hottest problem: literally heat.",
-   "vc": "Hotter, denser AI chips make cooling a big business.",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "linkLabel": "TechCrunch",
-   "color": "#b91c1c",
-   "font": "tech",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/139_Server_Room_01.jpg/1280px-139_Server_Room_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Indrajit Das / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "2026-12-12-m3",
-   "section": "money",
-   "source": "Inc42",
-   "kicker": "Raphe mPhibr",
-   "emoji": "🛩️",
-   "stat": "$2.25B",
-   "statLabel": "valuation",
-   "headline": "Drone maker Raphe mPhibr is India's first defence tech unicorn",
-   "body": [
-    "Raphe mPhibr raised ₹200 crore in a Series C round at a $2.25 billion valuation, making it India's 144th unicorn.",
-    "A year ago it was valued at about $900M.",
-    "The military drone maker will use the money to expand production and win long-term contracts. (Inc42's report, standing in for StrictlyVC.)"
-   ],
-   "joke": "Drones: India's newest billion-dollar flyers.",
-   "vc": "Investors now see Indian defence tech as a serious growth sector.",
-   "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-   "linkLabel": "Inc42",
-   "color": "#6d28d9",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Indian_army_Brig._Gen._RS_Yadav%2C_Indian_army_Maj._Gen._Anil_Malik%2C_and_U.S._Army_Col._James_Isenhower_watch_video_of_a_drone_flight.jpg/1280px-Indian_army_Brig._Gen._RS_Yadav%2C_Indian_army_Maj._Gen._Anil_Malik%2C_and_U.S._Army_Col._James_Isenhower_watch_video_of_a_drone_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "U.S. Department of Defense Current Photos / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Indian_army_Brig._Gen._RS_Yadav,_Indian_army_Maj._Gen._Anil_Malik,_and_U.S._Army_Col._James_Isenhower_watch_video_of_a_drone_flight.jpg",
-    "license": "Public domain"
-   }
-  },
-  {
-   "id": "2026-12-12-m4",
-   "section": "money",
-   "source": "Stratechery",
-   "kicker": "One-person firms",
-   "emoji": "🧑‍💻",
-   "stat": "2x",
-   "statLabel": "more $1M solo founders",
-   "headline": "Stratechery: AI agents are making the one-person company real",
-   "body": [
-    "Stratechery's weekly roundup points to Stripe data on solo founders.",
-    "Over twice as many earned more than $1 million in 2025 as in 2023, and three times as many passed $5M and $10M.",
-    "AI agents now fill skills that once needed new hires."
-   ],
-   "joke": "Finally, a boss who never schedules meetings.",
-   "vc": "If agents replace hiring, small businesses could grow without big teams.",
-   "url": "https://stratechery.com/2026/apple-apps-and-ai/",
-   "linkLabel": "Stratechery",
-   "color": "#15803d",
-   "font": "tech",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Daniel L. Lu (user:dllu) / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-12-m5",
-   "section": "money",
-   "source": "Al Jazeera",
-   "kicker": "Nvidia",
-   "emoji": "🛡️",
-   "stat": "3rd",
-   "statLabel": "time before Congress",
-   "headline": "Jensen Huang promises new safeguards to stop chips reaching China",
-   "body": [
-    "Nvidia's CEO told a closed-door House hearing that the company will change how it supplies AI systems to cloud customers to stop banned chips reaching China.",
-    "Lawmakers gave his third appearance a cool reception.",
-    "The hearing also looked at his ties to a former Megaspeed executive. (Al Jazeera's report, standing in for the Economist.)"
-   ],
-   "joke": "Third time in Congress: not exactly charming.",
-   "vc": "Tighter controls could slow some Nvidia sales but ease pressure from Washington.",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
-   "linkLabel": "Al Jazeera",
-   "color": "#a16207",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jensen_huang_stanford_2026-04-30_025.jpg/1280px-Jensen_huang_stanford_2026-04-30_025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Anders Eidesvik / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg",
-    "license": "CC BY 4.0"
-   }
-  },
-  {
-   "id": "2026-12-12-w1",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Ukraine",
-   "emoji": "🕊️",
-   "stat": "2",
-   "statLabel": "holiday ceasefires agreed",
-   "headline": "Putin and Zelenskyy back holiday ceasefires",
-   "body": [
-    "After calls with Donald Trump, Russia and Ukraine backed short ceasefires over New Year and Orthodox Christmas.",
-    "They are set for December 31–January 2 and January 6–8.",
-    "A Christmas pause on December 24–26 is still being considered."
-   ],
-   "joke": "",
-   "vc": "Even short pauses can ease attacks on energy supplies in winter.",
-   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
-   "linkLabel": "Al Jazeera",
-   "color": "#1e40af",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG/1280px-%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Nick Grapsy / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-12-w2",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Indonesia",
-   "emoji": "🇮🇩",
-   "stat": "715 of 727",
-   "statLabel": "votes",
-   "headline": "Indonesia picks a new vice president amid political turmoil",
-   "body": [
-    "Indonesia's parliament chose Agriculture Minister Andi Amran Sulaiman as vice president with 715 of 727 votes.",
-    "He replaces Gibran Rakabuming Raka, who resigned in November over doubts about his eligibility.",
-    "It comes as authorities probe an alleged plot against President Prabowo."
-   ],
-   "joke": "Farm minister to number two: quite the harvest.",
-   "vc": "Political stability matters for Indonesia, a big emerging-market economy.",
-   "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president",
-   "linkLabel": "Al Jazeera",
-   "color": "#166534",
-   "font": "news",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jakarta_Panorama.jpg/1280px-Jakarta_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Gunawan Kartapranata / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jakarta_Panorama.jpg",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "2026-12-12-w3",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Israel",
-   "emoji": "📢",
-   "stat": "Sat 8:30pm",
-   "statLabel": "protest called",
-   "headline": "Ousted Netanyahu calls protests against Eisenkot's government",
-   "body": [
-    "Benjamin Netanyahu called supporters to a Saturday rally in Tel Aviv against new Prime Minister Gadi Eisenkot.",
-    "He vowed a daily fight to bring the government down.",
-    "His earlier rallies drew limited crowds, and a pro-Eisenkot rally is planned nearby."
-   ],
-   "joke": "Out of office, not out of opinions.",
-   "vc": "Political fights in Israel can slow decisions on war and peace.",
-   "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
-   "linkLabel": "Al Jazeera",
-   "color": "#334155",
-   "font": "serious",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Benjamin_Netanyahu_30498881961.jpg/1280px-Benjamin_Netanyahu_30498881961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Hudson Institute / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_30498881961.jpg",
-    "license": "CC BY 2.0"
-   }
-  },
-  {
-   "id": "2026-12-12-i1",
-   "section": "india",
-   "source": "Inc42",
-   "kicker": "Fintech",
-   "emoji": "💹",
-   "stat": "₹131 cr",
-   "statLabel": "half-year profit",
-   "headline": "Sachin Bansal's Navi turns profitable and files for a ₹3,000 crore IPO",
-   "body": [
-    "Navi made a ₹130.8 crore profit in April–September 2026, against a ₹269.4 crore loss a year earlier.",
-    "Its operating revenue more than doubled to ₹2,533 crore, mostly from lending.",
-    "The numbers come from its draft IPO papers."
-   ],
-   "joke": "From Flipkart to fintech, and finally in the black.",
-   "vc": "Profitable fintechs make India's IPO pipeline more attractive.",
-   "url": "https://inc42.com/buzz/navi-swings-to-the-black-in-h1-fy27-reports-%e2%82%b9131-cr-profit/",
-   "linkLabel": "Inc42",
-   "color": "#9f1239",
-   "font": "finance",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bengaluru_Skyline_from_Tata_Promont.jpg/1280px-Bengaluru_Skyline_from_Tata_Promont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Kushagra140 / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bengaluru_Skyline_from_Tata_Promont.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-12-i2",
-   "section": "india",
-   "source": "Inc42",
-   "kicker": "IPO",
-   "emoji": "📊",
-   "stat": "4.41x",
-   "statLabel": "subscribed",
-   "headline": "InCred's ₹1,494 crore IPO is subscribed 4.41 times",
-   "body": [
-    "InCred's IPO got bids for 36 crore shares against 8.2 crore on offer.",
-    "Big institutions bid 13 times their quota, while retail investors filled only 88% of theirs.",
-    "The ₹750 crore fresh issue will support InCred Finance's lending."
-   ],
-   "joke": "Institutions came, retail stayed home.",
-   "vc": "Weak retail demand shows small investors are cautious about new listings.",
-   "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
-   "linkLabel": "Inc42",
-   "color": "#7c2d12",
-   "font": "finance",
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/National_Stock_Exchange_of_India_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "zadeus / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange_of_India_2.jpg",
-    "license": "CC BY-SA 2.0"
-   }
-  },
-  {
-   "id": "2026-12-12-i3",
-   "section": "india",
-   "source": "Medical Dialogues",
-   "kicker": "Karnataka",
-   "emoji": "🖥️",
-   "stat": "3,000+",
-   "statLabel": "approvals cleared by phone",
-   "headline": "A data centre glitch stalled Karnataka's government hospitals for two days",
-   "body": [
-    "A fault at the Karnataka State Data Centre on December 8–9 disrupted patient registration, treatment approvals and medicines at government hospitals.",
-    "Bengaluru's Jayadeva, Kidwai and C.V. Raman hospitals were hit, and some patients went home untreated.",
-    "Officials cleared over 3,000 pending approvals by phone and email."
-   ],
-   "joke": "Have you tried turning the state off and on again?",
-   "vc": "Digital health systems need backups so patients aren't stuck when servers fail.",
-   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/technical-glitch-at-karnataka-state-data-centre-disrupts-services-across-govt-hospitals-185112",
-   "linkLabel": "Medical Dialogues",
-   "color": "#be185d",
-   "font": "news",
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Public_function_at_Sri_Jayadeva_Institute_of_Cardiology_Bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "Vinay Ambali / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Public_function_at_Sri_Jayadeva_Institute_of_Cardiology_Bangalore.jpg",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "2026-12-12-a1",
-   "section": "ai",
-   "source": "The Decoder",
    "kicker": "OpenAI",
-   "emoji": "🎬",
-   "stat": "25%",
-   "statLabel": "faster than GPT-6.2",
-   "headline": "OpenAI's GPT-6.3 Astra understands audio and video directly",
+   "emoji": "📉",
+   "stat": "-42%",
+   "statLabel": "enterprise sales vs target",
+   "headline": "OpenAI reportedly misses most of its November revenue targets",
    "body": [
-    "OpenAI released GPT-6.3 Astra less than a month after GPT-6.2.",
-    "It processes audio and video directly instead of relying on transcripts, and a new mode lets it work on its own for over a day.",
-    "OpenAI says it is 25% faster and better at coding and design."
+    "The Wall Street Journal reports OpenAI missed most revenue targets in November, with enterprise sales 42% below target.",
+    "Corporate sales grew just 1% from the month before, and consumer sales 6%.",
+    "Price cuts and a weak GPT-6.2 launch may be to blame. (TechCrunch's report, standing in for Unhedged, which had no new episode.)"
    ],
-   "joke": "It can now watch your videos and judge you in real time.",
-   "vc": "Faster, cheaper models keep the price war between AI labs going.",
-   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-   "linkLabel": "The Decoder",
-   "color": "#4338ca",
-   "font": "tech",
+   "joke": "Even AI can't predict its own sales.",
+   "vc": "Slowing AI revenue feeds the fears behind this week's tech sell-off.",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "linkLabel": "TechCrunch",
+   "color": "#065f46",
+   "font": "finance",
    "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg/1280px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credit": "European Commission - Photographer: Aurore Martignoni / Wikimedia Commons",
@@ -408,79 +111,346 @@
    }
   },
   {
-   "id": "2026-12-12-a2",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "Safety",
-   "emoji": "⚠️",
-   "stat": "Low → uncertain",
-   "statLabel": "risk rating",
-   "headline": "Anthropic says AI that improves AI has crossed its warning line",
+   "id": "2026-12-13-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Mercor",
+   "emoji": "🏷️",
+   "stat": "$14.3B",
+   "statLabel": "Meta's past bet on rival Scale AI",
+   "headline": "Google reportedly pauses work with AI data startup Mercor",
    "body": [
-    "Anthropic says its internal 'Model 7' has crossed its warning threshold for automated AI research, meaning AI helping build its successors.",
-    "It raised its catastrophic risk rating for this from 'low' to 'uncertain'.",
-    "It expects at least one other lab to reach this point soon."
+    "Google, one of Mercor's biggest customers, has reportedly paused work with the AI data-labelling startup, Forbes says.",
+    "Sources say it isn't about accusations that Mercor helped Chinese AI firms catch up.",
+    "Google declined to comment. (TechCrunch's report, standing in for Axios.)"
    ],
-   "joke": "",
-   "vc": "Safety findings like this could shape new AI rules.",
-   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-   "linkLabel": "The Decoder",
-   "color": "#0f766e",
+   "joke": "Losing your biggest customer: never a fun Friday.",
+   "vc": "Data-labelling firms rely on a few giant clients, which makes them fragile.",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "linkLabel": "TechCrunch",
+   "color": "#b91c1c",
    "font": "tech",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Department for Science, Innovation and Technology / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
-    "license": "CC BY 2.0"
-   }
-  },
-  {
-   "id": "2026-12-12-a3",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "Alibaba",
-   "emoji": "🦋",
-   "stat": "1 file",
-   "statLabel": "image, animation, sound",
-   "headline": "Alibaba's Qwen-SVG makes cartoons entirely out of code",
-   "body": [
-    "Alibaba's Qwen team unveiled Qwen-SVG, which writes short cartoon scenes as code.",
-    "One file holds the picture, animation, subtitles and voice, and plays in any browser.",
-    "Because everything is code, each part can be edited directly."
-   ],
-   "joke": "Finally, art you can debug.",
-   "vc": "Editable, lightweight media could suit ads, games and web design.",
-   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-   "linkLabel": "The Decoder",
-   "color": "#b45309",
-   "font": "tech",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Thomas LOMBARD, designed by HASSELL (architects)[1] / Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Googleplex_with_Pride_colors_2015.gk.jpg/1280px-Googleplex_with_Pride_colors_2015.gk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Grendelkhan / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Googleplex_with_Pride_colors_2015.gk.jpg",
     "license": "CC BY-SA 3.0"
    }
   },
   {
-   "id": "2026-12-12-r1",
+   "id": "2026-12-13-m3",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "Funding",
+   "emoji": "💰",
+   "stat": "+87%",
+   "statLabel": "week-on-week",
+   "headline": "Indian startups raised $410M this week, up 87%",
+   "body": [
+    "Indian startups raised $410.2M between December 7 and 13, up from $219M the week before.",
+    "Deals rose 56% to 28, and fintechs took $288M across six deals.",
+    "Drone maker Raphe mPhibr's unicorn round was the highlight. (Inc42's report, standing in for StrictlyVC.)"
+   ],
+   "joke": "Fintech ate most of the cake again.",
+   "vc": "More deals suggest investors are getting active again before year-end.",
+   "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+   "linkLabel": "Inc42",
+   "color": "#6d28d9",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-13-m4",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "Stocks",
+   "emoji": "🛵",
+   "stat": "+21%",
+   "statLabel": "Swiggy this week",
+   "headline": "Indian new-age tech stocks add $6.5B in value; Swiggy jumps 21%",
+   "body": [
+    "Inc42's basket of listed startups gained $6.5 billion in market value this week.",
+    "Swiggy rose 21.1% to ₹215, while Groww, Nykaa and Eternal hit 52-week highs.",
+    "AI infrastructure stocks E2E Networks and ESDS fell about 9% each. (Inc42's report, standing in for Stratechery, which had nothing new.)"
+   ],
+   "joke": "Food delivery: the comeback nobody ordered.",
+   "vc": "Gains in listed startups help more Indian tech firms plan IPOs.",
+   "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
+   "linkLabel": "Inc42",
+   "color": "#15803d",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swiggy_delivery_partner.jpg/1280px-Swiggy_delivery_partner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "SerChevalerie / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Swiggy_delivery_partner.jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-13-m5",
+   "section": "money",
+   "source": "Al Jazeera",
+   "kicker": "Argentina",
+   "emoji": "🍲",
+   "stat": "~2,000",
+   "statLabel": "people fed daily at one soup kitchen",
+   "headline": "Poverty is rising again in Milei's Argentina",
+   "body": [
+    "Inflation has fallen sharply under President Javier Milei, but poverty is rising again.",
+    "The economy appears to have slipped into recession, with elections due next October.",
+    "One Buenos Aires soup kitchen feeds about 2,000 people a day. (Al Jazeera's report, standing in for the Economist.)"
+   ],
+   "joke": "",
+   "vc": "Argentina shows that taming inflation doesn't automatically make people better off.",
+   "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina",
+   "linkLabel": "Al Jazeera",
+   "color": "#a16207",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Casa_Rosada%2C_Buenos_Aires%2C_Argentina.jpg/1280px-Casa_Rosada%2C_Buenos_Aires%2C_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diego Delso / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Casa_Rosada,_Buenos_Aires,_Argentina.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-13-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Serbia",
+   "emoji": "💥",
+   "stat": "11",
+   "statLabel": "killed",
+   "headline": "Explosions at a Serbian arms factory kill 11 and injure 1,772",
+   "body": [
+    "A series of blasts hit a defence factory about 20km from Belgrade early on Saturday.",
+    "At least 11 people died, including a firefighter.",
+    "At least 1,772 injured people are being treated, including 41 children in Belgrade."
+   ],
+   "joke": "",
+   "vc": "Arms factories are working flat out in Europe, raising safety concerns.",
+   "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e40af",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1280px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Petar Milošević / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-13-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "United States",
+   "emoji": "🏛️",
+   "stat": "82–14",
+   "statLabel": "Senate vote",
+   "headline": "Trump signs a stopgap bill, avoiding a US government shutdown",
+   "body": [
+    "President Trump signed a last-minute spending bill, avoiding a partial government shutdown.",
+    "The Senate passed it 82–14, after the House vote earlier in the week.",
+    "It only funds the government for about three more months."
+   ],
+   "joke": "Crisis averted, until the next one.",
+   "vc": "A shutdown would have frozen many US services and pay cheques.",
+   "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+   "linkLabel": "Al Jazeera",
+   "color": "#166534",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Martin Falbisoner / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-13-w3",
+   "section": "world",
+   "source": "The Hindu",
+   "kicker": "Yemen",
+   "emoji": "🕯️",
+   "stat": "55",
+   "statLabel": "killed in prison strike",
+   "headline": "Yemen's Houthis say a Saudi strike on a prison killed 55",
+   "body": [
+    "The Houthis say 55 bodies were recovered after a Saudi strike on a prison in Saada.",
+    "They also reported a new Saudi strike on Sanaa.",
+    "Fighting has escalated since a four-year truce broke down."
+   ],
+   "joke": "",
+   "vc": "A wider Yemen war threatens shipping and oil routes in the region.",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
+   "linkLabel": "The Hindu",
+   "color": "#334155",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Souk_Al_Milh%2C_Sana%2C_Yemen_%284324865585%29.jpg/1280px-Souk_Al_Milh%2C_Sana%2C_Yemen_%284324865585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "yeowatzup / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Souk_Al_Milh,_Sana,_Yemen_(4324865585).jpg",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-13-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🌫️",
+   "stat": "₹1,756 cr",
+   "statLabel": "clean-air funds missed",
+   "headline": "No civic polls cost Bengaluru ₹1,756 crore in clean-air money",
+   "body": [
+    "Bengaluru missed ₹1,756 crore from the Centre's National Clean Air Programme over five years because it held no civic elections.",
+    "No money came between 2023 and 2026, after ₹547 crore in 2021–23.",
+    "Minister Krishna Byre Gowda shared the figures in the Legislative Council."
+   ],
+   "joke": "Skipping elections: an expensive habit.",
+   "vc": "The lost money could have paid for cleaner air projects in the city.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/not-holding-civic-polls-cost-bengaluru-1756-crore-in-clean-air-funds/article71804214.ece",
+   "linkLabel": "The Hindu",
+   "color": "#9f1239",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-13-i2",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "IPO",
+   "emoji": "🏨",
+   "stat": "₹50 cr",
+   "statLabel": "Marriott's investment",
+   "headline": "Marriott invests ₹50 crore in OYO parent PRISM's IPO",
+   "body": [
+    "Marriott International has put about ₹50 crore into the ₹3,350 crore IPO of PRISM, OYO's parent, sources say.",
+    "The issue was 40% subscribed on its first day.",
+    "Most of the money will go to repaying debt."
+   ],
+   "joke": "From rival to shareholder: hospitality at its finest.",
+   "vc": "A global hotel giant's backing could lift confidence in the listing.",
+   "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
+   "linkLabel": "Inc42",
+   "color": "#7c2d12",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Oyo_Hotel_Interior.jpg/1280px-Oyo_Hotel_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Microrao / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Oyo_Hotel_Interior.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-13-i3",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Cybercrime",
+   "emoji": "🔓",
+   "stat": "₹26 cr+",
+   "statLabel": "lost in the hack",
+   "headline": "CBI arrests three over an 'AI-enabled' hack on a fintech",
+   "body": [
+    "The CBI arrested three people over what it called an AI-enabled cyberattack on a fintech company that caused losses of over ₹26 crore.",
+    "It searched sites across nine states on December 11, including Tamil Nadu.",
+    "It did not name the company or explain how AI was used."
+   ],
+   "joke": "Hackers have AI now too. Great.",
+   "vc": "AI-assisted fraud raises the security bar for every Indian fintech.",
+   "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+   "linkLabel": "Inc42",
+   "color": "#be185d",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-13-a1",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Open source",
+   "emoji": "📐",
+   "stat": "4B / 8B",
+   "statLabel": "parameter versions",
+   "headline": "Ai2's open Molmo 3 model understands 3D space",
+   "body": [
+    "The Allen Institute for AI released Molmo 3, an open vision model that estimates distances in metres and which way surfaces face.",
+    "It can match points across camera views and draw 3D boxes around objects.",
+    "Its small 4B and 8B versions beat much larger models on some 3D tasks, and the training data is open too."
+   ],
+   "joke": "Finally, an AI that can judge parking distances.",
+   "vc": "Better 3D vision is key for cheaper robots and AR devices.",
+   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "linkLabel": "The Decoder",
+   "color": "#4338ca",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-13-a2",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Agents",
+   "emoji": "🏪",
+   "stat": "0 of 15",
+   "statLabel": "businesses made a profit",
+   "headline": "Top AI agents got $1,000 each to start businesses. All lost money.",
+   "body": [
+    "Andon Labs gave three leading AI models $1,000 per venture to run real businesses.",
+    "None of the 15 businesses they started made a profit.",
+    "The test shows how differently the models handle selling and risk."
+   ],
+   "joke": "Your job is safe. For now.",
+   "vc": "AI agents still struggle with open-ended real-world tasks like running a business.",
+   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "linkLabel": "The Decoder",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-13-a3",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Robotics",
+   "emoji": "🥗",
+   "stat": "20¢",
+   "statLabel": "cost per delivery",
+   "headline": "Zoox co-founder unveils a delivery robot with no delivery fee",
+   "body": [
+    "Hyprlabs, founded by Zoox co-founder Tim Kentley-Klay, showed off Roobot, a food delivery robot built over four years.",
+    "It is designed to drive on roads, sidewalks and indoors.",
+    "Customers pay no delivery fee; restaurants pay 10%, and each delivery costs about 20 cents."
+   ],
+   "joke": "Tip goes to the kitchen; the robot works for free.",
+   "vc": "Cheap robot delivery could undercut apps that charge customers fees.",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "linkLabel": "TechCrunch",
+   "color": "#b45309",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-13-r1",
    "section": "f1",
    "source": "Autosport",
-   "kicker": "Aston Martin",
-   "emoji": "🧑‍✈️",
-   "stat": "Jan 1",
-   "statLabel": "start date",
-   "headline": "Aston Martin confirms Jonathan Wheatley as team principal",
+   "kicker": "McLaren",
+   "emoji": "⚖️",
+   "stat": "1",
+   "statLabel": "point separates them",
+   "headline": "McLaren loses its appeal, so Red Bull keeps third place",
    "body": [
-    "Former Audi boss Jonathan Wheatley will lead Aston Martin from January 1, ahead of the 2027 season.",
-    "That frees Adrian Newey to focus on designing the car.",
-    "Newey had admitted he didn't see himself as a team principal."
+    "Stewards rejected McLaren's bid to overturn Lando Norris's five-second penalty from Abu Dhabi.",
+    "Norris was penalised for cutting a chicane while defending from George Russell, dropping to fifth.",
+    "So Red Bull stays third in the constructors' standings, one point ahead of McLaren."
    ],
-   "joke": "Newey gets to go back to his drawing board.",
-   "vc": "A settled leadership team helps Aston Martin keep sponsors confident.",
-   "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/",
+   "joke": "One point. Ouch.",
+   "vc": "Third place pays millions more in prize money than fourth.",
+   "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/",
    "linkLabel": "Autosport",
    "color": "#1d4ed8",
-   "font": "news"
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg/1280px-2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Liauzh / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg",
+    "license": "CC BY 4.0"
+   }
   }
  ]
 }

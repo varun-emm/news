@@ -1,26 +1,5 @@
 {
- "date": "2026-12-12",
- "generatedAt": "2026-12-12T03:45:49+05:30",
- "stories": [
-  {
-   "id": "2026-12-12-x1",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "Haiti",
-   "emoji": "🏚️",
-   "stat": "Dec 2",
-   "statLabel": "offensive began",
-   "headline": "Residents trapped as Haiti's forces battle gangs in Carrefour",
-   "body": [
-    "Hundreds of people are trying to flee Carrefour, on the edge of Port-au-Prince, as troops and police fight armed gangs.",
-    "The UN says civilians are struggling to escape and supplies are running low."
-   ],
-   "joke": "",
-   "vc": "Gang violence keeps Haiti's economy and aid routes cut off.",
-   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
-   "linkLabel": "Al Jazeera",
-   "color": "#57534e",
-   "font": "serious"
-  }
- ]
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T03:45:29+05:30",
+ "stories": []
 }

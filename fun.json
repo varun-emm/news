@@ -1,258 +1,260 @@
 {
- "date": "2026-12-12",
- "generatedAt": "2026-12-12T03:45:49+05:30",
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T03:45:29+05:30",
  "items": [
   {
-   "id": "2026-12-12-fw1",
+   "id": "2026-12-13-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "⛷️",
-   "color": "#1e40af",
-   "headline": "What to wear on a ski trip, on the slopes or in the lodge bar",
-   "caption": "GQ's guide covers everything from Big Sky runs to cider in the lodge.",
+   "emoji": "👔",
+   "color": "#1e293b",
+   "headline": "Jensen Huang swaps his leather jacket for 'demure' suits",
+   "caption": "Testifying to Congress, the Nvidia CEO wore a navy suit and sober black coat.",
    "body": [
-    "For a casual ski-bum trip, GQ suggests a technical overshirt with some 'dirtbag charm'.",
-    "It works off-piste and later at the bar.",
-    "How to wear it: pack one technical layer that also looks good off the slopes."
+    "He has largely dropped his signature leather jackets since being reinstated as CEO.",
+    "Some PR experts told GQ the new look isn't landing.",
+    "Style lesson: a sudden style change can draw more attention, not less."
    ],
-   "url": "https://www.gq.com/story/ski-trip-fits-2026",
+   "url": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b11aa03d869d027c5391efb/16:9/w_1280,c_limit/1207-Ski-Trip-The-Invite-Lede.jpg",
+    "url": "https://media.gq.com/photos/6b1705a249bb6a4a87b951cb/16:9/w_1280,c_limit/2308180085",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/ski-trip-fits-2026",
+    "creditUrl": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
     "preview": true,
-    "bg": "#f8f8f9"
+    "bg": "#0c0904"
    },
    "embed": false
   },
   {
-   "id": "2026-12-12-fw2",
+   "id": "2026-12-13-fw2",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "🕶️",
-   "color": "#18181b",
-   "headline": "Pep Guardiola's 'Gen Z' sunglasses at the Abu Dhabi Grand Prix",
-   "caption": "The football manager watched Max Verstappen win wearing Gentle Monster shades.",
+   "emoji": "🗳️",
+   "color": "#1e3a8a",
+   "headline": "15,000 people helped design Furlan Marri's new watch",
+   "caption": "The Swiss microbrand let its community vote on every detail.",
    "body": [
-    "He paired them with a dark grey T-shirt and baggy khaki trousers.",
-    "GQ calls him the Premier League's best-dressed manager to date.",
-    "How to wear it: fun sunglasses lift the most basic tee and trousers."
+    "Voters picked a 38mm round stainless steel case, 10.5mm thick.",
+    "The dial mixes baby blue and navy, a clear winner in the vote.",
+    "Style lesson: 38mm is the sweet spot for a watch that suits most wrists."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
+   "url": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b16888b441f8f37115f54dd/16:9/w_1280,c_limit/2308525179",
+    "url": "https://media.gq-magazine.co.uk/photos/6b17436b7cc0ed9c4a94caac/16:9/w_1280,c_limit/FM_CDL_3_4_2%20(1).jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
     "preview": true,
-    "bg": "#fde7d9"
+    "bg": "#3c4147"
    },
    "embed": false
   },
   {
-   "id": "2026-12-12-fw3",
+   "id": "2026-12-13-fw3",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🍝",
-   "color": "#1d4ed8",
-   "headline": "Meghan Markle lunches in Rome in a cropped Zara jacket",
-   "caption": "She ate at Pommidoro, a historic trattoria in Rome's San Lorenzo area.",
+   "emoji": "🧥",
+   "color": "#475569",
+   "headline": "Vogue's street-style favourites for winter jackets",
+   "caption": "As proper cold hits New York, Vogue rounds up the best-dressed coats.",
    "body": [
-    "Her navy double-breasted jacket was from Zara.",
-    "She stuck to her winter colour palette.",
-    "Style lesson: high-street pieces look polished in a tight colour scheme."
+    "A puffer doesn't have to be boring, as consultant Sophia Wolff shows.",
+    "An oversized leather jacket two sizes up can look intentional.",
+    "How to wear it: try sizing up on a leather jacket for an easy oversized look."
    ],
-   "url": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
+   "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b15531d7f9d44568d0ad26c/16:9/w_1280,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg",
+    "url": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/16:9/w_1280,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
+    "creditUrl": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
     "preview": true,
-    "bg": "#dac6b7"
+    "bg": "#050406"
    },
    "embed": false
   },
   {
-   "id": "2026-12-12-fw4",
+   "id": "2026-12-13-fw4",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🥤",
-   "color": "#0e7490",
-   "headline": "'The Body' stars dress down at an LA farmers market",
-   "caption": "Sofia Wylie, Bella Neuspiel and Kristina Bogic swapped costumes for baggy jeans and sunglasses.",
+   "emoji": "💙",
+   "color": "#0284c7",
+   "headline": "Clémentine Vaughn borrows her mother Claudia Schiffer's '90s style",
+   "caption": "The 22-year-old debuted in a pale blue Chloé gown at Le Bal des Débutantes in Paris.",
    "body": [
-    "Wylie wore low-slung brown trousers with a thick leather belt and a cropped navy tee.",
-    "She added a denim jacket, outdoorsy shoes and sporty wraparound sunglasses.",
-    "How to wear it: a chunky belt makes baggy trousers look deliberate."
+    "Off duty in Mexico she wore relaxed looks like capri jeans and ballet flats.",
+    "Her mother is a longtime Chloé fan.",
+    "Style lesson: '90s basics like capris and flats are back."
    ],
-   "url": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
+   "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b16e04fc4ad0d4eb1f29406/16:9/w_1280,c_limit/BGUS_3755357_011.jpg",
+    "url": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/16:9/w_1280,c_limit/clementine_1794856140_4031867091110846873_1432621959.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
+    "creditUrl": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
     "preview": true,
-    "bg": "#b6c6d8"
+    "bg": "#cd9377"
    },
    "embed": false
   },
   {
-   "id": "2026-12-12-fw5",
+   "id": "2026-12-13-fw5",
    "type": "fashion",
-   "source": "Esquire UK",
-   "emoji": "💈",
-   "color": "#0f172a",
-   "headline": "Every James Bond haircut, and how to ask your barber for one",
-   "caption": "With Robert Pattinson named the next Bond, Esquire looks at 007's hair.",
+   "source": "Esquire",
+   "emoji": "🌴",
+   "color": "#0d9488",
+   "headline": "Thorsun's new swimwear is inspired by a Mexican resort",
+   "caption": "The capsule takes cues from Hotel Esencia on the Riviera Maya.",
    "body": [
-    "Bond's hair has always been part of the uniform, from poker tables to plane jumps.",
-    "The guide explains exactly what to ask for in the chair.",
-    "Style lesson: a neat, classic cut ages better than a trend."
+    "The 51-room hotel sits in Xpu Ha, away from Cancún's party coast.",
+    "It is built for slow, quiet beach days.",
+    "How to wear it: pair printed swim shorts with a plain shirt for winter getaways."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
-   "linkLabel": "Esquire UK",
+   "url": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
+   "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/04c028ce-12c0-476a-8adb-a3187db7287f.jpeg?crop=1.00xw:0.763xh;0,0.0780xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/cc7fea12-a323-45f8-a9b6-375c18e22732.jpg?crop=1xw:0.333xh;0xw,0.301xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
     "preview": true,
-    "bg": "#b4bac8"
+    "bg": "#090904"
    },
    "embed": false
   },
   {
-   "id": "2026-12-12-fw6",
+   "id": "2026-12-13-fw6",
    "type": "fashion",
    "source": "Robb Report",
-   "emoji": "💰",
-   "color": "#713f12",
-   "headline": "An $8.8 million F.P. Journe leads a record US watch auction",
-   "caption": "Phillips' two-day New York sale made $110 million, a US record.",
+   "emoji": "🇮🇹",
+   "color": "#7f1d1d",
+   "headline": "Niccolò Ricci on running a fashion house and a fashion school",
+   "caption": "The Stefano Ricci CEO is also president of Florence's Polimoda design school.",
    "body": [
-    "The top lot was a Souscription Tourbillon Souverain, F.P. Journe's first model from 1999.",
-    "All 24 Journe watches beat their high estimates, and 22 watches sold for over $1 million.",
-    "Style lesson: a watch's history can matter as much as its looks."
+    "He has run his family's brand since 2007; his brother Filippo is creative director.",
+    "He wants Polimoda to add courses in jewellery, fragrance and hospitality.",
+    "Style lesson: 'It's more about lifestyle than just fashion,' he says."
    ],
-   "url": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
+   "url": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
    "linkLabel": "Robb Report",
    "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/Phillips-New-York-Saleroom.jpg?w=681&h=383&crop=1",
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/RR_Answers_NRicci_4.jpg?w=681&h=383&crop=1",
     "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
+    "creditUrl": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
     "preview": true,
-    "bg": "#030202"
+    "bg": "#9a9893"
    },
    "embed": false
   },
   {
-   "id": "2026-12-12-fw7",
-   "type": "fashion",
-   "source": "WWD",
-   "emoji": "🏈",
-   "color": "#365314",
-   "headline": "Nike's Army-Navy uniform honours the 4th Infantry Division",
-   "caption": "The two teams meet for the 127th time at MetLife Stadium this Saturday.",
-   "body": [
-    "Nike has made special Army uniforms for 11 years.",
-    "Designer Jason Cochran, who leads the Army uniform, is a Marine Corps veteran.",
-    "Style lesson: clothes that tell a real story mean more."
-   ],
-   "url": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
-   "linkLabel": "WWD",
-   "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/Nikes-uniform-for-the-2026-Army-Navy-game.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
-    "preview": true,
-    "bg": "#080607"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-12-fw8",
+   "id": "2026-12-13-fw7",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🧊",
-   "color": "#6d28d9",
-   "headline": "Rapper fakemink fronts Stone Island's colour-changing jacket",
-   "caption": "The 'luxury and dirty' rapper stars in Stone Island's new AW26/27 campaign.",
+   "emoji": "🎞️",
+   "color": "#a21caf",
+   "headline": "Zendaya has turned 'Dune' premieres into a fashion event",
+   "caption": "Her archival looks with stylist Law Roach set a new bar for movie premieres.",
    "body": [
-    "He wears the 3-PHASE REACTIVE jacket, which shifts between three colours with temperature.",
-    "It builds on the brand's famous Ice Jacket.",
-    "How to wear it: let one tech-heavy jacket be the star over plain layers."
+    "It began with a silver Mugler robot suit at the 'Dune: Part Two' premiere in 2024.",
+    "That look took archival dressing into the mainstream.",
+    "Style lesson: dressing to match a theme makes a look memorable."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+   "url": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/0-0-2400-1600/azure/dazed-prod/1460/0/1460932.jpg",
+    "url": "https://images-prod.dazeddigital.com/1200/111-83-2789-1859/azure/dazed-prod/1460/0/1460786.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
     "preview": true,
-    "bg": "#fefefe"
+    "bg": "#997555"
    },
    "embed": true
   },
   {
-   "id": "2026-12-12-f1",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🦬",
-   "color": "#b45309",
-   "headline": "Rescuers pull nine bison out of a sinking swamp",
-   "caption": "Nine European bison got stuck up to their horns in mud in western Poland.",
+   "id": "2026-12-13-fw8",
+   "type": "fashion",
+   "source": "Harper's BAZAAR",
+   "emoji": "🛍️",
+   "color": "#be185d",
+   "headline": "Kim Kardashian says the way she shops is 'insane'",
+   "caption": "On Harper's BAZAAR's podcast, she talks swapping clothes with her sisters and a lucky cross pendant.",
    "body": [
-    "Firefighters, foresters and a nature group spent three hours winching them out one by one."
+    "She also discusses pieces she might auction one day.",
+    "She has shaped fashion and beauty talk for 20 years.",
+    "Style lesson: a lucky piece you wear often becomes your signature."
    ],
-   "url": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-   "linkLabel": "GNN",
+   "url": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
+   "linkLabel": "Harper's BAZAAR",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-13.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-    "preview": true
+    "url": "https://hips.hearstapps.com/hmg-prod/images/fdb9fa22-b7a7-4306-876d-67db266f5f6b.jpg?crop=1xw:0.889xh;0xw,0.017xh&resize=1200:*",
+    "credit": "Harper's BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
+    "preview": true,
+    "bg": "#111111"
    },
-   "embed": true
+   "embed": false
   },
   {
-   "id": "2026-12-12-f2",
+   "id": "2026-12-13-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🫘",
-   "color": "#7c3aed",
-   "headline": "One Facebook post leads to two kidney transplants",
-   "caption": "A Florida teacher with kidney disease shared her story, and a near-stranger from her school district got tested.",
-   "body": [
-    "Through a paired exchange, two patients now get kidneys instead of one."
-   ],
-   "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
-   "linkLabel": "GNN",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-11.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-12-f3",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🎵",
+   "emoji": "🐟",
    "color": "#0369a1",
-   "headline": "Streaming services crack down on fully AI-made music",
-   "caption": "Tidal found about 27 million fully AI-generated tracks, 6.3% of its catalogue.",
+   "headline": "Fish are making a comeback in England's rivers",
+   "caption": "A study of 25,000 surveys found native freshwater fish increased between 2000 and 2023.",
    "body": [
-    "It is removing them and rejecting new ones, while still allowing AI-assisted music."
+    "Herring, minnow and common goby rose the most.",
+    "Queen Mary University of London led the research."
    ],
-   "url": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
+   "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/unsplash.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
+    "creditUrl": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-13-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏃",
+   "color": "#b45309",
+   "headline": "A blind 8-year-old sets the first running records for kids like him",
+   "caption": "Balthazar Winter, from Kent, set the first records for blind children his age.",
+   "body": [
+    "He ran 400m, 800m, 1.5km and 2km.",
+    "He hopes more visually impaired kids will start running."
+   ],
+   "url": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-13-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "❄️",
+   "color": "#7c3aed",
+   "headline": "Freezing breast tumours instead of surgery succeeds in a trial",
+   "caption": "In a phase III trial of nearly 80 patients, cryoablation has been 100% successful so far.",
+   "body": [
+    "It needs only local anaesthesia, and patients go home the same day."
+   ],
+   "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
     "preview": true
    },
    "embed": true
