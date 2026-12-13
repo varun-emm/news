@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T03:45:29+05:30",
+ "items": [
+  {
+   "id": "2026-12-13-fw1",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "👔",
+   "color": "#1e293b",
+   "headline": "Jensen Huang swaps his leather jacket for 'demure' suits",
+   "caption": "Testifying to Congress, the Nvidia CEO wore a navy suit and sober black coat.",
+   "body": [
+    "He has largely dropped his signature leather jackets since being reinstated as CEO.",
+    "Some PR experts told GQ the new look isn't landing.",
+    "Style lesson: a sudden style change can draw more attention, not less."
+   ],
+   "url": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b1705a249bb6a4a87b951cb/16:9/w_1280,c_limit/2308180085",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
+    "preview": true,
+    "bg": "#0c0904"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🗳️",
+   "color": "#1e3a8a",
+   "headline": "15,000 people helped design Furlan Marri's new watch",
+   "caption": "The Swiss microbrand let its community vote on every detail.",
+   "body": [
+    "Voters picked a 38mm round stainless steel case, 10.5mm thick.",
+    "The dial mixes baby blue and navy, a clear winner in the vote.",
+    "Style lesson: 38mm is the sweet spot for a watch that suits most wrists."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b17436b7cc0ed9c4a94caac/16:9/w_1280,c_limit/FM_CDL_3_4_2%20(1).jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
+    "preview": true,
+    "bg": "#3c4147"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-fw3",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🧥",
+   "color": "#475569",
+   "headline": "Vogue's street-style favourites for winter jackets",
+   "caption": "As proper cold hits New York, Vogue rounds up the best-dressed coats.",
+   "body": [
+    "A puffer doesn't have to be boring, as consultant Sophia Wolff shows.",
+    "An oversized leather jacket two sizes up can look intentional.",
+    "How to wear it: try sizing up on a leather jacket for an easy oversized look."
+   ],
+   "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/16:9/w_1280,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
+    "preview": true,
+    "bg": "#050406"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-fw4",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "💙",
+   "color": "#0284c7",
+   "headline": "Clémentine Vaughn borrows her mother Claudia Schiffer's '90s style",
+   "caption": "The 22-year-old debuted in a pale blue Chloé gown at Le Bal des Débutantes in Paris.",
+   "body": [
+    "Off duty in Mexico she wore relaxed looks like capri jeans and ballet flats.",
+    "Her mother is a longtime Chloé fan.",
+    "Style lesson: '90s basics like capris and flats are back."
+   ],
+   "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/16:9/w_1280,c_limit/clementine_1794856140_4031867091110846873_1432621959.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
+    "preview": true,
+    "bg": "#cd9377"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-fw5",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🌴",
+   "color": "#0d9488",
+   "headline": "Thorsun's new swimwear is inspired by a Mexican resort",
+   "caption": "The capsule takes cues from Hotel Esencia on the Riviera Maya.",
+   "body": [
+    "The 51-room hotel sits in Xpu Ha, away from Cancún's party coast.",
+    "It is built for slow, quiet beach days.",
+    "How to wear it: pair printed swim shorts with a plain shirt for winter getaways."
+   ],
+   "url": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/cc7fea12-a323-45f8-a9b6-375c18e22732.jpg?crop=1xw:0.333xh;0xw,0.301xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
+    "preview": true,
+    "bg": "#090904"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-fw6",
+   "type": "fashion",
+   "source": "Robb Report",
+   "emoji": "🇮🇹",
+   "color": "#7f1d1d",
+   "headline": "Niccolò Ricci on running a fashion house and a fashion school",
+   "caption": "The Stefano Ricci CEO is also president of Florence's Polimoda design school.",
+   "body": [
+    "He has run his family's brand since 2007; his brother Filippo is creative director.",
+    "He wants Polimoda to add courses in jewellery, fragrance and hospitality.",
+    "Style lesson: 'It's more about lifestyle than just fashion,' he says."
+   ],
+   "url": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
+   "linkLabel": "Robb Report",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/RR_Answers_NRicci_4.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
+    "preview": true,
+    "bg": "#9a9893"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-fw7",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🎞️",
+   "color": "#a21caf",
+   "headline": "Zendaya has turned 'Dune' premieres into a fashion event",
+   "caption": "Her archival looks with stylist Law Roach set a new bar for movie premieres.",
+   "body": [
+    "It began with a silver Mugler robot suit at the 'Dune: Part Two' premiere in 2024.",
+    "That look took archival dressing into the mainstream.",
+    "Style lesson: dressing to match a theme makes a look memorable."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/111-83-2789-1859/azure/dazed-prod/1460/0/1460786.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
+    "preview": true,
+    "bg": "#997555"
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-13-fw8",
+   "type": "fashion",
+   "source": "Harper's BAZAAR",
+   "emoji": "🛍️",
+   "color": "#be185d",
+   "headline": "Kim Kardashian says the way she shops is 'insane'",
+   "caption": "On Harper's BAZAAR's podcast, she talks swapping clothes with her sisters and a lucky cross pendant.",
+   "body": [
+    "She also discusses pieces she might auction one day.",
+    "She has shaped fashion and beauty talk for 20 years.",
+    "Style lesson: a lucky piece you wear often becomes your signature."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
+   "linkLabel": "Harper's BAZAAR",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/fdb9fa22-b7a7-4306-876d-67db266f5f6b.jpg?crop=1xw:0.889xh;0xw,0.017xh&resize=1200:*",
+    "credit": "Harper's BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
+    "preview": true,
+    "bg": "#111111"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-13-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🐟",
+   "color": "#0369a1",
+   "headline": "Fish are making a comeback in England's rivers",
+   "caption": "A study of 25,000 surveys found native freshwater fish increased between 2000 and 2023.",
+   "body": [
+    "Herring, minnow and common goby rose the most.",
+    "Queen Mary University of London led the research."
+   ],
+   "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-13-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏃",
+   "color": "#b45309",
+   "headline": "A blind 8-year-old sets the first running records for kids like him",
+   "caption": "Balthazar Winter, from Kent, set the first records for blind children his age.",
+   "body": [
+    "He ran 400m, 800m, 1.5km and 2km.",
+    "He hopes more visually impaired kids will start running."
+   ],
+   "url": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-13-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "❄️",
+   "color": "#7c3aed",
+   "headline": "Freezing breast tumours instead of surgery succeeds in a trial",
+   "caption": "In a phase III trial of nearly 80 patients, cryoablation has been 100% successful so far.",
+   "body": [
+    "It needs only local anaesthesia, and patients go home the same day."
+   ],
+   "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}

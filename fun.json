@@ -1,260 +1,281 @@
 {
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T03:45:29+05:30",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:54:46+05:30",
  "items": [
   {
-   "id": "2026-12-13-fw1",
+   "id": "2026-12-14-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "👔",
-   "color": "#1e293b",
-   "headline": "Jensen Huang swaps his leather jacket for 'demure' suits",
-   "caption": "Testifying to Congress, the Nvidia CEO wore a navy suit and sober black coat.",
+   "emoji": "🏀",
+   "color": "#3f6212",
+   "headline": "NBA rookie AJ Dybantsa debuts at the Garden in head-to-toe Margiela",
+   "caption": "The Wizards' number-one pick wore an olive military-style parka.",
    "body": [
-    "He has largely dropped his signature leather jackets since being reinstated as CEO.",
-    "Some PR experts told GQ the new look isn't landing.",
-    "Style lesson: a sudden style change can draw more attention, not less."
+    "The parka was inspired by a vintage Canadian army design, with a removable hood.",
+    "He added navy trousers and black Margiela Future sneakers.",
+    "How to wear it: one oversized parka over simple trousers is an easy winter fit."
    ],
-   "url": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
+   "url": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b1705a249bb6a4a87b951cb/16:9/w_1280,c_limit/2308180085",
+    "url": "https://media.gq.com/photos/6b171c035515fc9bb2ebfca2/16:9/w_1280,c_limit/2308036767",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
+    "creditUrl": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
     "preview": true,
-    "bg": "#0c0904"
+    "bg": "#c9c5ba"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-fw2",
+   "id": "2026-12-14-fw2",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "🗳️",
-   "color": "#1e3a8a",
-   "headline": "15,000 people helped design Furlan Marri's new watch",
-   "caption": "The Swiss microbrand let its community vote on every detail.",
+   "emoji": "✈️",
+   "color": "#525252",
+   "headline": "Tom Rhys Harries showered at the airport before the BIFAs",
+   "caption": "The Welsh 'Clayface' star talks Korean street style and finding his silhouette.",
    "body": [
-    "Voters picked a 38mm round stainless steel case, 10.5mm thick.",
-    "The dial mixes baby blue and navy, a clear winner in the vote.",
-    "Style lesson: 38mm is the sweet spot for a watch that suits most wrists."
+    "A delayed flight from LA meant he landed and went straight to the awards.",
+    "He says he likes to mess with the shape of his clothes.",
+    "Style lesson: experiment with shape, not just colour."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
+   "url": "https://www.gq-magazine.co.uk/article/tom-rhys-harries-style-interview-12-26",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b17436b7cc0ed9c4a94caac/16:9/w_1280,c_limit/FM_CDL_3_4_2%20(1).jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b16df03aeed198e6c39626d/16:9/w_1280,c_limit/BIFAS%202026%20BY%20CARYS%20HUWS%20753.jpg.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/tom-rhys-harries-style-interview-12-26",
     "preview": true,
-    "bg": "#3c4147"
+    "bg": "#050504"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-fw3",
+   "id": "2026-12-14-fw3",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🧥",
-   "color": "#475569",
-   "headline": "Vogue's street-style favourites for winter jackets",
-   "caption": "As proper cold hits New York, Vogue rounds up the best-dressed coats.",
+   "emoji": "🛵",
+   "color": "#7c2d12",
+   "headline": "Alex Consani's Roman holiday before walking Chanel",
+   "caption": "The model shopped vintage and ate in Rome's Trastevere neighbourhood.",
    "body": [
-    "A puffer doesn't have to be boring, as consultant Sophia Wolff shows.",
-    "An oversized leather jacket two sizes up can look intentional.",
-    "How to wear it: try sizing up on a leather jacket for an easy oversized look."
+    "She stopped at Twice Vintage, opened in 2010 by sisters Tania and Cristina.",
+    "Its rails are full of retro sportswear.",
+    "How to wear it: retro sportswear mixes well with smart pieces."
    ],
-   "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
+   "url": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/16:9/w_1280,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg",
+    "url": "https://assets.vogue.com/photos/6b107ce7c40bc30e713e2d6a/16:9/w_1280,c_limit/snapgram.io_cu8owx4ovahf.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
+    "creditUrl": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
     "preview": true,
-    "bg": "#050406"
+    "bg": "#68aae0"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-fw4",
+   "id": "2026-12-14-fw4",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "💙",
-   "color": "#0284c7",
-   "headline": "Clémentine Vaughn borrows her mother Claudia Schiffer's '90s style",
-   "caption": "The 22-year-old debuted in a pale blue Chloé gown at Le Bal des Débutantes in Paris.",
+   "emoji": "📸",
+   "color": "#c026d3",
+   "headline": "Britney Spears launches a zine and merch line on her 45th birthday",
+   "caption": "'Britney: The Forever Zine' revisits her famous shoots, including unseen images.",
    "body": [
-    "Off duty in Mexico she wore relaxed looks like capri jeans and ballet flats.",
-    "Her mother is a longtime Chloé fan.",
-    "Style lesson: '90s basics like capris and flats are back."
+    "She made it with designer Humberto Leon and WeTransfer's WePresent.",
+    "She says it was 'before social media, when you told a story with your outfits'.",
+    "Style lesson: outfits can tell your story."
    ],
-   "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
+   "url": "https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/16:9/w_1280,c_limit/clementine_1794856140_4031867091110846873_1432621959.jpg",
+    "url": "https://assets.vogue.com/photos/6b0f32891b79dcba00f6758e/16:9/w_1280,c_limit/7459-28-01.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
+    "creditUrl": "https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line",
     "preview": true,
-    "bg": "#cd9377"
+    "bg": "#272727"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-fw5",
+   "id": "2026-12-14-fw5",
    "type": "fashion",
    "source": "Esquire",
-   "emoji": "🌴",
-   "color": "#0d9488",
-   "headline": "Thorsun's new swimwear is inspired by a Mexican resort",
-   "caption": "The capsule takes cues from Hotel Esencia on the Riviera Maya.",
+   "emoji": "🇬🇧",
+   "color": "#1e40af",
+   "headline": "Five British watch brands you probably don't know yet",
+   "caption": "From 3D-printed titanium to Glasgow enamel, UK watchmaking is getting inventive.",
    "body": [
-    "The 51-room hotel sits in Xpu Ha, away from Cancún's party coast.",
-    "It is built for slow, quiet beach days.",
-    "How to wear it: pair printed swim shorts with a plain shirt for winter getaways."
+    "Apiar fuses titanium powder with lasers; its Gen1.0 is 39mm wide and 9.2mm thick.",
+    "One Apiar edition was limited to 33 pieces, the Northern Line's average speed in km/h.",
+    "Style lesson: a small independent brand gives you a watch few others own."
    ],
-   "url": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
+   "url": "https://www.esquire.com/style/mens-accessories/a74603680/under-the-radar-british-watch-brands-2026/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/cc7fea12-a323-45f8-a9b6-375c18e22732.jpg?crop=1xw:0.333xh;0xw,0.301xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/3ca11000-0f35-4627-9c9f-d8524b2a6262.jpeg?crop=1.00xw:0.401xh;0,0.328xh&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74603680/under-the-radar-british-watch-brands-2026/",
     "preview": true,
-    "bg": "#090904"
+    "bg": "#696865"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-fw6",
+   "id": "2026-12-14-fw6",
    "type": "fashion",
-   "source": "Robb Report",
-   "emoji": "🇮🇹",
-   "color": "#7f1d1d",
-   "headline": "Niccolò Ricci on running a fashion house and a fashion school",
-   "caption": "The Stefano Ricci CEO is also president of Florence's Polimoda design school.",
+   "source": "Esquire UK",
+   "emoji": "👷",
+   "color": "#57534e",
+   "headline": "Matt Damon still loves his Caterpillar work boots",
+   "caption": "He told New York Magazine he dresses for comfort.",
    "body": [
-    "He has run his family's brand since 2007; his brother Filippo is creative director.",
-    "He wants Polimoda to add courses in jewellery, fragrance and hospitality.",
-    "Style lesson: 'It's more about lifestyle than just fashion,' he says."
+    "A 1997 article called his '90s style 'dorky' and 'mother-bought'.",
+    "Lyst says he came up as menswear moved away from '80s power dressing.",
+    "How to wear it: rugged work boots with jeans never go out of style."
    ],
-   "url": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
-   "linkLabel": "Robb Report",
+   "url": "https://www.esquire.com/uk/style/fashion/a74576451/matt-damon-tough-forever-boots/",
+   "linkLabel": "Esquire UK",
    "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/RR_Answers_NRicci_4.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/03b9a7fc-2251-45c8-99db-03522ca0d6bf.jpg?crop=1xw:0.374xh;center,top&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74576451/matt-damon-tough-forever-boots/",
     "preview": true,
-    "bg": "#9a9893"
+    "bg": "#040509"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-fw7",
+   "id": "2026-12-14-fw7",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🎞️",
-   "color": "#a21caf",
-   "headline": "Zendaya has turned 'Dune' premieres into a fashion event",
-   "caption": "Her archival looks with stylist Law Roach set a new bar for movie premieres.",
+   "emoji": "🏛️",
+   "color": "#991b1b",
+   "headline": "Inside Chanel's Métiers d'Art show in Rome",
+   "caption": "Matthieu Blazy took Chanel to Rome, a year after his New York subway show.",
    "body": [
-    "It began with a silver Mugler robot suit at the 'Dune: Part Two' premiere in 2024.",
-    "That look took archival dressing into the mainstream.",
-    "Style lesson: dressing to match a theme makes a look memorable."
+    "Blazy had just won Designer of the Year at the Fashion Awards.",
+    "Diana Ross, 81, attended and performed at the afterparty.",
+    "Style lesson: craft and detail never go out of fashion."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
+   "url": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/111-83-2789-1859/azure/dazed-prod/1460/0/1460786.jpg",
+    "url": "https://images-prod.dazeddigital.com/1200/0-60-1800-1200/azure/dazed-prod/1460/0/1460732.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show",
     "preview": true,
-    "bg": "#997555"
+    "bg": "#6a668a"
    },
    "embed": true
   },
   {
-   "id": "2026-12-13-fw8",
+   "id": "2026-12-14-fw8",
    "type": "fashion",
-   "source": "Harper's BAZAAR",
-   "emoji": "🛍️",
-   "color": "#be185d",
-   "headline": "Kim Kardashian says the way she shops is 'insane'",
-   "caption": "On Harper's BAZAAR's podcast, she talks swapping clothes with her sisters and a lucky cross pendant.",
+   "source": "WWD",
+   "emoji": "🧶",
+   "color": "#374151",
+   "headline": "Designer Ian Velardi relaunches his menswear label",
+   "caption": "He closed Velardi in 2013, then worked at Bonobos, Lands' End and Bombas.",
    "body": [
-    "She also discusses pieces she might auction one day.",
-    "She has shaped fashion and beauty talk for 20 years.",
-    "Style lesson: a lucky piece you wear often becomes your signature."
+    "His new collection updates men's essentials with Americana roots.",
+    "A pop-up on New York's Mott Street runs until December 21.",
+    "Style lesson: modern classics are the base of a good wardrobe."
    ],
-   "url": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
-   "linkLabel": "Harper's BAZAAR",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
+   "linkLabel": "WWD",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/fdb9fa22-b7a7-4306-876d-67db266f5f6b.jpg?crop=1xw:0.889xh;0xw,0.017xh&resize=1200:*",
-    "credit": "Harper's BAZAAR",
-    "creditUrl": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/The-Velardi-pop-up.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
     "preview": true,
-    "bg": "#111111"
+    "bg": "#a59a85"
    },
    "embed": false
   },
   {
-   "id": "2026-12-13-f1",
+   "id": "2026-12-14-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🐟",
-   "color": "#0369a1",
-   "headline": "Fish are making a comeback in England's rivers",
-   "caption": "A study of 25,000 surveys found native freshwater fish increased between 2000 and 2023.",
+   "emoji": "🦁",
+   "color": "#166534",
+   "headline": "California opens the world's largest wildlife crossing",
+   "caption": "The Wallis Annenberg Wildlife Crossing spans 10 lanes of Highway 101 near Los Angeles.",
    "body": [
-    "Herring, minnow and common goby rose the most.",
-    "Queen Mary University of London led the research."
+    "It links the Santa Monica Mountains to wild land to the north, for mountain lions and other animals.",
+    "Animals were already using it before it opened."
    ],
-   "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+   "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wallis-Annenberg-Wildlife-Crossing-CA-governors-office.jpeg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+    "creditUrl": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-13-f2",
+   "id": "2026-12-14-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏃",
+   "emoji": "🎡",
    "color": "#b45309",
-   "headline": "A blind 8-year-old sets the first running records for kids like him",
-   "caption": "Balthazar Winter, from Kent, set the first records for blind children his age.",
+   "headline": "A PE teacher wins $309,820 on Wheel of Fortune, and a viewer gets the same",
+   "caption": "Blake Roberson, a North Carolina teacher, won seven nights in a row, a show record.",
    "body": [
-    "He ran 400m, 800m, 1.5km and 2km.",
-    "He hopes more visually impaired kids will start running."
+    "The show's Secret Santa giveaway gives a viewer at home the same amount."
    ],
-   "url": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+   "url": "https://www.goodnewsnetwork.org/nc-teacher-wins-309k-in-7-night-win-streak-on-wheel-of-fortune/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wheel-of-Fortune-7-Night-winner-Submitted-via-PR.jpeg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+    "creditUrl": "https://www.goodnewsnetwork.org/nc-teacher-wins-309k-in-7-night-win-streak-on-wheel-of-fortune/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-13-f3",
+   "id": "2026-12-14-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "❄️",
-   "color": "#7c3aed",
-   "headline": "Freezing breast tumours instead of surgery succeeds in a trial",
-   "caption": "In a phase III trial of nearly 80 patients, cryoablation has been 100% successful so far.",
+   "emoji": "💐",
+   "color": "#be185d",
+   "headline": "A front-yard garden grew into a kindness charity",
+   "caption": "Kristen Freeland's garden in Grand Rapids led to Kind Hearts Bloom.",
    "body": [
-    "It needs only local anaesthesia, and patients go home the same day."
+    "It has given away more than 1,000 kindness bouquets.",
+    "It helps neighbours start front-yard gardens."
    ],
-   "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+   "url": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Kristen-Freeland-with-front-flower-garden-submitted.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+    "creditUrl": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-14-f4",
+   "type": "good",
+   "source": "NPR",
+   "emoji": "🛺",
+   "color": "#0369a1",
+   "headline": "Indian electric rickshaws win an Earthshot Prize",
+   "caption": "Mahindra Last Mile Mobility's e-rickshaws won Prince William's Earthshot Prize.",
+   "body": [
+    "Nagpur driver Manisha Chetanparekh is one of the women driving them."
+   ],
+   "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+   "linkLabel": "NPR",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1152+0+107/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg",
+    "credit": "NPR",
+    "creditUrl": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
     "preview": true
    },
    "embed": true

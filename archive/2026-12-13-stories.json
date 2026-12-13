@@ -1,0 +1,390 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T14:38:23Z",
+ "circles": [
+  {
+   "id": "dynasty",
+   "title": "Dynasties",
+   "emoji": "👑",
+   "color": "#7a5a12",
+   "accent": "#f5c451",
+   "slides": [
+    {
+     "id": "d1",
+     "kind": "latest",
+     "title": "Arnault folds Agache into Dior to tighten the family's grip on LVMH",
+     "body": [
+      "Dior's board approved merging Agache, the Arnault holding company, into Christian Dior.",
+      "The merged entity would hold 49.76% of LVMH's shares and 65.55% of its votes.",
+      "Outside shareholders would shrink from 2.44% to 1.91%, and the family plans a cash offer for the rest.",
+      "Dior shareholders vote on 30 December."
+     ],
+     "source": "FashionUnited · 23 Nov",
+     "url": "https://fashionunited.com/news/business/dior-board-approves-agache-merger-and-corporate-restructuring/2026112375891",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg/1280px-Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Frédéric BISSON from Rouen, France / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2016.jpg",
+      "license": "CC BY 2.0"
+     }
+    },
+    {
+     "id": "d2",
+     "kind": "latest",
+     "title": "Prada Group is now '1913 Group', a name of its own after buying Versace",
+     "body": [
+      "1913 is the year Mario Prada opened his first shop in Milan.",
+      "The rename separates the parent from the Prada label, which still brings in the most sales.",
+      "Versace was bought for €1.25bn in December 2025 and is now its third-biggest brand.",
+      "Lorenzo Bertelli, Versace's executive chairman, said buying Versace made the case for a new name."
+     ],
+     "source": "Retail Gazette · 2 Dec",
+     "url": "https://www.retailgazette.co.uk/blog/2026/12/prada-owner-takes-1913-group-name-a-year-after-buying-versace/"
+    },
+    {
+     "id": "d3",
+     "kind": "latest",
+     "title": "Court calls the Murugappa sisters' ₹1,750 crore feud an 'ego fight'",
+     "body": [
+      "Valli Arunachalam, daughter of former chairman M.V. Murugappan, is fighting her younger sister Vellachi.",
+      "The dispute is over the partition of the M.V. Murugappan family (HUF) assets.",
+      "The Madras High Court ordered Valli's side to deposit ₹974.94 crore with the court.",
+      "The judges urged the sisters to settle."
+     ],
+     "source": "Bar & Bench · 26 Nov",
+     "url": "https://www.barandbench.com/news/litigation/madras-high-court-calls-murugappa-group-sisters-feud-over-1750-crore-fortune-ego-fight-urges-settlement",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dare_House%2CChennai.jpg/1280px-Dare_House%2CChennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Samueljjohn / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dare_House,Chennai.jpg",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "id": "d4",
+     "kind": "latest",
+     "title": "TVS heiress Lakshmi Venu asks her father for an equal share",
+     "body": [
+      "She served a partition notice on Venu Srinivasan, chairman emeritus of TVS Motor.",
+      "She cites the 2005 change to the Hindu Succession Act that gives daughters the same rights as sons.",
+      "The claim covers stakes in TVS Holdings, TVS Motor, TVS Credit and Sundaram-Clayton.",
+      "Her mother, Mallika Srinivasan, backs her claim."
+     ],
+     "source": "Deccan Chronicle · 16 Nov",
+     "url": "https://www.deccanchronicle.com/amp/business/companies/tvs-family-dispute-lakshmi-venu-seeks-partition-of-family-assets-mother-mallika-backs-her-claim-2004869",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Venu_Srinivasan_TVS_Motor_Chairman.jpg/1280px-Venu_Srinivasan_TVS_Motor_Chairman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jishnuzz / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Venu_Srinivasan_TVS_Motor_Chairman.jpg",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "id": "d5",
+     "kind": "latest",
+     "title": "The Bajaj family puts its wealth into a new business: healthcare",
+     "body": [
+      "The group's new venture opened its first Nivara Medical Centre in Hadapsar, Pune.",
+      "It plans to invest ₹2,000–2,500 crore in Pune over three to five years.",
+      "The plan is a connected network of clinics, day-surgery centres and hospitals.",
+      "It is led by Nirav Bajaj, the first of the family's fifth generation to run one of its businesses."
+     ],
+     "source": "Medical Dialogues · 27 Nov",
+     "url": "https://medicaldialogues.in/news/industry/health-investments/bajaj-group-backed-bihs-opens-first-nivara-medical-centre-in-pune-plans-rs-2500-crore-investment-184135",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Amanora_Town_Park_Ciry_Center.jpg/1280px-Amanora_Town_Park_Ciry_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Abhinavgarule / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Amanora_Town_Park_Ciry_Center.jpg",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "id": "d6",
+     "kind": "past",
+     "title": "Dhirubhai left no will, and Reliance split in two",
+     "body": [
+      "Reliance's founder Dhirubhai Ambani died in 2002 without a will.",
+      "His sons Mukesh and Anil fought for months over control.",
+      "In June 2005 their mother, Kokilaben, brokered a deal that divided the group.",
+      "Mukesh kept oil, gas and petrochemicals; Anil took energy, telecom and finance."
+     ],
+     "source": "Taipei Times · 2005",
+     "url": "https://www.taipeitimes.com/News/worldbiz/archives/2005/06/20/2003260045",
+     "era": "2002–05"
+    },
+    {
+     "id": "d7",
+     "kind": "past",
+     "title": "How the Hermès family fought off LVMH",
+     "body": [
+      "In October 2010 LVMH revealed it held 14.2% of Hermès, built up quietly.",
+      "In December 2010 the family pooled its shares in a new holding company, H51, locking up more than half for two decades.",
+      "France's market regulator fined LVMH a record €8m in 2013 for hiding how it built the stake.",
+      "In 2014 the two settled, and LVMH handed its Hermès shares out to its own shareholders."
+     ],
+     "source": "HSF Kramer · RetailDetail",
+     "url": "https://www.hsfkramer.com/notes/fsrandcorpcrime/2013-07/french-amfs-e8m-fine-for-lvmhs-disclosure-failures-that-concealed-stakebuilding-in-hermes",
+     "era": "2010–14",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rue_du_Faubourg-Saint-Honor%C3%A9%2C_Paris_May_2006.jpg/1280px-Rue_du_Faubourg-Saint-Honor%C3%A9%2C_Paris_May_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gryffindor / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Rue_du_Faubourg-Saint-Honor%C3%A9,_Paris_May_2006.jpg",
+      "license": "Public domain"
+     }
+    },
+    {
+     "id": "d8",
+     "kind": "past",
+     "title": "The Godrej split: two branches, no court fight",
+     "body": [
+      "In April 2024 the 127-year-old Godrej group split in two.",
+      "Adi and Nadir Godrej kept the listed firms, including Godrej Consumer and Godrej Properties.",
+      "Cousins Jamshyd Godrej and Smita Crishna kept Godrej & Boyce, which covers aerospace, defence and furniture, plus the land bank.",
+      "The family said the split came from differing views on where the group should go."
+     ],
+     "source": "Deccan Herald · 2024",
+     "url": "https://www.deccanherald.com/business/companies/godrej-family-split-who-gets-what-3002904",
+     "era": "2024"
+    },
+    {
+     "id": "d9",
+     "kind": "past",
+     "title": "The Murugappas started as moneylenders in Burma",
+     "body": [
+      "A.M. Murugappa Chettiar founded the business in 1900, lending money and banking in Moulmein, Burma.",
+      "War and unrest brought the family back to India, where it rebuilt in Chennai.",
+      "It moved from trading into industry: engineering, abrasives and more.",
+      "Today it has 29 businesses, 10 of them listed on the stock exchange."
+     ],
+     "source": "Murugappa Group",
+     "url": "https://murugappa.com/about-us",
+     "era": "1900",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kanadukathan-WUS04199.jpg/1280px-Kanadukathan-WUS04199.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rainer Halama / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Kanadukathan-WUS04199.jpg",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "id": "d10",
+     "kind": "past",
+     "title": "Bajaj split itself three ways, one for each part of the business",
+     "body": [
+      "The Bajaj Group traces its start to 1926.",
+      "In 2008 the old Bajaj Auto was split into Bajaj Auto, Bajaj Finserv and Bajaj Holdings & Investment.",
+      "Each shareholder got one share of each new company for every share they held.",
+      "Rahul Bajaj pushed to move the finance businesses into Bajaj Finserv, which Sanjiv Bajaj now leads."
+     ],
+     "source": "Domain-B · Business Today",
+     "url": "https://domain-b.com/companies/companies_b/Bajaj_Auto/20080314_bajaj_auto.html",
+     "era": "2008",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bajaj_chetak_scooter_01.jpg/1280px-Bajaj_chetak_scooter_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dharmesh Patel / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bajaj_chetak_scooter_01.jpg",
+      "license": "CC BY 2.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History & Art",
+   "emoji": "🏛️",
+   "color": "#5b2333",
+   "accent": "#ff9e7a",
+   "slides": [
+    {
+     "id": "h1",
+     "kind": "latest",
+     "title": "Notre-Dame unveils six bold new stained-glass windows",
+     "body": [
+      "The 12th-century cathedral, gutted by fire in 2019, unveiled the windows on 7 December.",
+      "Artist Claire Tabouret designed them on the theme of Pentecost, with six saints.",
+      "They replace windows from the 1860s, which heritage groups wanted to keep.",
+      "A workshop in Reims founded in 1640 made the glass."
+     ],
+     "source": "AP via CP24 · 7 Dec",
+     "url": "https://www.cp24.com/news/world/2026/12/07/notre-dame-unveils-vivid-modern-stained-glass-windows-after-a-heritage-fight/",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Notre-Dame_de_Paris_-_Nave_HDR.jpg/1280px-Notre-Dame_de_Paris_-_Nave_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jorge Láscar / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_-_Nave_HDR.jpg",
+      "license": "CC BY 2.0"
+     }
+    },
+    {
+     "id": "h2",
+     "kind": "latest",
+     "title": "A Taj Mahal slab taken by a British officer in 1816 sells for ₹1.23 crore",
+     "body": [
+      "An East India Company officer took the inlaid marble panel, and his family kept it for over two centuries.",
+      "It sold for £101,850 in London on 9 December, more than three times the top estimate.",
+      "Its floral pietra dura inlay, made of agate, jasper and other stones, resembles the decoration on Shah Jahan's cenotaph.",
+      "The sale has drawn criticism in India."
+     ],
+     "source": "Business Today · 11 Dec",
+     "url": "https://www.businesstoday.in/india/story/over-200-years-later-taj-mahal-marble-slab-taken-by-british-officer-sold-for-rs1-23-crore-at-london-auction-572651-2026-12-11",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Art_Work_inside_Taj_Mahal_01.JPG/1280px-Art_Work_inside_Taj_Mahal_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rajesnewdelhi / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Art_Work_inside_Taj_Mahal_01.JPG",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "id": "h3",
+     "kind": "latest",
+     "title": "A stolen M.V. Dhurandhar painting is back in the Sangli museum",
+     "body": [
+      "The original watercolour had been swapped for a copy and turned up at a Delhi gallery.",
+      "An art historian who had photographed it in 2017 recognised it when the gallery asked him to check it.",
+      "'In the Suburbs: Sushila Gathering Flowers for Worship' came from the royal collection of Sangli state.",
+      "Dhurandhar was a leading painter of the Bombay School of Art."
+     ],
+     "source": "Punekar News · 7 Dec",
+     "url": "https://www.punekarnews.in/stolen-m-v-dhurandhar-painting-from-sangli-museum-traced-to-delhi-art-gallery-returned-to-maharashtra/"
+    },
+    {
+     "id": "h4",
+     "kind": "latest",
+     "title": "Jazz comes to Madras's Victoria Public Hall",
+     "body": [
+      "The German consulate in Chennai staged a modern jazz evening at the hall on 5 December.",
+      "The hall is one of Chennai's historic landmarks.",
+      "Maarten Visser, Aravind Murali, Manukrishnan and Samuel Christopher played.",
+      "The consulate wanted to pair the city's heritage with contemporary music."
+     ],
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/news/chennai/a-different-note-at-victoria-public-hall",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Victoria_Public_Hall%2C_Chennai.JPG/1280px-Victoria_Public_Hall%2C_Chennai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "L.vivian.richard / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Public_Hall,_Chennai.JPG",
+      "license": "Public domain"
+     }
+    },
+    {
+     "id": "h5",
+     "kind": "latest",
+     "title": "A lost 1628 painted ceiling is found under a Geneva floor",
+     "body": [
+      "It was found in 2022 while restoring Maison Micheli in Geneva's Old Town.",
+      "In the 18th century its boards had been reused to hold up a floor, because wood then cost more than labour.",
+      "Its cherub panels, based on a 1608 book of love emblems, mark a wedding in 1628.",
+      "Its owner has given it to Geneva's Musée d'art et d'histoire."
+     ],
+     "source": "The Art Newspaper · 10 Dec",
+     "url": "https://www.theartnewspaper.com/2026/12/10/lost-16th-century-painted-ceiling-uncovered-during-house-restoration-to-go-on-show-in-geneva",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Vieille-ville_Geneve.jpg/1280px-Vieille-ville_Geneve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Attila Nóbik / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Vieille-ville_Geneve.jpg",
+      "license": "CC BY-SA 2.0"
+     }
+    },
+    {
+     "id": "h6",
+     "kind": "past",
+     "title": "Madras began as a two-year lease for a fort",
+     "body": [
+      "In August 1639 Francis Day got a grant for the fishing village of Madraspatnam from a local Nayak.",
+      "The grant let the East India Company build a fort on the strip of land.",
+      "Fort St George was the first English fortress in India.",
+      "The city of Madras grew up around it."
+     ],
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fort_St._George,_India",
+     "era": "1639",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Fort_St._George%2C_Chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Jan Van Ryne (1712–60); Publisher: Robert Sayer / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Fort_St._George,_Chennai.jpg",
+      "license": "Public domain"
+     }
+    },
+    {
+     "id": "h7",
+     "kind": "past",
+     "title": "The Madras High Court building once doubled as a lighthouse",
+     "body": [
+      "It was built from 1888 to 1892 and opened in July 1892.",
+      "J.W. Brassington drew the first design and Henry Irwin finished it in Indo-Saracenic style, which mixes Hindu, Islamic and European architecture.",
+      "A light was put on its 142-ft main tower, taking it to 175 ft.",
+      "That light replaced the 125-ft standalone lighthouse already on the site."
+     ],
+     "source": "DT Next · Wikipedia",
+     "url": "https://www.dtnext.in/news/chennai/this-156yearoldheritage-structure-still-stands-tall",
+     "era": "1892",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Madras_High_Court%2C_Chennai.jpg/1280px-Madras_High_Court%2C_Chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "TuckDB / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_High_Court,_Chennai.jpg",
+      "license": "CC BY 4.0"
+     }
+    },
+    {
+     "id": "h8",
+     "kind": "past",
+     "title": "Chola bronzes: how the dancing Shiva was cast",
+     "body": [
+      "Tamil craftsmen made these bronzes between the 9th and 13th centuries, around the Kaveri delta.",
+      "They used the lost-wax method: a wax figure is covered in clay and heated until the wax runs out.",
+      "Molten bronze fills the hollow, and the clay is broken away.",
+      "Many still sit in Tamil temples, where they are used in worship."
+     ],
+     "source": "The History of Art",
+     "url": "https://www.thehistoryofart.org/sculptures/history/indian/chola-bronzes/",
+     "era": "9th–13th c.",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nataraja%2C_Chola_period_bronze%2C_11th_century%2C_Government_Museum%2C_Chennai.jpg/1280px-Nataraja%2C_Chola_period_bronze%2C_11th_century%2C_Government_Museum%2C_Chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Richard Mortel from Riyadh, Saudi Arabia / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Nataraja,_Chola_period_bronze,_11th_century,_Government_Museum,_Chennai.jpg",
+      "license": "CC BY 2.0"
+     }
+    },
+    {
+     "id": "h9",
+     "kind": "past",
+     "title": "Raja Ravi Varma put the gods on every wall",
+     "body": [
+      "In 1894 he set up a lithographic press in Bombay with his brother.",
+      "It later moved to Malavli, near Lonavala.",
+      "It mass-produced colour prints, and its images of Hindu gods and goddesses sold best.",
+      "Most of its prints weren't his paintings; artists including Dhurandhar and Dadasaheb Phalke worked there."
+     ],
+     "source": "Google Arts & Culture",
+     "url": "https://artsandculture.google.com/story/LgWhb6TmLZfoIw",
+     "era": "1894",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Raja_Ravi_Varma%2C_Reclining_Woman.jpg/1280px-Raja_Ravi_Varma%2C_Reclining_Woman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Raja Ravi Varma / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Reclining_Woman.jpg",
+      "license": "Public domain"
+     }
+    },
+    {
+     "id": "h10",
+     "kind": "past",
+     "title": "Hagia Sophia: built in under six years, record dome for 900",
+     "body": [
+      "Emperor Justinian had it built between 532 and 537 in Constantinople.",
+      "Anthemius of Tralles and Isidore of Miletus designed it.",
+      "Its first dome partly collapsed in 557, and a nephew of Isidore rebuilt it.",
+      "It held the record for the world's largest dome until Florence's Duomo in the 1400s."
+     ],
+     "source": "World History Encyclopedia",
+     "url": "https://www.worldhistory.org/Hagia_Sophia/",
+     "era": "537",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Arild Vågen / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ]
+  }
+ ]
+}

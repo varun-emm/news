@@ -1,5 +1,103 @@
 {
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T03:45:29+05:30",
- "stories": []
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:54:46+05:30",
+ "stories": [
+  {
+   "id": "2026-12-14-x1",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Security",
+   "emoji": "🧱",
+   "stat": "",
+   "statLabel": "",
+   "headline": "Tetris can distract AI hackers",
+   "body": [
+    "Tracebit found games like Tetris planted in systems cut AI attackers' completed objectives by 21%.",
+    "Attacks took 2.7 times longer and cost twice as much."
+   ],
+   "joke": "Defence strategy: one more game.",
+   "vc": "Cheap decoys could slow down automated attacks.",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "linkLabel": "TechCrunch",
+   "color": "#4338ca",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-14-x2",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Survey",
+   "emoji": "🧠",
+   "stat": "",
+   "statLabel": "",
+   "headline": "People fear forgetting how to think, Anthropic survey finds",
+   "body": [
+    "Anthropic surveyed 490,074 users in 180 countries.",
+    "215,038 raised dependence on AI without being asked, and 62% saw overreliance."
+   ],
+   "joke": "",
+   "vc": "Users want AI that helps them think, not think for them.",
+   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "linkLabel": "The Decoder",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-14-x3",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "UK",
+   "emoji": "📘",
+   "stat": "",
+   "statLabel": "",
+   "headline": "Britain's AI safety body drafts its first rules for frontier models",
+   "body": [
+    "The UK AI Security Institute published its first three draft guidelines for frontier AI developers."
+   ],
+   "joke": "",
+   "vc": "Early guidance shapes how labs test their most powerful models.",
+   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "linkLabel": "The Decoder",
+   "color": "#334155",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-14-x4",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "US",
+   "emoji": "⛳",
+   "stat": "",
+   "statLabel": "",
+   "headline": "Judge blocks Trump's East Potomac golf course plans",
+   "body": [
+    "Judge Ana Reyes blocked the redevelopment in a 67-page order."
+   ],
+   "joke": "",
+   "vc": "Courts remain a check on federal land decisions.",
+   "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course",
+   "linkLabel": "Al Jazeera",
+   "color": "#57534e",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-14-x5",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "France",
+   "emoji": "🗳️",
+   "stat": "",
+   "statLabel": "",
+   "headline": "Cannes mayor draws 15,000 to his first presidential rally",
+   "body": [
+    "David Lisnard, 57, the right-wing mayor of Cannes, held the rally in Lyon."
+   ],
+   "joke": "",
+   "vc": "France's right is crowded ahead of the 2027 race.",
+   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e40af",
+   "font": "news"
+  }
+ ]
 }

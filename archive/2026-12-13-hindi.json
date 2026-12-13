@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T03:45:29+05:30",
+ "levels": {
+  "basic": [
+   {
+    "hi": "Hafte ka aakhri din.",
+    "en": "The last day of the week."
+   },
+   {
+    "hi": "Koi jaldi nahi.",
+    "en": "There's no hurry."
+   },
+   {
+    "hi": "Aaram se uthna.",
+    "en": "Get up slowly."
+   },
+   {
+    "hi": "Chai bana doon?",
+    "en": "Shall I make tea?"
+   },
+   {
+    "hi": "Haan, adrak wali.",
+    "en": "Yes, with ginger."
+   },
+   {
+    "hi": "Akhbaar aa gaya?",
+    "en": "Has the newspaper come?"
+   },
+   {
+    "hi": "Gate ke paas rakha hai.",
+    "en": "It's kept near the gate."
+   },
+   {
+    "hi": "Aaj nashte mein pooriyan.",
+    "en": "Puris for breakfast today."
+   },
+   {
+    "hi": "Wah, kya baat hai!",
+    "en": "Wow, how great!"
+   },
+   {
+    "hi": "Aloo ki sabzi bhi.",
+    "en": "Potato curry too."
+   },
+   {
+    "hi": "Dopahar ko kya karein?",
+    "en": "What shall we do in the afternoon?"
+   },
+   {
+    "hi": "Thodi der so jaate hain.",
+    "en": "Let's nap for a while."
+   },
+   {
+    "hi": "Achha idea hai.",
+    "en": "Good idea."
+   },
+   {
+    "hi": "Shaam ko mandir chalein?",
+    "en": "Shall we go to the temple in the evening?"
+   },
+   {
+    "hi": "Haan, saath chalte hain.",
+    "en": "Yes, let's go together."
+   },
+   {
+    "hi": "Phool le lena.",
+    "en": "Take some flowers."
+   },
+   {
+    "hi": "Mausi ka call aaya.",
+    "en": "Auntie called."
+   },
+   {
+    "hi": "Woh kaisi hain?",
+    "en": "How is she?"
+   },
+   {
+    "hi": "Bilkul theek.",
+    "en": "Perfectly fine."
+   },
+   {
+    "hi": "Kal se phir office.",
+    "en": "Office again from tomorrow."
+   },
+   {
+    "hi": "Mat yaad dilao.",
+    "en": "Don't remind me."
+   },
+   {
+    "hi": "Bag pack kar lo.",
+    "en": "Pack your bag."
+   },
+   {
+    "hi": "Kapde press karne hain.",
+    "en": "I need to iron my clothes."
+   },
+   {
+    "hi": "Main kar deta hoon.",
+    "en": "I'll do it."
+   }
+  ],
+  "acha": [
+   {
+    "hi": "Itwaar ko bhi itni subah kyun uth gaya?",
+    "en": "Why did you get up so early even on Sunday?"
+   },
+   {
+    "hi": "Aadat ho gayi hai, neend hi nahi aayi.",
+    "en": "It's become a habit, I just couldn't sleep."
+   },
+   {
+    "hi": "Chal, phir walk pe chalte hain.",
+    "en": "Come on, then let's go for a walk."
+   },
+   {
+    "hi": "Kal shaam ko kahan gaye the?",
+    "en": "Where did you go yesterday evening?"
+   },
+   {
+    "hi": "Church Street pe ek bookshop mein.",
+    "en": "To a bookshop on Church Street."
+   },
+   {
+    "hi": "Kuch kharida ya sirf dekhte rahe?",
+    "en": "Did you buy anything or just keep browsing?"
+   },
+   {
+    "hi": "Do kitaabein li, ek Kannada seekhne ki.",
+    "en": "I bought two books, one for learning Kannada."
+   },
+   {
+    "hi": "Waah, ab tu Kannada bolega?",
+    "en": "Wow, now you'll speak Kannada?"
+   },
+   {
+    "hi": "Koshish karunga, auto waale se toh baat kar sakoon.",
+    "en": "I'll try, at least to talk to the auto driver."
+   },
+   {
+    "hi": "Aaj lunch pe kaun aa raha hai?",
+    "en": "Who's coming for lunch today?"
+   },
+   {
+    "hi": "Chacha-chachi aur unke bachche.",
+    "en": "Uncle, auntie and their kids."
+   },
+   {
+    "hi": "Toh khaana zyada banana padega.",
+    "en": "Then we'll have to cook more food."
+   },
+   {
+    "hi": "Maine biryani ka saaman le liya hai.",
+    "en": "I've bought the things for biryani."
+   },
+   {
+    "hi": "Raita main bana dunga.",
+    "en": "I'll make the raita."
+   },
+   {
+    "hi": "Bas pyaaz kaatne ko mat bolna.",
+    "en": "Just don't ask me to chop onions."
+   },
+   {
+    "hi": "Kal ka match dekha? India jeet gaya!",
+    "en": "Did you see yesterday's match? India won!"
+   },
+   {
+    "hi": "Haan, aakhri ball pe chhakka, kya scene tha.",
+    "en": "Yes, a six off the last ball, what a moment."
+   },
+   {
+    "hi": "Main toh khushi mein uchhal pada.",
+    "en": "I literally jumped with joy."
+   },
+   {
+    "hi": "Agle hafte ka kya plan hai?",
+    "en": "What's the plan for next week?"
+   },
+   {
+    "hi": "Office mein bahut kaam hai, deadline hai.",
+    "en": "Lots of work at the office, there's a deadline."
+   },
+   {
+    "hi": "Weekend pe toh phir milte hain.",
+    "en": "Let's meet on the weekend then."
+   },
+   {
+    "hi": "Shaam ko movie chalein?",
+    "en": "Shall we go to a movie in the evening?"
+   },
+   {
+    "hi": "Nahi yaar, kal subah jaldi uthna hai.",
+    "en": "No man, I have to get up early tomorrow."
+   },
+   {
+    "hi": "Theek hai, ghar pe hi kuch dekh lenge.",
+    "en": "Okay, we'll watch something at home."
+   }
+  ],
+  "bahut": [
+   {
+    "hi": "Ravivaar ki dopahar ki neend ka koi muqabla nahi hai.",
+    "en": "Nothing beats a Sunday afternoon nap."
+   },
+   {
+    "hi": "Khana khaya, pankha chalaya, aur duniya bhool gaye.",
+    "en": "You eat, switch on the fan, and forget the world."
+   },
+   {
+    "hi": "Phir uth ke pata chalta hai ki shaam ho gayi aur kuch kiya hi nahi.",
+    "en": "Then you wake up and realise it's evening and you did nothing."
+   },
+   {
+    "hi": "Yahi toh asli Sunday hai, bina kisi plan ke.",
+    "en": "That's the real Sunday, without any plan."
+   },
+   {
+    "hi": "Par Sunday shaam ko ek ajeeb sa dukh bhi aata hai.",
+    "en": "But Sunday evening also brings a strange sadness."
+   },
+   {
+    "hi": "Haan, Somvaar ka darr dheere dheere andar aane lagta hai.",
+    "en": "Yes, the dread of Monday slowly starts creeping in."
+   },
+   {
+    "hi": "Mummy aaj subah se rajma-chawal ki taiyaari mein lagi hain.",
+    "en": "Mom has been preparing rajma-chawal since morning."
+   },
+   {
+    "hi": "Rajma bhigone ka kaam toh kal raat hi ho gaya tha.",
+    "en": "Soaking the rajma was done last night itself."
+   },
+   {
+    "hi": "Itwaar ko rajma-chawal, yeh toh ghar ka kanoon hai.",
+    "en": "Rajma-chawal on Sunday, that's the law of the house."
+   },
+   {
+    "hi": "Bhai, kal raat ka match toh dil ki dhadkan badha gaya.",
+    "en": "Bro, last night's match really raised the heartbeat."
+   },
+   {
+    "hi": "Aakhri over mein chaubees chahiye the, aur humne bana diye.",
+    "en": "We needed twenty-four in the last over, and we made them."
+   },
+   {
+    "hi": "Main toh TV ke saamne khada hokar cheekh raha tha.",
+    "en": "I was standing in front of the TV, screaming."
+   },
+   {
+    "hi": "Padosiyon ne socha hoga kuch ho gaya hai.",
+    "en": "The neighbours must have thought something happened."
+   },
+   {
+    "hi": "Dilli wale chachu aaj khaane pe aa rahe hain.",
+    "en": "Uncle from Delhi is coming for lunch today."
+   },
+   {
+    "hi": "Unke saath politics pe baat mat chhedna.",
+    "en": "Don't start talking politics with him."
+   },
+   {
+    "hi": "Pichhli baar teen ghante behas chali thi, khaana thanda ho gaya.",
+    "en": "Last time the debate went on for three hours, the food went cold."
+   },
+   {
+    "hi": "Is baar main topic cricket pe hi rakhunga.",
+    "en": "This time I'll keep the topic to cricket."
+   },
+   {
+    "hi": "Cricket pe bhi unki apni theories hain, bach ke rehna.",
+    "en": "He has his own theories on cricket too, be careful."
+   },
+   {
+    "hi": "Raat ko kal ke kapde nikaal ke rakh dena.",
+    "en": "At night, take out tomorrow's clothes and keep them ready."
+   },
+   {
+    "hi": "Warna subah wahi bhaag-daud, ek moza yahan ek wahan.",
+    "en": "Otherwise it's the same morning rush, one sock here, one there."
+   },
+   {
+    "hi": "Aur haan, lunch box ka dhakkan bhi dhoondh ke rakhna.",
+    "en": "And yes, find the lunch box lid too."
+   },
+   {
+    "hi": "Woh dhakkan Bermuda Triangle mein chala jaata hai har hafte.",
+    "en": "That lid disappears into the Bermuda Triangle every week."
+   },
+   {
+    "hi": "Chalo, ek aur chai pee lete hain, phir taiyaari karenge.",
+    "en": "Come on, let's have one more tea, then we'll get ready."
+   },
+   {
+    "hi": "Chai ke bina toh Somvaar ki taiyaari ho hi nahi sakti.",
+    "en": "You can't prepare for Monday without tea."
+   }
+  ]
+ }
+}

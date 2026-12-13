@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T14:38:23Z",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:54:46+05:30",
  "circles": [
   {
    "id": "dynasty",
@@ -12,179 +12,173 @@
     {
      "id": "d1",
      "kind": "latest",
-     "title": "Arnault folds Agache into Dior to tighten the family's grip on LVMH",
+     "title": "Sitharaman tells the Tatas to settle their own feud",
      "body": [
-      "Dior's board approved merging Agache, the Arnault holding company, into Christian Dior.",
-      "The merged entity would hold 49.76% of LVMH's shares and 65.55% of its votes.",
-      "Outside shareholders would shrink from 2.44% to 1.91%, and the family plans a cash offer for the rest.",
-      "Dior shareholders vote on 30 December."
+      "Chairman N. Chandrasekaran won't seek another term; his term ends in February 2027.",
+      "Rahul Gandhi called the planned Tata Sons listing a 'coerced transfer of control'.",
+      "On 11 December the finance minister said listing is the RBI's call and the government can't step in.",
+      "She urged the group to resolve its internal differences."
      ],
-     "source": "FashionUnited · 23 Nov",
-     "url": "https://fashionunited.com/news/business/dior-board-approves-agache-merger-and-corporate-restructuring/2026112375891",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg/1280px-Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Frédéric BISSON from Rouen, France / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2016.jpg",
-      "license": "CC BY 2.0"
-     }
+     "source": "Open · 11 Dec",
+     "url": "https://openthemagazine.com/business/sitharaman-rejects-rahul-gandhis-charge-of-forced-tata-sons-listing-says-govt-cannot-intervene"
     },
     {
      "id": "d2",
      "kind": "latest",
-     "title": "Prada Group is now '1913 Group', a name of its own after buying Versace",
+     "title": "The Murugappas bet on chips: a $141M wafer plant",
      "body": [
-      "1913 is the year Mario Prada opened his first shop in Milan.",
-      "The rename separates the parent from the Prada label, which still brings in the most sales.",
-      "Versace was bought for €1.25bn in December 2025 and is now its third-biggest brand.",
-      "Lorenzo Bertelli, Versace's executive chairman, said buying Versace made the case for a new name."
+      "Carborundum Universal (CUMI), a Murugappa Group company, is teaming up with Germany's Infineon.",
+      "It plans India's largest silicon carbide wafer plant, used in power chips.",
+      "CUMI will build, own and run it; Infineon brings know-how and will be a key customer.",
+      "It has applied for funding under India Semiconductor Mission 2.0."
      ],
-     "source": "Retail Gazette · 2 Dec",
-     "url": "https://www.retailgazette.co.uk/blog/2026/12/prada-owner-takes-1913-group-name-a-year-after-buying-versace/"
+     "source": "DT Next · 10 Dec",
+     "url": "https://www.dtnext.in/news/business/cumi-infineon-plan-141-million-sic-wafer-facility-in-india",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Synthetic_SiC.jpg/1280px-Synthetic_SiC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Alon-De-Lon / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Synthetic_SiC.jpg",
+      "license": "CC0"
+     }
     },
     {
      "id": "d3",
      "kind": "latest",
-     "title": "Court calls the Murugappa sisters' ₹1,750 crore feud an 'ego fight'",
+     "title": "Lalit Modi makes peace with his mother after years of feud",
      "body": [
-      "Valli Arunachalam, daughter of former chairman M.V. Murugappan, is fighting her younger sister Vellachi.",
-      "The dispute is over the partition of the M.V. Murugappan family (HUF) assets.",
-      "The Madras High Court ordered Valli's side to deposit ₹974.94 crore with the court.",
-      "The judges urged the sisters to settle."
+      "The fight followed patriarch K.K. Modi's death in 2019.",
+      "It was over the family trust deed and the inheritance, including Godfrey Phillips India.",
+      "Lalit had wanted family assets sold and the trust dissolved; his mother, Bina Modi, opposed that.",
+      "On 30 November he called the reunion his 'greatest birthday gift'."
      ],
-     "source": "Bar & Bench · 26 Nov",
-     "url": "https://www.barandbench.com/news/litigation/madras-high-court-calls-murugappa-group-sisters-feud-over-1750-crore-fortune-ego-fight-urges-settlement",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dare_House%2CChennai.jpg/1280px-Dare_House%2CChennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Samueljjohn / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dare_House,Chennai.jpg",
-      "license": "CC BY-SA 4.0"
-     }
+     "source": "Asianet / ANI · 30 Nov",
+     "url": "https://newsable.asianetnews.com/business/lalit-modi-announces-reconciliation-with-mother-after-years-of-dispute-articleshow-mhpiiwy"
     },
     {
      "id": "d4",
      "kind": "latest",
-     "title": "TVS heiress Lakshmi Venu asks her father for an equal share",
+     "title": "A Walmart heiress bids $13 billion for an NBA team",
      "body": [
-      "She served a partition notice on Venu Srinivasan, chairman emeritus of TVS Motor.",
-      "She cites the 2005 change to the Hindu Succession Act that gives daughters the same rights as sons.",
-      "The claim covers stakes in TVS Holdings, TVS Motor, TVS Credit and Sundaram-Clayton.",
-      "Her mother, Mallika Srinivasan, backs her claim."
+      "Nancy Walton Laurie is the daughter of Walmart co-founder Bud Walton.",
+      "The NBA's expansion committee backed her Las Vegas bid, covering the team and a new arena.",
+      "Raiders owner Mark Davis is joining the bid.",
+      "Owners hear the recommendation on 16 December; the team would start in 2029–30."
      ],
-     "source": "Deccan Chronicle · 16 Nov",
-     "url": "https://www.deccanchronicle.com/amp/business/companies/tvs-family-dispute-lakshmi-venu-seeks-partition-of-family-assets-mother-mallika-backs-her-claim-2004869",
+     "source": "Fox5 Vegas / ESPN · 10 Dec",
+     "url": "https://www.fox5vegas.com/2026/12/10/report-nba-expansion-committee-recommends-walton-laurie-bid-las-vegas-franchise/",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Venu_Srinivasan_TVS_Motor_Chairman.jpg/1280px-Venu_Srinivasan_TVS_Motor_Chairman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Jishnuzz / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Venu_Srinivasan_TVS_Motor_Chairman.jpg",
-      "license": "CC BY-SA 3.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Las_Vegas_%28Nevada%2C_USA%29%2C_The_Strip_--_2012_--_6232.jpg/1280px-Las_Vegas_%28Nevada%2C_USA%29%2C_The_Strip_--_2012_--_6232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dietmar Rabich / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg",
+      "license": "CC BY-SA 4.0"
      }
     },
     {
      "id": "d5",
      "kind": "latest",
-     "title": "The Bajaj family puts its wealth into a new business: healthcare",
+     "title": "Korea's SK and Lotte move their third-generation heirs up",
      "body": [
-      "The group's new venture opened its first Nivara Medical Centre in Hadapsar, Pune.",
-      "It plans to invest ₹2,000–2,500 crore in Pune over three to five years.",
-      "The plan is a connected network of clinics, day-surgery centres and hospitals.",
-      "It is led by Nirav Bajaj, the first of the family's fifth generation to run one of its businesses."
+      "Chey Yun-jung, 37, daughter of SK chairman Chey Tae-won, now runs strategy and AI at SK Biopharm.",
+      "She also joins the SK Supex Council, the group's top decision-making body.",
+      "Shin Yu-yeol, 40, son of Lotte chairman Shin Dong-bin, became president of Lotte Holdings.",
+      "Both heirs now sit in group strategy and the biotech units each group is betting on."
      ],
-     "source": "Medical Dialogues · 27 Nov",
-     "url": "https://medicaldialogues.in/news/industry/health-investments/bajaj-group-backed-bihs-opens-first-nivara-medical-centre-in-pune-plans-rs-2500-crore-investment-184135",
+     "source": "The Korea Herald · 4 Dec",
+     "url": "https://biz.heraldcorp.com/article/10959039",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Amanora_Town_Park_Ciry_Center.jpg/1280px-Amanora_Town_Park_Ciry_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Abhinavgarule / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Amanora_Town_Park_Ciry_Center.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lotte_World_morning_view_8.jpg/1280px-Lotte_World_morning_view_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "kallerna / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Lotte_World_morning_view_8.jpg",
       "license": "CC BY-SA 4.0"
      }
     },
     {
      "id": "d6",
      "kind": "past",
-     "title": "Dhirubhai left no will, and Reliance split in two",
+     "title": "When Tata Sons fired Cyrus Mistry",
      "body": [
-      "Reliance's founder Dhirubhai Ambani died in 2002 without a will.",
-      "His sons Mukesh and Anil fought for months over control.",
-      "In June 2005 their mother, Kokilaben, brokered a deal that divided the group.",
-      "Mukesh kept oil, gas and petrochemicals; Anil took energy, telecom and finance."
+      "Tata Sons removed Cyrus Mistry as chairman in October 2016.",
+      "His family's Shapoorji Pallonji Group called it an 'ambush' at a board meeting.",
+      "A tribunal reinstated him in December 2019, but the Supreme Court overturned that in March 2021.",
+      "The court upheld his removal and later refused to review its ruling."
      ],
-     "source": "Taipei Times · 2005",
-     "url": "https://www.taipeitimes.com/News/worldbiz/archives/2005/06/20/2003260045",
-     "era": "2002–05"
+     "source": "Business Today",
+     "url": "https://businesstoday.in/current/economy-politics/big-win-for-tata-sons-supreme-court-upholds-cyrus-mistrys-removal/story/434955.html",
+     "era": "2016–21"
     },
     {
      "id": "d7",
      "kind": "past",
-     "title": "How the Hermès family fought off LVMH",
+     "title": "Porsche tried to buy Volkswagen, and VW bought Porsche",
      "body": [
-      "In October 2010 LVMH revealed it held 14.2% of Hermès, built up quietly.",
-      "In December 2010 the family pooled its shares in a new holding company, H51, locking up more than half for two decades.",
-      "France's market regulator fined LVMH a record €8m in 2013 for hiding how it built the stake.",
-      "In 2014 the two settled, and LVMH handed its Hermès shares out to its own shareholders."
+      "From 2005 Porsche built up a stake in VW; by late 2008 it held about 42% of the voting shares.",
+      "The financial crisis left Porsche deep in debt.",
+      "Ferdinand Piëch, VW's chairman and a member of the same family, came out on top.",
+      "In 2009 the plan flipped: VW took in Porsche, and Porsche SE became a holding company with a majority of VW."
      ],
-     "source": "HSF Kramer · RetailDetail",
-     "url": "https://www.hsfkramer.com/notes/fsrandcorpcrime/2013-07/french-amfs-e8m-fine-for-lvmhs-disclosure-failures-that-concealed-stakebuilding-in-hermes",
-     "era": "2010–14",
+     "source": "WSWS",
+     "url": "https://www.wsws.org/en/articles/2009/08/pors-a03.html",
+     "era": "2005–09",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rue_du_Faubourg-Saint-Honor%C3%A9%2C_Paris_May_2006.jpg/1280px-Rue_du_Faubourg-Saint-Honor%C3%A9%2C_Paris_May_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gryffindor / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Rue_du_Faubourg-Saint-Honor%C3%A9,_Paris_May_2006.jpg",
-      "license": "Public domain"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg/1280px-Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Alexander-93 / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_IMG_7427.jpg",
+      "license": "CC BY-SA 4.0"
      }
     },
     {
      "id": "d8",
      "kind": "past",
-     "title": "The Godrej split: two branches, no court fight",
+     "title": "How the Agnelli fortune skipped a generation",
      "body": [
-      "In April 2024 the 127-year-old Godrej group split in two.",
-      "Adi and Nadir Godrej kept the listed firms, including Godrej Consumer and Godrej Properties.",
-      "Cousins Jamshyd Godrej and Smita Crishna kept Godrej & Boyce, which covers aerospace, defence and furniture, plus the land bank.",
-      "The family said the split came from differing views on where the group should go."
+      "Gianni Agnelli, Fiat's patriarch, died in 2003 and named his grandson John Elkann as heir.",
+      "Elkann's mother, Margherita, sued over her inheritance, and he sided with the rest of the family.",
+      "The family controls private Giovanni Agnelli B.V., which controls the listed holding company Exor.",
+      "Agreements known as the Geneva Pacts later settled the succession."
      ],
-     "source": "Deccan Herald · 2024",
-     "url": "https://www.deccanherald.com/business/companies/godrej-family-split-who-gets-what-3002904",
-     "era": "2024"
+     "source": "Spear's",
+     "url": "https://spearswms.com/luxury/who-are-the-agnelli-family/",
+     "era": "2003",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_foreshortening_of_the_Lingotto_neighborhood%2C_Turin%2C_Italy.jpg/1280px-A_foreshortening_of_the_Lingotto_neighborhood%2C_Turin%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "SetteTreSette / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:A_foreshortening_of_the_Lingotto_neighborhood,_Turin,_Italy.jpg",
+      "license": "CC BY-SA 4.0"
+     }
     },
     {
      "id": "d9",
      "kind": "past",
-     "title": "The Murugappas started as moneylenders in Burma",
+     "title": "Sam Walton gave his children Walmart before it was worth much",
      "body": [
-      "A.M. Murugappa Chettiar founded the business in 1900, lending money and banking in Moulmein, Burma.",
-      "War and unrest brought the family back to India, where it rebuilt in Chennai.",
-      "It moved from trading into industry: engineering, abrasives and more.",
-      "Today it has 29 businesses, 10 of them listed on the stock exchange."
+      "In 1953 he set up the family business as a partnership.",
+      "Each of his four children got 20%, and he and his wife Helen kept 20%.",
+      "He later wrote that the way to cut estate tax is to give assets away before they grow.",
+      "The Walton heirs became America's richest family."
      ],
-     "source": "Murugappa Group",
-     "url": "https://murugappa.com/about-us",
-     "era": "1900",
+     "source": "Accounting Today · Business Insider",
+     "url": "https://www.accountingtoday.com/news/how-wal-marts-waltons-maintain-their-billionaire-fortune-with-estate-taxes",
+     "era": "1953",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kanadukathan-WUS04199.jpg/1280px-Kanadukathan-WUS04199.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Rainer Halama / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Kanadukathan-WUS04199.jpg",
-      "license": "CC BY-SA 4.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Downtown_Bentonville_at_Blue_Hour.jpg/1280px-Downtown_Bentonville_at_Blue_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Brandonrush / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Bentonville_at_Blue_Hour.jpg",
+      "license": "CC0"
      }
     },
     {
      "id": "d10",
      "kind": "past",
-     "title": "Bajaj split itself three ways, one for each part of the business",
+     "title": "The Rothschilds sent five sons to five cities",
      "body": [
-      "The Bajaj Group traces its start to 1926.",
-      "In 2008 the old Bajaj Auto was split into Bajaj Auto, Bajaj Finserv and Bajaj Holdings & Investment.",
-      "Each shareholder got one share of each new company for every share they held.",
-      "Rahul Bajaj pushed to move the finance businesses into Bajaj Finserv, which Sanjiv Bajaj now leads."
+      "Mayer Amschel Rothschild (1744–1812) built a bank in Frankfurt.",
+      "His sons ran branches in Frankfurt, London, Paris, Vienna and Naples.",
+      "The family crest shows a fist holding five arrows, one for each brother.",
+      "In 1822 Austria made all five brothers barons."
      ],
-     "source": "Domain-B · Business Today",
-     "url": "https://domain-b.com/companies/companies_b/Bajaj_Auto/20080314_bajaj_auto.html",
-     "era": "2008",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bajaj_chetak_scooter_01.jpg/1280px-Bajaj_chetak_scooter_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Dharmesh Patel / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bajaj_chetak_scooter_01.jpg",
-      "license": "CC BY 2.0"
-     }
+     "source": "The Rothschild Archive",
+     "url": "https://www.rothschildarchive.org/family/the_rothschild_name_and_arms/",
+     "era": "1800s"
     }
    ]
   },
@@ -198,190 +192,190 @@
     {
      "id": "h1",
      "kind": "latest",
-     "title": "Notre-Dame unveils six bold new stained-glass windows",
+     "title": "Frank Gehry's last big building opens: Guggenheim Abu Dhabi",
      "body": [
-      "The 12th-century cathedral, gutted by fire in 2019, unveiled the windows on 7 December.",
-      "Artist Claire Tabouret designed them on the theme of Pentecost, with six saints.",
-      "They replace windows from the 1860s, which heritage groups wanted to keep.",
-      "A workshop in Reims founded in 1640 made the glass."
+      "It opened on Saadiyat Island on 11 December, two decades after it was announced.",
+      "It has 28 galleries, with works by Basquiat, Jeff Koons and Andy Warhol.",
+      "Gehry mixed sandstone blocks with ten cones, nine in steel mesh, one in onyx and glass.",
+      "The cones nod to the Gulf's traditional wind towers."
      ],
-     "source": "AP via CP24 · 7 Dec",
-     "url": "https://www.cp24.com/news/world/2026/12/07/notre-dame-unveils-vivid-modern-stained-glass-windows-after-a-heritage-fight/",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Notre-Dame_de_Paris_-_Nave_HDR.jpg/1280px-Notre-Dame_de_Paris_-_Nave_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Jorge Láscar / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_-_Nave_HDR.jpg",
-      "license": "CC BY 2.0"
-     }
+     "source": "CNN via KRDO · 11 Dec",
+     "url": "https://krdo.com/news/2026/12/11/20-years-in-the-making-frank-gehrys-final-masterpiece-opens/"
     },
     {
      "id": "h2",
      "kind": "latest",
-     "title": "A Taj Mahal slab taken by a British officer in 1816 sells for ₹1.23 crore",
+     "title": "When tigers prowled in Madras",
      "body": [
-      "An East India Company officer took the inlaid marble panel, and his family kept it for over two centuries.",
-      "It sold for £101,850 in London on 9 December, more than three times the top estimate.",
-      "Its floral pietra dura inlay, made of agate, jasper and other stones, resembles the decoration on Shah Jahan's cenotaph.",
-      "The sale has drawn criticism in India."
+      "Historian Sriram V. wrote this after a tiger escaped from its enclosure at Vandalur zoo.",
+      "The Nawab of Arcot kept a caged tiger in a Triplicane market, still called Puli Bone Bazaar.",
+      "Puliyur in Kodambakkam was once a Kurumba district headquarters.",
+      "Its Shiva temple is Vyaghrapuriswarar: 'Lord of Tiger Land'."
      ],
-     "source": "Business Today · 11 Dec",
-     "url": "https://www.businesstoday.in/india/story/over-200-years-later-taj-mahal-marble-slab-taken-by-british-officer-sold-for-rs1-23-crore-at-london-auction-572651-2026-12-11",
+     "source": "The Hindu · 9 Dec",
+     "url": "https://www.thehindu.com/news/cities/chennai/when-tigers-prowled-and-growled-in-madras/article71790321.ece",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Art_Work_inside_Taj_Mahal_01.JPG/1280px-Art_Work_inside_Taj_Mahal_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Rajesnewdelhi / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Art_Work_inside_Taj_Mahal_01.JPG",
-      "license": "CC BY-SA 3.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tiger_-_Vandalur_Zoo.jpg/1280px-Tiger_-_Vandalur_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Samuelrjn / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tiger_-_Vandalur_Zoo.jpg",
+      "license": "CC BY-SA 4.0"
      }
     },
     {
      "id": "h3",
      "kind": "latest",
-     "title": "A stolen M.V. Dhurandhar painting is back in the Sangli museum",
+     "title": "Mehendi joins UNESCO's heritage list, India's 17th entry",
      "body": [
-      "The original watercolour had been swapped for a copy and turned up at a Delhi gallery.",
-      "An art historian who had photographed it in 2017 recognised it when the gallery asked him to check it.",
-      "'In the Suburbs: Sushila Gathering Flowers for Worship' came from the royal collection of Sangli state.",
-      "Dhurandhar was a leading painter of the Bombay School of Art."
+      "India joined the multinational listing 'Henna: Rituals, Aesthetic and Social Practices'.",
+      "Sixteen Arab countries first won the listing in 2024.",
+      "It was approved at UNESCO's meeting in Xiamen, China.",
+      "Deepavali was India's 16th entry, added in 2025."
      ],
-     "source": "Punekar News · 7 Dec",
-     "url": "https://www.punekarnews.in/stolen-m-v-dhurandhar-painting-from-sangli-museum-traced-to-delhi-art-gallery-returned-to-maharashtra/"
+     "source": "Swarajya · 3 Dec",
+     "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mehndi.jpg/1280px-Mehndi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Yann Forget / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mehndi.jpg",
+      "license": "CC BY-SA 4.0"
+     }
     },
     {
      "id": "h4",
      "kind": "latest",
-     "title": "Jazz comes to Madras's Victoria Public Hall",
+     "title": "Napoleon's sword from Marengo sells for $3.4 million",
      "body": [
-      "The German consulate in Chennai staged a modern jazz evening at the hall on 5 December.",
-      "The hall is one of Chennai's historic landmarks.",
-      "Maarten Visser, Aravind Murali, Manukrishnan and Samuel Christopher played.",
-      "The consulate wanted to pair the city's heritage with contemporary music."
+      "Napoleon wore the curved, gold-decorated sabre at the Battle of Marengo in 1800.",
+      "The win helped secure his hold on France months after his coup.",
+      "It sold at Sotheby's Paris for about a third less than its 2007 price.",
+      "It is a protected French monument, so it must stay in France."
      ],
-     "source": "DT Next",
-     "url": "https://www.dtnext.in/news/chennai/a-different-note-at-victoria-public-hall",
+     "source": "AP via CP24 · 10 Dec",
+     "url": "https://www.cp24.com/news/world/2026/12/10/napoleons-sword-outlived-his-empire-now-it-could-fetch-millions-but-must-stay-in-france/",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Victoria_Public_Hall%2C_Chennai.JPG/1280px-Victoria_Public_Hall%2C_Chennai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "L.vivian.richard / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Public_Hall,_Chennai.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/BOYER_777_-_-Bataille_de_Marengo-.jpg/1280px-BOYER_777_-_-Bataille_de_Marengo-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:BOYER_777_-_-Bataille_de_Marengo-.jpg",
       "license": "Public domain"
      }
     },
     {
      "id": "h5",
      "kind": "latest",
-     "title": "A lost 1628 painted ceiling is found under a Geneva floor",
+     "title": "Three stolen Tamil temple idols come home from Australia",
      "body": [
-      "It was found in 2022 while restoring Maison Micheli in Geneva's Old Town.",
-      "In the 18th century its boards had been reused to hold up a floor, because wood then cost more than labour.",
-      "Its cherub panels, based on a 1608 book of love emblems, mark a wedding in 1628.",
-      "Its owner has given it to Geneva's Musée d'art et d'histoire."
+      "A Nandi, a six-headed Karthikeya and a trident with Bhadrakali were handed to the ASI on 9 December.",
+      "They had been found at the National Gallery of Australia in Canberra.",
+      "They came from temples in Tiruvarur and Thanjavur districts.",
+      "They are on show at Delhi's Purana Qila before returning to Tamil Nadu."
      ],
-     "source": "The Art Newspaper · 10 Dec",
-     "url": "https://www.theartnewspaper.com/2026/12/10/lost-16th-century-painted-ceiling-uncovered-during-house-restoration-to-go-on-show-in-geneva",
+     "source": "DT Next · 10 Dec",
+     "url": "https://www.dtnext.in/news/tamilnadu/stone-idol-of-nandi-two-other-antiquities-repatriated-from-australia-handed-over-to-asi",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Vieille-ville_Geneve.jpg/1280px-Vieille-ville_Geneve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Attila Nóbik / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Vieille-ville_Geneve.jpg",
-      "license": "CC BY-SA 2.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Purana_Qila%2C_Delhi_2.jpg/1280px-Purana_Qila%2C_Delhi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Slyronit / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Purana_Qila,_Delhi_2.jpg",
+      "license": "CC BY-SA 4.0"
      }
     },
     {
      "id": "h6",
      "kind": "past",
-     "title": "Madras began as a two-year lease for a fort",
+     "title": "The Madras Museum, one of India's oldest",
      "body": [
-      "In August 1639 Francis Day got a grant for the fishing village of Madraspatnam from a local Nayak.",
-      "The grant let the East India Company build a fort on the strip of land.",
-      "Fort St George was the first English fortress in India.",
-      "The city of Madras grew up around it."
+      "It was set up in 1851 and moved to Egmore in 1854.",
+      "It sits in the Pantheon complex, once the city's public assembly rooms.",
+      "It has six buildings and 46 galleries.",
+      "Its prizes include 2nd-century relics from the Buddhist site at Amaravati."
      ],
      "source": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Fort_St._George,_India",
-     "era": "1639",
+     "url": "https://en.wikipedia.org/wiki/Government_Museum,_Chennai",
+     "era": "1851",
      "image": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Fort_St._George%2C_Chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Jan Van Ryne (1712–60); Publisher: Robert Sayer / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Fort_St._George,_Chennai.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Madras_museum_theatre_in_October_2007.jpg/1280px-Madras_museum_theatre_in_October_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "L.vivian.richard at English Wikipedia / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_museum_theatre_in_October_2007.jpg",
       "license": "Public domain"
      }
     },
     {
      "id": "h7",
      "kind": "past",
-     "title": "The Madras High Court building once doubled as a lighthouse",
+     "title": "Ripon Building: Chennai's white town hall",
      "body": [
-      "It was built from 1888 to 1892 and opened in July 1892.",
-      "J.W. Brassington drew the first design and Henry Irwin finished it in Indo-Saracenic style, which mixes Hindu, Islamic and European architecture.",
-      "A light was put on its 142-ft main tower, taking it to 175 ft.",
-      "That light replaced the 125-ft standalone lighthouse already on the site."
+      "Viceroy Lord Minto laid the foundation stone in 1909, and it was finished in 1913.",
+      "G.T.S. Harris designed it, mixing Ionic, Gothic and Corinthian elements.",
+      "Builder Loganatha Mudaliar was a pioneer of reinforced concrete.",
+      "It is named after Lord Ripon, called the father of local self-government."
      ],
      "source": "DT Next · Wikipedia",
-     "url": "https://www.dtnext.in/news/chennai/this-156yearoldheritage-structure-still-stands-tall",
-     "era": "1892",
+     "url": "https://www.dtnext.in/news/chennai/those-were-the-days-how-the-ripon-building-transformed-into-a-seat-of-local-governance-over-100-years",
+     "era": "1913",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Madras_High_Court%2C_Chennai.jpg/1280px-Madras_High_Court%2C_Chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "TuckDB / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_High_Court,_Chennai.jpg",
-      "license": "CC BY 4.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ripon_Building_panorama.jpg/1280px-Ripon_Building_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Ripon_Building_panorama.jpg",
+      "license": "CC BY-SA 2.5"
      }
     },
     {
      "id": "h8",
      "kind": "past",
-     "title": "Chola bronzes: how the dancing Shiva was cast",
+     "title": "The Hamzanama: Akbar's 1,400-painting epic",
      "body": [
-      "Tamil craftsmen made these bronzes between the 9th and 13th centuries, around the Kaveri delta.",
-      "They used the lost-wax method: a wax figure is covered in clay and heated until the wax runs out.",
-      "Molten bronze fills the hollow, and the clay is broken away.",
-      "Many still sit in Tamil temples, where they are used in worship."
+      "Akbar commissioned it as one of the first big projects of his court studio.",
+      "It had about 1,400 large paintings on cotton and took around 15 years.",
+      "Persian masters Mir Sayyid Ali and Abd al-Samad led the work.",
+      "Only a small fraction survives, in collections around the world."
      ],
-     "source": "The History of Art",
-     "url": "https://www.thehistoryofart.org/sculptures/history/indian/chola-bronzes/",
-     "era": "9th–13th c.",
+     "source": "V&A · Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Akbar_Hamzanama",
+     "era": "c. 1562–77",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nataraja%2C_Chola_period_bronze%2C_11th_century%2C_Government_Museum%2C_Chennai.jpg/1280px-Nataraja%2C_Chola_period_bronze%2C_11th_century%2C_Government_Museum%2C_Chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Richard Mortel from Riyadh, Saudi Arabia / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Nataraja,_Chola_period_bronze,_11th_century,_Government_Museum,_Chennai.jpg",
-      "license": "CC BY 2.0"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%22Hamza%27s_Heroes_Fight_in_Support_of_Qasim_and_Badi%27uzzaman%22%2C_Folio_from_a_Hamzanama_%28The_Adventures_of_Hamza%29_MET_sf18-44-2b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Tara / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:%22Hamza%27s_Heroes_Fight_in_Support_of_Qasim_and_Badi%27uzzaman%22,_Folio_from_a_Hamzanama_(The_Adventures_of_Hamza)_MET_sf18-44-2b.jpg",
+      "license": "CC0"
      }
     },
     {
      "id": "h9",
      "kind": "past",
-     "title": "Raja Ravi Varma put the gods on every wall",
+     "title": "Brunelleschi's dome rose with no scaffolding underneath",
      "body": [
-      "In 1894 he set up a lithographic press in Bombay with his brother.",
-      "It later moved to Malavli, near Lonavala.",
-      "It mass-produced colour prints, and its images of Hindu gods and goddesses sold best.",
-      "Most of its prints weren't his paintings; artists including Dhurandhar and Dadasaheb Phalke worked there."
+      "Florence Cathedral needed a dome too big for the usual wooden supports.",
+      "Brunelleschi won the job by saying he wouldn't need any.",
+      "He laid bricks in herringbone patterns so each ring held itself up as it rose.",
+      "He left no drawings, and scientists are still studying how it works."
      ],
-     "source": "Google Arts & Culture",
-     "url": "https://artsandculture.google.com/story/LgWhb6TmLZfoIw",
-     "era": "1894",
+     "source": "National Geographic · Princeton",
+     "url": "https://www.princeton.edu/news/2020/05/21/double-helix-masonry-researchers-uncover-secret-italian-renaissance-domes",
+     "era": "1400s",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Raja_Ravi_Varma%2C_Reclining_Woman.jpg/1280px-Raja_Ravi_Varma%2C_Reclining_Woman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raja Ravi Varma / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Reclining_Woman.jpg",
-      "license": "Public domain"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg/1280px-Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Livioandronico2013 / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+      "license": "CC BY-SA 4.0"
      }
     },
     {
      "id": "h10",
      "kind": "past",
-     "title": "Hagia Sophia: built in under six years, record dome for 900",
+     "title": "Thanjavur's Big Temple: granite hauled from 60 km away",
      "body": [
-      "Emperor Justinian had it built between 532 and 537 in Constantinople.",
-      "Anthemius of Tralles and Isidore of Miletus designed it.",
-      "Its first dome partly collapsed in 557, and a nephew of Isidore rebuilt it.",
-      "It held the record for the world's largest dome until Florence's Duomo in the 1400s."
+      "Chola king Rajaraja I built it between 1003 and 1010 CE and named it Rajarajeshvaram.",
+      "Its tower rises about 60 metres in 13 tiers.",
+      "There is no granite nearby; the closest sources are about 60 km west, near Tiruchirappalli.",
+      "Its capstone is said to weigh nearly 80 tonnes."
      ],
-     "source": "World History Encyclopedia",
-     "url": "https://www.worldhistory.org/Hagia_Sophia/",
-     "era": "537",
+     "source": "Sahapedia · Wikipedia",
+     "url": "https://sahapedia.org/the-chola-temples",
+     "era": "1010",
      "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Arild Vågen / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
-      "license": "CC BY-SA 3.0"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1280px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Original:  Rainer Halama\nDerivative work:  UnpetitproleX / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg",
+      "license": "CC BY-SA 4.0"
      }
     }
    ]
