@@ -12,6 +12,7 @@
     {
      "id": "d1",
      "kind": "latest",
+     "label": "Tata",
      "title": "Sitharaman tells the Tatas to settle their own feud",
      "body": [
       "Chairman N. Chandrasekaran won't seek another term; his term ends in February 2027.",
@@ -25,6 +26,7 @@
     {
      "id": "d2",
      "kind": "latest",
+     "label": "Murugappa",
      "title": "The Murugappas bet on chips: a $141M wafer plant",
      "body": [
       "Carborundum Universal (CUMI), a Murugappa Group company, is teaming up with Germany's Infineon.",
@@ -39,24 +41,13 @@
       "credit": "Alon-De-Lon / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Synthetic_SiC.jpg",
       "license": "CC0"
-     }
+     },
+     "hue": "#69d3d3"
     },
     {
      "id": "d3",
      "kind": "latest",
-     "title": "Lalit Modi makes peace with his mother after years of feud",
-     "body": [
-      "The fight followed patriarch K.K. Modi's death in 2019.",
-      "It was over the family trust deed and the inheritance, including Godfrey Phillips India.",
-      "Lalit had wanted family assets sold and the trust dissolved; his mother, Bina Modi, opposed that.",
-      "On 30 November he called the reunion his 'greatest birthday gift'."
-     ],
-     "source": "Asianet / ANI · 30 Nov",
-     "url": "https://newsable.asianetnews.com/business/lalit-modi-announces-reconciliation-with-mother-after-years-of-dispute-articleshow-mhpiiwy"
-    },
-    {
-     "id": "d4",
-     "kind": "latest",
+     "label": "Walton",
      "title": "A Walmart heiress bids $13 billion for an NBA team",
      "body": [
       "Nancy Walton Laurie is the daughter of Walmart co-founder Bud Walton.",
@@ -71,44 +62,13 @@
       "credit": "Dietmar Rabich / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "hue": "#b25c34"
     },
     {
-     "id": "d5",
-     "kind": "latest",
-     "title": "Korea's SK and Lotte move their third-generation heirs up",
-     "body": [
-      "Chey Yun-jung, 37, daughter of SK chairman Chey Tae-won, now runs strategy and AI at SK Biopharm.",
-      "She also joins the SK Supex Council, the group's top decision-making body.",
-      "Shin Yu-yeol, 40, son of Lotte chairman Shin Dong-bin, became president of Lotte Holdings.",
-      "Both heirs now sit in group strategy and the biotech units each group is betting on."
-     ],
-     "source": "The Korea Herald · 4 Dec",
-     "url": "https://biz.heraldcorp.com/article/10959039",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lotte_World_morning_view_8.jpg/1280px-Lotte_World_morning_view_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "kallerna / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Lotte_World_morning_view_8.jpg",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "id": "d6",
+     "id": "d4",
      "kind": "past",
-     "title": "When Tata Sons fired Cyrus Mistry",
-     "body": [
-      "Tata Sons removed Cyrus Mistry as chairman in October 2016.",
-      "His family's Shapoorji Pallonji Group called it an 'ambush' at a board meeting.",
-      "A tribunal reinstated him in December 2019, but the Supreme Court overturned that in March 2021.",
-      "The court upheld his removal and later refused to review its ruling."
-     ],
-     "source": "Business Today",
-     "url": "https://businesstoday.in/current/economy-politics/big-win-for-tata-sons-supreme-court-upholds-cyrus-mistrys-removal/story/434955.html",
-     "era": "2016–21"
-    },
-    {
-     "id": "d7",
-     "kind": "past",
+     "label": "Porsche",
      "title": "Porsche tried to buy Volkswagen, and VW bought Porsche",
      "body": [
       "From 2005 Porsche built up a stake in VW; by late 2008 it held about 42% of the voting shares.",
@@ -124,51 +84,13 @@
       "credit": "Alexander-93 / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_IMG_7427.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "hue": "#668ed2"
     },
     {
-     "id": "d8",
+     "id": "d5",
      "kind": "past",
-     "title": "How the Agnelli fortune skipped a generation",
-     "body": [
-      "Gianni Agnelli, Fiat's patriarch, died in 2003 and named his grandson John Elkann as heir.",
-      "Elkann's mother, Margherita, sued over her inheritance, and he sided with the rest of the family.",
-      "The family controls private Giovanni Agnelli B.V., which controls the listed holding company Exor.",
-      "Agreements known as the Geneva Pacts later settled the succession."
-     ],
-     "source": "Spear's",
-     "url": "https://spearswms.com/luxury/who-are-the-agnelli-family/",
-     "era": "2003",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_foreshortening_of_the_Lingotto_neighborhood%2C_Turin%2C_Italy.jpg/1280px-A_foreshortening_of_the_Lingotto_neighborhood%2C_Turin%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "SetteTreSette / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:A_foreshortening_of_the_Lingotto_neighborhood,_Turin,_Italy.jpg",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "id": "d9",
-     "kind": "past",
-     "title": "Sam Walton gave his children Walmart before it was worth much",
-     "body": [
-      "In 1953 he set up the family business as a partnership.",
-      "Each of his four children got 20%, and he and his wife Helen kept 20%.",
-      "He later wrote that the way to cut estate tax is to give assets away before they grow.",
-      "The Walton heirs became America's richest family."
-     ],
-     "source": "Accounting Today · Business Insider",
-     "url": "https://www.accountingtoday.com/news/how-wal-marts-waltons-maintain-their-billionaire-fortune-with-estate-taxes",
-     "era": "1953",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Downtown_Bentonville_at_Blue_Hour.jpg/1280px-Downtown_Bentonville_at_Blue_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Brandonrush / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Bentonville_at_Blue_Hour.jpg",
-      "license": "CC0"
-     }
-    },
-    {
-     "id": "d10",
-     "kind": "past",
+     "label": "Rothschild",
      "title": "The Rothschilds sent five sons to five cities",
      "body": [
       "Mayer Amschel Rothschild (1744–1812) built a bank in Frankfurt.",
@@ -192,6 +114,7 @@
     {
      "id": "h1",
      "kind": "latest",
+     "label": "Guggenheim",
      "title": "Frank Gehry's last big building opens: Guggenheim Abu Dhabi",
      "body": [
       "It opened on Saadiyat Island on 11 December, two decades after it was announced.",
@@ -205,6 +128,7 @@
     {
      "id": "h2",
      "kind": "latest",
+     "label": "Madras",
      "title": "When tigers prowled in Madras",
      "body": [
       "Historian Sriram V. wrote this after a tiger escaped from its enclosure at Vandalur zoo.",
@@ -219,49 +143,13 @@
       "credit": "Samuelrjn / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Tiger_-_Vandalur_Zoo.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "hue": "#d3ac69"
     },
     {
      "id": "h3",
      "kind": "latest",
-     "title": "Mehendi joins UNESCO's heritage list, India's 17th entry",
-     "body": [
-      "India joined the multinational listing 'Henna: Rituals, Aesthetic and Social Practices'.",
-      "Sixteen Arab countries first won the listing in 2024.",
-      "It was approved at UNESCO's meeting in Xiamen, China.",
-      "Deepavali was India's 16th entry, added in 2025."
-     ],
-     "source": "Swarajya · 3 Dec",
-     "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mehndi.jpg/1280px-Mehndi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Yann Forget / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mehndi.jpg",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "id": "h4",
-     "kind": "latest",
-     "title": "Napoleon's sword from Marengo sells for $3.4 million",
-     "body": [
-      "Napoleon wore the curved, gold-decorated sabre at the Battle of Marengo in 1800.",
-      "The win helped secure his hold on France months after his coup.",
-      "It sold at Sotheby's Paris for about a third less than its 2007 price.",
-      "It is a protected French monument, so it must stay in France."
-     ],
-     "source": "AP via CP24 · 10 Dec",
-     "url": "https://www.cp24.com/news/world/2026/12/10/napoleons-sword-outlived-his-empire-now-it-could-fetch-millions-but-must-stay-in-france/",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/BOYER_777_-_-Bataille_de_Marengo-.jpg/1280px-BOYER_777_-_-Bataille_de_Marengo-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Unknown / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:BOYER_777_-_-Bataille_de_Marengo-.jpg",
-      "license": "Public domain"
-     }
-    },
-    {
-     "id": "h5",
-     "kind": "latest",
+     "label": "Idols return",
      "title": "Three stolen Tamil temple idols come home from Australia",
      "body": [
       "A Nandi, a six-headed Karthikeya and a trident with Bhadrakali were handed to the ASI on 9 December.",
@@ -276,31 +164,13 @@
       "credit": "Slyronit / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Purana_Qila,_Delhi_2.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "hue": "#8eb234"
     },
     {
-     "id": "h6",
+     "id": "h4",
      "kind": "past",
-     "title": "The Madras Museum, one of India's oldest",
-     "body": [
-      "It was set up in 1851 and moved to Egmore in 1854.",
-      "It sits in the Pantheon complex, once the city's public assembly rooms.",
-      "It has six buildings and 46 galleries.",
-      "Its prizes include 2nd-century relics from the Buddhist site at Amaravati."
-     ],
-     "source": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Government_Museum,_Chennai",
-     "era": "1851",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Madras_museum_theatre_in_October_2007.jpg/1280px-Madras_museum_theatre_in_October_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "L.vivian.richard at English Wikipedia / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_museum_theatre_in_October_2007.jpg",
-      "license": "Public domain"
-     }
-    },
-    {
-     "id": "h7",
-     "kind": "past",
+     "label": "Ripon Bldg",
      "title": "Ripon Building: Chennai's white town hall",
      "body": [
       "Viceroy Lord Minto laid the foundation stone in 1909, and it was finished in 1913.",
@@ -316,11 +186,13 @@
       "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Ripon_Building_panorama.jpg",
       "license": "CC BY-SA 2.5"
-     }
+     },
+     "hue": "#6992d3"
     },
     {
-     "id": "h8",
+     "id": "h5",
      "kind": "past",
+     "label": "Hamzanama",
      "title": "The Hamzanama: Akbar's 1,400-painting epic",
      "body": [
       "Akbar commissioned it as one of the first big projects of his court studio.",
@@ -336,46 +208,6 @@
       "credit": "Tara / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:%22Hamza%27s_Heroes_Fight_in_Support_of_Qasim_and_Badi%27uzzaman%22,_Folio_from_a_Hamzanama_(The_Adventures_of_Hamza)_MET_sf18-44-2b.jpg",
       "license": "CC0"
-     }
-    },
-    {
-     "id": "h9",
-     "kind": "past",
-     "title": "Brunelleschi's dome rose with no scaffolding underneath",
-     "body": [
-      "Florence Cathedral needed a dome too big for the usual wooden supports.",
-      "Brunelleschi won the job by saying he wouldn't need any.",
-      "He laid bricks in herringbone patterns so each ring held itself up as it rose.",
-      "He left no drawings, and scientists are still studying how it works."
-     ],
-     "source": "National Geographic · Princeton",
-     "url": "https://www.princeton.edu/news/2020/05/21/double-helix-masonry-researchers-uncover-secret-italian-renaissance-domes",
-     "era": "1400s",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg/1280px-Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Livioandronico2013 / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
-      "license": "CC BY-SA 4.0"
-     }
-    },
-    {
-     "id": "h10",
-     "kind": "past",
-     "title": "Thanjavur's Big Temple: granite hauled from 60 km away",
-     "body": [
-      "Chola king Rajaraja I built it between 1003 and 1010 CE and named it Rajarajeshvaram.",
-      "Its tower rises about 60 metres in 13 tiers.",
-      "There is no granite nearby; the closest sources are about 60 km west, near Tiruchirappalli.",
-      "Its capstone is said to weigh nearly 80 tonnes."
-     ],
-     "source": "Sahapedia · Wikipedia",
-     "url": "https://sahapedia.org/the-chola-temples",
-     "era": "1010",
-     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1280px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Original:  Rainer Halama\nDerivative work:  UnpetitproleX / Wikimedia Commons",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg",
-      "license": "CC BY-SA 4.0"
      }
     }
    ]

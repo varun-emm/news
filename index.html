@@ -48,10 +48,12 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .sep{height:37px;display:flex;align-items:center;padding:0 14px}
 .sep::before{content:"";flex:1;height:1px;background:var(--line)}
 /* story circles: a row above the first story that scrolls away with the feed, like Instagram */
-.srow{--rowh:104px;height:var(--rowh);display:flex;gap:16px;align-items:flex-start;padding:6px 4px 0;box-sizing:border-box}
+.srow{--rowh:104px;height:var(--rowh);display:flex;gap:12px;align-items:flex-start;padding:6px 4px 0;box-sizing:border-box;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-x;overscroll-behavior-x:contain}
+.srow::-webkit-scrollbar{display:none}
 .stage.has-row .story[data-pos="0"]{height:calc(var(--sh,100%) - 104px)}
-.sc{appearance:none;border:0;background:none;color:var(--fg);padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;width:76px;cursor:pointer;font:inherit}
-.sc .ring{width:70px;height:70px;border-radius:50%;padding:3px;box-sizing:border-box;background:conic-gradient(from 210deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
+.sc{appearance:none;border:0;background:none;color:var(--fg);padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;width:76px;flex:none;cursor:pointer;font:inherit}
+/* the rim starts in Instagram's pinks and turns into the story's own colour */
+.sc .ring{width:70px;height:70px;border-radius:50%;padding:3px;box-sizing:border-box;background:conic-gradient(from 200deg,#feda75,#fa7e1e 14%,#d62976 30%,color-mix(in srgb,#d62976 50%,var(--h,#962fbf)) 44%,var(--h,#962fbf) 60%,var(--h,#962fbf) 86%,#feda75)}
 .sc.seen .ring{background:var(--line)}
 .sc .av{width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);box-sizing:border-box;background:var(--card2) center/cover;display:grid;place-items:center;font-size:28px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .sc small{font-size:11.5px;font-weight:600;max-width:76px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -71,6 +73,7 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .sv .top{position:absolute;top:calc(env(safe-area-inset-top) + 18px);left:10px;right:6px;display:flex;align-items:center;gap:9px;z-index:3;color:#fff}
 .sv .top .av{width:34px;height:34px;border-radius:50%;background:var(--c) center/cover;display:grid;place-items:center;font-size:17px;flex:none}
 .sv .top b{font-size:14px}
+.sv .top .grp{font-size:12px;color:rgba(255,255,255,.7)}
 .sv .top .kind{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px 7px;border-radius:5px;background:rgba(255,255,255,.2)}
 .sv .top .kind.latest{background:#ff375f}
 .sv .top .x{margin-left:auto;appearance:none;border:0;background:none;color:#fff;font-size:24px;padding:6px 10px;cursor:pointer}
@@ -509,7 +512,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   const SECTIONS = [["all","All"],["health","Hospitals"],["money","Money Desk"],["world","World"],["india","India"],["ai","AI"],["f1","F1"],["hindi","🗣️ Hindi"],["saved","🔖 Saved"]];
   const LABEL = {world:"World", india:"India", money:"Money Desk", women:"Women", health:"Hospitals", hft:"HFT", ai:"AI", f1:"F1"};
   const SEC_ICON = {world:"🌍", india:"🇮🇳", money:"💰", women:"♀️", health:"🏥", hft:"⚡", ai:"🤖", f1:"🏎️"};
-  const VERSION = '4.14'; // bump on every change to this page, so it's easy to tell which copy you have
+  const VERSION = '4.15'; // bump on every change to this page, so it's easy to tell which copy you have
   // deck order: Hospitals first, then Money Desk, then everything else
   const SEC_RANK = {health:0, money:1, world:2, india:3, ai:4, women:4.5, hft:5, f1:6};
   const motionOK = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1373,7 +1376,14 @@ Rules:
     try{
       const r = await fetch((isArchive ? `archive/${data.date}-stories.json` : 'stories.json') + '?t=' + Date.now()); if(!r.ok) return;
       const m = await r.json();
-      if(m && m.date === data.date && Array.isArray(m.circles)) circles = m.circles.filter(c => c && c.id && Array.isArray(c.slides) && c.slides.length);
+      if(!(m && m.date === data.date && Array.isArray(m.circles))) return;
+      // every story is its own circle (like a profile): up to 5 per topic, latest ones first, then past
+      for(const g of m.circles){
+        if(!g || !g.id || !Array.isArray(g.slides)) continue;
+        let s = g.slides.filter(x => x && x.title);
+        if(s.length > 5){ const l = s.filter(x => x.kind === 'latest'), p = s.filter(x => x.kind !== 'latest'); s = l.slice(0, Math.max(3, 5 - p.length)).concat(p).slice(0, 5); }
+        for(const x of s) circles.push({id: g.id + '-' + (x.id || circles.length), group: g.title, title: x.label || g.title, emoji: g.emoji, color: g.color, accent: g.accent, hue: x.hue || g.accent, slides: [x]});
+      }
     }catch(e){}
   }
   const svKey = c => 'sv_' + data.date + '_' + c.id;
@@ -1384,7 +1394,8 @@ Rules:
     row.innerHTML = circles.map((c, i) => {
       const img = c.cover || (c.slides.find(x => x.image && x.image.url) || {}).image;
       const url = typeof img === 'string' ? img : img && img.url;
-      return `<button class="sc${svSeen(c) >= c.slides.length - 1 ? ' seen' : ''}" data-sc="${i}" aria-label="${esc(c.title)} stories"><span class="ring"><span class="av" style="background-color:${esc(c.color || '#333')}${url ? `;background-image:url('${esc(safeUrl(url))}')` : ''}">${url ? '' : esc(c.emoji || '⭕')}</span></span><small>${esc(c.title)}</small></button>`;
+      const h = /^#[0-9a-f]{3,8}$/i.test(c.hue || '') ? c.hue : '#962fbf';
+      return `<button class="sc${svSeen(c) >= c.slides.length - 1 ? ' seen' : ''}" data-sc="${i}" aria-label="${esc(c.group + ': ' + c.slides[0].title)}"><span class="ring" style="--h:${h}"><span class="av" style="background-color:${esc(c.color || '#333')}${url ? `;background-image:url('${esc(safeUrl(url))}')` : ''}">${url ? '' : esc(c.emoji || '⭕')}</span></span><small>${esc(c.title)}</small></button>`;
     }).join('');
     return row;
   }
@@ -1405,11 +1416,11 @@ Rules:
     const c = circles[svC], x = c.slides[svI], sv = $('#sv');
     if(svI > svSeen(c)) store.set(svKey(c), svI);
     const img = x.image && x.image.url ? safeUrl(x.image.url) : '';
-    const av = c.cover ? safeUrl(typeof c.cover === 'string' ? c.cover : c.cover.url) : '';
+    const av = img;
     sv.innerHTML = `<div class="frame" style="--c:${esc(c.color || '#333')};--c2:${esc(c.accent || '#fff')}">
       <div class="bg${img ? '' : ' none'}"${img ? ` style="background-image:url('${esc(img)}')"` : ''}>${img ? '' : esc(c.emoji || '')}</div><div class="shade"></div>
       <div class="prog">${c.slides.map((_, i) => `<i><b style="width:${i < svI ? 100 : 0}%"></b></i>`).join('')}</div>
-      <div class="top"><span class="av"${av ? ` style="background-image:url('${esc(av)}')"` : ''}>${av ? '' : esc(c.emoji || '')}</span><b>${esc(c.title)}</b><span class="kind ${x.kind === 'latest' ? 'latest' : ''}">${x.kind === 'latest' ? 'Latest' : esc(x.era || 'Past')}</span><button class="x" aria-label="Close">✕</button></div>
+      <div class="top"><span class="av"${av ? ` style="background-image:url('${esc(av)}')"` : ''}>${av ? '' : esc(c.emoji || '')}</span><b>${esc(c.title)}</b><span class="grp">${esc(c.group || '')}</span><span class="kind ${x.kind === 'latest' ? 'latest' : ''}">${x.kind === 'latest' ? 'Latest' : esc(x.era || 'Past')}</span><button class="x" aria-label="Close">✕</button></div>
       <div class="tapl"></div><div class="tapr"></div>
       <div class="txt"><h2>${esc(x.title)}</h2><ul>${(x.body || []).map(l => `<li>${esc(l)}</li>`).join('')}</ul>
         <div class="foot"><span>${esc(x.source || '')}</span>${x.url ? `<button class="rm">${esc(x.linkLabel || 'Read more')} ↗</button>` : ''}</div>

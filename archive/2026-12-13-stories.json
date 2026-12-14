@@ -26,7 +26,9 @@
       "credit": "Frédéric BISSON from Rouen, France / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2016.jpg",
       "license": "CC BY 2.0"
-     }
+     },
+     "label": "Arnault",
+     "hue": "#d3a869"
     },
     {
      "id": "d2",
@@ -39,7 +41,8 @@
       "Lorenzo Bertelli, Versace's executive chairman, said buying Versace made the case for a new name."
      ],
      "source": "Retail Gazette · 2 Dec",
-     "url": "https://www.retailgazette.co.uk/blog/2026/12/prada-owner-takes-1913-group-name-a-year-after-buying-versace/"
+     "url": "https://www.retailgazette.co.uk/blog/2026/12/prada-owner-takes-1913-group-name-a-year-after-buying-versace/",
+     "label": "Prada"
     },
     {
      "id": "d3",
@@ -58,7 +61,9 @@
       "credit": "Samueljjohn / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Dare_House,Chennai.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "label": "Murugappa",
+     "hue": "#69a7d3"
     },
     {
      "id": "d4",
@@ -77,7 +82,9 @@
       "credit": "Jishnuzz / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Venu_Srinivasan_TVS_Motor_Chairman.jpg",
       "license": "CC BY-SA 3.0"
-     }
+     },
+     "label": "TVS",
+     "hue": "#b24c34"
     },
     {
      "id": "d5",
@@ -96,7 +103,9 @@
       "credit": "Abhinavgarule / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Amanora_Town_Park_Ciry_Center.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "label": "Bajaj",
+     "hue": "#b2a434"
     },
     {
      "id": "d6",
@@ -110,7 +119,8 @@
      ],
      "source": "Taipei Times · 2005",
      "url": "https://www.taipeitimes.com/News/worldbiz/archives/2005/06/20/2003260045",
-     "era": "2002–05"
+     "era": "2002–05",
+     "label": "Ambani"
     },
     {
      "id": "d7",
@@ -130,7 +140,9 @@
       "credit": "Gryffindor / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Rue_du_Faubourg-Saint-Honor%C3%A9,_Paris_May_2006.jpg",
       "license": "Public domain"
-     }
+     },
+     "label": "Hermès",
+     "hue": "#d3b669"
     },
     {
      "id": "d8",
@@ -144,7 +156,8 @@
      ],
      "source": "Deccan Herald · 2024",
      "url": "https://www.deccanherald.com/business/companies/godrej-family-split-who-gets-what-3002904",
-     "era": "2024"
+     "era": "2024",
+     "label": "Godrej"
     },
     {
      "id": "d9",
@@ -164,7 +177,9 @@
       "credit": "Rainer Halama / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Kanadukathan-WUS04199.jpg",
       "license": "CC BY-SA 4.0"
-     }
+     },
+     "label": "Murugappa",
+     "hue": "#b26234"
     },
     {
      "id": "d10",
@@ -184,7 +199,9 @@
       "credit": "Dharmesh Patel / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Bajaj_chetak_scooter_01.jpg",
       "license": "CC BY 2.0"
-     }
+     },
+     "label": "Bajaj",
+     "hue": "#6999d3"
     }
    ]
   },
@@ -212,7 +229,9 @@
       "credit": "Jorge Láscar / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_-_Nave_HDR.jpg",
       "license": "CC BY 2.0"
-     }
+     },
+     "label": "Notre-Dame",
+     "hue": "#c78e3e"
     },
     {
      "id": "h2",
@@ -231,7 +250,9 @@
       "credit": "Rajesnewdelhi / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Art_Work_inside_Taj_Mahal_01.JPG",
       "license": "CC BY-SA 3.0"
-     }
+     },
+     "label": "Taj slab",
+     "hue": "#b87935"
     },
     {
      "id": "h3",
@@ -244,7 +265,8 @@
       "Dhurandhar was a leading painter of the Bombay School of Art."
      ],
      "source": "Punekar News · 7 Dec",
-     "url": "https://www.punekarnews.in/stolen-m-v-dhurandhar-painting-from-sangli-museum-traced-to-delhi-art-gallery-returned-to-maharashtra/"
+     "url": "https://www.punekarnews.in/stolen-m-v-dhurandhar-painting-from-sangli-museum-traced-to-delhi-art-gallery-returned-to-maharashtra/",
+     "label": "Dhurandhar"
     },
     {
      "id": "h4",
@@ -263,7 +285,9 @@
       "credit": "L.vivian.richard / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Public_Hall,_Chennai.JPG",
       "license": "Public domain"
-     }
+     },
+     "label": "Victoria Hall",
+     "hue": "#4aa7f2"
     },
     {
      "id": "h5",
@@ -282,7 +306,9 @@
       "credit": "Attila Nóbik / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Vieille-ville_Geneve.jpg",
       "license": "CC BY-SA 2.0"
-     }
+     },
+     "label": "Geneva",
+     "hue": "#d36881"
     },
     {
      "id": "h6",
@@ -302,7 +328,9 @@
       "credit": "Jan Van Ryne (1712–60); Publisher: Robert Sayer / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Fort_St._George,_Chennai.jpg",
       "license": "Public domain"
-     }
+     },
+     "label": "St George",
+     "hue": "#69d3b2"
     },
     {
      "id": "h7",
@@ -322,7 +350,9 @@
       "credit": "TuckDB / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_High_Court,_Chennai.jpg",
       "license": "CC BY 4.0"
-     }
+     },
+     "label": "High Court",
+     "hue": "#d3ae69"
     },
     {
      "id": "h8",
@@ -342,7 +372,9 @@
       "credit": "Richard Mortel from Riyadh, Saudi Arabia / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Nataraja,_Chola_period_bronze,_11th_century,_Government_Museum,_Chennai.jpg",
       "license": "CC BY 2.0"
-     }
+     },
+     "label": "Chola",
+     "hue": "#cdbe51"
     },
     {
      "id": "h9",
@@ -362,7 +394,9 @@
       "credit": "Raja Ravi Varma / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Reclining_Woman.jpg",
       "license": "Public domain"
-     }
+     },
+     "label": "Ravi Varma",
+     "hue": "#b28d34"
     },
     {
      "id": "h10",
@@ -382,7 +416,9 @@
       "credit": "Arild Vågen / Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
       "license": "CC BY-SA 3.0"
-     }
+     },
+     "label": "Hagia Sophia",
+     "hue": "#4a8bca"
     }
    ]
   }
