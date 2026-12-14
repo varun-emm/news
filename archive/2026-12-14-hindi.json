@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:54:46+05:30",
+ "levels": {
+  "basic": [
+   {
+    "hi": "Somvaar aa gaya.",
+    "en": "Monday is here."
+   },
+   {
+    "hi": "Alarm baj gaya.",
+    "en": "The alarm went off."
+   },
+   {
+    "hi": "Bas do minute.",
+    "en": "Just two minutes."
+   },
+   {
+    "hi": "Uth jao ab.",
+    "en": "Get up now."
+   },
+   {
+    "hi": "Geyser on hai?",
+    "en": "Is the geyser on?"
+   },
+   {
+    "hi": "Towel de do.",
+    "en": "Give me the towel."
+   },
+   {
+    "hi": "Tiffin pack hai.",
+    "en": "The tiffin is packed."
+   },
+   {
+    "hi": "Chabi kahan hai?",
+    "en": "Where are the keys?"
+   },
+   {
+    "hi": "Table pe dekho.",
+    "en": "Look on the table."
+   },
+   {
+    "hi": "Mil gayi.",
+    "en": "Found it."
+   },
+   {
+    "hi": "Auto bula do.",
+    "en": "Call an auto."
+   },
+   {
+    "hi": "Bahut traffic hai.",
+    "en": "There's a lot of traffic."
+   },
+   {
+    "hi": "Meeting kitne baje?",
+    "en": "What time is the meeting?"
+   },
+   {
+    "hi": "Saadhe das baje.",
+    "en": "At half past ten."
+   },
+   {
+    "hi": "Main pahunch gaya.",
+    "en": "I've reached."
+   },
+   {
+    "hi": "Lift band hai.",
+    "en": "The lift isn't working."
+   },
+   {
+    "hi": "Seedhiyan le lo.",
+    "en": "Take the stairs."
+   },
+   {
+    "hi": "Coffee peeyoge?",
+    "en": "Will you have coffee?"
+   },
+   {
+    "hi": "Bina cheeni.",
+    "en": "Without sugar."
+   },
+   {
+    "hi": "Kaam zyada hai.",
+    "en": "There's a lot of work."
+   },
+   {
+    "hi": "Lunch saath karein?",
+    "en": "Shall we have lunch together?"
+   },
+   {
+    "hi": "Ek baje milte hain.",
+    "en": "Let's meet at one."
+   },
+   {
+    "hi": "Aaj der hogi?",
+    "en": "Will you be late today?"
+   },
+   {
+    "hi": "Saat baje tak.",
+    "en": "By seven."
+   }
+  ],
+  "acha": [
+   {
+    "hi": "Somvaar ki subah sabse lambi lagti hai.",
+    "en": "Monday morning feels the longest."
+   },
+   {
+    "hi": "Raat ko jaldi sone ka plan tha, par ho nahi paaya.",
+    "en": "I planned to sleep early, but it didn't happen."
+   },
+   {
+    "hi": "Nahane ke baad hi aankh khulegi.",
+    "en": "My eyes will only open after a bath."
+   },
+   {
+    "hi": "Aaj office mein review hai, thoda tension hai.",
+    "en": "There's a review at the office today, I'm a bit tense."
+   },
+   {
+    "hi": "Fikar mat karo, tumne taiyaari achhi ki hai.",
+    "en": "Don't worry, you've prepared well."
+   },
+   {
+    "hi": "Metro mein aaj seat mil gayi, kismat achhi hai.",
+    "en": "I got a seat on the metro today, lucky me."
+   },
+   {
+    "hi": "Boss ne kaha slides thodi chhoti karo.",
+    "en": "The boss said make the slides a bit shorter."
+   },
+   {
+    "hi": "Teen slide kam kar deta hoon, bas.",
+    "en": "I'll cut three slides, that's it."
+   },
+   {
+    "hi": "Canteen mein aaj dosa mil raha hai.",
+    "en": "The canteen has dosa today."
+   },
+   {
+    "hi": "Chalo, line lagne se pehle chalte hain.",
+    "en": "Come on, let's go before the queue forms."
+   },
+   {
+    "hi": "Shaam ko gym jaaoge ya seedha ghar?",
+    "en": "Will you go to the gym in the evening or straight home?"
+   },
+   {
+    "hi": "Aaj toh seedha ghar, thak gaya hoon.",
+    "en": "Straight home today, I'm tired."
+   },
+   {
+    "hi": "Doodh aur bread lete aana raste mein.",
+    "en": "Pick up milk and bread on the way."
+   },
+   {
+    "hi": "Theek hai, aur kuch chahiye?",
+    "en": "Okay, need anything else?"
+   },
+   {
+    "hi": "Haan, thode tamatar bhi le aana.",
+    "en": "Yes, bring some tomatoes too."
+   },
+   {
+    "hi": "Bijli ka bill aaj aakhri din hai bharne ka.",
+    "en": "Today is the last day to pay the electricity bill."
+   },
+   {
+    "hi": "Maine phone se bhar diya, chinta mat karo.",
+    "en": "I paid it from my phone, don't worry."
+   },
+   {
+    "hi": "Bachchon ka homework check kiya?",
+    "en": "Did you check the kids' homework?"
+   },
+   {
+    "hi": "Ek sawaal galat tha, theek karwa diya.",
+    "en": "One question was wrong, I got it corrected."
+   },
+   {
+    "hi": "Raat ko khichdi bana lete hain, halka rahega.",
+    "en": "Let's make khichdi tonight, it'll be light."
+   },
+   {
+    "hi": "Saath mein papad aur achaar bhi.",
+    "en": "With papad and pickle too."
+   },
+   {
+    "hi": "Kal ki meeting ka agenda bhej diya?",
+    "en": "Did you send tomorrow's meeting agenda?"
+   },
+   {
+    "hi": "Abhi bhejta hoon, ek minute.",
+    "en": "Sending it now, one minute."
+   },
+   {
+    "hi": "Chalo, hafta shuru ho gaya.",
+    "en": "Well, the week has begun."
+   }
+  ],
+  "bahut": [
+   {
+    "hi": "Har Somvaar main sochta hoon ki is hafte sab kuch time pe karunga.",
+    "en": "Every Monday I think I'll do everything on time this week."
+   },
+   {
+    "hi": "Aur Budhvaar tak woh sab plan khidki se bahar ud jaata hai.",
+    "en": "And by Wednesday all those plans fly out of the window."
+   },
+   {
+    "hi": "Aaj subah society ke gate pe guard ne bataya ki paani do ghante band rahega.",
+    "en": "This morning the guard at the society gate said the water will be off for two hours."
+   },
+   {
+    "hi": "Achha hua maine raat ko hi balti bhar ke rakh di thi.",
+    "en": "Good thing I filled a bucket last night itself."
+   },
+   {
+    "hi": "Office pahunchte hi pata chala ki review kal tak tal gaya hai.",
+    "en": "As soon as I reached the office I learned the review was postponed to tomorrow."
+   },
+   {
+    "hi": "Itna tension liya, aur ab ek din aur jhelna padega.",
+    "en": "I took so much stress, and now I'll have to endure one more day."
+   },
+   {
+    "hi": "Naye intern ne poocha ki yahan lunch kaun si jagah achha milta hai.",
+    "en": "The new intern asked where you get good lunch around here."
+   },
+   {
+    "hi": "Maine use kona wala Udupi hotel bataya, wahan ka sambar zabardast hai.",
+    "en": "I told him about the corner Udupi hotel, their sambar is fantastic."
+   },
+   {
+    "hi": "Dopahar ko itni neend aa rahi thi ki do coffee peeni padi.",
+    "en": "I was so sleepy in the afternoon that I had to drink two coffees."
+   },
+   {
+    "hi": "Laptop ne bhi aaj hi update karne ka faisla kiya, aadha ghanta barbaad.",
+    "en": "The laptop also decided to update today, half an hour wasted."
+   },
+   {
+    "hi": "IT wale bole ki restart karo, jaise maine pehle nahi kiya tha.",
+    "en": "The IT people said restart it, as if I hadn't done that already."
+   },
+   {
+    "hi": "Ghar lautte waqt baarish shuru ho gayi aur chhata ghar pe tha.",
+    "en": "It started raining on the way home and the umbrella was at home."
+   },
+   {
+    "hi": "Ek dukaan ke chhajje ke neeche das minute khade rehna pada.",
+    "en": "I had to stand under a shop's awning for ten minutes."
+   },
+   {
+    "hi": "Wahan ek bujurg ne apne zamane ke Bangalore ke kisse sunaye.",
+    "en": "There an elderly man told stories of Bangalore in his day."
+   },
+   {
+    "hi": "Unhone kaha tab yahan itne ped the ki garmi mein bhi pankha nahi lagta tha.",
+    "en": "He said back then there were so many trees that you didn't need a fan even in summer."
+   },
+   {
+    "hi": "Sunke achha bhi laga aur thoda dukh bhi hua.",
+    "en": "It felt nice to hear and also a little sad."
+   },
+   {
+    "hi": "Ghar pahuncha toh beti ne apni drawing dikhayi, ek sher ki.",
+    "en": "When I got home my daughter showed me her drawing, of a tiger."
+   },
+   {
+    "hi": "Usne kaha yeh Vandalur wala sher hai jo bhaag gaya tha.",
+    "en": "She said this is the Vandalur tiger that had escaped."
+   },
+   {
+    "hi": "Maine bataya ki woh ab pakda gaya hai aur theek hai.",
+    "en": "I told her it has been caught now and is fine."
+   },
+   {
+    "hi": "Tab jaake usne chain ki saans li aur khaana khaaya.",
+    "en": "Only then did she breathe easy and eat her dinner."
+   },
+   {
+    "hi": "Raat ko mummy se phone pe baat hui, unke ghutne ka dard kam hai.",
+    "en": "I spoke to Mom on the phone at night, her knee pain is less."
+   },
+   {
+    "hi": "Doctor ne roz subah thodi der tehelne ko kaha hai.",
+    "en": "The doctor has told her to walk a little every morning."
+   },
+   {
+    "hi": "Kal se main bhi unke saath video call pe walk karunga.",
+    "en": "From tomorrow I'll walk with her on a video call too."
+   },
+   {
+    "hi": "Chalo, pehla din toh nikal gaya, baaki hafta bhi nikal jaayega.",
+    "en": "Well, the first day is done, the rest of the week will pass too."
+   }
+  ]
+ }
+}

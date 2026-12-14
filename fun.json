@@ -1,281 +1,237 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T03:54:46+05:30",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T03:49:05+05:30",
  "items": [
   {
-   "id": "2026-12-14-fw1",
-   "type": "fashion",
-   "source": "GQ",
-   "emoji": "🏀",
-   "color": "#3f6212",
-   "headline": "NBA rookie AJ Dybantsa debuts at the Garden in head-to-toe Margiela",
-   "caption": "The Wizards' number-one pick wore an olive military-style parka.",
-   "body": [
-    "The parka was inspired by a vintage Canadian army design, with a removable hood.",
-    "He added navy trousers and black Margiela Future sneakers.",
-    "How to wear it: one oversized parka over simple trousers is an easy winter fit."
-   ],
-   "url": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
-   "linkLabel": "GQ",
-   "image": {
-    "url": "https://media.gq.com/photos/6b171c035515fc9bb2ebfca2/16:9/w_1280,c_limit/2308036767",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
-    "preview": true,
-    "bg": "#c9c5ba"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-14-fw2",
+   "id": "2026-12-15-fw1",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "✈️",
-   "color": "#525252",
-   "headline": "Tom Rhys Harries showered at the airport before the BIFAs",
-   "caption": "The Welsh 'Clayface' star talks Korean street style and finding his silhouette.",
+   "emoji": "🧥",
+   "color": "#1e3a8a",
+   "headline": "GQ's five coats to wear this winter",
+   "caption": "A good winter coat can get you through the year-end slog.",
    "body": [
-    "A delayed flight from LA meant he landed and went straight to the awards.",
-    "He says he likes to mess with the shape of his clothes.",
-    "Style lesson: experiment with shape, not just colour."
+    "The picks come from autumn/winter '26 runway coat trends.",
+    "There are options for every type, from preppy to bolder.",
+    "How to wear it: choose one coat that is warm, versatile and has a bit of bite."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/tom-rhys-harries-style-interview-12-26",
+   "url": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b16df03aeed198e6c39626d/16:9/w_1280,c_limit/BIFAS%202026%20BY%20CARYS%20HUWS%20753.jpg.jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b0566d442ffaa696a27182e/16:9/w_1280,c_limit/coats%20(1).jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/tom-rhys-harries-style-interview-12-26",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
     "preview": true,
-    "bg": "#050504"
+    "bg": "#e99c92"
    },
    "embed": false
   },
   {
-   "id": "2026-12-14-fw3",
+   "id": "2026-12-15-fw2",
    "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🛵",
-   "color": "#7c2d12",
-   "headline": "Alex Consani's Roman holiday before walking Chanel",
-   "caption": "The model shopped vintage and ate in Rome's Trastevere neighbourhood.",
+   "source": "GQ",
+   "emoji": "🧥",
+   "color": "#44403c",
+   "headline": "The season's most elegant coat belongs to a fictional pickpocket",
+   "caption": "The costume designer of 'The Only Living Pickpocket in New York' sandpapered a Zegna coat.",
    "body": [
-    "She stopped at Twice Vintage, opened in 2010 by sisters Tania and Cristina.",
-    "Its rails are full of retro sportswear.",
-    "How to wear it: retro sportswear mixes well with smart pieces."
+    "The custom wool-cashmere coat was made for star John Turturro.",
+    "Cailey Breneman wore it down so it looked lived-in.",
+    "Style lesson: well-worn clothes can look even better than new."
    ],
-   "url": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
-   "linkLabel": "Vogue",
+   "url": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
+   "linkLabel": "GQ",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b107ce7c40bc30e713e2d6a/16:9/w_1280,c_limit/snapgram.io_cu8owx4ovahf.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
+    "url": "https://media.gq.com/photos/6b119943ecf6dff0d4a30991/16:9/w_1280,c_limit/The-Only-Living-Pickpocket-in-New-York-Lede.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
     "preview": true,
-    "bg": "#68aae0"
+    "bg": "#36261b"
    },
    "embed": false
   },
   {
-   "id": "2026-12-14-fw4",
-   "type": "fashion",
-   "source": "Vogue",
-   "emoji": "📸",
-   "color": "#c026d3",
-   "headline": "Britney Spears launches a zine and merch line on her 45th birthday",
-   "caption": "'Britney: The Forever Zine' revisits her famous shoots, including unseen images.",
-   "body": [
-    "She made it with designer Humberto Leon and WeTransfer's WePresent.",
-    "She says it was 'before social media, when you told a story with your outfits'.",
-    "Style lesson: outfits can tell your story."
-   ],
-   "url": "https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line",
-   "linkLabel": "Vogue",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b0f32891b79dcba00f6758e/16:9/w_1280,c_limit/7459-28-01.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line",
-    "preview": true,
-    "bg": "#272727"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-14-fw5",
-   "type": "fashion",
-   "source": "Esquire",
-   "emoji": "🇬🇧",
-   "color": "#1e40af",
-   "headline": "Five British watch brands you probably don't know yet",
-   "caption": "From 3D-printed titanium to Glasgow enamel, UK watchmaking is getting inventive.",
-   "body": [
-    "Apiar fuses titanium powder with lasers; its Gen1.0 is 39mm wide and 9.2mm thick.",
-    "One Apiar edition was limited to 33 pieces, the Northern Line's average speed in km/h.",
-    "Style lesson: a small independent brand gives you a watch few others own."
-   ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74603680/under-the-radar-british-watch-brands-2026/",
-   "linkLabel": "Esquire",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/3ca11000-0f35-4627-9c9f-d8524b2a6262.jpeg?crop=1.00xw:0.401xh;0,0.328xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74603680/under-the-radar-british-watch-brands-2026/",
-    "preview": true,
-    "bg": "#696865"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-14-fw6",
+   "id": "2026-12-15-fw3",
    "type": "fashion",
    "source": "Esquire UK",
-   "emoji": "👷",
-   "color": "#57534e",
-   "headline": "Matt Damon still loves his Caterpillar work boots",
-   "caption": "He told New York Magazine he dresses for comfort.",
+   "emoji": "🎤",
+   "color": "#6b21a8",
+   "headline": "Richard Gadd on life after 'Baby Reindeer'",
+   "caption": "He wore Dunhill to his first Fashion Awards.",
    "body": [
-    "A 1997 article called his '90s style 'dorky' and 'mother-bought'.",
-    "Lyst says he came up as menswear moved away from '80s power dressing.",
-    "How to wear it: rugged work boots with jeans never go out of style."
+    "Gadd's red-carpet ritual: 'hold my breath and hope'.",
+    "He has attended shows like Loewe since the series came out.",
+    "Style lesson: classic British tailoring is a safe first red-carpet bet."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74576451/matt-damon-tough-forever-boots/",
+   "url": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
    "linkLabel": "Esquire UK",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/03b9a7fc-2251-45c8-99db-03522ca0d6bf.jpg?crop=1xw:0.374xh;center,top&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/8e8a062b-6936-4a4e-9a81-041efeb36a57.jpg?crop=1.00xw:0.334xh;0,0.0620xh&resize=1200:*",
     "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74576451/matt-damon-tough-forever-boots/",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
     "preview": true,
-    "bg": "#040509"
+    "bg": "#979795"
    },
    "embed": false
   },
   {
-   "id": "2026-12-14-fw7",
+   "id": "2026-12-15-fw4",
+   "type": "fashion",
+   "source": "Esquire UK",
+   "emoji": "🍸",
+   "color": "#1e293b",
+   "headline": "How to dress like James Bond on a budget",
+   "caption": "Esquire picks affordable pieces inspired by Connery, Brosnan and Craig.",
+   "body": [
+    "The guide includes a Boss suit and an M&S shirt.",
+    "It comes as Robert Pattinson is confirmed as the next Bond.",
+    "Style lesson: fit matters more than price."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
+   "linkLabel": "Esquire UK",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/df1e5e78-13b4-4b5d-83f9-a018a20eafe2.jpg?crop=0.5307251531317921xw:1xh;center,top&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
+    "preview": true,
+    "bg": "#b45241"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-fw5",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🏛️",
-   "color": "#991b1b",
-   "headline": "Inside Chanel's Métiers d'Art show in Rome",
-   "caption": "Matthieu Blazy took Chanel to Rome, a year after his New York subway show.",
+   "emoji": "🖤",
+   "color": "#27272a",
+   "headline": "Virginia Burlina is Alexander McQueen's new creative director",
+   "caption": "The Italian designer replaces Seán McGirr and started on December 2.",
    "body": [
-    "Blazy had just won Designer of the Year at the Fashion Awards.",
-    "Diana Ross, 81, attended and performed at the afterparty.",
-    "Style lesson: craft and detail never go out of fashion."
+    "Her debut show will be during London Fashion Week, says owner Kering.",
+    "Rumoured names had included John Galliano.",
+    "Style lesson: new designers can bring a house back to life."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show",
+   "url": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/0-60-1800-1200/azure/dazed-prod/1460/0/1460732.jpg",
+    "url": "https://images-prod.dazeddigital.com/1175/449-172-1175-783/azure/dazed-prod/1070/9/1079046.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
     "preview": true,
-    "bg": "#6a668a"
+    "bg": "#131119"
    },
    "embed": true
   },
   {
-   "id": "2026-12-14-fw8",
+   "id": "2026-12-15-fw6",
    "type": "fashion",
    "source": "WWD",
-   "emoji": "🧶",
-   "color": "#374151",
-   "headline": "Designer Ian Velardi relaunches his menswear label",
-   "caption": "He closed Velardi in 2013, then worked at Bonobos, Lands' End and Bombas.",
+   "emoji": "🔧",
+   "color": "#065f46",
+   "headline": "Ex-Eddie Bauer CEO launches repairable outdoor brand Maveral",
+   "caption": "Damien Huang's down jackets are built to be repaired, not replaced.",
    "body": [
-    "His new collection updates men's essentials with Americana roots.",
-    "A pop-up on New York's Mott Street runs until December 21.",
-    "Style lesson: modern classics are the base of a good wardrobe."
+    "He was CEO of Eddie Bauer and president of Cotopaxi.",
+    "His motto: design 'for the passage of time, not a moment in time'.",
+    "Style lesson: buy outerwear you can fix and keep for years."
    ],
-   "url": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/The-Velardi-pop-up.jpg?w=1000&h=563&crop=1",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/A-look-from-Maveral.jpg?w=1000&h=563&crop=1",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
     "preview": true,
-    "bg": "#a59a85"
+    "bg": "#e9e6e9"
    },
    "embed": false
   },
   {
-   "id": "2026-12-14-f1",
+   "id": "2026-12-15-fw7",
+   "type": "fashion",
+   "source": "Harper's BAZAAR",
+   "emoji": "🌟",
+   "color": "#7e22ce",
+   "headline": "The best-dressed stars at the Gotham Awards",
+   "caption": "The indie-film awards kick off the season, with Ayo Edebiri in Chanel.",
+   "body": [
+    "Monica Barbaro and Sarah Pidgeon wore Colleen Allen, the CFDA's emerging designer of the year.",
+    "Barbaro's look had a black tank and a deep purple skirt.",
+    "Style lesson: new designers often give the freshest red-carpet looks."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
+   "linkLabel": "Harper's BAZAAR",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/d2795062-f032-4849-a664-1190d4df9816.jpg?crop=0.968xw:0.861xh;0.012xw,0.03xh&resize=1200:*",
+    "credit": "Harper's BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
+    "preview": true,
+    "bg": "#172704"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🦁",
-   "color": "#166534",
-   "headline": "California opens the world's largest wildlife crossing",
-   "caption": "The Wallis Annenberg Wildlife Crossing spans 10 lanes of Highway 101 near Los Angeles.",
+   "emoji": "❄️",
+   "color": "#0c4a6e",
+   "headline": "An off-duty plow driver leads an ambulance with a newborn through a blizzard",
+   "caption": "Deloy Kunz cleared about 50 miles of snowy Idaho road ahead of the ambulance.",
    "body": [
-    "It links the Santa Monica Mountains to wild land to the north, for mountain lions and other animals.",
-    "Animals were already using it before it opened."
+    "Mother and baby are home and doing well.",
+    "He says he would do it again."
    ],
-   "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
+   "url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wallis-Annenberg-Wildlife-Crossing-CA-governors-office.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/snowplow_driver_tight_16x9_12_11_26.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
+    "creditUrl": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-14-f2",
+   "id": "2026-12-15-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🎡",
-   "color": "#b45309",
-   "headline": "A PE teacher wins $309,820 on Wheel of Fortune, and a viewer gets the same",
-   "caption": "Blake Roberson, a North Carolina teacher, won seven nights in a row, a show record.",
+   "emoji": "🌺",
+   "color": "#14532d",
+   "headline": "Hawaiian land once meant for a resort becomes a permanent preserve",
+   "caption": "Pierre and Pam Omidyar gave 122 acres in Hanalei, Kauaʻi, to the Hawaiʻi Land Trust.",
    "body": [
-    "The show's Secret Santa giveaway gives a viewer at home the same amount."
+    "It includes a historic fishpond with a sea wall dating back to around 1390.",
+    "Public access to the shoreline stays open."
    ],
-   "url": "https://www.goodnewsnetwork.org/nc-teacher-wins-309k-in-7-night-win-streak-on-wheel-of-fortune/",
+   "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wheel-of-Fortune-7-Night-winner-Submitted-via-PR.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/nc-teacher-wins-309k-in-7-night-win-streak-on-wheel-of-fortune/",
+    "creditUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-14-f3",
+   "id": "2026-12-15-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "💐",
-   "color": "#be185d",
-   "headline": "A front-yard garden grew into a kindness charity",
-   "caption": "Kristen Freeland's garden in Grand Rapids led to Kind Hearts Bloom.",
+   "emoji": "🦉",
+   "color": "#7c2d12",
+   "headline": "A squirrel ambushing an owl wins the Comedy Wildlife Photo Awards",
+   "caption": "Kevin Lohman's shot shows a squirrel knocking a young owl off its perch.",
    "body": [
-    "It has given away more than 1,000 kindness bouquets.",
-    "It helps neighbours start front-yard gardens."
+    "The contest had more than 10,000 entries from 112 countries.",
+    "It raises money for the charity Born Free."
    ],
-   "url": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
+   "url": "https://www.goodnewsnetwork.org/244772-2/",
    "linkLabel": "GNN",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Kristen-Freeland-with-front-flower-garden-submitted.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-14-f4",
-   "type": "good",
-   "source": "NPR",
-   "emoji": "🛺",
-   "color": "#0369a1",
-   "headline": "Indian electric rickshaws win an Earthshot Prize",
-   "caption": "Mahindra Last Mile Mobility's e-rickshaws won Prince William's Earthshot Prize.",
-   "body": [
-    "Nagpur driver Manisha Chetanparekh is one of the women driving them."
-   ],
-   "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-   "linkLabel": "NPR",
-   "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1152+0+107/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg",
-    "credit": "NPR",
-    "creditUrl": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+    "creditUrl": "https://www.goodnewsnetwork.org/244772-2/",
     "preview": true
    },
    "embed": true

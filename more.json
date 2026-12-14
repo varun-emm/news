@@ -1,103 +1,158 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T03:54:46+05:30",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T03:49:05+05:30",
  "stories": [
   {
-   "id": "2026-12-14-x1",
-   "section": "ai",
-   "source": "TechCrunch",
-   "kicker": "Security",
-   "emoji": "🧱",
+   "id": "2026-12-15-x1",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Brazil",
+   "emoji": "🌳",
    "stat": "",
    "statLabel": "",
-   "headline": "Tetris can distract AI hackers",
+   "headline": "Chief Raoni, global voice for the Amazon, dies at about 94",
    "body": [
-    "Tracebit found games like Tetris planted in systems cut AI attackers' completed objectives by 21%.",
-    "Attacks took 2.7 times longer and cost twice as much."
-   ],
-   "joke": "Defence strategy: one more game.",
-   "vc": "Cheap decoys could slow down automated attacks.",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "linkLabel": "TechCrunch",
-   "color": "#4338ca",
-   "font": "tech"
-  },
-  {
-   "id": "2026-12-14-x2",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "Survey",
-   "emoji": "🧠",
-   "stat": "",
-   "statLabel": "",
-   "headline": "People fear forgetting how to think, Anthropic survey finds",
-   "body": [
-    "Anthropic surveyed 490,074 users in 180 countries.",
-    "215,038 raised dependence on AI without being asked, and 62% saw overreliance."
+    "The Kayapó leader spent decades fighting to protect the rainforest and Indigenous rights."
    ],
    "joke": "",
-   "vc": "Users want AI that helps them think, not think for them.",
-   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-   "linkLabel": "The Decoder",
-   "color": "#0f766e",
-   "font": "tech"
+   "vc": "His death comes as pressure on the Amazon keeps growing.",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "linkLabel": "NPR",
+   "color": "#166534",
+   "font": "serious"
   },
   {
-   "id": "2026-12-14-x3",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "UK",
-   "emoji": "📘",
-   "stat": "",
-   "statLabel": "",
-   "headline": "Britain's AI safety body drafts its first rules for frontier models",
-   "body": [
-    "The UK AI Security Institute published its first three draft guidelines for frontier AI developers."
-   ],
-   "joke": "",
-   "vc": "Early guidance shapes how labs test their most powerful models.",
-   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-   "linkLabel": "The Decoder",
-   "color": "#334155",
-   "font": "tech"
-  },
-  {
-   "id": "2026-12-14-x4",
+   "id": "2026-12-15-x2",
    "section": "world",
    "source": "Al Jazeera",
-   "kicker": "US",
-   "emoji": "⛳",
+   "kicker": "UK",
+   "emoji": "👮",
    "stat": "",
    "statLabel": "",
-   "headline": "Judge blocks Trump's East Potomac golf course plans",
+   "headline": "Two senior Met Police officers arrested in a corruption probe",
    "body": [
-    "Judge Ana Reyes blocked the redevelopment in a 67-page order."
+    "UK media say one works in the force's anti-corruption unit."
    ],
    "joke": "",
-   "vc": "Courts remain a check on federal land decisions.",
-   "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course",
+   "vc": "Trust in policing remains a political issue in London.",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe",
    "linkLabel": "Al Jazeera",
    "color": "#57534e",
    "font": "serious"
   },
   {
-   "id": "2026-12-14-x5",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "France",
-   "emoji": "🗳️",
+   "id": "2026-12-15-x3",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Myntra",
+   "emoji": "⚖️",
    "stat": "",
    "statLabel": "",
-   "headline": "Cannes mayor draws 15,000 to his first presidential rally",
+   "headline": "ED alleges FDI breaches by Tiger Global and Accel in Myntra case",
    "body": [
-    "David Lisnard, 57, the right-wing mayor of Cannes, held the rally in Lyon."
+    "Myntra could reportedly face a penalty of up to $535M over rules broken between 2010 and 2015."
    ],
    "joke": "",
-   "vc": "France's right is crowded ahead of the 2027 race.",
-   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally",
-   "linkLabel": "Al Jazeera",
-   "color": "#1e40af",
-   "font": "news"
+   "vc": "Old foreign-investment cases still hang over Indian e-commerce.",
+   "url": "https://inc42.com/buzz/ed-alleges-fdi-violations-by-tiger-global-accel-in-myntra-case/",
+   "linkLabel": "Inc42",
+   "color": "#9a3412",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-15-x4",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Banking",
+   "emoji": "🏦",
+   "stat": "",
+   "statLabel": "",
+   "headline": "Kotak Bank restores UPI and apps after suspicious cloud activity",
+   "body": [
+    "It says it found no customer data compromise or financial loss so far."
+   ],
+   "joke": "Turned it off and on again. Worked.",
+   "vc": "Cloud security is now a core risk for banks.",
+   "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
+   "linkLabel": "Inc42",
+   "color": "#1d4ed8",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-x5",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Security",
+   "emoji": "🛡️",
+   "stat": "",
+   "statLabel": "",
+   "headline": "AI-powered hacks hit dozens of US government websites",
+   "body": [
+    "Hackers used a new flaw in Microsoft web servers; at least 80 systems were targeted with an AI hacking tool."
+   ],
+   "joke": "",
+   "vc": "AI tools let attackers exploit new bugs within hours.",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "linkLabel": "TechCrunch",
+   "color": "#4c1d95",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-x6",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "DeepSeek",
+   "emoji": "🐋",
+   "stat": "",
+   "statLabel": "",
+   "headline": "DeepSeek's open model update calls several tools at once",
+   "body": [
+    "V4.1-Flash-1214 is released under the MIT licence and aims to finish agent tasks much faster."
+   ],
+   "joke": "",
+   "vc": "Open models keep closing the gap at low cost.",
+   "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "linkLabel": "The Decoder",
+   "color": "#0e7490",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-x7",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "South Korea",
+   "emoji": "🇰🇷",
+   "stat": "",
+   "statLabel": "",
+   "headline": "South Korea launches a free government-backed AI assistant",
+   "body": [
+    "'AI for All' runs only on homegrown models, with SK Telecom, KT and Kakao."
+   ],
+   "joke": "",
+   "vc": "Countries want their own AI, not just US imports.",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "linkLabel": "The Decoder",
+   "color": "#be123c",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-x8",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "Chips",
+   "emoji": "💎",
+   "stat": "",
+   "statLabel": "",
+   "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamond",
+   "body": [
+    "Diamond moves heat about five times better than copper."
+   ],
+   "joke": "Diamonds are a chip's best friend.",
+   "vc": "Cooling is one of AI's costliest bottlenecks.",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "linkLabel": "TechCrunch",
+   "color": "#0369a1",
+   "font": "tech"
   }
  ]
 }

@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:54:46+05:30",
+ "circles": [
+  {
+   "id": "dynasty",
+   "title": "Dynasties",
+   "emoji": "👑",
+   "color": "#7a5a12",
+   "accent": "#f5c451",
+   "slides": [
+    {
+     "id": "d1",
+     "kind": "latest",
+     "label": "Tata",
+     "title": "Sitharaman tells the Tatas to settle their own feud",
+     "body": [
+      "Chairman N. Chandrasekaran won't seek another term; his term ends in February 2027.",
+      "Rahul Gandhi called the planned Tata Sons listing a 'coerced transfer of control'.",
+      "On 11 December the finance minister said listing is the RBI's call and the government can't step in.",
+      "She urged the group to resolve its internal differences."
+     ],
+     "source": "Open · 11 Dec",
+     "url": "https://openthemagazine.com/business/sitharaman-rejects-rahul-gandhis-charge-of-forced-tata-sons-listing-says-govt-cannot-intervene"
+    },
+    {
+     "id": "d2",
+     "kind": "latest",
+     "label": "Murugappa",
+     "title": "The Murugappas bet on chips: a $141M wafer plant",
+     "body": [
+      "Carborundum Universal (CUMI), a Murugappa Group company, is teaming up with Germany's Infineon.",
+      "It plans India's largest silicon carbide wafer plant, used in power chips.",
+      "CUMI will build, own and run it; Infineon brings know-how and will be a key customer.",
+      "It has applied for funding under India Semiconductor Mission 2.0."
+     ],
+     "source": "DT Next · 10 Dec",
+     "url": "https://www.dtnext.in/news/business/cumi-infineon-plan-141-million-sic-wafer-facility-in-india",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Synthetic_SiC.jpg/1280px-Synthetic_SiC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Alon-De-Lon / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Synthetic_SiC.jpg",
+      "license": "CC0"
+     },
+     "hue": "#69d3d3"
+    },
+    {
+     "id": "d3",
+     "kind": "latest",
+     "label": "Walton",
+     "title": "A Walmart heiress bids $13 billion for an NBA team",
+     "body": [
+      "Nancy Walton Laurie is the daughter of Walmart co-founder Bud Walton.",
+      "The NBA's expansion committee backed her Las Vegas bid, covering the team and a new arena.",
+      "Raiders owner Mark Davis is joining the bid.",
+      "Owners hear the recommendation on 16 December; the team would start in 2029–30."
+     ],
+     "source": "Fox5 Vegas / ESPN · 10 Dec",
+     "url": "https://www.fox5vegas.com/2026/12/10/report-nba-expansion-committee-recommends-walton-laurie-bid-las-vegas-franchise/",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Las_Vegas_%28Nevada%2C_USA%29%2C_The_Strip_--_2012_--_6232.jpg/1280px-Las_Vegas_%28Nevada%2C_USA%29%2C_The_Strip_--_2012_--_6232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dietmar Rabich / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg",
+      "license": "CC BY-SA 4.0"
+     },
+     "hue": "#b25c34"
+    },
+    {
+     "id": "d4",
+     "kind": "past",
+     "label": "Porsche",
+     "title": "Porsche tried to buy Volkswagen, and VW bought Porsche",
+     "body": [
+      "From 2005 Porsche built up a stake in VW; by late 2008 it held about 42% of the voting shares.",
+      "The financial crisis left Porsche deep in debt.",
+      "Ferdinand Piëch, VW's chairman and a member of the same family, came out on top.",
+      "In 2009 the plan flipped: VW took in Porsche, and Porsche SE became a holding company with a majority of VW."
+     ],
+     "source": "WSWS",
+     "url": "https://www.wsws.org/en/articles/2009/08/pors-a03.html",
+     "era": "2005–09",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg/1280px-Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Alexander-93 / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_IMG_7427.jpg",
+      "license": "CC BY-SA 4.0"
+     },
+     "hue": "#668ed2"
+    },
+    {
+     "id": "d5",
+     "kind": "past",
+     "label": "Rothschild",
+     "title": "The Rothschilds sent five sons to five cities",
+     "body": [
+      "Mayer Amschel Rothschild (1744–1812) built a bank in Frankfurt.",
+      "His sons ran branches in Frankfurt, London, Paris, Vienna and Naples.",
+      "The family crest shows a fist holding five arrows, one for each brother.",
+      "In 1822 Austria made all five brothers barons."
+     ],
+     "source": "The Rothschild Archive",
+     "url": "https://www.rothschildarchive.org/family/the_rothschild_name_and_arms/",
+     "era": "1800s"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History & Art",
+   "emoji": "🏛️",
+   "color": "#5b2333",
+   "accent": "#ff9e7a",
+   "slides": [
+    {
+     "id": "h1",
+     "kind": "latest",
+     "label": "Guggenheim",
+     "title": "Frank Gehry's last big building opens: Guggenheim Abu Dhabi",
+     "body": [
+      "It opened on Saadiyat Island on 11 December, two decades after it was announced.",
+      "It has 28 galleries, with works by Basquiat, Jeff Koons and Andy Warhol.",
+      "Gehry mixed sandstone blocks with ten cones, nine in steel mesh, one in onyx and glass.",
+      "The cones nod to the Gulf's traditional wind towers."
+     ],
+     "source": "CNN via KRDO · 11 Dec",
+     "url": "https://krdo.com/news/2026/12/11/20-years-in-the-making-frank-gehrys-final-masterpiece-opens/"
+    },
+    {
+     "id": "h2",
+     "kind": "latest",
+     "label": "Madras",
+     "title": "When tigers prowled in Madras",
+     "body": [
+      "Historian Sriram V. wrote this after a tiger escaped from its enclosure at Vandalur zoo.",
+      "The Nawab of Arcot kept a caged tiger in a Triplicane market, still called Puli Bone Bazaar.",
+      "Puliyur in Kodambakkam was once a Kurumba district headquarters.",
+      "Its Shiva temple is Vyaghrapuriswarar: 'Lord of Tiger Land'."
+     ],
+     "source": "The Hindu · 9 Dec",
+     "url": "https://www.thehindu.com/news/cities/chennai/when-tigers-prowled-and-growled-in-madras/article71790321.ece",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tiger_-_Vandalur_Zoo.jpg/1280px-Tiger_-_Vandalur_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Samuelrjn / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tiger_-_Vandalur_Zoo.jpg",
+      "license": "CC BY-SA 4.0"
+     },
+     "hue": "#d3ac69"
+    },
+    {
+     "id": "h3",
+     "kind": "latest",
+     "label": "Idols return",
+     "title": "Three stolen Tamil temple idols come home from Australia",
+     "body": [
+      "A Nandi, a six-headed Karthikeya and a trident with Bhadrakali were handed to the ASI on 9 December.",
+      "They had been found at the National Gallery of Australia in Canberra.",
+      "They came from temples in Tiruvarur and Thanjavur districts.",
+      "They are on show at Delhi's Purana Qila before returning to Tamil Nadu."
+     ],
+     "source": "DT Next · 10 Dec",
+     "url": "https://www.dtnext.in/news/tamilnadu/stone-idol-of-nandi-two-other-antiquities-repatriated-from-australia-handed-over-to-asi",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Purana_Qila%2C_Delhi_2.jpg/1280px-Purana_Qila%2C_Delhi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Slyronit / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Purana_Qila,_Delhi_2.jpg",
+      "license": "CC BY-SA 4.0"
+     },
+     "hue": "#8eb234"
+    },
+    {
+     "id": "h4",
+     "kind": "past",
+     "label": "Ripon Bldg",
+     "title": "Ripon Building: Chennai's white town hall",
+     "body": [
+      "Viceroy Lord Minto laid the foundation stone in 1909, and it was finished in 1913.",
+      "G.T.S. Harris designed it, mixing Ionic, Gothic and Corinthian elements.",
+      "Builder Loganatha Mudaliar was a pioneer of reinforced concrete.",
+      "It is named after Lord Ripon, called the father of local self-government."
+     ],
+     "source": "DT Next · Wikipedia",
+     "url": "https://www.dtnext.in/news/chennai/those-were-the-days-how-the-ripon-building-transformed-into-a-seat-of-local-governance-over-100-years",
+     "era": "1913",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ripon_Building_panorama.jpg/1280px-Ripon_Building_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Ripon_Building_panorama.jpg",
+      "license": "CC BY-SA 2.5"
+     },
+     "hue": "#6992d3"
+    },
+    {
+     "id": "h5",
+     "kind": "past",
+     "label": "Hamzanama",
+     "title": "The Hamzanama: Akbar's 1,400-painting epic",
+     "body": [
+      "Akbar commissioned it as one of the first big projects of his court studio.",
+      "It had about 1,400 large paintings on cotton and took around 15 years.",
+      "Persian masters Mir Sayyid Ali and Abd al-Samad led the work.",
+      "Only a small fraction survives, in collections around the world."
+     ],
+     "source": "V&A · Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Akbar_Hamzanama",
+     "era": "c. 1562–77",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%22Hamza%27s_Heroes_Fight_in_Support_of_Qasim_and_Badi%27uzzaman%22%2C_Folio_from_a_Hamzanama_%28The_Adventures_of_Hamza%29_MET_sf18-44-2b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Tara / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:%22Hamza%27s_Heroes_Fight_in_Support_of_Qasim_and_Badi%27uzzaman%22,_Folio_from_a_Hamzanama_(The_Adventures_of_Hamza)_MET_sf18-44-2b.jpg",
+      "license": "CC0"
+     }
+    }
+   ]
+  }
+ ]
+}

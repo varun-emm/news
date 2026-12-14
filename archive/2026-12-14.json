@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:54:46+05:30",
+ "stories": [
+  {
+   "id": "2026-12-14-h1",
+   "section": "health",
+   "source": "Medical Buyer",
+   "kicker": "Uttar Pradesh",
+   "emoji": "🏥",
+   "stat": "1,250 → 3,000",
+   "statLabel": "beds",
+   "headline": "Prayagraj's SRN Hospital gets a ₹2,100 crore upgrade",
+   "body": [
+    "Swaroop Rani Nehru Hospital will be rebuilt on the model of Lucknow's SGPGIMS, taking beds from 1,250 to 3,000.",
+    "About 250 doctors will be recruited, and a 13-storey trauma centre is part of the plan.",
+    "Payments for the project run until 2031."
+   ],
+   "joke": "Three thousand beds, and still someone will want a window seat.",
+   "vc": "A bigger referral hospital cuts long trips to Lucknow and Delhi for eastern UP patients.",
+   "url": "https://medicalbuyer.co.in/srn-hospital-prayagraj-to-get-%E2%82%B92100cr-upgrade/",
+   "linkLabel": "Medical Buyer",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-14-h2",
+   "section": "health",
+   "source": "Punekar News",
+   "kicker": "Pune",
+   "emoji": "🩻",
+   "stat": "100",
+   "statLabel": "beds",
+   "headline": "Fadnavis opens a 100-bed hospital in Pune's Lohgaon",
+   "body": [
+    "Chief Minister Devendra Fadnavis inaugurated the ₹60 crore sub-district hospital, built on 6 acres, on December 12.",
+    "It has pathology, sonography, CT, X-ray and a modular operating theatre, with 58 staff.",
+    "Its outpatient department treated 10,400 patients over four months; the local MLA wants 200 beds, a trauma centre and MRI."
+   ],
+   "joke": "Opened with a CT scanner and already a wish list.",
+   "vc": "Government CT and sonography nearby saves families costly private scans.",
+   "url": "https://www.punekarnews.in/pune-cm-fadnavis-opens-lohgaon-sub-district-hospital-ct-scan-sonography-among-facilities/",
+   "linkLabel": "Punekar News",
+   "color": "#115e59",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lohgaon.jpg/1280px-Lohgaon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Akshit 77 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Lohgaon.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-14-h3",
+   "section": "health",
+   "source": "The Kashmir Images",
+   "kicker": "J&K",
+   "emoji": "🤱",
+   "stat": "₹4.85 cr",
+   "statLabel": "new wards",
+   "headline": "Budgam hospital to get new gynaecology and surgical wards",
+   "body": [
+    "Speaker Abdul Raheem Rather and Health Minister Sakeena Itoo laid the foundation stone at SDH Kremshore, Khansahib, on December 13.",
+    "The ₹4.85 crore block will have gynaecology and surgical wards, modern equipment and a lift.",
+    "It should take about two years to finish."
+   ],
+   "joke": "A lift in a hospital: small thing, big relief.",
+   "vc": "Better maternity care closer to home matters in rural Kashmir's winters.",
+   "url": "https://thekashmirimages.com/2026/12/13/%E2%82%B94-85-crore-gynaecology-surgical-wards-to-come-up-at-kremshore-hospital/",
+   "linkLabel": "The Kashmir Images",
+   "color": "#1e3a8a",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-14-m1",
+   "section": "money",
+   "source": "Unhedged",
+   "kicker": "Year in review",
+   "emoji": "🎙️",
+   "stat": "2026",
+   "statLabel": "lessons",
+   "headline": "Unhedged Live looks back at the lessons of 2026",
+   "body": [
+    "Katie Martin and Rob Armstrong recorded a live episode at the FT Global Boardroom.",
+    "They cover Kevin Warsh turning hawkish and oil shrugging off the Strait of Hormuz closure.",
+    "They also dig into Nvidia's governance."
+   ],
+   "joke": "A year so wild it needed a live audience.",
+   "vc": "Rate expectations under Warsh will drive markets well into 2027.",
+   "url": "https://shows.acast.com/unhedged/episodes/unhedged-live-lessons-from-2026",
+   "linkLabel": "Unhedged",
+   "color": "#065f46",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-14-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Runlayer",
+   "emoji": "🔐",
+   "stat": "$850M",
+   "statLabel": "valuation",
+   "headline": "Runlayer raises $90M, with Satya Nadella among its angels",
+   "body": [
+    "Runlayer raised a $90M Series B at an $850M valuation, led by Iconiq; angels include Satya Nadella, Mustafa Suleyman and Jeff Weiner.",
+    "It adds security to MCP servers, the plumbing that connects AI agents to tools, with 18,000+ connectors.",
+    "It has raised $132M in total, its third round in a year. (TechCrunch's report, standing in for Axios.)"
+   ],
+   "joke": "When the Microsoft CEO writes a cheque, people notice.",
+   "vc": "Securing AI agents is becoming a business of its own.",
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "linkLabel": "TechCrunch",
+   "color": "#b91c1c",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-14-m3",
+   "section": "money",
+   "source": "Inc42",
+   "kicker": "InsuranceDekho",
+   "emoji": "⚖️",
+   "stat": "₹204 cr",
+   "statLabel": "claimed",
+   "headline": "InsuranceDekho takes Go Digit to arbitration over ₹204 crore",
+   "body": [
+    "InsuranceDekho has invoked arbitration against Go Digit, seeking ₹204.23 crore plus 12% interest.",
+    "The claim covers 158 invoices from October 2024 to November 2025.",
+    "Go Digit disputes the claim. (Inc42's report, standing in for StrictlyVC.)"
+   ],
+   "joke": "158 invoices later, the friendship ended.",
+   "vc": "Commission disputes show the strain between insurers and online brokers.",
+   "url": "https://inc42.com/buzz/insurancedekho-invokes-arbitration-against-go-digit-seeks-%e2%82%b9204-cr-in-dues/",
+   "linkLabel": "Inc42",
+   "color": "#6d28d9",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-14-m4",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "Solopreneurs",
+   "emoji": "🧑‍💻",
+   "stat": "2×+",
+   "statLabel": "more $1M solo firms",
+   "headline": "Stratechery: AI may be raising the ceiling for one-person companies",
+   "body": [
+    "Stripe data shows more than twice as many solopreneurs earned over $1M in 2025 as in 2023.",
+    "Three times as many crossed $5M and $10M.",
+    "Ben Thompson argues AI may be raising the maximum size of a one-person company."
+   ],
+   "joke": "Hiring plan: me, myself and an AI.",
+   "vc": "Tiny teams with big revenue could change how startups raise money.",
+   "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "linkLabel": "Stratechery",
+   "color": "#15803d",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu) / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-14-m5",
+   "section": "money",
+   "source": "Al Jazeera",
+   "kicker": "G20",
+   "emoji": "⛳",
+   "stat": "~85%",
+   "statLabel": "of world GDP",
+   "headline": "Trump plans a 'back to basics' G20 at his Miami golf course",
+   "body": [
+    "Trump will host the G20 at his Miami golf resort, invited Putin and snubbed Zelenskyy.",
+    "G20 members make up about 85% of world GDP, 75% of trade and two-thirds of the population.",
+    "John Kirton of the G20 Research Group says the summit has been 'shrunk'. (Al Jazeera's report, standing in for the Economist.)"
+   ],
+   "joke": "Summit agenda: trade, then 18 holes.",
+   "vc": "A slimmer G20 means less global coordination on debt, climate and trade.",
+   "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit",
+   "linkLabel": "Al Jazeera",
+   "color": "#a16207",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Doral_Golf_Resort_%26_Spa_Clubhouse_-_back.jpg/1280px-Doral_Golf_Resort_%26_Spa_Clubhouse_-_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Andreas Sandberg / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Doral_Golf_Resort_%26_Spa_Clubhouse_-_back.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-14-w1",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Japan",
+   "emoji": "👑",
+   "stat": "120,000+",
+   "statLabel": "petition signatures",
+   "headline": "Japan's new law bars Princess Aiko from becoming empress",
+   "body": [
+    "PM Sanae Takaichi pushed through male-only succession rules this summer.",
+    "A petition backing Aiko has more than 120,000 signatures, and nearly 200 people marched in Tokyo.",
+    "Aiko, the emperor's only child, has just turned 25."
+   ],
+   "joke": "The throne's job ad still says 'men only'.",
+   "vc": "Japan's tiny pool of male heirs keeps the monarchy's future in doubt.",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+   "linkLabel": "NPR",
+   "color": "#1e40af",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-14-w2",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Somalia",
+   "emoji": "✈️",
+   "stat": "35",
+   "statLabel": "years grounded",
+   "headline": "Somali Airlines flies again after 35 years",
+   "body": [
+    "Somalia's national airline stopped flying in 1991 and has now relaunched.",
+    "It starts with two aircraft: a Dash 8-400 and a Boeing 737-400.",
+    "President Hassan Sheikh Mohamud boarded one of the planes."
+   ],
+   "joke": "Longest layover ever: 35 years.",
+   "vc": "A national carrier is a sign of returning state capacity after decades of conflict.",
+   "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies",
+   "linkLabel": "Al Jazeera",
+   "color": "#166534",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aden_Abdulle_International_Airport_1.jpg/1280px-Aden_Abdulle_International_Airport_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Atmis Somalia / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aden_Abdulle_International_Airport_1.jpg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "2026-12-14-w3",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Spain",
+   "emoji": "🏠",
+   "stat": "9",
+   "statLabel": "years in exile",
+   "headline": "Catalan separatist Puigdemont returns to Barcelona",
+   "body": [
+    "Carles Puigdemont, 63, came back on Saturday after nine years in Waterloo, Belgium.",
+    "A judge withdrew the warrant for his arrest.",
+    "About 200 supporters flew back with him."
+   ],
+   "joke": "Nine years later, finally home for the holidays.",
+   "vc": "His return tests the amnesty deal behind Spain's minority government.",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+   "linkLabel": "NPR",
+   "color": "#334155",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-14-i1",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Trade",
+   "emoji": "🤝",
+   "stat": "0%",
+   "statLabel": "duty on industrial goods",
+   "headline": "Goyal calls the India–Canada trade pact a 'done deal'",
+   "body": [
+    "Indian industrial goods will get zero-duty access to Canada from day one.",
+    "Textiles, apparel, leather, footwear, gems, engineering, pharma, furniture, toys and auto parts gain.",
+    "Documents were exchanged on Parliament Hill on December 12, with Modi and Carney present."
+   ],
+   "joke": "From frosty to friendly in one handshake.",
+   "vc": "Duty-free access helps job-heavy sectors like textiles and leather.",
+   "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+   "linkLabel": "The Hindu",
+   "color": "#9f1239",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Saffron Blaze / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-14-i2",
+   "section": "india",
+   "source": "The Hindu",
+   "kicker": "Bengaluru",
+   "emoji": "🚛",
+   "stat": "4,881",
+   "statLabel": "GPS-tracked vehicles",
+   "headline": "Bengaluru revamps garbage collection with 12,972 workers",
+   "body": [
+    "The new system uses 4,881 GPS-tracked vehicles and 550 compactors.",
+    "It is staffed by 12,972 workers.",
+    "Capacity is about 9,000 tonnes a day, roughly 3,000 more than the city produces."
+   ],
+   "joke": "Finally, more trucks than potholes. Almost.",
+   "vc": "Reliable collection is the first step to fixing the city's black spots.",
+   "url": "https://www.thehindu.com/news/cities/bangalore/4881-vehicles-12972-personnel-to-power-bengalurus-revamped-waste-collection-system/article71807798.ece",
+   "linkLabel": "The Hindu",
+   "color": "#7c2d12",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-14-i3",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Nazara",
+   "emoji": "🔓",
+   "stat": "EY",
+   "statLabel": "investigating",
+   "headline": "Cyber breach hits Nazara's kids' learning app Kiddopia",
+   "body": [
+    "Nazara says a breach at Paper Boat Apps, which runs Kiddopia, may have exposed contact, account and transaction data.",
+    "Limited card details may also have been exposed.",
+    "CERT-In and regulators in the UK and Ireland have been told, and EY is investigating."
+   ],
+   "joke": "",
+   "vc": "Apps for children hold sensitive family data, so breaches carry extra weight.",
+   "url": "https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/",
+   "linkLabel": "Inc42",
+   "color": "#be185d",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-14-a1",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Mathematics",
+   "emoji": "∞",
+   "stat": "~150",
+   "statLabel": "pages",
+   "headline": "OpenAI posts a proposed proof of the extended Riemann hypothesis",
+   "body": [
+    "OpenAI released a roughly 150-page proposed proof, one of 12 new maths manuscripts.",
+    "Mathematician Abhishek Saha called it 'a psychedelic dream conjured up by a superhuman AI'.",
+    "MIT's Andrew Sutherland checked its Lean statements using Claude Code, and they passed."
+   ],
+   "joke": "Peer review just got a lot longer.",
+   "vc": "If it holds, AI will have cracked one of maths' biggest open problems.",
+   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+   "linkLabel": "The Decoder",
+   "color": "#4338ca",
+   "font": "tech",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "2026-12-14-a2",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Agents",
+   "emoji": "🎞️",
+   "stat": "~20 min",
+   "statLabel": "to learn the machine",
+   "headline": "GPT-6.3 Astra taught itself to run a microfilm scanner",
+   "body": [
+    "Historian Mark Humphries had the model learn a ScanPro 3000 scanner using Computer Use, in about 20 minutes.",
+    "It scans a page in 3.7 seconds and a full reel in under two hours.",
+    "A reel costs about 5M tokens, around 50 cents, so the $100 plan covers about 200 reels a month."
+   ],
+   "joke": "Finally, someone who enjoys the archives.",
+   "vc": "Cheap digitising could open up millions of pages of unscanned history.",
+   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "linkLabel": "The Decoder",
+   "color": "#0f766e",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Microfilm_Reader_at_Huron_University_College.jpg/1280px-Microfilm_Reader_at_Huron_University_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gogerr / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Microfilm_Reader_at_Huron_University_College.jpg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-14-a3",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Code",
+   "emoji": "✂️",
+   "stat": "45–59%",
+   "statLabel": "less code",
+   "headline": "Nvidia's Nanolize uses AI agents to rebuild bloated software",
+   "body": [
+    "Nvidia Research's Nanolize has AI agents rewrite open-source projects from scratch.",
+    "The rebuilt versions use 45–59% less code while keeping full function.",
+    "The agent that writes code is kept separate from the one that designs tests."
+   ],
+   "joke": "Marie Kondo, but for codebases.",
+   "vc": "Leaner code is cheaper to maintain and easier to secure.",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "linkLabel": "The Decoder",
+   "color": "#b45309",
+   "font": "tech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nvdia_Endeavor_Grand_Opening_lighting_effect.jpg/1280px-Nvdia_Endeavor_Grand_Opening_lighting_effect.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel J. Prostak; Crocodiletiger~commonswiki  Crocodiletige / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvdia_Endeavor_Grand_Opening_lighting_effect.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-14-r1",
+   "section": "f1",
+   "source": "Autosport",
+   "kicker": "Aston Martin",
+   "emoji": "🛑",
+   "stat": "2029",
+   "statLabel": "planned end of deal",
+   "headline": "Aston Martin drops its Ondas sponsorship",
+   "body": [
+    "Aston Martin ended the deal with immediate effect; it was announced on November 18 and was due to run to the end of 2029.",
+    "It faced backlash because Ondas supplies military drones to Israel.",
+    "The logo had appeared on the AMR26 in Las Vegas, Qatar and Abu Dhabi."
+   ],
+   "joke": "Shortest sponsorship of the season.",
+   "vc": "Teams now face closer scrutiny of who pays for space on their cars.",
+   "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
+   "linkLabel": "Autosport",
+   "color": "#1d4ed8",
+   "font": "news",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Aston_Martin_AMR21_Formula_One_car_in_Spitalfields.jpg/1280px-Aston_Martin_AMR21_Formula_One_car_in_Spitalfields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Simon Burchell / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aston_Martin_AMR21_Formula_One_car_in_Spitalfields.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}
