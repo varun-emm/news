@@ -48,15 +48,15 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .sep{height:37px;display:flex;align-items:center;padding:0 14px}
 .sep::before{content:"";flex:1;height:1px;background:var(--line)}
 /* story circles: a row above the first story that scrolls away with the feed, like Instagram */
-.srow{--rowh:104px;height:var(--rowh);display:flex;gap:12px;align-items:flex-start;padding:6px 4px 0;box-sizing:border-box;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-x;overscroll-behavior-x:contain}
+.srow{--rowh:152px;height:var(--rowh);display:flex;gap:12px;align-items:flex-start;padding:6px 4px 0;box-sizing:border-box;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-x;overscroll-behavior-x:contain}
 .srow::-webkit-scrollbar{display:none}
-.stage.has-row .story[data-pos="0"]{height:calc(var(--sh,100%) - 104px)}
-.sc{appearance:none;border:0;background:none;color:var(--fg);padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;width:76px;flex:none;cursor:pointer;font:inherit}
-/* the rim starts in Instagram's pinks and turns into the story's own colour */
-.sc .ring{width:70px;height:70px;border-radius:50%;padding:3px;box-sizing:border-box;background:conic-gradient(from 200deg,#feda75,#fa7e1e 14%,#d62976 30%,color-mix(in srgb,#d62976 50%,var(--h,#962fbf)) 44%,var(--h,#962fbf) 60%,var(--h,#962fbf) 86%,#feda75)}
+.stage.has-row .story[data-pos="0"]{height:calc(var(--sh,100%) - 152px)}
+.sc{appearance:none;border:0;background:none;color:var(--fg);padding:0;display:flex;flex-direction:column;align-items:center;gap:7px;width:114px;flex:none;cursor:pointer;font:inherit}
+/* the rim is a soft gradient of white shades */
+.sc .ring{width:105px;height:105px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(from 210deg,#ffffff,#d9d9de 18%,#f7f7f9 36%,#b9b9c2 54%,#ffffff 70%,#e4e4ea 86%,#ffffff);box-shadow:0 0 0 1px rgba(0,0,0,.12),0 2px 10px rgba(0,0,0,.25)}
 .sc.seen .ring{background:var(--line)}
-.sc .av{width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);box-sizing:border-box;background:var(--card2) center/cover;display:grid;place-items:center;font-size:28px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
-.sc small{font-size:11.5px;font-weight:600;max-width:76px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc .av{width:100%;height:100%;border-radius:50%;border:4px solid var(--bg);box-sizing:border-box;background:var(--card2) center/cover;display:grid;place-items:center;font-size:42px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.sc small{font-size:13px;font-weight:600;max-width:114px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sc.seen small{color:var(--muted)}
 /* full-screen story viewer */
 .sv{position:fixed;inset:0;z-index:60;background:#000;display:none;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none}
@@ -319,6 +319,35 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 /* detail sheet */
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:.3s;z-index:20}
 .scrim.on{opacity:1;pointer-events:auto}
+/* medical furniture tenders: three deck cards per page; a tender you've opened turns green */
+.story > .c-tnd{flex:1 1 0}
+.c-tnd{background:linear-gradient(170deg,#1f2937,#0b1220);color:#fff;display:flex;flex-direction:column;gap:10px;padding:18px 16px calc(14px + env(safe-area-inset-bottom))}
+.c-tnd .sec{background:rgba(255,255,255,.16);align-self:flex-start}
+.c-tnd .th{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.c-tnd .th h2{font-family:Fraunces,Georgia,serif;font-size:clamp(20px,5.6vw,24px);margin:2px 0 0;line-height:1.1}
+.c-tnd .th small{font-size:12px;opacity:.65;white-space:nowrap}
+.deck{flex:1 1 0;min-height:0;position:relative;text-align:left;border:0;font:inherit;color:#fff;cursor:pointer;border-radius:20px;padding:14px 16px 14px 18px;
+  background:linear-gradient(160deg,#334155,#1e293b);box-shadow:0 6px 0 -2px rgba(255,255,255,.06),0 12px 0 -5px rgba(255,255,255,.04),0 8px 20px rgba(0,0,0,.35);
+  display:flex;flex-direction:column;gap:5px;overflow:hidden;transition:background .35s}
+.deck::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 4px 4px 0;background:#60a5fa}
+.deck.seen{background:linear-gradient(160deg,#15803d,#14532d)}
+.deck.seen::before{background:#86efac}
+.deck .st{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85;display:flex;gap:6px;align-items:center}
+.deck .st .new{background:#f59e0b;color:#111;border-radius:6px;padding:1px 6px;font-size:10px;letter-spacing:.04em}
+.deck .st .ok{margin-left:auto;font-size:11px;letter-spacing:.02em;text-transform:none;font-weight:700}
+.deck h3{margin:0;font-size:clamp(16px,4.6vw,19px);line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.deck p{margin:0;font-size:13.5px;line-height:1.35;opacity:.85;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.deck .ft{margin-top:auto;display:flex;gap:10px;font-size:12px;font-weight:700;opacity:.9;flex-wrap:wrap}
+.deck .ft .late{color:#fca5a5}
+.deck.ghost{visibility:hidden}
+.c-tnd .hint{font-size:12px;opacity:.6;text-align:center}
+.sheet.tnd .hero{height:150px;background:linear-gradient(160deg,#334155,#0f172a)}
+.sheet.tnd.seen .hero{background:linear-gradient(160deg,#16a34a,#14532d)}
+.sheet.tnd .hero b{position:absolute;left:22px;bottom:46px;z-index:2;color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.sheet.tnd .kicker{white-space:normal;line-height:1.35}
+.sheet .facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.sheet .facts .box{margin:0}
+.sheet .share2{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;padding:14px 18px;border-radius:16px;background:var(--card2);color:var(--fg);font-weight:700;width:100%;border:0;font:inherit;font-weight:700;cursor:pointer}
 .sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:560px;max-height:92dvh;background:var(--card);border-radius:var(--r) var(--r) 0 0;
   transform:translateY(105%);transition:transform .4s cubic-bezier(.2,.85,.2,1);z-index:21;overflow:hidden;display:flex;flex-direction:column}
 .sheet.on{transform:none}
@@ -509,10 +538,10 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     get(k, d){ try{ const v = localStorage.getItem('ds_'+k); return v===null?d:JSON.parse(v);}catch(e){return d} },
     set(k, v){ try{ v===null ? localStorage.removeItem('ds_'+k) : localStorage.setItem('ds_'+k, JSON.stringify(v)); }catch(e){} }
   };
-  const SECTIONS = [["all","All"],["health","Hospitals"],["money","Money Desk"],["world","World"],["india","India"],["ai","AI"],["f1","F1"],["hindi","🗣️ Hindi"],["saved","🔖 Saved"]];
+  const SECTIONS = [["all","All"],["health","Hospitals"],["tenders","🛏️ Tenders"],["money","Money Desk"],["world","World"],["india","India"],["ai","AI"],["f1","F1"],["hindi","🗣️ Hindi"],["saved","🔖 Saved"]];
   const LABEL = {world:"World", india:"India", money:"Money Desk", women:"Women", health:"Hospitals", hft:"HFT", ai:"AI", f1:"F1"};
   const SEC_ICON = {world:"🌍", india:"🇮🇳", money:"💰", women:"♀️", health:"🏥", hft:"⚡", ai:"🤖", f1:"🏎️"};
-  const VERSION = '4.15'; // bump on every change to this page, so it's easy to tell which copy you have
+  const VERSION = '4.16'; // bump on every change to this page, so it's easy to tell which copy you have
   // deck order: Hospitals first, then Money Desk, then everything else
   const SEC_RANK = {health:0, money:1, world:2, india:3, ai:4, women:4.5, hft:5, f1:6};
   const motionOK = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -560,6 +589,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   function visible(){
     if(filter === 'saved') return saved.slice();
     if(filter === 'hindi') return hindiCards(); // just today's Hindi cards
+    if(filter === 'tenders') return tenderPages(); // every tender ever found, three to a page
     const news = order.map(i => all[i]).filter(s => filter==='all' || s.section===filter);
     return filter === 'all' ? withFun(news) : news;
   }
@@ -591,15 +621,15 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   function renderTabs(){
     if(!seen && data) seen = new Set(store.get(seenKey(), []));
     $('#tabs').innerHTML = SECTIONS.map(([k,l]) => {
-      const n = k==='all' ? all.length : k==='saved' ? saved.length : k==='hindi' ? hindiCards().length : all.filter(s=>s.section===k).length;
-      if(!n && k !== 'all' && k !== 'saved' && filter !== k) return ''; // days before a section existed don't show its tab
-      const pool = k === 'all' ? all.filter(s => !isFun(s)) : k === 'saved' ? [] : k === 'hindi' ? hindiCards() : all.filter(s => s.section === k);
-      const done = !isArchive && seen && pool.length && pool.every(s => seen.has(s.id));
+      const n = k==='all' ? all.length : k==='saved' ? saved.length : k==='hindi' ? hindiCards().length : k==='tenders' ? tenderUnseen() : all.filter(s=>s.section===k).length;
+      if(!n && k !== 'all' && k !== 'saved' && k !== 'tenders' && filter !== k) return ''; // days before a section existed don't show its tab
+      const pool = k === 'all' ? all.filter(s => !isFun(s)) : k === 'saved' || k === 'tenders' ? [] : k === 'hindi' ? hindiCards() : all.filter(s => s.section === k);
+      const done = k === 'tenders' ? tenders.length > 0 && !n : !isArchive && seen && pool.length && pool.every(s => seen.has(s.id));
       return `<button class="chip${done ? ' done' : ''}" data-k="${k}" aria-pressed="${filter===k}">${done ? '✓ ' : ''}${l}<small>${n}</small></button>`;
     }).join('');
     $('#tabs').querySelectorAll('.chip').forEach(b => b.onclick = () => { filter = b.dataset.k; renderTabs(); show(0, 1, true); closePanel(); });
     const f = SECTIONS.find(([k]) => k === filter);
-    $('#date').textContent = dateText + (filter !== 'all' && f ? ' · ' + f[1].replace(/^(🔖|🗣️) /,'') : '');
+    $('#date').textContent = dateText + (filter !== 'all' && f ? ' · ' + f[1].replace(/^(🔖|🗣️|🛏️) /,'') : '');
   }
 
   // ---- the animated graphic: picked from the story's stat ----
@@ -758,6 +788,83 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
       </article>`;
     return el;
   }
+  // ---- medical furniture tenders (tenders.json): never dropped; ones you haven't opened always come first ----
+  let tenders = [];
+  const isTenders = s => s && s.type === 'tenders';
+  const tSeen = () => new Set(store.get('tenderSeen', []));
+  const tenderUnseen = () => { const v = tSeen(); return tenders.filter(t => !v.has(t.id)).length; };
+  const fmtD = d => { try{ return new Date(d + 'T00:00:00').toLocaleDateString('en-IN', {day:'numeric', month:'short'}); }catch(e){ return d; } };
+  const todayISO = () => { const n = new Date(); return new Date(n.getTime() - n.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+  function rupees(v){ // "INR 3,46,392,507" -> "₹34.6 cr"
+    const n = parseFloat(String(v || '').replace(/[^\d.]/g, '')); if(!n) return '';
+    return n >= 1e7 ? `₹${+(n / 1e7).toFixed(2)} cr` : n >= 1e5 ? `₹${+(n / 1e5).toFixed(1)} lakh` : `₹${n.toLocaleString('en-IN')}`;
+  }
+  function tenderPages(){
+    if(!tenders.length) return [];
+    const v = tSeen(), byNew = (a, b) => (b.found || '').localeCompare(a.found || '') || (a.closes || '9').localeCompare(b.closes || '9');
+    const list = tenders.filter(t => !v.has(t.id)).sort(byNew).concat(tenders.filter(t => v.has(t.id)).sort(byNew));
+    const pages = [];
+    for(let i = 0; i < list.length; i += 3) pages.push({id: 'tenders-p' + (pages.length + 1), type: 'tenders', headline: 'Medical furniture tenders', items: list.slice(i, i + 3), page: pages.length + 1, color: '#1f2937', url: ''});
+    pages.forEach(p => p.pages = pages.length);
+    return pages;
+  }
+  function deckHTML(t, v){
+    const late = t.closes && t.closes < todayISO(), isNew = !v.has(t.id) && t.found && (Date.parse(todayISO()) - Date.parse(t.found)) / 864e5 <= 3;
+    return `<button class="deck${v.has(t.id) ? ' seen' : ''}" data-tid="${esc(t.id)}">
+        <div class="st">📍 ${esc(t.state || 'India')}${isNew ? '<span class="new">NEW</span>' : ''}${v.has(t.id) ? '<span class="ok">✓ Seen</span>' : ''}</div>
+        <h3>${esc(t.name || t.title)}</h3>
+        <p>${esc(t.desc || '')}</p>
+        <div class="ft">${t.closes ? `<span class="${late ? 'late' : ''}">${late ? 'Closed' : 'Closes'} ${esc(fmtD(t.closes))}</span>` : ''}${rupees(t.value) ? `<span>${esc(rupees(t.value))}</span>` : ''}</div>
+      </button>`;
+  }
+  function tenderEl(s){
+    const v = tSeen(), el = document.createElement('div');
+    el.className = 'story tnd-story'; el.dataset.id = s.id;
+    const items = s.items.slice(); while(items.length < 3) items.push(null);
+    el.innerHTML = `<article class="c c-tnd">
+        <span class="sec">🛏️ Medical furniture tenders</span>
+        <div class="th"><h2>All-India tenders</h2><small>Page ${s.page} of ${s.pages} · ${tenderUnseen()} unseen</small></div>
+        ${items.map(t => t ? deckHTML(t, v) : '<div class="deck ghost"></div>').join('')}
+        <div class="hint">Tap a tender for its items · opened ones turn green</div>
+      </article>`;
+    return el;
+  }
+  function openTender(t){
+    const v = tSeen(); if(!v.has(t.id)){ v.add(t.id); store.set('tenderSeen', [...v]); }
+    stage.querySelectorAll(`.deck[data-tid="${CSS.escape(t.id)}"]`).forEach(d => d.outerHTML = deckHTML(t, v));
+    stage.querySelectorAll('.c-tnd .th small').forEach(x => x.textContent = x.textContent.replace(/\d+ unseen/, tenderUnseen() + ' unseen'));
+    renderTabs();
+    const sheet = $('#sheet'), late = t.closes && t.closes < todayISO();
+    sheet.className = 'sheet tnd seen'; sheet.style.setProperty('--c', '#16a34a'); sheet.style.setProperty('--c2', '#86efac');
+    sheet.innerHTML = `
+      <div class="hero"><span class="grab"></span><button class="close" aria-label="Close">✕</button><b>📍 ${esc(t.state || 'India')}</b></div>
+      <div class="content">
+        <div class="kicker">🛏️ Tender · ${esc(t.org || '')}</div>
+        <h3>${esc(t.name || t.title)}</h3>
+        <div class="box"><h4>What they want</h4>${esc(t.desc || '')}</div>
+        ${(t.items || []).length ? `<ul>${t.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        <div class="facts">
+          <div class="box"><h4>${late ? 'Closed' : 'Bid closes'}</h4><b>${esc(t.closes ? fmtD(t.closes) : 'See notice')}</b></div>
+          <div class="box"><h4>Value</h4><b>${esc(rupees(t.value) || 'Not stated')}</b></div>
+          ${t.published ? `<div class="box"><h4>Published</h4>${esc(fmtD(t.published))}</div>` : ''}
+          <div class="box"><h4>Tender ID</h4>${esc(t.tid || '')}</div>
+        </div>
+        ${t.address ? `<div class="box"><h4>Office</h4>${esc(t.address)}</div>` : ''}
+        <div class="box"><h4>Listed as</h4>${esc(t.title || '')}</div>
+        <a class="src" href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">View on ${esc(t.source || 'source')} <span>↗</span></a>
+        <button class="share2" data-share>${ICON.share} Share this tender</button>
+        <div class="meta">Found ${esc(fmtD(t.found))} on ${esc(t.source || '')}'s public listing. The full documents are on the official portal.</div>
+      </div>`;
+    sheet.querySelector('.close').onclick = closeSheet;
+    sheet.querySelector('[data-share]').onclick = () => share({headline: `${t.state ? t.state + ': ' : ''}${t.name || t.title}`, url: t.url, tenderText: `${t.desc || ''}${t.closes ? `\nBid closes ${fmtD(t.closes)}` : ''}${rupees(t.value) ? ` · ${rupees(t.value)}` : ''}`});
+    let y0 = null; const hero = sheet.querySelector('.hero');
+    hero.addEventListener('pointerdown', e => { y0 = e.clientY; });
+    hero.addEventListener('pointerup', e => { if(y0 !== null && e.clientY - y0 > 60) closeSheet(); y0 = null; });
+    sheet.classList.add('on'); $('#scrim').classList.add('on');
+  }
+  async function loadTenders(){
+    try{ const r = await fetch('tenders.json?t=' + Date.now()); if(!r.ok) return; const m = await r.json(); if(m && Array.isArray(m.tenders)) tenders = m.tenders.filter(t => t && t.id && t.url); }catch(e){}
+  }
   const isLesson = s => s.section === 'hft' && /explainer/i.test(s.kicker || '');
   function lessonEl(s){ // the HFT explainer: one full-size card, heading and simple text only
     const on = isSaved(s), el = document.createElement('div');
@@ -775,6 +882,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   }
   function storyEl(s){
     if(isHindi(s)) return hindiEl(s);
+    if(isTenders(s)) return tenderEl(s);
     if(isFun(s)) return funEl(s);
     if(isLesson(s)) return lessonEl(s);
     const kinds = ['text','photo','viz'], rnd = seeded(s.id);
@@ -957,10 +1065,12 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
       else if(a === 'again') show(0, -1);
       return;
     }
+    const dk = e.target.closest('.deck[data-tid]');
+    if(dk){ const t = tenders.find(x => x.id === dk.dataset.tid); if(t) openTender(t); return; }
     const rv = e.target.closest('[data-reveal]');
     if(rv){ rv.classList.toggle('shown'); return; } // tapping the blurred English shows it
     if(!s || pos >= list.length) return;
-    if(isHindi(s)) return; // the Hindi card has no write-up to open
+    if(isHindi(s) || isTenders(s)) return; // the Hindi and tender pages have no write-up to open
     const now = Date.now();
     if(now - lastTap < 300){ // double-tap saves
       clearTimeout(tapTimer); lastTap = 0;
@@ -979,7 +1089,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     if(!s) return;
     let title = s.headline || 'NEWS', text, url = '';
     if(isHindi(s)) text = (s.phrases || []).map(x => `${x.hi} (${x.en})`).join('\n'); // Hindi cards: share the phrases
-    else { text = s.headline || ''; url = s.url && /^https?:\/\//.test(s.url) ? s.url : ''; }
+    else { text = s.tenderText ? `${s.headline}\n${s.tenderText}` : s.headline || ''; url = s.url && /^https?:\/\//.test(s.url) ? s.url : ''; }
     try{
       if(navigator.share) { await navigator.share(url ? {title, text, url} : {title, text}); return; }
       await navigator.clipboard.writeText(url ? `${text}\n${url}` : text); toast('Link copied 🔗');
@@ -989,6 +1099,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   // ---- full story sheet ----
   function openSheet(s){
     const sheet = $('#sheet');
+    sheet.className = 'sheet'; // drop the tender look if it was used last
     sheet.style.setProperty('--c', s.color||'#555'); sheet.style.setProperty('--c2', lighten(s.color));
     const img = s.image && s.image.url ? `background-image:url('${esc(safeUrl(s.image.url))}')` : '';
     sheet.innerHTML = `
@@ -1506,6 +1617,7 @@ Rules:
     await loadFun();
     await loadHindi();
     await loadStories();
+    await loadTenders();
     renderTabs(); renderMore();
     const resume = hash || store.get('pos_' + d.date, ''); // a shared link wins; otherwise pick up where you left off
     const start = resume ? Math.max(0, visible().findIndex(s => s.id === resume)) : 0;
