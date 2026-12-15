@@ -84,6 +84,9 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .sv .txt li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--c2,#fff)}
 .sv .txt .foot{display:flex;align-items:center;gap:10px;font-size:12px;color:rgba(255,255,255,.7)}
 .sv .txt .rm{position:relative;z-index:4;margin-left:auto;appearance:none;border:0;border-radius:999px;background:#fff;color:#000;font:700 13px Inter,system-ui,sans-serif;padding:9px 15px;cursor:pointer;white-space:nowrap}
+.sv .txt .ask{position:relative;z-index:4;margin-left:auto;appearance:none;border:0;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
+.sv .txt .ask svg{width:20px;height:20px}
+.sv .txt .ask + .rm{margin-left:0}
 .sv .txt .cr{font-size:10.5px;color:rgba(255,255,255,.5);margin-top:8px}
 .sv .tapl,.sv .tapr{position:absolute;top:70px;bottom:0;z-index:1}
 .sv .tapl{left:0;width:32%}.sv .tapr{right:0;width:68%}
@@ -340,6 +343,9 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .deck .ft{margin-top:auto;display:flex;gap:10px;font-size:12px;font-weight:700;opacity:.9;flex-wrap:wrap}
 .deck .ft .late{color:#fca5a5}
 .deck .ft .est{font-style:italic;opacity:.85}
+.deck .ft{align-items:center}
+.deck .tchat{margin-left:auto;width:36px;height:36px;margin-block:-6px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;opacity:1}
+.deck .tchat svg{width:19px;height:19px}
 .deck.ghost{visibility:hidden}
 .c-tnd .hint{font-size:12px;opacity:.6;text-align:center}
 .sheet.tnd .hero{height:150px;background:linear-gradient(160deg,#334155,#0f172a)}
@@ -388,6 +394,7 @@ header{display:flex;align-items:center;padding:6px 8px 8px 18px;gap:8px}
 .chat{position:fixed;left:0;right:0;bottom:0;top:calc(env(safe-area-inset-top) + 10px);margin:0 auto;max-width:560px;background:#111;border-radius:var(--r) var(--r) 0 0;
   transform:translateY(105%);transition:transform .4s cubic-bezier(.2,.85,.2,1);z-index:23;overflow:hidden;display:flex;flex-direction:column}
 .chat.on{transform:none}
+.chat.over{z-index:70} /* above the full-screen story viewer */
 .chat .bar{flex:none;display:grid;grid-template-columns:64px 1fr 64px;align-items:center;padding:12px 10px 10px;border-bottom:1px solid var(--line);position:relative;touch-action:none}
 .chat .bar::before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:36px;height:4px;border-radius:4px;background:rgba(255,255,255,.3)}
 .chat .bar button{font-size:15px;font-weight:600;color:var(--fg);padding:6px;justify-self:start}
@@ -542,7 +549,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   const SECTIONS = [["all","All"],["health","Hospitals"],["tenders","🛏️ Tenders"],["money","Money Desk"],["world","World"],["india","India"],["ai","AI"],["f1","F1"],["hindi","🗣️ Hindi"],["saved","🔖 Saved"]];
   const LABEL = {world:"World", india:"India", money:"Money Desk", women:"Women", health:"Hospitals", hft:"HFT", ai:"AI", f1:"F1"};
   const SEC_ICON = {world:"🌍", india:"🇮🇳", money:"💰", women:"♀️", health:"🏥", hft:"⚡", ai:"🤖", f1:"🏎️"};
-  const VERSION = '4.17'; // bump on every change to this page, so it's easy to tell which copy you have
+  const VERSION = '4.18'; // bump on every change to this page, so it's easy to tell which copy you have
   // deck order: Hospitals first, then Money Desk, then everything else
   const SEC_RANK = {health:0, money:1, world:2, india:3, ai:4, women:4.5, hft:5, f1:6};
   const motionOK = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -818,12 +825,12 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   }
   function deckHTML(t, v){
     const late = t.closes && t.closes < todayISO(), isNew = !v.has(t.id) && t.found && (Date.parse(todayISO()) - Date.parse(t.found)) / 864e5 <= 3;
-    return `<button class="deck${v.has(t.id) ? ' seen' : ''}" data-tid="${esc(t.id)}">
+    return `<div class="deck${v.has(t.id) ? ' seen' : ''}" role="button" tabindex="0" data-tid="${esc(t.id)}">
         <div class="st">📍 ${esc(t.state || 'India')}${isNew ? '<span class="new">NEW</span>' : ''}${v.has(t.id) ? '<span class="ok">✓ Seen</span>' : ''}</div>
         <h3>${esc(t.name || t.title)}</h3>
         <p>${esc(t.desc || '')}</p>
-        <div class="ft">${t.closes ? `<span class="${late ? 'late' : ''}">${late ? 'Closed' : 'Closes'} ${esc(fmtD(t.closes))}</span>` : ''}${valText(t) ? `<span class="${t.value ? '' : 'est'}">${esc(valText(t))}</span>` : ''}</div>
-      </button>`;
+        <div class="ft">${t.closes ? `<span class="${late ? 'late' : ''}">${late ? 'Closed' : 'Closes'} ${esc(fmtD(t.closes))}</span>` : ''}${valText(t) ? `<span class="${t.value ? '' : 'est'}">${esc(valText(t))}</span>` : ''}<span class="tchat" role="button" aria-label="Ask AI about this tender" data-tchat="${esc(t.id)}">${ICON.chat}</span></div>
+      </div>`;
   }
   function tenderEl(s){
     const v = tSeen(), el = document.createElement('div');
@@ -840,7 +847,12 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   function seeTenders(ids){
     const v = tSeen(), add = ids.filter(id => !v.has(id)); if(!add.length) return;
     add.forEach(id => v.add(id)); store.set('tenderSeen', [...v]);
-    add.forEach(id => { const t = tenders.find(x => x.id === id); if(t) stage.querySelectorAll(`.deck[data-tid="${CSS.escape(id)}"]`).forEach(d => d.outerHTML = deckHTML(t, v)); });
+    // restyle in place (not re-render), so the tap that started it still lands on its card
+    add.forEach(id => stage.querySelectorAll(`.deck[data-tid="${CSS.escape(id)}"]`).forEach(d => {
+      d.classList.add('seen'); const st = d.querySelector('.st'); if(!st) return;
+      st.querySelectorAll('.new').forEach(x => x.remove());
+      if(!st.querySelector('.ok')) st.insertAdjacentHTML('beforeend', '<span class="ok">✓ Seen</span>');
+    }));
     stage.querySelectorAll('.c-tnd .th small').forEach(x => x.textContent = x.textContent.replace(/\d+ unseen/, tenderUnseen() + ' unseen'));
     renderTabs();
   }
@@ -865,15 +877,28 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
         ${t.address ? `<div class="box"><h4>Office</h4>${esc(t.address)}</div>` : ''}
         <div class="box"><h4>Listed as</h4>${esc(t.title || '')}</div>
         <a class="src" href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">View on ${esc(t.source || 'source')} <span>↗</span></a>
+        <button class="share2" data-task>${ICON.chat} Ask AI about this tender</button>
         <button class="share2" data-share>${ICON.share} Share this tender</button>
         <div class="meta">Found ${esc(fmtD(t.found))} on ${esc(t.source || '')}'s public listing. The full documents are on the official portal.</div>
       </div>`;
     sheet.querySelector('.close').onclick = closeSheet;
+    sheet.querySelector('[data-task]').onclick = () => { closeSheet(); tenderChat(t); };
     sheet.querySelector('[data-share]').onclick = () => share({headline: `${t.state ? t.state + ': ' : ''}${t.name || t.title}`, url: t.url, tenderText: `${t.desc || ''}${t.closes ? `\nBid closes ${fmtD(t.closes)}` : ''}${valText(t) ? ` · ${valText(t)}` : ''}`});
     let y0 = null; const hero = sheet.querySelector('.hero');
     hero.addEventListener('pointerdown', e => { y0 = e.clientY; });
     hero.addEventListener('pointerup', e => { if(y0 !== null && e.clientY - y0 > 60) closeSheet(); y0 = null; });
     sheet.classList.add('on'); $('#scrim').classList.add('on');
+  }
+  function tenderChat(t){
+    seeTenders([t.id]);
+    openChat({id: `tender-${t.id}`, headline: t.name || t.title, body: [t.desc || ''], source: `${t.state || 'India'} · ${t.org || ''}`, url: t.url, color: '#166534',
+      ctxSection: '🛏️ Tender', chatTitle: 'Ask about this tender', chatHint: 'Ask anything about this tender…',
+      sugg: ['What exactly do they want?', 'Is the value realistic?', 'What specs and standards apply?', 'How do I bid on this?', 'Who is the buyer?', 'Similar recent tenders?'],
+      ctxText: [`A medical furniture tender in India that the reader (who supplies hospital furniture) is looking at:`, `Name: ${t.name || ''}`, `Listed as: ${t.title || ''}`,
+        `State: ${t.state || 'not stated'}`, `Buyer: ${t.org || ''}${t.address ? ' · ' + t.address : ''}`, `Items: ${(t.items || []).join('; ') || 'not listed'}`,
+        `Description: ${t.desc || ''}`, `Value: ${t.value || (t.estimate ? `not published; the app's rough estimate is ₹${t.estimate.low}–₹${t.estimate.high} (${t.estimate.basis || ''})` : 'not stated')}`,
+        `Published: ${t.published || '?'} · Bid closes: ${t.closes || '?'} · Tender ID (Bid Detail): ${t.tid || ''}`, `Listing: ${t.url}`,
+        `When helpful, explain how to bid (GeM or the state e-procurement portal), typical specs (e.g. IS standards) and realistic unit prices, and say clearly what you could not verify.`].join('\n')});
   }
   async function loadTenders(){
     try{ const r = await fetch('tenders.json?t=' + Date.now()); if(!r.ok) return; const m = await r.json(); if(m && Array.isArray(m.tenders)) tenders = m.tenders.filter(t => t && t.id && t.url); }catch(e){}
@@ -1080,6 +1105,8 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
       else if(a === 'again') show(0, -1);
       return;
     }
+    const tc = e.target.closest('[data-tchat]');
+    if(tc){ const t = tenders.find(x => x.id === tc.dataset.tchat); if(t) tenderChat(t); return; }
     const dk = e.target.closest('.deck[data-tid]');
     if(dk){ const t = tenders.find(x => x.id === dk.dataset.tid); if(t) openTender(t); return; }
     const rv = e.target.closest('[data-reveal]');
@@ -1190,6 +1217,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     return out.join('');
   }
   function storyContext(s){
+    if(s.ctxText) return s.ctxText; // story circles and tenders bring their own context
     const sec = LABEL[s.section] || (isFun(s) ? FUN[s.type].label : 'News');
     return [`Section: ${sec}${s.kicker ? ' · ' + s.kicker : ''}`, `Headline: ${s.headline}`, s.caption ? `Caption: ${s.caption}` : '',
       `Summary:\n- ${(s.body || []).join('\n- ')}`, s.stat ? `Key number: ${s.stat} (${s.statLabel || ''})` : '', s.vc ? `Investor angle shown in the app: ${s.vc}` : '',
@@ -1198,9 +1226,9 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   function openChat(s){
     chatStory = s; chats[s.id] = chats[s.id] || [];
     const c = $('#chat'); c.style.setProperty('--c', s.color || '#333');
-    c.innerHTML = `<div class="bar"><button class="done">Done</button><div class="ttl"><b>Ask about this story</b><small>${esc(s.headline)}</small></div><button class="clear">Clear</button></div>
+    c.innerHTML = `<div class="bar"><button class="done">Done</button><div class="ttl"><b>${esc(s.chatTitle || 'Ask about this story')}</b><small>${esc(s.headline)}</small></div><button class="clear">Clear</button></div>
       <div class="log"></div>
-      <form><textarea rows="1" placeholder="Ask anything about this story…" enterkeyhint="send"></textarea><button type="submit" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button></form>`;
+      <form><textarea rows="1" placeholder="${esc(s.chatHint || 'Ask anything about this story…')}" enterkeyhint="send"></textarea><button type="submit" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button></form>`;
     const ta = c.querySelector('textarea'), form = c.querySelector('form');
     c.querySelector('.done').onclick = closeChat;
     c.querySelector('.clear').onclick = () => { chats[s.id] = []; renderChat(); };
@@ -1232,8 +1260,8 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   function renderChat(){
     const s = chatStory, log = $('#chat .log'); if(!s || !log) return;
     const msgs = chats[s.id], atBottom = log.scrollHeight - log.scrollTop - log.clientHeight < 80;
-    log.innerHTML = `<div class="ctx">${esc(LABEL[s.section] || (isFun(s) ? FUN[s.type].label : ''))} · ${esc(s.source || '')}<b>${esc(s.headline)}</b></div>` +
-      (msgs.length ? '' : `<div class="sugg">${(isHindi(s) ? ['Hindi', 'Explain these phrases', 'Give me 3 more like these'] : ['Tell me more about this', 'Why does this matter?', 'What happens next?', 'Explain it simply', 'What are the latest updates?', 'Hindi'])
+    log.innerHTML = `<div class="ctx">${esc(s.ctxSection || LABEL[s.section] || (isFun(s) ? FUN[s.type].label : ''))} · ${esc(s.source || '')}<b>${esc(s.headline)}</b></div>` +
+      (msgs.length ? '' : `<div class="sugg">${(s.sugg || (isHindi(s) ? ['Hindi', 'Explain these phrases', 'Give me 3 more like these'] : null) || ['Tell me more about this', 'Why does this matter?', 'What happens next?', 'Explain it simply', 'What are the latest updates?', 'Hindi'])
         .map(q => `<button>${q}</button>`).join('')}</div>`) +
       msgs.map((m, i) => msgHTML(m, chatBusy && i === msgs.length - 1 && m.role === 'assistant')).join('');
     log.querySelectorAll('.sugg button').forEach(b => b.onclick = () => ask(b.textContent));
@@ -1341,7 +1369,9 @@ Rules:
   }
   function closeChat(){
     const c = $('#chat'); if(!c.classList.contains('on')) return;
-    c.classList.remove('on'); if(!$('#sheet').classList.contains('on') && !$('#panel').classList.contains('on') && !$('#web').classList.contains('on')) $('#scrim').classList.remove('on');
+    c.classList.remove('on'); setTimeout(() => c.classList.remove('over'), 400);
+    if($('#sv').classList.contains('on')) svPause(false); // back to the story circle it was opened from
+    if(!$('#sheet').classList.contains('on') && !$('#panel').classList.contains('on') && !$('#web').classList.contains('on')) $('#scrim').classList.remove('on');
   }
 
   // ---- updates: compare this page's version (and today's edition) with what's on the server ----
@@ -1526,6 +1556,16 @@ Rules:
     return row;
   }
   function refreshRow(){ const old = stage.querySelector('.srow'), n = rowEl(); if(old && n) old.replaceWith(n); }
+  // chat about a story circle: opens on top of the viewer and pauses it
+  function circleChat(c, x){
+    const d = data ? data.date : '';
+    openChat({id: `${d}-circle-${c.id}`, headline: x.title, body: x.body, source: x.source, url: x.url || '', color: c.color, ctxSection: `${c.emoji || ''} ${c.group}`,
+      chatTitle: 'Ask about this story', sugg: c.group === 'Dynasties' ? ['Tell me the backstory', 'Who controls the family wealth now?', 'How did they hand over control?', 'What happens next?', 'Explain it simply']
+        : ['Tell me the backstory', 'Why is it important?', 'What should I look for if I visit?', 'Explain it simply', 'What are the latest updates?'],
+      ctxText: [`Story circle: ${c.group}${x.kind === 'past' ? ` (history, ${x.era || 'past'})` : ' (recent news)'}`, `Title: ${x.title}`, `What the app shows:\n- ${(x.body || []).join('\n- ')}`,
+        `Source: ${x.source || ''}${x.url ? ' · ' + x.url : ''}`, `Edition date: ${d}`].join('\n')});
+    $('#chat').classList.add('over');
+  }
   const SV_MS = 9000;
   let svC = 0, svI = 0, svT0 = 0, svDone = 0, svRaf = 0, svPaused = false;
   function openStories(ci){
@@ -1549,9 +1589,10 @@ Rules:
       <div class="top"><span class="av"${av ? ` style="background-image:url('${esc(av)}')"` : ''}>${av ? '' : esc(c.emoji || '')}</span><b>${esc(c.title)}</b><span class="grp">${esc(c.group || '')}</span><span class="kind ${x.kind === 'latest' ? 'latest' : ''}">${x.kind === 'latest' ? 'Latest' : esc(x.era || 'Past')}</span><button class="x" aria-label="Close">✕</button></div>
       <div class="tapl"></div><div class="tapr"></div>
       <div class="txt"><h2>${esc(x.title)}</h2><ul>${(x.body || []).map(l => `<li>${esc(l)}</li>`).join('')}</ul>
-        <div class="foot"><span>${esc(x.source || '')}</span>${x.url ? `<button class="rm">${esc(x.linkLabel || 'Read more')} ↗</button>` : ''}</div>
+        <div class="foot"><span>${esc(x.source || '')}</span><button class="ask" aria-label="Ask AI about this story">${ICON.chat}</button>${x.url ? `<button class="rm">${esc(x.linkLabel || 'Read more')} ↗</button>` : ''}</div>
         ${x.image && x.image.credit ? `<div class="cr">📷 ${esc(x.image.credit)}${x.image.license ? ' · ' + esc(x.image.license) : ''}</div>` : ''}</div></div>`;
     sv.querySelector('.x').onclick = e => { e.stopPropagation(); closeStories(); };
+    sv.querySelector('.ask').onclick = e => { e.stopPropagation(); svPause(true); circleChat(c, x); };
     const rm = sv.querySelector('.rm');
     if(rm) rm.onclick = e => { e.stopPropagation(); svPause(true); window.open(safeUrl(x.url), '_blank', 'noopener'); };
     svDone = 0; svT0 = performance.now(); cancelAnimationFrame(svRaf); svRaf = requestAnimationFrame(svTick);
@@ -1579,7 +1620,7 @@ Rules:
   (() => {
     const sv = $('#sv'); let p0 = null, holdT = 0, held = false;
     sv.addEventListener('pointerdown', e => {
-      if(e.target.closest('.rm,.x')) return;
+      if(e.target.closest('.rm,.x,.ask')) return;
       p0 = {x: e.clientX, y: e.clientY}; held = false;
       holdT = setTimeout(() => { held = true; svPause(true); }, 220);
     });
@@ -1602,7 +1643,7 @@ Rules:
   $('#openSettings').onclick = openPanel; $('#closeSettings').onclick = closePanel;
   $('#scrim').onclick = () => { closeChat(); closeWeb(); closeSheet(); closePanel(); };
   document.addEventListener('keydown', e => {
-    if($('#sv').classList.contains('on')){ e.preventDefault(); if(e.key === 'Escape') closeStories(); else if(['ArrowRight',' ','l'].includes(e.key)) svStep(1); else if(['ArrowLeft','h'].includes(e.key)) svStep(-1); return; }
+    if($('#sv').classList.contains('on') && !$('#chat').classList.contains('on')){ e.preventDefault(); if(e.key === 'Escape') closeStories(); else if(['ArrowRight',' ','l'].includes(e.key)) svStep(1); else if(['ArrowLeft','h'].includes(e.key)) svStep(-1); return; }
     if(e.key === 'Escape'){ closeChat(); closeWeb(); closeSheet(); closePanel(); return; }
     if($('#sheet').classList.contains('on') || $('#panel').classList.contains('on') || $('#chat').classList.contains('on') || ['INPUT','TEXTAREA'].includes(e.target.tagName)) return;
     if(['ArrowDown','ArrowRight','j',' '].includes(e.key)){ e.preventDefault(); go(1); }
