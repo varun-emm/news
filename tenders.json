@@ -243,7 +243,12 @@
    "work": "Bids Are invited for T3x4 - Table , Br4sl - Bookrake , Msa - Steelalm , La6 - Ladder , Admt1 - Officetable , Tfa - Fastaidbox",
    "name": "Furniture for Paradip Port's hospital",
    "desc": "Tables, book racks, a steel almirah, a ladder, an office table and a first-aid box.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 300000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Six small office items (tables, a book rack, an almirah, a ladder, a first-aid box) usually cost a few thousand rupees each."
+   }
   },
   {
    "id": "t121403457",
@@ -272,7 +277,12 @@
    "work": "Supply Of Furniture To Medical Director Chamber And Offier Room At S V Ayurvedic Hospital Tirupati , SUPPLY OF GODREJ MAESTRO EXECUTIVE TABLE WITH JOINING TABLE AND MOBILE PEDESTAL,SUPPLY OF GODREJ MAESTRO BOOK CASE WITH OVER ALL DIMENSIONS,SUPPLY OF GODREJ LASEDE HIGH BACK CHAIE WITH OVERALL DIMENSIONS PRODUCT OUTER,SUPPLY OF GODREJ LASEDE VISITOR CHAIR WITH OVERALL DIMENSIONS PRODUCT OUTER TO OUTER WIDTH,SUPPLY OF GODREJ CEDAR THREE SEATER SOFA WITH OVER ALL DIMENSIONS PRODUCT OUTER TO,SUPPLY OF GODREJ CEDAR SINGLE SEATER SOFA WITH OVER ALL DIMENSIONS PRODUCT OUTER,SUPPLY OF GODREJ VICTORIA COFFEE TABLE WITH OVERALL DIMENSIONS PRODUCT OUTER,SUPPLY OF GODREJ TRIDENT JUNIOR TABLE WITH OVER ALL DIMENSIONS PRODUCT OUTER TO OUTER WIDTH,SUPPLY OF GODREJ GRETA MID BACK CHAIR WITH OVERALL DIMENSIONS PRODUCT OUTER TO OUTER,SUPPLY OF GODREJ MINGLE UNITIZED PLT 8 SEATER CONFERENCE TABLE",
    "name": "Office furniture for S V Ayurvedic Hospital, Tirupati",
    "desc": "Godrej office furniture for the Medical Director's chamber: executive table, chairs, sofas and a conference table.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 300000,
+    "high": 800000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. About ten pieces of branded Godrej office furniture (executive table, sofas, chairs, a conference table) for one office."
+   }
   },
   {
    "id": "t121248139",
@@ -298,7 +308,12 @@
    "work": "Bids Are invited for Semi Fowler Bad With Mattress , Air Condition 2 Ton , Washing Machine 10Kg , Freeze 200 Ltr , Dead Body Freezer Double , Bed Side Locker",
    "name": "Medical furniture for Bilaspur health office",
    "desc": "Semi-fowler beds with mattresses and bedside lockers, plus an AC, washing machine and fridges.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 300000,
+    "high": 800000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A few semi-fowler beds and lockers plus an AC, washing machine, fridge and a mortuary freezer. Motorised fowler beds sell for about ₹30,000–44,000 each and a manual ICU bed is about ₹42,000 on GeM. "
+   }
   },
   {
    "id": "t121659167",
@@ -362,7 +377,12 @@
    "work": "Tender for Mrbh- Supply And Installation Of Collapsible Side Railings For Existing Hospital Beds At M R Bangur Hospital And M R Bangur Super Speciality Hospital",
    "name": "Bed side-rails for M R Bangur Hospital, Kolkata",
    "desc": "Collapsible side railings fitted to the existing beds at M R Bangur Hospital and its super-speciality wing.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 200000,
+    "high": 1000000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Side railings for the existing beds of one large hospital and its super-speciality wing; the bed count isn't listed."
+   }
   },
   {
    "id": "t121618627",
@@ -437,7 +457,12 @@
    "work": "Short dated tender - Bids Are invited for Electric Fowler Bed , Crash Cart Trolley , Patient Warming Machine",
    "name": "Electric fowler beds for an Army hospital",
    "desc": "Electric fowler beds, a crash-cart trolley and a patient-warming machine. A short-dated tender.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A short GeM order for an Army hospital. Similar small bed orders in this list: ITBP Roing ₹5 lakh, CCL Ranchi ₹96,000. Motorised fowler beds sell for about ₹30,000–44,000 each and a manual ICU bed is about ₹42,000 on GeM. "
+   }
   },
   {
    "id": "t121638674",
@@ -459,7 +484,12 @@
    "work": "Bids Are invited for Icu Bed (V2) (Q2) , Patient Bed (Fowler) (Q2)",
    "name": "ICU and fowler beds for Assam's medical colleges",
    "desc": "ICU beds and fowler patient beds, bought by the Director of Medical Education, Guwahati.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 1000000,
+    "high": 5000000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. ICU and fowler beds for a state's medical colleges. A similar ICU-bed tender at RML Institute, Lucknow is worth ₹45 lakh. Motorised fowler beds sell for about ₹30,000–44,000 each and a manual ICU bed is about ₹42,000 on GeM. "
+   }
   },
   {
    "id": "t121631262",
@@ -480,7 +510,12 @@
    "work": "Bids Are invited for Electric Fowler Bed With Installation",
    "name": "Electric fowler beds for the Army in Leh",
    "desc": "Electric fowler beds with installation.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A small Army order for electric fowler beds. Similar small bed orders here: ITBP ₹5 lakh, CCL ₹96,000. Motorised fowler beds sell for about ₹30,000–44,000 each and a manual ICU bed is about ₹42,000 on GeM. "
+   }
   },
   {
    "id": "t121612960",
@@ -543,7 +578,12 @@
    "work": "Tender For Supply Of Paed Icu Bed (Economical)",
    "name": "Paediatric ICU beds for J&K",
    "desc": "Economical paediatric ICU beds for J&K's medical supplies corporation.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 500000,
+    "high": 2500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A state medical-supplies corporation buying paediatric ICU beds; RML Lucknow's ICU-bed tender is ₹45 lakh. Motorised fowler beds sell for about ₹30,000–44,000 each and a manual ICU bed is about ₹42,000 on GeM. "
+   }
   },
   {
    "id": "t121478889",
@@ -589,7 +629,12 @@
    "work": "Bids Are invited for Metal Beds (V3) (Q2) - Patient Attendant Bed",
    "name": "Patient-attendant beds for NPCIL Tarapur",
    "desc": "Metal patient-attendant beds for the Tarapur nuclear site's hospital.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Patient-attendant beds for one site hospital. Similar small bed orders here: ITBP ₹5 lakh, CCL ₹96,000."
+   }
   },
   {
    "id": "t121631399",
@@ -687,7 +732,12 @@
    "work": "Bids Are invited for Steel Almirah / Cabinets (V4) (Q2) , Waiting Area / Airport Terminal / Public Place / Reception Area Chair Or Seat (V2) (Q2) , Patient Bed (Semi Fowler) (Q2) , Mobile Storage Compactors (Q3) , Steel Cloths Lockers Conforming To Is 3314 (V3) (Q2) , Steel Bookcases Conforming To Is 7761 (V2) (Q2) , Heavy Duty Storage Racks (Q3)",
    "name": "Beds, lockers and storage for NDRF, Jassur",
    "desc": "Semi-fowler patient beds, steel almirahs, lockers, bookcases, racks and waiting-area seats for the 14th NDRF battalion.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 500000,
+    "high": 1500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Seven kinds of steel furniture (almirahs, lockers, bookcases, racks, seating, compactors) plus semi-fowler beds for one battalion."
+   }
   },
   {
    "id": "t121634658",
@@ -708,7 +758,12 @@
    "work": "Bids Are invited for Stretcher Trolley Conforming To Is 4035 (Q2)",
    "name": "Stretcher trolleys for Railway hospital, Nanded",
    "desc": "IS 4035 stretcher trolleys for South Central Railway's hospital in Nanded.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 300000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Stretcher trolleys for one railway hospital; a basic stretcher trolley costs in the tens of thousands of rupees."
+   }
   },
   {
    "id": "t121631389",
@@ -812,7 +867,12 @@
    "work": "Bids Are invited for Semi Fowler Bed For Patients , Mattress– 3× 6 Feet , Crash Cart Trolley For Patients , Multipara Patient Monitor",
    "name": "Semi-fowler beds for Mandla district hospital",
    "desc": "Semi-fowler beds with mattresses, crash-cart trolleys and a patient monitor.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 200000,
+    "high": 800000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Semi-fowler beds with mattresses, crash-cart trolleys and a patient monitor for one district hospital. Motorised fowler beds sell for about ₹30,000–44,000 each and a manual ICU bed is about ₹42,000 on GeM. "
+   }
   },
   {
    "id": "t121282064",
@@ -895,7 +955,12 @@
    "work": "Tender for Online Tender For Fixing Rate Contract For Supply Of Twin Transfer Trolley, Examination Couch, Bedside Locker And Baby Trolley To Various Govt. Institutions",
    "name": "Trolleys, couches and lockers rate contract (TNMSC)",
    "desc": "A rate contract for twin transfer trolleys, examination couches, bedside lockers and baby trolleys for government institutions.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 2500000,
+    "high": 10000000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A statewide rate contract has no fixed value; it depends on how many items Tamil Nadu's hospitals order over the year."
+   }
   },
   {
    "id": "t121613241",
@@ -929,7 +994,12 @@
    "work": "Bids Are invited for Iv Setup , Ecg Trolley , Examination Couch Ss , Ot Drug Trolley , Crash Cart Trolly Ss , Bio Waste Bucket Trollyss , Dressing And Packaging Forceps , Artery Forceps Curved , Cheatles Forceps , Sponge Holding Forceps , Plain Forceps , Tooth Forceps Ss , Artery Forceps Straight , Surgical Scissors Curved , Surgical Scissors Straught , Scissors 4No , Scissors 6No , Kidney Tray Set 4 Types , Post Morterm Instruments Set , Forceps Straight",
    "name": "Trolleys and couches for Niwari district",
    "desc": "ECG, OT-drug and crash-cart trolleys, a steel examination couch, plus surgical instruments.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A district order for trolleys, a couch and basic surgical instruments; most items cost a few thousand rupees each."
+   }
   },
   {
    "id": "t121557864",
@@ -971,7 +1041,12 @@
    "work": "Bids Are invited for Delivery Bed (V2) (Q2)",
    "name": "Delivery beds for IGMCRI, Puducherry",
    "desc": "Delivery beds for Indira Gandhi Medical College and Research Institute.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A delivery-bed order for one medical college. A similar ESIC Kanpur delivery-bed tender is worth ₹2.5 lakh."
+   }
   },
   {
    "id": "t121207862",
@@ -992,7 +1067,12 @@
    "work": "Bids Are invited for Delivery Bed (V2) (Q2)",
    "name": "Delivery beds for ESIC Hospital, Kollam",
    "desc": "Delivery beds for the ESIC hospital at Ezhukone.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 100000,
+    "high": 500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A delivery-bed order for one ESIC hospital. A similar ESIC Kanpur delivery-bed tender is worth ₹2.5 lakh."
+   }
   },
   {
    "id": "t121163468",
@@ -1013,7 +1093,12 @@
    "work": "Bids Are invited for Delivery Bed (V2) (Q2)",
    "name": "Delivery beds for WB Medical Services Corp",
    "desc": "Delivery beds for West Bengal's medical services corporation.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 500000,
+    "high": 2000000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A state medical-services corporation buying for several hospitals. One hospital's delivery-bed tender (ESIC Kanpur) is ₹2.5 lakh."
+   }
   },
   {
    "id": "t121657596",
@@ -1034,7 +1119,12 @@
    "work": "Tender for Supply Of The Electro-Hydraulic Ot Table For The Orthopedics Department , Electro-Hydraulic Ot Table , Cmc Rate For 1St Year After Expiry Of The Five -Year Warranty , Cmc Rate For 2Nd Year After Expiry Of The Five -Year Warranty , Cmc Rate For 3Rd Year After Expiry Of The Five -Year Warranty , Cmc Rate For 4Th Year After Expiry Of The Five -Year Warranty , Cmc Rate For 5Th Year After Expiry Of The Five -Year Warranty",
    "name": "Orthopaedic OT table for AIMS Mohali",
    "desc": "An electro-hydraulic operating table for the orthopaedics department, with maintenance after warranty.",
-   "checked": true
+   "checked": true,
+   "estimate": {
+    "low": 500000,
+    "high": 1500000,
+    "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. One electro-hydraulic operating table plus maintenance after its five-year warranty."
+   }
   }
  ],
  "lastSearched": "2026-12-15",
