@@ -1,1410 +1,1331 @@
 {
- "weekStart": "2026-12-09",
- "weekEnd": "2026-12-15",
- "generatedAt": "2026-12-09T03:45:33+05:30",
+ "weekStart": "2026-12-16",
+ "weekEnd": "2026-12-22",
+ "generatedAt": "2026-12-16T04:18:22+00:00",
  "items": [
   {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw1",
-   "type": "fashion",
-   "category": "footwear",
-   "source": "GQ",
-   "emoji": "🥾",
-   "color": "#78350f",
-   "headline": "Timothée Chalamet's favourite boots keep turning up at 'Dune' premieres",
-   "caption": "He has worn the same Marsèll boots on three 'Dune' red carpets.",
-   "body": [
-    "The boots are Marsèll's Parrucca, handmade in Italy from chocolate-brown suede.",
-    "Extra-long laces wrap the ankle, and a zip at the back saves you re-lacing them.",
-    "How to wear it: one great pair of brown suede boots can carry a suit and jeans alike."
-   ],
-   "url": "https://www.gq.com/story/timothee-chalamet-dune-premiere-marsell-boots",
-   "linkLabel": "GQ",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://media.gq.com/photos/6b18641c039d698d75b0e773/16:9/w_1280,c_limit/025-Timmy-C-boots.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/timothee-chalamet-dune-premiere-marsell-boots",
-    "preview": true,
-    "bg": "#b25541"
-   }
-  },
-  {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw2",
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw1",
    "type": "fashion",
    "category": "brand",
    "source": "GQ",
-   "emoji": "🍀",
-   "color": "#14532d",
-   "headline": "Dior's Dublin show felt like 'Ireland's Met Gala'",
-   "caption": "Jonathan Anderson brought Dior's pre-fall 2027 show home to Trinity College's Old Library.",
+   "emoji": "🏷️",
+   "color": "#1e3a5f",
+   "headline": "Brad Pitt's cashmere label teams up with Bass Pro Shops",
+   "caption": "God's True Cashmere made a pricey capsule of outdoor-store merch, including $500 hats.",
    "body": [
-    "Hundreds gathered outside, with Josh O'Connor and Drew Starkey among the guests.",
-    "Anderson, from County Derry, took his bow in a Trinity jumper to a standing ovation.",
-    "Style lesson: a simple college knit can be the most personal piece in the room."
+    "God's True Cashmere is Brad Pitt's luxury knitwear label, run with jewellery designer Sat Hari Khalsa.",
+    "It makes ultra-soft takes on American workwear like flannel shirts and Harrington jackets.",
+    "Style lesson: a humble cap in a rich fabric is an easy way to look relaxed but expensive."
    ],
-   "url": "https://www.gq.com/story/dior-dublin-prefall-2027-jonathan-anderson",
+   "url": "https://www.gq.com/story/brad-pitt-gods-true-cashmere-bass-pro-shops-12-15-2026",
    "linkLabel": "GQ",
-   "published": "2026-12-08",
+   "published": "2026-12-15",
    "image": {
-    "url": "https://media.gq.com/photos/6b18295c426af9267c3c28c0/16:9/w_1280,c_limit/2307619709",
+    "url": "https://media.gq.com/photos/6b2181bcb6c82107a5839275/16:9/w_1280,c_limit/cashmere-hat.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/dior-dublin-prefall-2027-jonathan-anderson",
-    "preview": true,
-    "bg": "#080809"
+    "creditUrl": "https://www.gq.com/story/brad-pitt-gods-true-cashmere-bass-pro-shops-12-15-2026",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw3",
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw2",
+   "type": "fashion",
+   "category": "watch",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#4a1d3f",
+   "headline": "Andy Burnham wore a £500 diver to the G20 gala",
+   "caption": "The UK prime minister kept his trusty TAG Heuer on, even for black tie at Mar-a-Lago.",
+   "body": [
+    "The G20 summit is being held at Donald Trump's golf resort in Miami.",
+    "At the black-tie gala, Burnham skipped a dress watch and wore his everyday diver.",
+    "Style lesson: a watch you love and wear daily can beat a 'correct' one you never use."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/g20-andy-burnham-watch-tag-heuer-15-12-26",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b2126823c8af48605c55d28/16:9/w_1280,c_limit/047-Andy-Burnham-watch.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/g20-andy-burnham-watch-tag-heuer-15-12-26",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw3",
+   "type": "fashion",
+   "category": "watch",
+   "source": "Esquire",
+   "emoji": "⌚",
+   "color": "#3b2f1e",
+   "headline": "Revived Swiss brand Gallet makes a Ford Bronco watch",
+   "caption": "Gallet, founded in 1826 and relaunched in September, has teamed up with Ford.",
+   "body": [
+    "Breitling bought Gallet in 2024 and relaunched it with 11 watches from $2,900.",
+    "The new pilot's chronograph is a collaboration with the Ford Bronco.",
+    "Style lesson: a rugged chronograph suits jeans and boots better than a slim dress watch."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
+   "linkLabel": "Esquire",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/ad3b86f1-6b86-4fe3-a6c5-dacc502544fb.jpeg?crop=0.389xw:0.258xh;0.316xw,0.380xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw4",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Esquire UK",
+   "emoji": "🌟",
+   "color": "#14532d",
+   "headline": "Stephen Graham's navy-on-navy look is easy to copy",
+   "caption": "The actor wore simple tonal navy separates to the King's Trust carol service.",
+   "body": [
+    "Graham kept his outfit to navy pieces from top to bottom.",
+    "Esquire says the point is that nothing about it is flashy, so it's hard to get wrong.",
+    "How to wear it: pick one colour, mix shades and textures of it, and you're done."
+   ],
+   "url": "https://www.esquire.com/uk/style/a74640751/stephen-graham-tonal-dressing-guide/",
+   "linkLabel": "Esquire UK",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/2c1a6d54-069d-4db5-9ad4-4e298f2cf423.jpeg?crop=1.00xw:0.502xh;0,0.0456xh&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/a74640751/stephen-graham-tonal-dressing-guide/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw5",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Vogue",
+   "emoji": "🌟",
+   "color": "#5b1a1a",
+   "headline": "Rihanna makes grey sweatpants look glamorous",
+   "caption": "For holiday shopping in Beverly Hills, she paired sweats with a flannel and a Phoebe Philo shearling.",
+   "body": [
+    "She wore wide-leg heather grey sweatpants with a charcoal plaid flannel shirt.",
+    "A cropped hooded camel shearling jacket and tan Gucci horsebit shoes finished it.",
+    "How to wear it: dress up joggers with one rich jacket and proper shoes."
+   ],
+   "url": "https://www.vogue.com/article/rihanna-elevates-sweatpants-2026-12-15",
+   "linkLabel": "Vogue",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b214d8b9759dd7edeb584a9/16:9/w_1280,c_limit/BGUS_3761283_002.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/rihanna-elevates-sweatpants-2026-12-15",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw6",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Vogue",
+   "emoji": "🌟",
+   "color": "#2e1065",
+   "headline": "Austin Butler and Michael B. Jordan film 'Miami Vice '85'",
+   "caption": "Early set photos of the remake show the pair in full 1980s style.",
+   "body": [
+    "The crime thriller reboots the classic 1980s TV series and is directed by Joseph Kosinski.",
+    "It is set to reach cinemas in 2028, and filming is under way.",
+    "Style lesson: loose pastel suits and open collars are the Miami Vice signature."
+   ],
+   "url": "https://www.vogue.com/article/austin-butler-michael-b-jordan-miami-vice-85",
+   "linkLabel": "Vogue",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b214dbdbd05511b2e5753a4/16:9/w_1280,c_limit/BGUS_3755680_041.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/austin-butler-michael-b-jordan-miami-vice-85",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw7",
+   "type": "fashion",
+   "category": "culture",
+   "source": "Dazed",
+   "emoji": "🎬",
+   "color": "#0f3d3e",
+   "headline": "Dazed picks the 26 most important outfits of 2026",
+   "caption": "From Zendaya in archival McQueen to Bob Dylan meeting the Pope, these looks shifted culture.",
+   "body": [
+    "Dazed chose outfits that changed culture, introduced new ideas, or simply looked too good to ignore.",
+    "The list spans actors, singers, rappers and sports stars.",
+    "Style lesson: the outfits people remember tell a story, not just follow a trend."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71533/1/the-26-most-important-outfits-of-2026-zendaya-bob-dylan-harry-styles-best-looks",
+   "linkLabel": "Dazed",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/323-16-1596-1064/azure/dazed-prod/1460/1/1461648.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71533/1/the-26-most-important-outfits-of-2026-zendaya-bob-dylan-harry-styles-best-looks",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "id": "2026-12-16-fw8",
+   "type": "fashion",
+   "category": "accessory",
+   "source": "Robb Report",
+   "emoji": "👜",
+   "color": "#3f3f46",
+   "headline": "'The Gilded Age' turned into a Tiffany jewellery showcase",
+   "caption": "The latest episode featured famous Tiffany pieces and founder Charles Lewis Tiffany himself.",
+   "body": [
+    "The HBO period drama put some of Tiffany & Co.'s best-known designs on screen.",
+    "The house's founder appeared as a character in the episode.",
+    "Style lesson: one bold heirloom-style piece does more than lots of small ones."
+   ],
+   "url": "https://robbreport.com/style/jewelry/the-gilded-age-tiffany-co-jewelry-1238911122/",
+   "linkLabel": "Robb Report",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/The-Gilded-Age-Tiffany-Co-Jewelry-2.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/jewelry/the-gilded-age-tiffany-co-jewelry-1238911122/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw1",
+   "type": "fashion",
+   "category": "clothing",
+   "source": "GQ",
+   "emoji": "🧥",
+   "color": "#7c2d12",
+   "headline": "Valstar's suede jackets get an LA makeover",
+   "caption": "The 115-year-old Italian leather maker teamed up with designer Spencer Phipps.",
+   "body": [
+    "Valstar is famous for butter-soft suede button-front blousons.",
+    "Phipps, a cult Los Angeles designer, gave the classic a rougher American feel.",
+    "How to wear it: a suede jacket works over a hoodie as well as over a shirt."
+   ],
+   "url": "https://www.gq.com/story/valstar-phipps-collaboration-12-15-2026",
+   "linkLabel": "GQ",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://media.gq.com/photos/6b21495b9181607a6112d3a2/16:9/w_1280,c_limit/NOUAUNU_PhippsxValstar_5169.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/valstar-phipps-collaboration-12-15-2026",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw2",
+   "type": "fashion",
+   "category": "culture",
+   "source": "GQ",
+   "emoji": "🎬",
+   "color": "#1e293b",
+   "headline": "Gen Z guys now wear 'dad brands' for real",
+   "caption": "Peter Millar and Vineyard Vines went from golf-influencer joke to genuine young-man favourites.",
+   "body": [
+    "Golf influencers posted about the 'Crown and the Whale' brands as a bit, and it stuck.",
+    "Influencer Wes Sanders, 23, says he gets mobbed when he walks into Peter Millar.",
+    "Style lesson: clean, preppy golf clothes are back as everyday wear."
+   ],
+   "url": "https://www.gq.com/story/peter-millar-vs-vineyard-vines-trend",
+   "linkLabel": "GQ",
+   "published": "2026-12-15",
+   "image": {
+    "url": "https://media.gq.com/photos/6b20276c33ae20c6033225d9/16:9/w_1280,c_limit/crown-vs-whale-2.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/peter-millar-vs-vineyard-vines-trend",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw3",
+   "type": "fashion",
+   "category": "clothing",
+   "source": "Esquire UK",
+   "emoji": "🧥",
+   "color": "#422006",
+   "headline": "Tom Hardy shows big guys don't need muscle-fit clothes",
+   "caption": "A stylist's guide to dressing a broad frame, from T-shirts to jackets.",
+   "body": [
+    "Hardy has gone from slim blazers to a build broad through the chest and arms.",
+    "Esquire's tips cover the right T-shirt and a jacket that actually fits.",
+    "How to wear it: if you're big, choose slightly relaxed cuts, not tight ones."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/a74295996/tom-hardy-muscle-dressing/",
+   "linkLabel": "Esquire UK",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/446c8c81-5504-4c6e-a43d-e22a4644e53b.jpeg?crop=1.00xw:0.334xh;0,0.120xh&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74295996/tom-hardy-muscle-dressing/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw4",
+   "type": "fashion",
+   "category": "watch",
+   "source": "Esquire",
+   "emoji": "⌚",
+   "color": "#4c0519",
+   "headline": "Ressence makes mechanical watches that look digital",
+   "caption": "The Belgian brand uses rotating discs instead of hands.",
+   "body": [
+    "Benoît Mintiens founded Ressence in Antwerp in 2010.",
+    "The titanium Type 2 shows time with convex discs set into the dial, all mechanical.",
+    "Style lesson: a clean, unusual dial is a talking point without any bling."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74076301/ressence-type-2-watch/",
+   "linkLabel": "Esquire",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/8AA74B33-B21B-44BE-A5FB761FB08423C8.jpg?crop=1xw:0.535xh;0xw,0.29xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74076301/ressence-type-2-watch/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw5",
    "type": "fashion",
    "category": "accessory",
    "source": "Vogue",
    "emoji": "👜",
-   "color": "#1e3a8a",
-   "headline": "Jennifer Lawrence brings back the Stella McCartney Falabella bag",
-   "caption": "She carried a blue faux-suede Falabella tote, a celebrity favourite since 2009.",
+   "color": "#134e4a",
+   "headline": "What 'Mrs. Dalloway' teaches us about hats",
+   "caption": "A milliner calls hats the most emotional accessory you can wear.",
    "body": [
-    "Lawrence wore a long black coat, black trousers and a teal sweater in New York.",
-    "Cherry-red Birkenstock clogs matched her red scarf, her signature 'pop of red'.",
-    "How to wear it: keep the outfit dark and let one bright accessory do the talking."
+    "In Virginia Woolf's 1925 novel, hats carry tension, beauty and social status.",
+    "Vogue says a hat can transform a look and signal your mood.",
+    "How to wear it: start with a simple wool cap or beanie before a statement hat."
    ],
-   "url": "https://www.vogue.com/article/jennifer-lawrence-stella-mccartney-falabella-it-bag-revival-2026-12-08",
+   "url": "https://www.vogue.com/article/mrs-dalloway-virginia-woolf-hats",
    "linkLabel": "Vogue",
-   "published": "2026-12-08",
+   "published": "2026-12-15",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b18497af0ec9fdc65b379d7/16:9/w_1280,c_limit/BGUS_3756256_003.jpg",
+    "url": "https://assets.vogue.com/photos/6b2158cf27a09a6dac775f8c/16:9/w_1280,c_limit/Hats.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/jennifer-lawrence-stella-mccartney-falabella-it-bag-revival-2026-12-08",
-    "preview": true,
-    "bg": "#fbfafb"
+    "creditUrl": "https://www.vogue.com/article/mrs-dalloway-virginia-woolf-hats",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw4",
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw6",
    "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "✨",
-   "color": "#7c2d12",
-   "headline": "Zendaya wears copper 'armour' by Louis Vuitton in Paris",
-   "caption": "The custom look took 5,000 hours of work and over 20 artisans.",
+   "category": "brand",
+   "source": "Dazed",
+   "emoji": "🏷️",
+   "color": "#312e81",
+   "headline": "Nike brings back Gyakusou with Undercover's Jun Takahashi",
+   "caption": "Dazed spent three days running in Japan for the return of the line.",
    "body": [
-    "The black silk-and-tulle top and leggings were covered in more than 45,000 copper sequins.",
-    "It was built from 26 panels and nodded to Nicolas Ghesquière's 2007 Balenciaga collection.",
-    "Style lesson: a matching top-and-bottom set looks bolder than a dress."
+    "Gyakusou is Nike Running's collaboration with Jun Takahashi of Undercover.",
+    "The designer told Dazed that failure matters more than success.",
+    "Style lesson: good running gear in muted colours doubles as street wear."
    ],
-   "url": "https://www.vogue.com/article/zendaya-dune-part-three-paris-premiere-louis-vuitton",
-   "linkLabel": "Vogue",
-   "published": "2026-12-07",
+   "url": "https://www.dazeddigital.com/fashion/article/71529/1/jun-takahashi-failure-is-more-important-than-success-nike-gyakusou-undercover",
+   "linkLabel": "Dazed",
+   "published": "2026-12-15",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b16e79f24ed66bd056fa0ed/16:9/w_1280,c_limit/Zendaya%20x%20Paris%20Press%20DayMakeup%20by%20me%20using%20@louisvuitton%20Get%20the%20lookLV%20Ombres%20%E2%80%9CWalking%20Down%E2%80%9DLV.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/zendaya-dune-part-three-paris-premiere-louis-vuitton",
-    "preview": true,
-    "bg": "#c9c5c2"
+    "url": "https://images-prod.dazeddigital.com/1200/0-107-2998-1999/azure/dazed-prod/1460/1/1461504.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71529/1/jun-takahashi-failure-is-more-important-than-success-nike-gyakusou-undercover",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw5",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Esquire UK",
-   "emoji": "🧦",
-   "color": "#9f1239",
-   "headline": "Bella Ramsey wore odd socks under head-to-toe Miu Miu",
-   "caption": "The 'Last of Us' actor talks tailoring, red carpets and a style refresh.",
-   "body": [
-    "At the British Independent Film Awards, Ramsey wore a buttonless waistcoat over a scarlet sweater vest and pleated trousers.",
-    "Underneath were mismatched stripy socks that no one saw.",
-    "How to wear it: layer a waistcoat over a knit vest for tailoring that feels relaxed."
-   ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74638370/bella-ramsey-interview-2026/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/aca941c3-4a04-45cc-9f2f-ec1fbd0e5e0f.jpg?crop=1.00xw:0.358xh;0,0.0523xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74638370/bella-ramsey-interview-2026/",
-    "preview": true,
-    "bg": "#a7a7a8"
-   }
-  },
-  {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw6",
-   "type": "fashion",
-   "category": "grooming",
-   "source": "Esquire UK",
-   "emoji": "🧔",
-   "color": "#334155",
-   "headline": "How to look after a grey beard instead of dyeing it",
-   "caption": "Barbers, a trichologist and a dermatologist share tips for salt-and-pepper facial hair.",
-   "body": [
-    "Grey beard hair tends to feel wirier and drier than the rest.",
-    "Experts point to stars like Javier Bardem and Jamie Dornan, who wear their grey proudly.",
-    "Style lesson: moisturise and trim a grey beard regularly rather than reaching for box dye."
-   ],
-   "url": "https://www.esquire.com/uk/style/grooming/a74614505/caring-for-a-grey-beard-guide/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/c4e0afc6-b940-4c41-95eb-7ce2feff5399.jpeg?crop=1.00xw:0.752xh;0,0.0680xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/grooming/a74614505/caring-for-a-grey-beard-guide/",
-    "preview": true,
-    "bg": "#c9b49c"
-   }
-  },
-  {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw7",
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw7",
    "type": "fashion",
    "category": "watch",
-   "source": "Hodinkee",
+   "source": "Robb Report",
    "emoji": "⌚",
-   "color": "#3f6212",
-   "headline": "Unimatic slims down its smallest watch",
-   "caption": "The Italian brand's 36mm Modello Cinque gets a much thinner 'SuperSlim' case.",
-   "body": [
-    "It comes in two limited versions: a dark 'Fango' (mud) brown dial and a matte pink dial.",
-    "The thinner caseback and new sloped bezel fix a case many found too tall.",
-    "Style lesson: a slim watch slides easily under a shirt cuff."
-   ],
-   "url": "https://www.hodinkee.com/articles/unimatic-superslim",
-   "linkLabel": "Hodinkee",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://hodinkee.imgix.net/uploads/articles/bc7f71ff-1a30-48df-a4b1-da8ace366e24/unimaticmodellocinqueheader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "credit": "Hodinkee",
-    "creditUrl": "https://www.hodinkee.com/articles/unimatic-superslim",
-    "preview": true,
-    "bg": "#150c08"
-   }
-  },
-  {
-   "day": "2026-12-09",
-   "id": "2026-12-09-fw8",
-   "type": "fashion",
-   "category": "brand",
-   "source": "Vogue India",
-   "emoji": "🏎️",
-   "color": "#be123c",
-   "headline": "An F1-inspired fashion label made for women fans comes to India",
-   "caption": "Sisters Anu Hinduja and Nandita Mahtani are bringing their label AN-Y1 to India.",
-   "body": [
-    "They started AN-Y1 in 2022 after finding little for women fans beyond basic merch.",
-    "The label began with a show in Monaco featuring F1-style leather jackets and driver suits.",
-    "How to wear it: a racing-style leather jacket over simple basics beats a team T-shirt."
-   ],
-   "url": "https://www.vogue.in/content/this-motorsport-chic-label-will-inspire-you-to-watch-f1-if-max-verstappen-hasnt-already",
-   "linkLabel": "Vogue India",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://assets.vogue.in/photos/6b180d8bf4dcbad152b754de/16:9/w_1280,c_limit/ANY1%20ICONIC%20Look08%2035MM_05.jpg",
-    "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/this-motorsport-chic-label-will-inspire-you-to-watch-f1-if-max-verstappen-hasnt-already",
-    "preview": true,
-    "bg": "#97d6f8"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw1",
-   "type": "fashion",
-   "category": "brand",
-   "source": "GQ",
-   "emoji": "🛒",
-   "color": "#0f766e",
-   "headline": "You can now buy $60 Barneys sweaters at Costco",
-   "caption": "The famous New York department store now has a kiosk inside the big-box chain.",
-   "body": [
-    "The stand sells Barneys New York cashmere sweaters and socks.",
-    "Barneys was founded in Manhattan in 1923 and was once a shopping spot for Warhol and JFK Jr.",
-    "Style lesson: a good cashmere crewneck is worth having, wherever you buy it."
-   ],
-   "url": "https://www.gq.com/story/barneys-is-at-costco-now-12-8-2026",
-   "linkLabel": "GQ",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://media.gq.com/photos/6b182e8cb3c2b8de8412e4f4/16:9/w_1280,c_limit/costco-barneys.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/barneys-is-at-costco-now-12-8-2026",
-    "preview": true,
-    "bg": "#e2e2e2"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw2",
-   "type": "fashion",
-   "category": "watch",
-   "source": "GQ UK",
-   "emoji": "💎",
-   "color": "#b91c1c",
-   "headline": "Lewis Hamilton saves his flashiest watch for Abu Dhabi",
-   "caption": "Hamilton swapped his usual Richard Mille for a diamond-set RM 037.",
-   "body": [
-    "His go-to has been the RM 74-02 Automatic Tourbillon.",
-    "In Abu Dhabi he wore an RM 037 in rose gold with a pavé diamond case on a yellow rubber strap.",
-    "Style lesson: a bright rubber strap makes even a dressy watch feel sporty."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/lewis-hamilton-richard-mille-8-12-2026",
-   "linkLabel": "GQ UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b16db5e1248f455aed43eb2/16:9/w_1280,c_limit/020-Lews-Hamilton.jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/lewis-hamilton-richard-mille-8-12-2026",
-    "preview": true,
-    "bg": "#fdfdfd"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw3",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "🖤",
-   "color": "#1f2937",
-   "headline": "Olivia Rodrigo revives a 2001 Prada look first worn by Sarah Jessica Parker",
-   "caption": "The singer wore archival Prada from spring 2001 to a Variety brunch.",
-   "body": [
-    "Her stylists sourced the embroidered black tube top and skirt from My Runway Archive.",
-    "Sarah Jessica Parker wore the same pieces to the SAG Awards in 2001.",
-    "Style lesson: vintage looks feel new when you add small modern touches."
-   ],
-   "url": "https://www.vogue.com/article/olivia-rodrigo-2001-prada-variety-brunch-2026-12-06",
-   "linkLabel": "Vogue",
-   "published": "2026-12-06",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b1584a0efca6b4a7a2e01c2/16:9/w_1280,c_limit/GettyImages-2307889667-1.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/olivia-rodrigo-2001-prada-variety-brunch-2026-12-06",
-    "preview": true,
-    "bg": "#a96767"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw4",
-   "type": "fashion",
-   "category": "clothing",
-   "source": "Vogue",
-   "emoji": "🐆",
-   "color": "#a16207",
-   "headline": "Dakota Johnson takes the season's opera coat trend to the floor",
-   "caption": "She wore a floor-length leopard Valentino coat to present an award to Rosalía.",
-   "body": [
-    "The chenille coat used Valentino's archival leopard print in marigold and black.",
-    "It had chocolate-brown shearling cuffs.",
-    "How to wear it: one dramatic long coat can make a simple outfit look dressed up."
-   ],
-   "url": "https://www.vogue.com/article/dakota-johnson-does-the-viral-opera-coat-her-way-2026-12-06",
-   "linkLabel": "Vogue",
-   "published": "2026-12-06",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b1496dc2f6431c244d33b22/16:9/w_1280,c_limit/2307834485",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/dakota-johnson-does-the-viral-opera-coat-her-way-2026-12-06",
-    "preview": true,
-    "bg": "#271707"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw5",
-   "type": "fashion",
-   "category": "culture",
-   "source": "Esquire UK",
-   "emoji": "🎭",
-   "color": "#4c1d95",
-   "headline": "Mr Darcy's coat in Netflix's new 'Pride and Prejudice' began as curtains",
-   "caption": "Costume designer Charlotte Walter explains how she made a familiar story look new.",
-   "body": [
-    "Emma Corrin plays Elizabeth Bennet and Jack Lowden plays Mr Darcy in the six-part series.",
-    "Walter wanted the show to feel like 'a new production' through colour palettes for each character.",
-    "Style lesson: colour tells people who you are before you say a word."
-   ],
-   "url": "https://www.esquire.com/uk/style/a74630882/pride-and-prejudice-costumes/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/02aaa6b5-ea6c-4d79-9da9-ffd8161d37ae.jpg?crop=1.00xw:0.893xh;0,0.0116xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74630882/pride-and-prejudice-costumes/",
-    "preview": true,
-    "bg": "#46544c"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw6",
-   "type": "fashion",
-   "category": "grooming",
-   "source": "Esquire UK",
-   "emoji": "🌸",
-   "color": "#831843",
-   "headline": "Balenciaga launches three rich new perfumes",
-   "caption": "Les Extraits are Vanilla XXL, Pink Oud and Amber Crush.",
-   "body": [
-    "Esquire calls them among the richest, most memorable scents out right now.",
-    "They are inspired by founder Cristóbal Balenciaga's couture craft.",
-    "Style lesson: rich extraits last longer, so a little goes a long way."
-   ],
-   "url": "https://www.esquire.com/uk/style/a74610956/balenciaga-les-extraits/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/68d41445-7481-4a90-b4ad-8c6f565ddf9c.jpg?crop=1xw:0.8888888888888888xh;center,top&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74610956/balenciaga-les-extraits/",
-    "preview": true,
-    "bg": "#1a1814"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw7",
-   "type": "fashion",
-   "category": "watch",
-   "source": "Robb Report",
-   "emoji": "🔨",
-   "color": "#155e75",
-   "headline": "Collectibles auction house Goldin holds its first watch sale",
-   "caption": "The 'King of Collectibles' auction house offers 85 lots, with bidding open until December 9.",
-   "body": [
-    "Highlights include a Jacob & Co. watch with a working roulette wheel and a c. 1982 Rolex GMT-Master 'Pepsi'.",
-    "A Hublot 'Diego Maradona' comes with a signed Argentina jersey.",
-    "Style lesson: a watch with a story is worth more than one with just a logo."
-   ],
-   "url": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
-   "linkLabel": "Robb Report",
-   "published": "2026-12-04",
-   "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/goldin-gmt-rolex-pepsi.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
-    "preview": true,
-    "bg": "#f5f5f6"
-   }
-  },
-  {
-   "day": "2026-12-10",
-   "id": "2026-12-10-fw8",
-   "type": "fashion",
-   "category": "clothing",
-   "source": "WWD",
-   "emoji": "🩳",
-   "color": "#166534",
-   "headline": "Orlebar Brown makes swim shorts inspired by a London hotel pool",
-   "caption": "The special Bulldog shorts come in green inspired by 45 Park Lane's spa mosaic.",
-   "body": [
-    "They have an embroidered '45' on the back pocket.",
-    "They go on sale only at the hotel from February 17.",
-    "How to wear it: tailored swim shorts work at the pool and with a linen shirt at lunch."
-   ],
-   "url": "https://wwd.com/menswear-news/mens-lifestyle/orlebar-brown-new-bulldog-swim-shorts-45-park-lane-hotel-1239483884/",
-   "linkLabel": "WWD",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/ORLEBAR-BROWN-BULLDOG-45-PARK-LANE-BAYLEAF-GREEN_283552_FRONT_OB-Resized.jpg?crop=0px%2C609px%2C2399px%2C1345px&resize=1000%2C563",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-lifestyle/orlebar-brown-new-bulldog-swim-shorts-45-park-lane-hotel-1239483884/",
-    "preview": true,
-    "bg": "#fbfaf5"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw1",
-   "type": "fashion",
-   "category": "brand",
-   "source": "GQ",
-   "emoji": "🏃",
-   "color": "#0369a1",
-   "headline": "Nike revives Gyakusou, the running line that looked good off the track",
-   "caption": "The cult label with Undercover's Jun Takahashi first launched in 2010.",
-   "body": [
-    "Takahashi, a keen runner, believed running gear should look as good as it performs.",
-    "Its technical fabrics could pass as everyday clothes, with unexpected colours.",
-    "How to wear it: a technical running jacket works over a sweatshirt on cold days."
-   ],
-   "url": "https://www.gq.com/story/nike-gyakusou-jun-takahashi-revival-12-8-2026",
-   "linkLabel": "GQ",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://media.gq.com/photos/6b16d61c58d4572e115a9523/16:9/w_1280,c_limit/nike_1024.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/nike-gyakusou-jun-takahashi-revival-12-8-2026",
-    "preview": true,
-    "bg": "#c7d9da"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw2",
-   "type": "fashion",
-   "category": "watch",
-   "source": "GQ UK",
-   "emoji": "💚",
-   "color": "#047857",
-   "headline": "Robert Downey Jr's glowing green watch steals the 'Avengers' show",
-   "caption": "He wore a special Gerald Charles Masterlink at the 'Avengers: Doomsday' event in London.",
-   "body": [
-    "The green nods to Doctor Doom, his character in the film.",
-    "Gerald Charles shapes owe a debt to legendary designer Gerald Genta, and the dials are hand-hammered.",
-    "Style lesson: one bold coloured watch can be the whole outfit's statement."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/robert-downey-jr-gerald-charles-watch-8-12-2026",
-   "linkLabel": "GQ UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b17e2ec1e3ec84a5ba56121/16:9/w_1280,c_limit/022-RJR-watch.png",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/robert-downey-jr-gerald-charles-watch-8-12-2026",
-    "preview": true,
-    "bg": "#020302"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw3",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "🏁",
-   "color": "#57534e",
-   "headline": "Kim Kardashian wears Rick Owens to watch Lewis Hamilton in Abu Dhabi",
-   "caption": "She brought three of her children, all dressed in white, to the Yas Marina Circuit.",
-   "body": [
-    "Kardashian wore a custom grey halter gown by Rick Owens.",
-    "Hamilton finished fifth in the season's final race.",
-    "Style lesson: a single-colour outfit looks calm and confident in a crowd."
-   ],
-   "url": "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
-   "linkLabel": "Vogue",
-   "published": "2026-12-06",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b159e7612d51b9992c19ef6/16:9/w_1280,c_limit/GettyImages-2308515971.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
-    "preview": true,
-    "bg": "#24272b"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw4",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "🫒",
-   "color": "#4d7c0f",
-   "headline": "Hailey Bieber wears a draped olive Alaïa dress",
-   "caption": "Her slinky spring 2027 look gave the party-season thigh slit an artful twist.",
-   "body": [
-    "The sleeveless dress had a high ruched neckline and a dramatically draped skirt.",
-    "Fabric was rolled and gathered at the hips to frame a high slit.",
-    "Style lesson: a high neckline balances a daring cut elsewhere."
-   ],
-   "url": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
-   "linkLabel": "Vogue",
-   "published": "2026-12-06",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b149459f173e848b49de1c4/16:9/w_1280,c_limit/2307860468",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
-    "preview": true,
-    "bg": "#43251a"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw5",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Esquire UK",
-   "emoji": "🎬",
-   "color": "#9a3412",
-   "headline": "Ted Lasso's Toheeb Jimoh on the actor who inspired him",
-   "caption": "Jimoh found acting at 16 through a youth scheme at London's Young Vic.",
-   "body": [
-    "There he watched Colman Domingo on stage, and later told him so at the Emmys.",
-    "He has since built a career from Ted Lasso to Henry IV.",
-    "Style lesson: your heroes can shape your taste as much as your career."
-   ],
-   "url": "https://www.esquire.com/uk/style/a74627678/toheeb-jimoh-interview/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/ceaa2a08-79fd-46e4-90bc-6896fb86ed83.jpg?crop=1.00xw:0.335xh;0,0.186xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74627678/toheeb-jimoh-interview/",
-    "preview": true,
-    "bg": "#002828"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw6",
-   "type": "fashion",
-   "category": "watch",
-   "source": "Esquire",
-   "emoji": "🏆",
-   "color": "#854d0e",
-   "headline": "Stephen Graham keeps winning awards wearing the same Rolex",
-   "caption": "The 'Adolescence' star's Rolex Daytona has been at the Emmys and the Golden Globes.",
-   "body": [
-    "The Daytona was introduced in 1963 with racing drivers in mind.",
-    "Graham also buys his favourite Grenson shoes in several colours.",
-    "Style lesson: find what works, then wear it everywhere."
-   ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74632358/stephen-graham-rolex-daytona-awards-watch/",
-   "linkLabel": "Esquire",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/c9346588-39ad-4d3d-b2ed-d11f876d1518.jpeg?crop=1xw:0.75xh;0xw,0.041xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74632358/stephen-graham-rolex-daytona-awards-watch/",
-    "preview": true,
-    "bg": "#583c38"
-   }
-  },
-  {
-   "day": "2026-12-11",
-   "id": "2026-12-11-fw7",
-   "type": "fashion",
-   "category": "brand",
-   "source": "WWD",
-   "emoji": "🤠",
-   "color": "#92400e",
-   "headline": "Western surf brand Seager hires big names to grow",
-   "caption": "Seager mixes surf, outdoors and cowboy style, and has hired ex-Converse marketing chief Rodney Rambo.",
-   "body": [
-    "Founders Elliott Shaw and Mattson Smith started in 2014 by putting in $250 each for T-shirts and hats.",
-    "It sells graphic tees, caps, hoodies and camo jackets.",
-    "How to wear it: a Western-style cap and graphic tee keeps weekend looks easy."
-   ],
-   "url": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
-   "linkLabel": "WWD",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/Seager.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
-    "preview": true,
-    "bg": "#a8b4b5"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw1",
-   "type": "fashion",
-   "category": "clothing",
-   "source": "GQ",
-   "emoji": "⛷️",
-   "color": "#1e40af",
-   "headline": "What to wear on a ski trip, on the slopes or in the lodge bar",
-   "caption": "GQ's guide covers everything from Big Sky runs to cider in the lodge.",
-   "body": [
-    "For a casual ski-bum trip, GQ suggests a technical overshirt with some 'dirtbag charm'.",
-    "It works off-piste and later at the bar.",
-    "How to wear it: pack one technical layer that also looks good off the slopes."
-   ],
-   "url": "https://www.gq.com/story/ski-trip-fits-2026",
-   "linkLabel": "GQ",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://media.gq.com/photos/6b11aa03d869d027c5391efb/16:9/w_1280,c_limit/1207-Ski-Trip-The-Invite-Lede.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/ski-trip-fits-2026",
-    "preview": true,
-    "bg": "#f8f8f9"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw2",
-   "type": "fashion",
-   "category": "accessory",
-   "source": "GQ UK",
-   "emoji": "🕶️",
-   "color": "#18181b",
-   "headline": "Pep Guardiola's 'Gen Z' sunglasses at the Abu Dhabi Grand Prix",
-   "caption": "The football manager watched Max Verstappen win wearing Gentle Monster shades.",
-   "body": [
-    "He paired them with a dark grey T-shirt and baggy khaki trousers.",
-    "GQ calls him the Premier League's best-dressed manager to date.",
-    "How to wear it: fun sunglasses lift the most basic tee and trousers."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
-   "linkLabel": "GQ UK",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b16888b441f8f37115f54dd/16:9/w_1280,c_limit/2308525179",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/pep-guardiola-gentle-monster-sunglasses-7-12-26",
-    "preview": true,
-    "bg": "#fde7d9"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw3",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "🍝",
-   "color": "#1d4ed8",
-   "headline": "Meghan Markle lunches in Rome in a cropped Zara jacket",
-   "caption": "She ate at Pommidoro, a historic trattoria in Rome's San Lorenzo area.",
-   "body": [
-    "Her navy double-breasted jacket was from Zara.",
-    "She stuck to her winter colour palette.",
-    "Style lesson: high-street pieces look polished in a tight colour scheme."
-   ],
-   "url": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
-   "linkLabel": "Vogue",
-   "published": "2026-12-06",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b15531d7f9d44568d0ad26c/16:9/w_1280,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06",
-    "preview": true,
-    "bg": "#dac6b7"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw4",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "🥤",
-   "color": "#0e7490",
-   "headline": "'The Body' stars dress down at an LA farmers market",
-   "caption": "Sofia Wylie, Bella Neuspiel and Kristina Bogic swapped costumes for baggy jeans and sunglasses.",
-   "body": [
-    "Wylie wore low-slung brown trousers with a thick leather belt and a cropped navy tee.",
-    "She added a denim jacket, outdoorsy shoes and sporty wraparound sunglasses.",
-    "How to wear it: a chunky belt makes baggy trousers look deliberate."
-   ],
-   "url": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
-   "linkLabel": "Vogue",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b16e04fc4ad0d4eb1f29406/16:9/w_1280,c_limit/BGUS_3755357_011.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/the-body-stars-celebrity-off-duty-style",
-    "preview": true,
-    "bg": "#b6c6d8"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw5",
-   "type": "fashion",
-   "category": "grooming",
-   "source": "Esquire UK",
-   "emoji": "💈",
-   "color": "#0f172a",
-   "headline": "Every James Bond haircut, and how to ask your barber for one",
-   "caption": "With Robert Pattinson named the next Bond, Esquire looks at 007's hair.",
-   "body": [
-    "Bond's hair has always been part of the uniform, from poker tables to plane jumps.",
-    "The guide explains exactly what to ask for in the chair.",
-    "Style lesson: a neat, classic cut ages better than a trend."
-   ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/04c028ce-12c0-476a-8adb-a3187db7287f.jpeg?crop=1.00xw:0.763xh;0,0.0780xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74453441/james-bond-haircut/",
-    "preview": true,
-    "bg": "#b4bac8"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw6",
-   "type": "fashion",
-   "category": "watch",
-   "source": "Robb Report",
-   "emoji": "💰",
-   "color": "#713f12",
-   "headline": "An $8.8 million F.P. Journe leads a record US watch auction",
-   "caption": "Phillips' two-day New York sale made $110 million, a US record.",
-   "body": [
-    "The top lot was a Souscription Tourbillon Souverain, F.P. Journe's first model from 1999.",
-    "All 24 Journe watches beat their high estimates, and 22 watches sold for over $1 million.",
-    "Style lesson: a watch's history can matter as much as its looks."
-   ],
-   "url": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
-   "linkLabel": "Robb Report",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/Phillips-New-York-Saleroom.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
-    "preview": true,
-    "bg": "#030202"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw7",
-   "type": "fashion",
-   "category": "culture",
-   "source": "WWD",
-   "emoji": "🏈",
    "color": "#365314",
-   "headline": "Nike's Army-Navy uniform honours the 4th Infantry Division",
-   "caption": "The two teams meet for the 127th time at MetLife Stadium this Saturday.",
+   "headline": "Robert Downey Jr. wore a one-off Doctor Doom watch",
+   "caption": "His unique Jacob & Co. piece made its debut at the 'Avengers: Doomsday' premiere in LA.",
    "body": [
-    "Nike has made special Army uniforms for 11 years.",
-    "Designer Jason Cochran, who leads the Army uniform, is a Marine Corps veteran.",
-    "Style lesson: clothes that tell a real story mean more."
+    "Downey Jr. plays Doctor Doom in the new Avengers film.",
+    "The one-of-a-kind Jacob & Co. watch was made as a tribute to the character.",
+    "Style lesson: a statement watch works best with a very simple outfit."
    ],
-   "url": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
-   "linkLabel": "WWD",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/Nikes-uniform-for-the-2026-Army-Navy-game.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
-    "preview": true,
-    "bg": "#080607"
-   }
-  },
-  {
-   "day": "2026-12-12",
-   "id": "2026-12-12-fw8",
-   "type": "fashion",
-   "category": "culture",
-   "source": "Dazed",
-   "emoji": "🧊",
-   "color": "#6d28d9",
-   "headline": "Rapper fakemink fronts Stone Island's colour-changing jacket",
-   "caption": "The 'luxury and dirty' rapper stars in Stone Island's new AW26/27 campaign.",
-   "body": [
-    "He wears the 3-PHASE REACTIVE jacket, which shifts between three colours with temperature.",
-    "It builds on the brand's famous Ice Jacket.",
-    "How to wear it: let one tech-heavy jacket be the star over plain layers."
-   ],
-   "url": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
-   "linkLabel": "Dazed",
-   "published": "2026-12-04",
-   "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/0-0-2400-1600/azure/dazed-prod/1460/0/1460932.jpg",
-    "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
-    "preview": true,
-    "bg": "#fefefe"
-   }
-  },
-  {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw1",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "GQ",
-   "emoji": "👔",
-   "color": "#1e293b",
-   "headline": "Jensen Huang swaps his leather jacket for 'demure' suits",
-   "caption": "Testifying to Congress, the Nvidia CEO wore a navy suit and sober black coat.",
-   "body": [
-    "He has largely dropped his signature leather jackets since being reinstated as CEO.",
-    "Some PR experts told GQ the new look isn't landing.",
-    "Style lesson: a sudden style change can draw more attention, not less."
-   ],
-   "url": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
-   "linkLabel": "GQ",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://media.gq.com/photos/6b1705a249bb6a4a87b951cb/16:9/w_1280,c_limit/2308180085",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/jensen-huang-congress-suits-12-7-2026",
-    "preview": true,
-    "bg": "#0c0904"
-   }
-  },
-  {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw2",
-   "type": "fashion",
-   "category": "watch",
-   "source": "GQ UK",
-   "emoji": "🗳️",
-   "color": "#1e3a8a",
-   "headline": "15,000 people helped design Furlan Marri's new watch",
-   "caption": "The Swiss microbrand let its community vote on every detail.",
-   "body": [
-    "Voters picked a 38mm round stainless steel case, 10.5mm thick.",
-    "The dial mixes baby blue and navy, a clear winner in the vote.",
-    "Style lesson: 38mm is the sweet spot for a watch that suits most wrists."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
-   "linkLabel": "GQ UK",
-   "published": "2026-12-08",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b17436b7cc0ed9c4a94caac/16:9/w_1280,c_limit/FM_CDL_3_4_2%20(1).jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/furlan-marri-new-watch-8-12-2026",
-    "preview": true,
-    "bg": "#3c4147"
-   }
-  },
-  {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw3",
-   "type": "fashion",
-   "category": "clothing",
-   "source": "Vogue",
-   "emoji": "🧥",
-   "color": "#475569",
-   "headline": "Vogue's street-style favourites for winter jackets",
-   "caption": "As proper cold hits New York, Vogue rounds up the best-dressed coats.",
-   "body": [
-    "A puffer doesn't have to be boring, as consultant Sophia Wolff shows.",
-    "An oversized leather jacket two sizes up can look intentional.",
-    "How to wear it: try sizing up on a leather jacket for an easy oversized look."
-   ],
-   "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
-   "linkLabel": "Vogue",
-   "published": "2026-12-05",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/16:9/w_1280,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
-    "preview": true,
-    "bg": "#050406"
-   }
-  },
-  {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw4",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "💙",
-   "color": "#0284c7",
-   "headline": "Clémentine Vaughn borrows her mother Claudia Schiffer's '90s style",
-   "caption": "The 22-year-old debuted in a pale blue Chloé gown at Le Bal des Débutantes in Paris.",
-   "body": [
-    "Off duty in Mexico she wore relaxed looks like capri jeans and ballet flats.",
-    "Her mother is a longtime Chloé fan.",
-    "Style lesson: '90s basics like capris and flats are back."
-   ],
-   "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
-   "linkLabel": "Vogue",
-   "published": "2026-12-05",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/16:9/w_1280,c_limit/clementine_1794856140_4031867091110846873_1432621959.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
-    "preview": true,
-    "bg": "#cd9377"
-   }
-  },
-  {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw5",
-   "type": "fashion",
-   "category": "clothing",
-   "source": "Esquire",
-   "emoji": "🌴",
-   "color": "#0d9488",
-   "headline": "Thorsun's new swimwear is inspired by a Mexican resort",
-   "caption": "The capsule takes cues from Hotel Esencia on the Riviera Maya.",
-   "body": [
-    "The 51-room hotel sits in Xpu Ha, away from Cancún's party coast.",
-    "It is built for slow, quiet beach days.",
-    "How to wear it: pair printed swim shorts with a plain shirt for winter getaways."
-   ],
-   "url": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
-   "linkLabel": "Esquire",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/cc7fea12-a323-45f8-a9b6-375c18e22732.jpg?crop=1xw:0.333xh;0xw,0.301xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74630804/thorsun-hotel-esencia-swim-collection/",
-    "preview": true,
-    "bg": "#090904"
-   }
-  },
-  {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw6",
-   "type": "fashion",
-   "category": "clothing",
-   "source": "Robb Report",
-   "emoji": "🇮🇹",
-   "color": "#7f1d1d",
-   "headline": "Niccolò Ricci on running a fashion house and a fashion school",
-   "caption": "The Stefano Ricci CEO is also president of Florence's Polimoda design school.",
-   "body": [
-    "He has run his family's brand since 2007; his brother Filippo is creative director.",
-    "He wants Polimoda to add courses in jewellery, fragrance and hospitality.",
-    "Style lesson: 'It's more about lifestyle than just fashion,' he says."
-   ],
-   "url": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
+   "url": "https://robbreport.com/style/watch-collector/robert-downey-jr-unique-jacob-co-watch-doctor-doom-avengers-1238913491/",
    "linkLabel": "Robb Report",
-   "published": "2026-12-05",
+   "published": "2026-12-15",
    "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/RR_Answers_NRicci_4.jpg?w=681&h=383&crop=1",
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/Robert-Downey-Jr-Jacob-Co-Astronomia-Doom.jpg?w=681&h=383&crop=1",
     "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/menswear/polimoda-president-niccolo-ricci-interview-1238871668/",
-    "preview": true,
-    "bg": "#9a9893"
+    "creditUrl": "https://robbreport.com/style/watch-collector/robert-downey-jr-unique-jacob-co-watch-doctor-doom-avengers-1238913491/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw7",
+   "day": "2026-12-17",
+   "id": "2026-12-17-fw8",
    "type": "fashion",
-   "category": "celebrity",
-   "source": "Dazed",
-   "emoji": "🎞️",
-   "color": "#a21caf",
-   "headline": "Zendaya has turned 'Dune' premieres into a fashion event",
-   "caption": "Her archival looks with stylist Law Roach set a new bar for movie premieres.",
+   "category": "brand",
+   "source": "WWD",
+   "emoji": "🏷️",
+   "color": "#581c87",
+   "headline": "Milan Men's Fashion Week bets on newcomers",
+   "caption": "The January 15–19 shows have 19 runway shows and 39 presentations.",
    "body": [
-    "It began with a silver Mugler robot suit at the 'Dune: Part Two' premiere in 2024.",
-    "That look took archival dressing into the mainstream.",
-    "Style lesson: dressing to match a theme makes a look memorable."
+    "More than 60 brands will show fall 2027 menswear and co-ed collections.",
+    "Italian fashion revenues are forecast to fall again in 2026, so organisers want a brighter signal.",
+    "Style lesson: watch emerging labels; they often set next year's trends."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
-   "linkLabel": "Dazed",
-   "published": "2026-12-03",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/milan-mens-fashion-week-january-2027-schedule-debuts-1239496775/",
+   "linkLabel": "WWD",
+   "published": "2026-12-14",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/111-83-2789-1859/azure/dazed-prod/1460/0/1460786.jpg",
-    "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci",
-    "preview": true,
-    "bg": "#997555"
+    "url": "https://wwd.com/wp-content/uploads/2026/12/The-ad-campaign-to-promote-Milan-Mens-Fashion-Week-in-January-2027.jpg?crop=0px%2C31px%2C2000px%2C1119px&resize=1000%2C563",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/milan-mens-fashion-week-january-2027-schedule-debuts-1239496775/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-13",
-   "id": "2026-12-13-fw8",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Harper's BAZAAR",
-   "emoji": "🛍️",
-   "color": "#be185d",
-   "headline": "Kim Kardashian says the way she shops is 'insane'",
-   "caption": "On Harper's BAZAAR's podcast, she talks swapping clothes with her sisters and a lucky cross pendant.",
-   "body": [
-    "She also discusses pieces she might auction one day.",
-    "She has shaped fashion and beauty talk for 20 years.",
-    "Style lesson: a lucky piece you wear often becomes your signature."
-   ],
-   "url": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
-   "linkLabel": "Harper's BAZAAR",
-   "published": "2026-12-02",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/fdb9fa22-b7a7-4306-876d-67db266f5f6b.jpg?crop=1xw:0.889xh;0xw,0.017xh&resize=1200:*",
-    "credit": "Harper's BAZAAR",
-    "creditUrl": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
-    "preview": true,
-    "bg": "#111111"
-   }
-  },
-  {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw1",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "GQ",
-   "emoji": "🏀",
-   "color": "#3f6212",
-   "headline": "NBA rookie AJ Dybantsa debuts at the Garden in head-to-toe Margiela",
-   "caption": "The Wizards' number-one pick wore an olive military-style parka.",
-   "body": [
-    "The parka was inspired by a vintage Canadian army design, with a removable hood.",
-    "He added navy trousers and black Margiela Future sneakers.",
-    "How to wear it: one oversized parka over simple trousers is an easy winter fit."
-   ],
-   "url": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
-   "linkLabel": "GQ",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://media.gq.com/photos/6b171c035515fc9bb2ebfca2/16:9/w_1280,c_limit/2308036767",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
-    "preview": true,
-    "bg": "#c9c5ba"
-   }
-  },
-  {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw2",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "GQ UK",
-   "emoji": "✈️",
-   "color": "#525252",
-   "headline": "Tom Rhys Harries showered at the airport before the BIFAs",
-   "caption": "The Welsh 'Clayface' star talks Korean street style and finding his silhouette.",
-   "body": [
-    "A delayed flight from LA meant he landed and went straight to the awards.",
-    "He says he likes to mess with the shape of his clothes.",
-    "Style lesson: experiment with shape, not just colour."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/tom-rhys-harries-style-interview-12-26",
-   "linkLabel": "GQ UK",
-   "published": "2026-12-07",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b16df03aeed198e6c39626d/16:9/w_1280,c_limit/BIFAS%202026%20BY%20CARYS%20HUWS%20753.jpg.jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/tom-rhys-harries-style-interview-12-26",
-    "preview": true,
-    "bg": "#050504"
-   }
-  },
-  {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw3",
-   "type": "fashion",
-   "category": "celebrity",
-   "source": "Vogue",
-   "emoji": "🛵",
-   "color": "#b45309",
-   "headline": "Alex Consani's Roman holiday before walking Chanel",
-   "caption": "The model shopped vintage and ate in Rome's Trastevere neighbourhood.",
-   "body": [
-    "She stopped at Twice Vintage, opened in 2010 by sisters Tania and Cristina.",
-    "Its rails are full of retro sportswear.",
-    "How to wear it: retro sportswear mixes well with smart pieces."
-   ],
-   "url": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
-   "linkLabel": "Vogue",
-   "published": "2026-12-02",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b107ce7c40bc30e713e2d6a/16:9/w_1280,c_limit/snapgram.io_cu8owx4ovahf.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
-    "preview": true,
-    "bg": "#68aae0"
-   }
-  },
-  {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw4",
-   "type": "fashion",
-   "category": "culture",
-   "source": "Vogue",
-   "emoji": "📸",
-   "color": "#c026d3",
-   "headline": "Britney Spears launches a zine and merch line on her 45th birthday",
-   "caption": "'Britney: The Forever Zine' revisits her famous shoots, including unseen images.",
-   "body": [
-    "She made it with designer Humberto Leon and WeTransfer's WePresent.",
-    "She says it was 'before social media, when you told a story with your outfits'.",
-    "Style lesson: outfits can tell your story."
-   ],
-   "url": "https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line",
-   "linkLabel": "Vogue",
-   "published": "2026-12-02",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b0f32891b79dcba00f6758e/16:9/w_1280,c_limit/7459-28-01.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line",
-    "preview": true,
-    "bg": "#272727"
-   }
-  },
-  {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw5",
-   "type": "fashion",
-   "category": "watch",
-   "source": "Esquire",
-   "emoji": "🇬🇧",
-   "color": "#1e40af",
-   "headline": "Five British watch brands you probably don't know yet",
-   "caption": "From 3D-printed titanium to Glasgow enamel, UK watchmaking is getting inventive.",
-   "body": [
-    "Apiar fuses titanium powder with lasers; its Gen1.0 is 39mm wide and 9.2mm thick.",
-    "One Apiar edition was limited to 33 pieces, the Northern Line's average speed in km/h.",
-    "Style lesson: a small independent brand gives you a watch few others own."
-   ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74603680/under-the-radar-british-watch-brands-2026/",
-   "linkLabel": "Esquire",
-   "published": "2026-12-03",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/3ca11000-0f35-4627-9c9f-d8524b2a6262.jpeg?crop=1.00xw:0.401xh;0,0.328xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74603680/under-the-radar-british-watch-brands-2026/",
-    "preview": true,
-    "bg": "#696865"
-   }
-  },
-  {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw6",
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw1",
    "type": "fashion",
    "category": "footwear",
-   "source": "Esquire UK",
-   "emoji": "👷",
-   "color": "#57534e",
-   "headline": "Matt Damon still loves his Caterpillar work boots",
-   "caption": "He told New York Magazine he dresses for comfort.",
+   "source": "GQ UK",
+   "emoji": "🥾",
+   "color": "#1e3a5f",
+   "headline": "Fragment Design's first Timberland boot is out",
+   "caption": "Hiroshi Fujiwara's take on the 6-Inch Boot has left the friends-and-family stage.",
    "body": [
-    "A 1997 article called his '90s style 'dorky' and 'mother-bought'.",
-    "Lyst says he came up as menswear moved away from '80s power dressing.",
-    "How to wear it: rugged work boots with jeans never go out of style."
+    "Fragment Design is behind hyped drops like the 2014 Air Jordan 1.",
+    "This is the Tokyo studio's first ever Timberland collaboration.",
+    "How to wear it: classic work boots go with straight jeans and a simple overshirt."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74576451/matt-damon-tough-forever-boots/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-12-02",
+   "url": "https://www.gq-magazine.co.uk/article/fragment-design-x-timberland-14-12-26",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-14",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/03b9a7fc-2251-45c8-99db-03522ca0d6bf.jpg?crop=1xw:0.374xh;center,top&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74576451/matt-damon-tough-forever-boots/",
-    "preview": true,
-    "bg": "#040509"
+    "url": "https://media.gq-magazine.co.uk/photos/6b202166bd831851414580ba/16:9/w_1280,c_limit/timberland_hp.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/fragment-design-x-timberland-14-12-26",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw7",
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw2",
+   "type": "fashion",
+   "category": "watch",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#4a1d3f",
+   "headline": "Breitling brings back its wings logo on the Avenger",
+   "caption": "Three new Avenger Automatic 42 models carry the old wings-and-anchor emblem.",
+   "body": [
+    "The logo dates to 1984, under then-owner Ernest Schneider.",
+    "Collectors had missed it, so Breitling returned it to the dial instead of redesigning the watch.",
+    "Style lesson: small heritage details are what make a sporty watch feel special."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/new-breitling-avenger-14-12-2026",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b1c332577169400c12a36d9/16:9/w_1280,c_limit/01_Breitling%20Avenger%20Wings%20Automatic%2042_Stell%20bracelet_A173285B1L1A1-A173285B1B1A1-A173285B1C1A1_RGB.jpeg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/new-breitling-avenger-14-12-2026",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw3",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Vogue",
+   "emoji": "🌟",
+   "color": "#3b2f1e",
+   "headline": "LA's new mayor was sworn in wearing a local tailor",
+   "caption": "Nithya Raman wore a bespoke ivory skirt suit by High Society and hand-painted vintage Celine pumps.",
+   "body": [
+    "Raman became the 44th mayor of Los Angeles on Sunday, succeeding Karen Bass.",
+    "The pumps came from The RealReal and were hand-painted to match.",
+    "Style lesson: mix a local maker with one vintage find for a personal look."
+   ],
+   "url": "https://www.vogue.com/article/nithya-ramans-custom-swearing-in-outfit-came-from-an-iconic-la-tailor",
+   "linkLabel": "Vogue",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b2032e2532ec21651f3a52d/16:9/w_1280,c_limit/2309768702",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/nithya-ramans-custom-swearing-in-outfit-came-from-an-iconic-la-tailor",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw4",
+   "type": "fashion",
+   "category": "culture",
+   "source": "Vogue",
+   "emoji": "🎬",
+   "color": "#14532d",
+   "headline": "The woman behind Jackie Kennedy's pink Chanel suit",
+   "caption": "Letizia Mowinckel was Jackie's secret Paris fashion adviser.",
+   "body": [
+    "She sourced the pink Chanel suit Jackie wore in Dallas on November 22, 1963.",
+    "Her son remembers her favourite colour to wear was red.",
+    "Style lesson: one perfectly chosen colour can make an outfit unforgettable."
+   ],
+   "url": "https://www.vogue.com/article/letizia-mowinckel-jackie-kennedy-sothebys",
+   "linkLabel": "Vogue",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b1f7a741382ceef4e6efd73/16:9/w_1280,c_limit/615296912.jpeg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/letizia-mowinckel-jackie-kennedy-sothebys",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw5",
    "type": "fashion",
    "category": "brand",
    "source": "Dazed",
-   "emoji": "🏛️",
-   "color": "#991b1b",
-   "headline": "Inside Chanel's Métiers d'Art show in Rome",
-   "caption": "Matthieu Blazy took Chanel to Rome, a year after his New York subway show.",
+   "emoji": "🏷️",
+   "color": "#5b1a1a",
+   "headline": "Longchamp's spring 2027 collection is inspired by arthouse films",
+   "caption": "Elizaveta Porodina shot it for Dazed like a paused old film.",
    "body": [
-    "Blazy had just won Designer of the Year at the Fashion Awards.",
-    "Diana Ross, 81, attended and performed at the afterparty.",
-    "Style lesson: craft and detail never go out of fashion."
+    "Creative director Sophie Delafontaine imagines a Parisienne from the French New Wave.",
+    "She says the woman's strength lies in her character and simple style.",
+    "Style lesson: simple, easy pieces look most stylish when they let you move freely."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show",
+   "url": "https://www.dazeddigital.com/fashion/article/71504/1/photographer-elizaveta-porodina-shoots-longchamp-arthouse-ss27-collection",
    "linkLabel": "Dazed",
-   "published": "2026-12-03",
+   "published": "2026-12-14",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/0-60-1800-1200/azure/dazed-prod/1460/0/1460732.jpg",
+    "url": "https://images-prod.dazeddigital.com/1200/0-0-1358-905/azure/dazed-prod/1460/1/1461300.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show",
-    "preview": true,
-    "bg": "#6a668a"
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71504/1/photographer-elizaveta-porodina-shoots-longchamp-arthouse-ss27-collection",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-14",
-   "id": "2026-12-14-fw8",
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw6",
    "type": "fashion",
    "category": "brand",
    "source": "WWD",
-   "emoji": "🧶",
-   "color": "#374151",
-   "headline": "Designer Ian Velardi relaunches his menswear label",
-   "caption": "He closed Velardi in 2013, then worked at Bonobos, Lands' End and Bombas.",
+   "emoji": "🏷️",
+   "color": "#2e1065",
+   "headline": "Nicholas Daley marks 10 years with a Goat capsule",
+   "caption": "The London designer's collection mixes Scottish craft and Jamaican heritage.",
    "body": [
-    "His new collection updates men's essentials with Americana roots.",
-    "A pop-up on New York's Mott Street runs until December 21.",
-    "Style lesson: modern classics are the base of a good wardrobe."
+    "Resale platform Goat launched the limited capsule on Monday.",
+    "It includes a T-shirt, rugby jersey, cap and tartan scarf.",
+    "How to wear it: a rugby shirt with jeans is a relaxed, smart-casual winner."
    ],
-   "url": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
+   "url": "https://wwd.com/menswear-news/mens-fashion/nicholas-daley-10th-anniversary-goat-capsule-1239483211/",
    "linkLabel": "WWD",
-   "published": "2026-12-04",
+   "published": "2026-12-14",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/The-Velardi-pop-up.jpg?w=1000&h=563&crop=1",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/IMG_5764-1.jpg?crop=0px%2C8px%2C2635px%2C1474px&resize=1000%2C563",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
-    "preview": true,
-    "bg": "#a59a85"
+    "creditUrl": "https://wwd.com/menswear-news/mens-fashion/nicholas-daley-10th-anniversary-goat-capsule-1239483211/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw1",
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw7",
+   "type": "fashion",
+   "category": "clothing",
+   "source": "Esquire",
+   "emoji": "🧥",
+   "color": "#0f3d3e",
+   "headline": "Winter jackets that keep you warm without the bulk",
+   "caption": "Esquire picks seven jackets that let you move freely.",
+   "body": [
+    "Esquire says a huge parka can hide a good outfit underneath.",
+    "Its picks focus on warmth while keeping full range of motion.",
+    "How to wear it: choose a slimmer insulated jacket over a knit and chinos."
+   ],
+   "url": "https://www.esquire.com/style/a74666518/warmest-winter-jackets-not-bulky/",
+   "linkLabel": "Esquire",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/07edae2c-1cd0-45b2-a3d3-5b43b7647d5a.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/a74666518/warmest-winter-jackets-not-bulky/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-18",
+   "id": "2026-12-18-fw8",
+   "type": "fashion",
+   "category": "brand",
+   "source": "Robb Report",
+   "emoji": "🏷️",
+   "color": "#3f3f46",
+   "headline": "How Loro Piana picks the world's finest cashmere",
+   "caption": "Its annual Cashmere of the Year award judges fibre from 30 herding families.",
+   "body": [
+    "The families supply cashmere to the Italian luxury brand.",
+    "Robb Report explains how judges compare fibres that look alike to the naked eye.",
+    "Style lesson: in knitwear, fibre quality matters more than the label."
+   ],
+   "url": "https://robbreport.com/style/menswear/loro-piana-cashmere-of-the-year-award-1238871715/",
+   "linkLabel": "Robb Report",
+   "published": "2026-12-12",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/RR_LoroPiana_Cashmere_9.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/menswear/loro-piana-cashmere-of-the-year-award-1238871715/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw1",
    "type": "fashion",
    "category": "clothing",
    "source": "GQ UK",
    "emoji": "🧥",
-   "color": "#0c4a6e",
-   "headline": "GQ's five coats to wear this winter",
-   "caption": "A good winter coat can get you through the year-end slog.",
+   "color": "#7c2d12",
+   "headline": "The long-sleeve polo is a big guy's best friend",
+   "caption": "GQ calls it the party season's ultimate wardrobe workhorse.",
    "body": [
-    "The picks come from autumn/winter '26 runway coat trends.",
-    "There are options for every type, from preppy to bolder.",
-    "How to wear it: choose one coat that is warm, versatile and has a bit of bite."
+    "It fills the gap between a suit and a too-casual outfit.",
+    "GQ says it also shows off a year's hard work in the gym.",
+    "How to wear it: a knitted long-sleeve polo with tailored trousers suits most parties."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
+   "url": "https://www.gq-magazine.co.uk/article/why-the-long-sleeve-polo-is-a-big-guys-best-friend-12-12-26",
    "linkLabel": "GQ UK",
-   "published": "2026-12-05",
+   "published": "2026-12-13",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b0566d442ffaa696a27182e/16:9/w_1280,c_limit/coats%20(1).jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b1c25dbf2b057c23f903c87/16:9/w_1280,c_limit/044-muscle-tops_1024.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
-    "preview": true,
-    "bg": "#e99c92"
+    "creditUrl": "https://www.gq-magazine.co.uk/article/why-the-long-sleeve-polo-is-a-big-guys-best-friend-12-12-26",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw2",
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw2",
+   "type": "fashion",
+   "category": "brand",
+   "source": "GQ UK",
+   "emoji": "🏷️",
+   "color": "#1e293b",
+   "headline": "Conkers makes shirts entirely in the British Isles",
+   "caption": "Founder Oliver Warner set out to make every part of a shirt locally.",
+   "body": [
+    "The first 'Farmer' shirt used Cotswolds buttons, Welsh labels and Northern Irish fabric.",
+    "Warner sewed it together himself in London.",
+    "Style lesson: well-made shirts are meant to be lived in and get better with wear."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/conkers-is-making-this-years-best-shirts-the-old-fashioned-way",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-13",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b1c16a2b7dd063fc03ea774/16:9/w_1280,c_limit/Conkers.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/conkers-is-making-this-years-best-shirts-the-old-fashioned-way",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw3",
+   "type": "fashion",
+   "category": "grooming",
+   "source": "Esquire UK",
+   "emoji": "🧴",
+   "color": "#422006",
+   "headline": "How to tighten your jawline without surgery",
+   "caption": "Experts explain options from sunscreen to radiofrequency treatments.",
+   "body": [
+    "Esquire says most men stop their skincare at the jawline, and it shows over time.",
+    "A cosmetic surgeon says losing definition there is a common worry.",
+    "Style lesson: carry your SPF and moisturiser down to your neck."
+   ],
+   "url": "https://www.esquire.com/uk/style/grooming/a74653911/tighten-jawline-without-surgery/",
+   "linkLabel": "Esquire UK",
+   "published": "2026-12-11",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/3e7b2f07-3157-408f-bc1f-9c548549a451.jpg?crop=1xw:0.75xh;center,top&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/grooming/a74653911/tighten-jawline-without-surgery/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw4",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Vogue",
+   "emoji": "🌟",
+   "color": "#4c0519",
+   "headline": "Angelina Jolie wore Anamika Khanna in Mumbai",
+   "caption": "At the Time100 Next India gala, she chose a custom look by the Kolkata designer.",
+   "body": [
+    "Jolie attended with her friend Nita Ambani.",
+    "It was the first time the Time100 Next gala was held outside the US.",
+    "Style lesson: wearing a local designer is a gracious nod to your host."
+   ],
+   "url": "https://www.vogue.com/article/angelina-jolie-time-100-gala-indian-fashion",
+   "linkLabel": "Vogue",
+   "published": "2026-12-13",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b1ec0bf4651bad8eed31186/16:9/w_1280,c_limit/GettyImages-2309524718.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/angelina-jolie-time-100-gala-indian-fashion",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw5",
+   "type": "fashion",
+   "category": "watch",
+   "source": "Vogue",
+   "emoji": "⌚",
+   "color": "#134e4a",
+   "headline": "'80s Princess Diana inspires this season's cocktail watches",
+   "caption": "Vogue says tiny diamond-set bracelet watches are the party look.",
+   "body": [
+    "Think icy, jewel-set and even a little gaudy pieces from the late '70s and '80s.",
+    "Influencer Jordan Grant loves a vintage Chopard with a tiger's-eye dial.",
+    "Style lesson: a small, sparkly watch can lift a plain party outfit."
+   ],
+   "url": "https://www.vogue.com/article/princess-diana-80s-cocktail-watch-trend-party-season",
+   "linkLabel": "Vogue",
+   "published": "2026-12-13",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b1d25fdced6cbef47afc5af/16:9/w_1280,c_limit/GettyImages-1430366278.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/princess-diana-80s-cocktail-watch-trend-party-season",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw6",
    "type": "fashion",
    "category": "culture",
-   "source": "GQ",
-   "emoji": "🧥",
-   "color": "#44403c",
-   "headline": "The season's most elegant coat belongs to a fictional pickpocket",
-   "caption": "The costume designer of 'The Only Living Pickpocket in New York' sandpapered a Zegna coat.",
+   "source": "Dazed",
+   "emoji": "🎬",
+   "color": "#312e81",
+   "headline": "Adidas Originals took over a 236-year-old fort in Jaipur",
+   "caption": "More than 50 artists joined a two-day festival of fashion, music and art.",
    "body": [
-    "The custom wool-cashmere coat was made for star John Turturro.",
-    "Cailey Breneman wore it down so it looked lived-in.",
-    "Style lesson: well-worn clothes can look even better than new."
+    "The event, Originals Through The Years, was held at Alila Bishangarh in Rajasthan.",
+    "Indian musicians Kayan and Hamza Rahimtula performed live.",
+    "Style lesson: tracksuits and classic trainers look great with bold Indian colours."
    ],
-   "url": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
-   "linkLabel": "GQ",
-   "published": "2026-12-03",
+   "url": "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27",
+   "linkLabel": "Dazed",
+   "published": "2026-12-11",
    "image": {
-    "url": "https://media.gq.com/photos/6b119943ecf6dff0d4a30991/16:9/w_1280,c_limit/The-Only-Living-Pickpocket-in-New-York-Lede.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
-    "preview": true,
-    "bg": "#36261b"
+    "url": "https://images-prod.dazeddigital.com/1200/175-0-2532-1688/azure/dazed-prod/1460/1/1461442.jpeg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw3",
+   "day": "2026-12-19",
+   "id": "2026-12-19-fw7",
+   "type": "fashion",
+   "category": "accessory",
+   "source": "Robb Report",
+   "emoji": "👜",
+   "color": "#365314",
+   "headline": "Italian jeweller Vhernier steps into the spotlight",
+   "caption": "It is opening two new stores and launching the Trottola collection.",
+   "body": [
+    "Vhernier is known for sculptural pieces rather than big stones.",
+    "The new Trottola jewellery line marks its expansion.",
+    "Style lesson: one sculptural ring or bracelet says more than flashy stones."
+   ],
+   "url": "https://robbreport.com/style/jewelry/vhernier-new-stores-trottola-collection-1238871722/",
+   "linkLabel": "Robb Report",
+   "published": "2026-12-13",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/RR_Vhernier_Jewelry_1.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/jewelry/vhernier-new-stores-trottola-collection-1238871722/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw1",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "GQ",
+   "emoji": "🌟",
+   "color": "#581c87",
+   "headline": "Copy David Corenswet's holiday party look",
+   "caption": "The Superman star nailed an all-American tweed jacket outfit in New York.",
+   "body": [
+    "He wore it to a screening of his football biopic 'Mr. Irrelevant'.",
+    "GQ calls it the answer for parties with no dress code.",
+    "How to wear it: a tweed jacket over a knit works for formal and casual parties alike."
+   ],
+   "url": "https://www.gq.com/story/david-corenswet-tweed-jacket-holiday-party-outfit-12-9-2026",
+   "linkLabel": "GQ",
+   "published": "2026-12-09",
+   "image": {
+    "url": "https://media.gq.com/photos/6b1975973a5591a253caddb8/16:9/w_1280,c_limit/2308950168",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/david-corenswet-tweed-jacket-holiday-party-outfit-12-9-2026",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw2",
+   "type": "fashion",
+   "category": "watch",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#1e3a5f",
+   "headline": "Aaron Taylor-Johnson matched his Omega to his 'Werwulf' fit",
+   "caption": "He wore a black Tom Ford pinstripe suit to the premiere.",
+   "body": [
+    "GQ says he picked an Omega to suit both the film and his striped outfit.",
+    "The look was full of black-and-white stripes and polka dots.",
+    "Style lesson: let your watch echo one colour or pattern in your outfit."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/aaron-taylor-johnson-werwulf-12-12-2026",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-12",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b1add7b9fd33330a701b7eb/16:9/w_1280,c_limit/037-ATJ-Omega.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/aaron-taylor-johnson-werwulf-12-12-2026",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw3",
    "type": "fashion",
    "category": "celebrity",
    "source": "Esquire UK",
-   "emoji": "🎤",
-   "color": "#6b21a8",
-   "headline": "Richard Gadd on life after 'Baby Reindeer'",
-   "caption": "He wore Dunhill to his first Fashion Awards.",
+   "emoji": "🌟",
+   "color": "#4a1d3f",
+   "headline": "Stephen Graham's forever jacket is a Louis Vuitton track top",
+   "caption": "The tailored track jacket is a little bit 'Snatch'.",
    "body": [
-    "Gadd's red-carpet ritual: 'hold my breath and hope'.",
-    "He has attended shows like Loewe since the series came out.",
-    "Style lesson: classic British tailoring is a safe first red-carpet bet."
+    "Graham likes comfortable, well-made gear and finely cut suits.",
+    "His shoes are handmade by British brands like Grenson.",
+    "How to wear it: a tailored track top over a T-shirt is smart-casual done right."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
+   "url": "https://www.esquire.com/uk/style/fashion/a74675644/stephen-graham-jacket/",
    "linkLabel": "Esquire UK",
-   "published": "2026-12-02",
+   "published": "2026-12-11",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/8e8a062b-6936-4a4e-9a81-041efeb36a57.jpg?crop=1.00xw:0.334xh;0,0.0620xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/9ad98c3e-cf5d-4fd4-8b39-b39023a33a01.jpg?crop=1xw:0.7503001200480192xh;center,top&resize=1200:*",
     "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
-    "preview": true,
-    "bg": "#979795"
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74675644/stephen-graham-jacket/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw4",
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw4",
    "type": "fashion",
-   "category": "clothing",
-   "source": "Esquire UK",
-   "emoji": "🍸",
-   "color": "#1e293b",
-   "headline": "How to dress like James Bond on a budget",
-   "caption": "Esquire picks affordable pieces inspired by Connery, Brosnan and Craig.",
+   "category": "watch",
+   "source": "Esquire",
+   "emoji": "⌚",
+   "color": "#3b2f1e",
+   "headline": "Why a G-Shock gets more compliments than luxury watches",
+   "caption": "An Esquire editor bought a G-Shock 2100 for trips and now wears it daily.",
    "body": [
-    "The guide includes a Boss suit and an M&S shirt.",
-    "It comes as Robert Pattinson is confirmed as the next Bond.",
-    "Style lesson: fit matters more than price."
+    "The writer owns Swiss luxury watches, Japanese mechanicals and microbrands.",
+    "The slim, octagonal G-Shock became his everyday pick.",
+    "Style lesson: a tough, affordable watch can look sharp with almost anything."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
-   "linkLabel": "Esquire UK",
-   "published": "2026-11-30",
+   "url": "https://www.esquire.com/style/mens-accessories/a74652175/g-shock-2100-casio-watch-review/",
+   "linkLabel": "Esquire",
+   "published": "2026-12-09",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/df1e5e78-13b4-4b5d-83f9-a018a20eafe2.jpg?crop=0.5307251531317921xw:1xh;center,top&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
-    "preview": true,
-    "bg": "#b45241"
+    "url": "https://hips.hearstapps.com/hmg-prod/images/9f7546c3-ff39-4957-b46e-4f8eab3fc38a.jpg?crop=1xw:0.5xh;0xw,0.144xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74652175/g-shock-2100-casio-watch-review/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw5",
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw5",
    "type": "fashion",
-   "category": "brand",
-   "source": "Dazed",
-   "emoji": "🖤",
-   "color": "#27272a",
-   "headline": "Virginia Burlina is Alexander McQueen's new creative director",
-   "caption": "The Italian designer replaces Seán McGirr and started on December 2.",
+   "category": "culture",
+   "source": "WWD",
+   "emoji": "🎬",
+   "color": "#14532d",
+   "headline": "Kent State museum plans an NFL fashion exhibit",
+   "caption": "'NFL Looks: Draft Day to Gameday' opens to the public on January 29.",
    "body": [
-    "Her debut show will be during London Fashion Week, says owner Kering.",
-    "Rumoured names had included John Galliano.",
-    "Style lesson: new designers can bring a house back to life."
+    "The museum worked with the league on players' and coaches' best looks.",
+    "It began after the NFL's fashion editor named the Cleveland Browns the most stylish team.",
+    "Style lesson: sportswear and tailoring now mix freely; try a jersey under a coat."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
-   "linkLabel": "Dazed",
-   "published": "2026-12-01",
+   "url": "https://wwd.com/menswear-news/mens-lifestyle/nfl-fashion-kent-state-university-exhibit-sara-hume-kyle-smith-1239491440/",
+   "linkLabel": "WWD",
+   "published": "2026-12-11",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1175/449-172-1175-783/azure/dazed-prod/1070/9/1079046.jpg",
-    "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
-    "preview": true,
-    "bg": "#131119"
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Cincinnati-Bengals-quarterback-Joe-Burrow.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-lifestyle/nfl-fashion-kent-state-university-exhibit-sara-hume-kyle-smith-1239491440/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw6",
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw6",
    "type": "fashion",
    "category": "brand",
    "source": "WWD",
-   "emoji": "🔧",
-   "color": "#065f46",
-   "headline": "Ex-Eddie Bauer CEO launches repairable outdoor brand Maveral",
-   "caption": "Damien Huang's down jackets are built to be repaired, not replaced.",
+   "emoji": "🏷️",
+   "color": "#5b1a1a",
+   "headline": "Todd Snyder reopens his Georgetown store after a fire",
+   "caption": "The 4,600 sq ft shop sits in a historic Federal-era building in Washington.",
    "body": [
-    "He was CEO of Eddie Bauer and president of Cotopaxi.",
-    "His motto: design 'for the passage of time, not a moment in time'.",
-    "Style lesson: buy outerwear you can fix and keep for years."
+    "A fire closed the store three years ago.",
+    "It now has clothes, furniture and a made-to-measure studio.",
+    "Style lesson: made-to-measure is worth it for trousers and jackets you wear most."
    ],
-   "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/tod-snyder-reopens-georgetown-store-fire-1239492114/",
    "linkLabel": "WWD",
-   "published": "2026-12-03",
+   "published": "2026-12-11",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/A-look-from-Maveral.jpg?w=1000&h=563&crop=1",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Todd-Snyder-Georgetown-store.jpg?w=1000&h=563&crop=1",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
-    "preview": true,
-    "bg": "#e9e6e9"
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/tod-snyder-reopens-georgetown-store-fire-1239492114/",
+    "preview": true
    }
   },
   {
-   "day": "2026-12-15",
-   "id": "2026-12-15-fw7",
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw7",
    "type": "fashion",
    "category": "celebrity",
-   "source": "Harper's BAZAAR",
+   "source": "The Rake",
    "emoji": "🌟",
-   "color": "#7e22ce",
-   "headline": "The best-dressed stars at the Gotham Awards",
-   "caption": "The indie-film awards kick off the season, with Ayo Edebiri in Chanel.",
+   "color": "#2e1065",
+   "headline": "Robert Downey Jr. is The Rake's cover star",
+   "caption": "He talks success and excess ahead of playing Doctor Doom.",
    "body": [
-    "Monica Barbaro and Sarah Pidgeon wore Colleen Allen, the CFDA's emerging designer of the year.",
-    "Barbaro's look had a black tank and a deep purple skirt.",
-    "Style lesson: new designers often give the freshest red-carpet looks."
+    "The Rake says his 40-year Hollywood career means he has probably worn it all.",
+    "He spoke to old friend Tom Chamberlin of The Rake.",
+    "Style lesson: classic tailoring ages well, just like a long career."
    ],
-   "url": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
-   "linkLabel": "Harper's BAZAAR",
-   "published": "2026-12-01",
+   "url": "https://therake.com/default/stories/to-victor-the-spoils-robert-downey-jr-is-the-rake-s-issue-109-cover-star",
+   "linkLabel": "The Rake",
+   "published": "2026-12-11",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/d2795062-f032-4849-a664-1190d4df9816.jpg?crop=0.968xw:0.861xh;0.012xw,0.03xh&resize=1200:*",
+    "url": "https://therake.com/media/blog/RDJ_04_316_RF_S.jpg",
+    "credit": "The Rake",
+    "creditUrl": "https://therake.com/default/stories/to-victor-the-spoils-robert-downey-jr-is-the-rake-s-issue-109-cover-star",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-20",
+   "id": "2026-12-20-fw8",
+   "type": "fashion",
+   "category": "culture",
+   "source": "Harper's BAZAAR",
+   "emoji": "🎬",
+   "color": "#581c87",
+   "headline": "A Chilean museum bought Princess Diana's 'revenge dress'",
+   "caption": "The black Christina Stambolian minidress sold for $7.2 million with fees, an auction record.",
+   "body": [
+    "Diana wore it in 1994, the night Prince Charles admitted infidelity on TV.",
+    "It beat Marilyn Monroe's $4.81 million dress to become the priciest garment ever auctioned, and went to Santiago's Museo de la Moda.",
+    "Style lesson: a simple, perfectly fitted black dress can become legendary."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/designers/a74667261/who-bought-princess-diana-revenge-dress-auction-explained/",
+   "linkLabel": "Harper's BAZAAR",
+   "published": "2026-12-10",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/09ff842e-a7af-4676-9fab-0adc5ff0c338.jpg?crop=0.735xw:0.262xh;0.242xw,0.101xh&resize=1200:*",
     "credit": "Harper's BAZAAR",
-    "creditUrl": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
-    "preview": true,
-    "bg": "#172704"
+    "creditUrl": "https://www.harpersbazaar.com/fashion/designers/a74667261/who-bought-princess-diana-revenge-dress-auction-explained/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw1",
+   "type": "fashion",
+   "category": "brand",
+   "source": "GQ UK",
+   "emoji": "🏷️",
+   "color": "#0f3d3e",
+   "headline": "Dior's show in Dublin felt like 'Ireland's Met Gala'",
+   "caption": "Jonathan Anderson brought Dior's pre-fall 2027 collection to Trinity College's Old Library.",
+   "body": [
+    "Anderson, from Magherafelt in County Derry, took his finale bow in a Trinity jumper.",
+    "Drew Starkey and Josh O'Connor were among the guests.",
+    "Style lesson: a college-style knit can be the hero of a whole outfit."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/dior-ireland-jonathan-anderson-7-11-26",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-08",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b168f20f5d008ceb208f1c0/16:9/w_1280,c_limit/2307619709",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/dior-ireland-jonathan-anderson-7-11-26",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw2",
+   "type": "fashion",
+   "category": "footwear",
+   "source": "GQ UK",
+   "emoji": "🥾",
+   "color": "#3f3f46",
+   "headline": "Michael Jordan's Air Jordan 18 is coming back in 2027",
+   "caption": "He wore them in his final NBA game in April 2003.",
+   "body": [
+    "The shoe first came out in 2003 and returned in 2018.",
+    "Next year's release will be only the third in its history.",
+    "How to wear it: retro basketball shoes look best with relaxed trousers."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/air-jordan-18-14-12-26",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-14",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b1fca415b4ba659f4eea4de/16:9/w_1280,c_limit/046-Jordans.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/air-jordan-18-14-12-26",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw3",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Esquire UK",
+   "emoji": "🌟",
+   "color": "#7c2d12",
+   "headline": "Simu Liu returns to the Avengers as Shang-Chi",
+   "caption": "He spoke to Esquire before the 'Avengers: Doomsday' London premiere.",
+   "body": [
+    "It is his first time playing Shang-Chi since the character's 2021 film.",
+    "The 37-year-old will fight alongside the regrouped Avengers.",
+    "Style lesson: premiere looks work best when the fit is sharp and colours simple."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/a74649687/simu-liu-on-his-return-to-avengers-2026/",
+   "linkLabel": "Esquire UK",
+   "published": "2026-12-09",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/9f68df66-50dd-4928-93e2-97e2b1dbe463.jpg?crop=1.00xw:0.335xh;0,0.0880xh&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74649687/simu-liu-on-his-return-to-avengers-2026/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw4",
+   "type": "fashion",
+   "category": "grooming",
+   "source": "Esquire",
+   "emoji": "🧴",
+   "color": "#1e293b",
+   "headline": "DS & Durga brings back its cult 'Salem Gothic' scent",
+   "caption": "The 2023 limited fragrance sold out and is now rereleased.",
+   "body": [
+    "Co-founder David Seth Moltz grew up one town over from Salem, Massachusetts.",
+    "The scent gained a cult following after its first sell-out run.",
+    "Style lesson: a darker, smoky scent suits winter evenings."
+   ],
+   "url": "https://www.esquire.com/style/grooming/a74644042/ds-durga-salem-gothic-review/",
+   "linkLabel": "Esquire",
+   "published": "2026-12-08",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/902455d0-7ea4-4fd8-b8b2-66be5a163b1d.jpg?crop=1xw:0.4xh;0xw,0.034xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74644042/ds-durga-salem-gothic-review/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw5",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Vogue",
+   "emoji": "🌟",
+   "color": "#422006",
+   "headline": "Anne Carson took her Nobel in white tie and red cowboy boots",
+   "caption": "The poet wore a black tailcoat to accept the Literature prize in Stockholm.",
+   "body": [
+    "She visited a Stockholm tailor with her husband before the ceremony.",
+    "The Nobel citation praised how she lets genres slide into one another.",
+    "Style lesson: one playful detail can make strict formalwear your own."
+   ],
+   "url": "https://www.vogue.com/article/anne-carson-accepted-her-nobel-prize-in-white-tie-and-tails-2026-12-10",
+   "linkLabel": "Vogue",
+   "published": "2026-12-10",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b1ae750a1059592a9c755ef/16:9/w_1280,c_limit/Screenshot%202026-12-10%20at%206.52.55%E2%80%AFPM.png",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/anne-carson-accepted-her-nobel-prize-in-white-tie-and-tails-2026-12-10",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw6",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Dazed",
+   "emoji": "🌟",
+   "color": "#4c0519",
+   "headline": "Zendaya wore McQueen's final runway look",
+   "caption": "She stepped out in the closing look from 'Plato's Atlantis', a fashion holy grail.",
+   "body": [
+    "Days earlier she wore custom Jean Paul Gaultier at the 'Dune: Part Three' LA premiere.",
+    "Her stylist is Law Roach.",
+    "Style lesson: archive pieces make a statement no new outfit can match."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71506/1/zendaya-alexander-lee-mcqueen-armadillo-shoe-holy-grail-platos-atlantis-ss10",
+   "linkLabel": "Dazed",
+   "published": "2026-12-09",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/150-248-1905-1270/azure/dazed-prod/1460/1/1461310.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71506/1/zendaya-alexander-lee-mcqueen-armadillo-shoe-holy-grail-platos-atlantis-ss10",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "id": "2026-12-21-fw7",
+   "type": "fashion",
+   "category": "watch",
+   "source": "Robb Report",
+   "emoji": "⌚",
+   "color": "#134e4a",
+   "headline": "Rolex opens a new boutique in the Bahamas",
+   "caption": "It is a partnership with retailer John Bull at Baha Mar's Cable Beach.",
+   "body": [
+    "The store sits inside the resort in Nassau.",
+    "Robb Report says it is timed for winter holidays.",
+    "Style lesson: a steel sports watch is the classic holiday companion."
+   ],
+   "url": "https://robbreport.com/style/watch-collector/rolex-nassau-bahamas-boutique-1238904680/",
+   "linkLabel": "Robb Report",
+   "published": "2026-12-11",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/rolex-nassau-bahamas-boutique.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/watch-collector/rolex-nassau-bahamas-boutique-1238904680/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw1",
+   "type": "fashion",
+   "category": "watch",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#312e81",
+   "headline": "A new exhibition celebrates watchmaker George Daniels",
+   "caption": "Phillips shows why the British maker changed 20th-century watchmaking.",
+   "body": [
+    "Daniels grew up very poor in London and began in watch repair.",
+    "He made pocket watches by hand; his Space Traveller I sold for £3.6m in 2019.",
+    "Style lesson: handmade craft is the true luxury in watches."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/george-daniels-phillips-exhibition-10-12-26",
+   "linkLabel": "GQ UK",
+   "published": "2026-12-10",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b19309239c25dc197c19ba1/16:9/w_1280,c_limit/023-Watchmaker.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/george-daniels-phillips-exhibition-10-12-26",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw2",
+   "type": "fashion",
+   "category": "culture",
+   "source": "GQ",
+   "emoji": "🎬",
+   "color": "#365314",
+   "headline": "Inside street-style photographer Tommy Ton's wardrobe",
+   "caption": "The Jak & Jil founder shares his love of Japanese technical wear.",
+   "body": [
+    "Ton became famous for his distinctive street-style photos.",
+    "He says he'll never photograph anyone wearing pyjamas.",
+    "Style lesson: technical fabrics can look polished when the cut is clean."
+   ],
+   "url": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
+   "linkLabel": "GQ",
+   "published": "2026-12-11",
+   "image": {
+    "url": "https://media.gq.com/photos/6b1b100f32ecfd31680e041a/16:9/w_1280,c_limit/GQ%20RLW-%20TOMMY%20TON.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw3",
+   "type": "fashion",
+   "category": "celebrity",
+   "source": "Esquire UK",
+   "emoji": "🌟",
+   "color": "#581c87",
+   "headline": "Sekou Diaby talks 'Animol' before the BIFAs",
+   "caption": "The 25-year-old stars in Ashley Walters' directing debut.",
+   "body": [
+    "He broke out in the BBC teen drama 'Boarders'.",
+    "'Animol' looks at how young offender institutions shape young men.",
+    "Style lesson: confident, simple tailoring suits awards-night first-timers."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/a74628623/sekou-diaby-animol-interview-bifas/",
+   "linkLabel": "Esquire UK",
+   "published": "2026-12-07",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/6e3efd3e-43ab-4340-9dd0-d018aaa7bf2b.jpeg?crop=1.00xw:0.335xh;0.00143xw,0.135xh&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74628623/sekou-diaby-animol-interview-bifas/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw4",
+   "type": "fashion",
+   "category": "culture",
+   "source": "Vogue",
+   "emoji": "🎬",
+   "color": "#1e3a5f",
+   "headline": "Margot Robbie and Jacob Elordi will co-chair the 2027 Met Gala",
+   "caption": "Audra McDonald and Magic Johnson join them; the theme celebrates everyday clothes.",
+   "body": [
+    "The exhibition is called 'extraORDINARY: Fashion and the Poetics of the Everyday'.",
+    "It shows familiar garments and materials made extraordinary by designers.",
+    "Style lesson: a great basic, perfectly made, is its own kind of statement."
+   ],
+   "url": "https://www.vogue.com/article/2027-met-gala-co-chairs-announcement",
+   "linkLabel": "Vogue",
+   "published": "2026-12-08",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b173daa9f0f589bd3d4b8de/16:9/w_1280,c_limit/010_VETEMENTS_SS24-rt%20copy.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/2027-met-gala-co-chairs-announcement",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw5",
+   "type": "fashion",
+   "category": "culture",
+   "source": "Dazed",
+   "emoji": "🎬",
+   "color": "#4a1d3f",
+   "headline": "'Club Kid' celebrates New York's independent designers",
+   "caption": "Costume designer Emily Costantino filled the film with indie labels.",
+   "body": [
+    "She cried the first time she read the script.",
+    "She made it her mission to work on the film.",
+    "Style lesson: supporting small designers gives your wardrobe a unique edge."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71502/1/club-kid-pens-a-love-letter-to-new-york-s-independent-designers",
+   "linkLabel": "Dazed",
+   "published": "2026-12-10",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/131-172-2796-1864/azure/dazed-prod/1460/1/1461295.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71502/1/club-kid-pens-a-love-letter-to-new-york-s-independent-designers",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw6",
+   "type": "fashion",
+   "category": "brand",
+   "source": "WWD",
+   "emoji": "🏷️",
+   "color": "#3b2f1e",
+   "headline": "Singer Ryan Castro helps Agua Bendita expand into menswear",
+   "caption": "He is creative director of 'Felina', inspired by Medellín's street culture.",
+   "body": [
+    "The 46-piece swim and resortwear line blends Colombian artisan techniques with music.",
+    "Agua Bendita started as a women's swimwear brand.",
+    "How to wear it: bold printed swim shorts work best with a plain shirt."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-sportswear/latin-artist-ryan-castro-agua-bendita-menswear-1239491602/",
+   "linkLabel": "WWD",
+   "published": "2026-12-11",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Ryan-Castros-mens-swimwear-for-Agua-Bendita.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/latin-artist-ryan-castro-agua-bendita-menswear-1239491602/",
+    "preview": true
+   }
+  },
+  {
+   "day": "2026-12-22",
+   "id": "2026-12-22-fw7",
+   "type": "fashion",
+   "category": "watch",
+   "source": "Robb Report",
+   "emoji": "⌚",
+   "color": "#14532d",
+   "headline": "Blancpain unveils a $502,600 carrousel watch",
+   "caption": "It is the brand's most ambitious take on the carrousel yet.",
+   "body": [
+    "Blancpain revived the little-known mechanism nearly 20 years ago.",
+    "The carrousel is a rival to the better-known tourbillon.",
+    "Style lesson: you don't need a grail; appreciating the craft is free."
+   ],
+   "url": "https://robbreport.com/style/watch-collector/blancpain-carrousel-incline-1238899321/",
+   "linkLabel": "Robb Report",
+   "published": "2026-12-09",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/blancpain-carrousel-incline.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/watch-collector/blancpain-carrousel-incline-1238899321/",
+    "preview": true
    }
   }
  ]
