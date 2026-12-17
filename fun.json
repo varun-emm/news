@@ -1,237 +1,259 @@
 {
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T03:49:05+05:30",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T03:49:27+05:30",
  "items": [
   {
-   "id": "2026-12-15-fw1",
-   "type": "fashion",
-   "source": "GQ UK",
-   "emoji": "🧥",
-   "color": "#1e3a8a",
-   "headline": "GQ's five coats to wear this winter",
-   "caption": "A good winter coat can get you through the year-end slog.",
-   "body": [
-    "The picks come from autumn/winter '26 runway coat trends.",
-    "There are options for every type, from preppy to bolder.",
-    "How to wear it: choose one coat that is warm, versatile and has a bit of bite."
-   ],
-   "url": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
-   "linkLabel": "GQ UK",
-   "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b0566d442ffaa696a27182e/16:9/w_1280,c_limit/coats%20(1).jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
-    "preview": true,
-    "bg": "#e99c92"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-15-fw2",
+   "id": "2026-12-18-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "🧥",
-   "color": "#44403c",
-   "headline": "The season's most elegant coat belongs to a fictional pickpocket",
-   "caption": "The costume designer of 'The Only Living Pickpocket in New York' sandpapered a Zegna coat.",
+   "emoji": "🧣",
+   "color": "#203f50",
+   "headline": "Jason Momoa carries an oversized workwear tote",
+   "caption": "The actor takes the oversized bag trend in a rugged direction.",
    "body": [
-    "The custom wool-cashmere coat was made for star John Turturro.",
-    "Cailey Breneman wore it down so it looked lived-in.",
-    "Style lesson: well-worn clothes can look even better than new."
+    "Momoa showed off a huge Realtree camouflage tote shaped like a luxury handbag.",
+    "Its unofficial workwear look mixes utility with a high-fashion silhouette.",
+    "Style lesson: Carry one unusual bag with a simple outfit."
    ],
-   "url": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
+   "url": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b119943ecf6dff0d4a30991/16:9/w_1280,c_limit/The-Only-Living-Pickpocket-in-New-York-Lede.jpg",
+    "url": "https://media.gq.com/photos/6b24369e0e7bba65817161bb/16:9/w_1280,c_limit/2309670502",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
+    "creditUrl": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
     "preview": true,
-    "bg": "#36261b"
+    "bg": "#060707"
    },
    "embed": false
   },
   {
-   "id": "2026-12-15-fw3",
+   "id": "2026-12-18-fw2",
    "type": "fashion",
-   "source": "Esquire UK",
-   "emoji": "🎤",
-   "color": "#6b21a8",
-   "headline": "Richard Gadd on life after 'Baby Reindeer'",
-   "caption": "He wore Dunhill to his first Fashion Awards.",
+   "source": "GQ",
+   "emoji": "🪡",
+   "color": "#3f3655",
+   "headline": "St. John makes its menswear debut",
+   "caption": "Humberto Leon brings new customers to the American knitwear label.",
    "body": [
-    "Gadd's red-carpet ritual: 'hold my breath and hope'.",
-    "He has attended shows like Loewe since the series came out.",
-    "Style lesson: classic British tailoring is a safe first red-carpet bet."
+    "St. John has announced its first collection designed for all genders in 64 years.",
+    "Opening Ceremony co-founder Humberto Leon is behind the new direction.",
+    "Style lesson: Try a structured knit with straight trousers."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
-   "linkLabel": "Esquire UK",
+   "url": "https://www.gq.com/story/st-john-unisex-menswear-humberto-leon-interview-exclusive",
+   "linkLabel": "GQ",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/8e8a062b-6936-4a4e-9a81-041efeb36a57.jpg?crop=1.00xw:0.334xh;0,0.0620xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
+    "url": "https://media.gq.com/photos/6b23ebc3aff4166d95642add/16:9/w_1280,c_limit/stjohn06.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/st-john-unisex-menswear-humberto-leon-interview-exclusive",
     "preview": true,
-    "bg": "#979795"
+    "bg": "#a8784b"
    },
    "embed": false
   },
   {
-   "id": "2026-12-15-fw4",
+   "id": "2026-12-18-fw3",
    "type": "fashion",
-   "source": "Esquire UK",
-   "emoji": "🍸",
-   "color": "#1e293b",
-   "headline": "How to dress like James Bond on a budget",
-   "caption": "Esquire picks affordable pieces inspired by Connery, Brosnan and Craig.",
+   "source": "Esquire",
+   "emoji": "🧥",
+   "color": "#344d38",
+   "headline": "The balmacaan is a winter tailoring classic",
+   "caption": "Raglan sleeves and relaxed tailoring make this overcoat versatile.",
    "body": [
-    "The guide includes a Boss suit and an M&S shirt.",
-    "It comes as Robert Pattinson is confirmed as the next Bond.",
-    "Style lesson: fit matters more than price."
+    "Esquire highlights long wool coats with roomy cuts and raglan sleeves.",
+    "A dark herringbone version illustrates the classic shape.",
+    "Style lesson: Wear it over a shirt, knit or suit."
    ],
-   "url": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
-   "linkLabel": "Esquire UK",
+   "url": "https://www.esquire.com/style/mens-fashion/a74722129/best-balmacaan-coats/",
+   "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/df1e5e78-13b4-4b5d-83f9-a018a20eafe2.jpg?crop=0.5307251531317921xw:1xh;center,top&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/30ba3462-1ba6-4a08-9fab-d8f02fd86cfc.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74722129/best-balmacaan-coats/",
     "preview": true,
-    "bg": "#b45241"
+    "bg": "#eae9e4"
    },
    "embed": false
   },
   {
-   "id": "2026-12-15-fw5",
+   "id": "2026-12-18-fw4",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🧥",
+   "color": "#573b45",
+   "headline": "How the MA-1 became a menswear staple",
+   "caption": "A military jacket has become a uniform of many subcultures.",
+   "body": [
+    "The nylon bomber has a cropped shape and ribbed cuffs and collar.",
+    "Punks, skaters and hip-hop fans all adopted the silhouette.",
+    "Style lesson: Balance its short hem with straight-leg trousers."
+   ],
+   "url": "https://www.esquire.com/style/mens-fashion/a74076272/ma-1-bomber-jacket-history-how-to-wear/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/c8859734-684a-4094-bb85-b57e3e84318a.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74076272/ma-1-bomber-jacket-history-how-to-wear/",
+    "preview": true,
+    "bg": "#191918"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-18-fw5",
+   "type": "fashion",
+   "source": "Hypebeast",
+   "emoji": "🪡",
+   "color": "#5b431f",
+   "headline": "Dior turns Norwegian Wood into wearable design",
+   "caption": "Jonathan Anderson continues his literary collection with Murakami.",
+   "body": [
+    "Dior uses the book cover of Haruki Murakami’s novel in its latest capsule.",
+    "The motif appears on bags, small leather accessories and clothing.",
+    "Style lesson: Let a printed accessory be the focus of a plain look."
+   ],
+   "url": "https://hypebeast.com/2026/12/dior-haruki-murakami-norwegian-wood-book-tote-leather-goods-apparel-release-info",
+   "linkLabel": "Hypebeast",
+   "image": {
+    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Ftw-Dior-Haruki-Murakami-Norwegian-Wood-Book-Tote-leather-goods-apparel-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+    "credit": "Hypebeast",
+    "creditUrl": "https://hypebeast.com/2026/12/dior-haruki-murakami-norwegian-wood-book-tote-leather-goods-apparel-release-info",
+    "preview": true,
+    "bg": "#ffffff"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-18-fw6",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🖤",
-   "color": "#27272a",
-   "headline": "Virginia Burlina is Alexander McQueen's new creative director",
-   "caption": "The Italian designer replaces Seán McGirr and started on December 2.",
+   "emoji": "🎨",
+   "color": "#274454",
+   "headline": "The year in inventive street style",
+   "caption": "Concerts and fashion weeks gave fans new space to dress expressively.",
    "body": [
-    "Her debut show will be during London Fashion Week, says owner Kering.",
-    "Rumoured names had included John Galliano.",
-    "Style lesson: new designers can bring a house back to life."
+    "Dazed reviews memorable street looks from 2026.",
+    "Some musicians encouraged audiences to dress to a specific theme.",
+    "Style lesson: Choose a coherent colour palette before building an event outfit."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
+   "url": "https://www.dazeddigital.com/fashion/article/71555/1/in-pictures-the-most-memorable-and-best-street-style-2026",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1175/449-172-1175-783/azure/dazed-prod/1070/9/1079046.jpg",
+    "url": "https://images-prod.dazeddigital.com/1200/0-195-2400-1600/azure/dazed-prod/1450/1/1451094.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71555/1/in-pictures-the-most-memorable-and-best-street-style-2026",
     "preview": true,
-    "bg": "#131119"
+    "bg": "#030b07"
    },
    "embed": true
   },
   {
-   "id": "2026-12-15-fw6",
+   "id": "2026-12-18-fw7",
    "type": "fashion",
-   "source": "WWD",
-   "emoji": "🔧",
-   "color": "#065f46",
-   "headline": "Ex-Eddie Bauer CEO launches repairable outdoor brand Maveral",
-   "caption": "Damien Huang's down jackets are built to be repaired, not replaced.",
+   "source": "Hodinkee",
+   "emoji": "⌚",
+   "color": "#3b395e",
+   "headline": "Ferdinand Berthoud introduces a classically styled chronometer",
+   "caption": "A modern maker revisits a traditional visual language.",
    "body": [
-    "He was CEO of Eddie Bauer and president of Cotopaxi.",
-    "His motto: design 'for the passage of time, not a moment in time'.",
-    "Style lesson: buy outerwear you can fix and keep for years."
+    "Hodinkee examines the Mesure du Temps 1787 Chronomètre FB 2TV.1.",
+    "The new model combines a classical appearance with modern watchmaking techniques.",
+    "Style lesson: Pair a refined dial with a clean shirt cuff."
    ],
-   "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
-   "linkLabel": "WWD",
+   "url": "https://www.hodinkee.com/articles/ferdinand-berthoud-mesure-du-temps-1787-chronometre",
+   "linkLabel": "Hodinkee",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/A-look-from-Maveral.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
+    "url": "https://hodinkee.imgix.net/uploads/articles/7b3e6ee0-93af-4855-802b-becdfc9aeb59/20261104_FerdinandBerthoudTour_208.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "credit": "Hodinkee",
+    "creditUrl": "https://www.hodinkee.com/articles/ferdinand-berthoud-mesure-du-temps-1787-chronometre",
     "preview": true,
-    "bg": "#e9e6e9"
+    "bg": "#7a5635"
    },
    "embed": false
   },
   {
-   "id": "2026-12-15-fw7",
-   "type": "fashion",
-   "source": "Harper's BAZAAR",
-   "emoji": "🌟",
-   "color": "#7e22ce",
-   "headline": "The best-dressed stars at the Gotham Awards",
-   "caption": "The indie-film awards kick off the season, with Ayo Edebiri in Chanel.",
-   "body": [
-    "Monica Barbaro and Sarah Pidgeon wore Colleen Allen, the CFDA's emerging designer of the year.",
-    "Barbaro's look had a black tank and a deep purple skirt.",
-    "Style lesson: new designers often give the freshest red-carpet looks."
-   ],
-   "url": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
-   "linkLabel": "Harper's BAZAAR",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/d2795062-f032-4849-a664-1190d4df9816.jpg?crop=0.968xw:0.861xh;0.012xw,0.03xh&resize=1200:*",
-    "credit": "Harper's BAZAAR",
-    "creditUrl": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
-    "preview": true,
-    "bg": "#172704"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-15-f1",
+   "id": "2026-12-18-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "❄️",
-   "color": "#0c4a6e",
-   "headline": "An off-duty plow driver leads an ambulance with a newborn through a blizzard",
-   "caption": "Deloy Kunz cleared about 50 miles of snowy Idaho road ahead of the ambulance.",
+   "emoji": "🐆",
+   "headline": "Brazil connects a huge jaguar habitat",
+   "caption": "A missing link connects millions of acres of habitat.",
    "body": [
-    "Mother and baby are home and doing well.",
-    "He says he would do it again."
+    "A 110,000-acre refuge in Brazil connects previously fragmented jaguar habitat.",
+    "The resulting corridor spans about 8.6 million acres and is estimated to support around 1,000 jaguars."
    ],
-   "url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
-   "linkLabel": "GNN",
+   "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+   "linkLabel": "Good News Network",
+   "color": "#22583a",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/snowplow_driver_tight_16x9_12_11_26.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+    "creditUrl": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-15-f2",
+   "id": "2026-12-18-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🌺",
-   "color": "#14532d",
-   "headline": "Hawaiian land once meant for a resort becomes a permanent preserve",
-   "caption": "Pierre and Pam Omidyar gave 122 acres in Hanalei, Kauaʻi, to the Hawaiʻi Land Trust.",
+   "emoji": "🎉",
+   "headline": "Philadelphia woman celebrates 105 with a prom",
+   "caption": "Lucy Taylor enjoyed a winter-themed birthday celebration.",
    "body": [
-    "It includes a historic fishpond with a sea wall dating back to around 1390.",
-    "Public access to the shoreline stays open."
+    "Staff at a Philadelphia nursing home organised a winter-themed prom to celebrate Lucy Taylor’s 105th birthday.",
+    "The celebration included dinner, a live DJ and a tiara."
    ],
-   "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
-   "linkLabel": "GNN",
+   "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+   "linkLabel": "Good News Network",
+   "color": "#68395c",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-22.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+    "creditUrl": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-15-f3",
+   "id": "2026-12-18-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🦉",
-   "color": "#7c2d12",
-   "headline": "A squirrel ambushing an owl wins the Comedy Wildlife Photo Awards",
-   "caption": "Kevin Lohman's shot shows a squirrel knocking a young owl off its perch.",
+   "emoji": "🐾",
+   "headline": "US Congress passes pet donation legislation",
+   "caption": "A new bill aims to help shelters receive more supplies.",
    "body": [
-    "The contest had more than 10,000 entries from 112 countries.",
-    "It raises money for the charity Born Free."
+    "Congress passed legislation intended to encourage donations of pet supplies that might otherwise be discarded.",
+    "It offers protections for good-faith donors, but not for gross negligence, and awaits the president’s signature."
    ],
-   "url": "https://www.goodnewsnetwork.org/244772-2/",
-   "linkLabel": "GNN",
+   "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+   "linkLabel": "Good News Network",
+   "color": "#4a4269",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/20261009_HWA_071-Andy-Manis_Original-file-2.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/244772-2/",
+    "creditUrl": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+    "preview": true
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-18-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎨",
+   "headline": "Bolivia’s extraordinary church murals reopen",
+   "caption": "A historic Andean church welcomes visitors after restoration.",
+   "body": [
+    "The church in Curahuara de Carangas has reopened after conservation work on its seventeenth-century murals.",
+    "The seven-month restoration also repaired the roof to protect the paintings."
+   ],
+   "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+   "linkLabel": "Good News Network",
+   "color": "#704631",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Curahuara-de-Carangas-church-by-U.S.-Embassy-and-Jose-Ignacio-Camacho-CC-BY-SA-3.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
     "preview": true
    },
    "embed": true

@@ -1,158 +1,111 @@
 {
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T03:49:05+05:30",
- "stories": [
-  {
-   "id": "2026-12-15-x1",
-   "section": "world",
-   "source": "NPR",
-   "kicker": "Brazil",
-   "emoji": "🌳",
-   "stat": "",
-   "statLabel": "",
-   "headline": "Chief Raoni, global voice for the Amazon, dies at about 94",
-   "body": [
-    "The Kayapó leader spent decades fighting to protect the rainforest and Indigenous rights."
-   ],
-   "joke": "",
-   "vc": "His death comes as pressure on the Amazon keeps growing.",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-   "linkLabel": "NPR",
-   "color": "#166534",
-   "font": "serious"
-  },
-  {
-   "id": "2026-12-15-x2",
-   "section": "world",
-   "source": "Al Jazeera",
-   "kicker": "UK",
-   "emoji": "👮",
-   "stat": "",
-   "statLabel": "",
-   "headline": "Two senior Met Police officers arrested in a corruption probe",
-   "body": [
-    "UK media say one works in the force's anti-corruption unit."
-   ],
-   "joke": "",
-   "vc": "Trust in policing remains a political issue in London.",
-   "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe",
-   "linkLabel": "Al Jazeera",
-   "color": "#57534e",
-   "font": "serious"
-  },
-  {
-   "id": "2026-12-15-x3",
-   "section": "india",
-   "source": "Inc42",
-   "kicker": "Myntra",
-   "emoji": "⚖️",
-   "stat": "",
-   "statLabel": "",
-   "headline": "ED alleges FDI breaches by Tiger Global and Accel in Myntra case",
-   "body": [
-    "Myntra could reportedly face a penalty of up to $535M over rules broken between 2010 and 2015."
-   ],
-   "joke": "",
-   "vc": "Old foreign-investment cases still hang over Indian e-commerce.",
-   "url": "https://inc42.com/buzz/ed-alleges-fdi-violations-by-tiger-global-accel-in-myntra-case/",
-   "linkLabel": "Inc42",
-   "color": "#9a3412",
-   "font": "finance"
-  },
-  {
-   "id": "2026-12-15-x4",
-   "section": "india",
-   "source": "Inc42",
-   "kicker": "Banking",
-   "emoji": "🏦",
-   "stat": "",
-   "statLabel": "",
-   "headline": "Kotak Bank restores UPI and apps after suspicious cloud activity",
-   "body": [
-    "It says it found no customer data compromise or financial loss so far."
-   ],
-   "joke": "Turned it off and on again. Worked.",
-   "vc": "Cloud security is now a core risk for banks.",
-   "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
-   "linkLabel": "Inc42",
-   "color": "#1d4ed8",
-   "font": "tech"
-  },
-  {
-   "id": "2026-12-15-x5",
-   "section": "ai",
-   "source": "TechCrunch",
-   "kicker": "Security",
-   "emoji": "🛡️",
-   "stat": "",
-   "statLabel": "",
-   "headline": "AI-powered hacks hit dozens of US government websites",
-   "body": [
-    "Hackers used a new flaw in Microsoft web servers; at least 80 systems were targeted with an AI hacking tool."
-   ],
-   "joke": "",
-   "vc": "AI tools let attackers exploit new bugs within hours.",
-   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-   "linkLabel": "TechCrunch",
-   "color": "#4c1d95",
-   "font": "tech"
-  },
-  {
-   "id": "2026-12-15-x6",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "DeepSeek",
-   "emoji": "🐋",
-   "stat": "",
-   "statLabel": "",
-   "headline": "DeepSeek's open model update calls several tools at once",
-   "body": [
-    "V4.1-Flash-1214 is released under the MIT licence and aims to finish agent tasks much faster."
-   ],
-   "joke": "",
-   "vc": "Open models keep closing the gap at low cost.",
-   "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-   "linkLabel": "The Decoder",
-   "color": "#0e7490",
-   "font": "tech"
-  },
-  {
-   "id": "2026-12-15-x7",
-   "section": "ai",
-   "source": "The Decoder",
-   "kicker": "South Korea",
-   "emoji": "🇰🇷",
-   "stat": "",
-   "statLabel": "",
-   "headline": "South Korea launches a free government-backed AI assistant",
-   "body": [
-    "'AI for All' runs only on homegrown models, with SK Telecom, KT and Kakao."
-   ],
-   "joke": "",
-   "vc": "Countries want their own AI, not just US imports.",
-   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "linkLabel": "The Decoder",
-   "color": "#be123c",
-   "font": "tech"
-  },
-  {
-   "id": "2026-12-15-x8",
-   "section": "ai",
-   "source": "TechCrunch",
-   "kicker": "Chips",
-   "emoji": "💎",
-   "stat": "",
-   "statLabel": "",
-   "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamond",
-   "body": [
-    "Diamond moves heat about five times better than copper."
-   ],
-   "joke": "Diamonds are a chip's best friend.",
-   "vc": "Cooling is one of AI's costliest bottlenecks.",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "linkLabel": "TechCrunch",
-   "color": "#0369a1",
-   "font": "tech"
-  }
- ]
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:49:27+05:30",
+  "stories": [
+    {
+      "id": "2026-12-18-x1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "United States",
+      "emoji": "🚗",
+      "stat": "405–7",
+      "statLabel": "House vote",
+      "headline": "US House backs Chinese vehicle restrictions",
+      "body": [
+        "The US House passed a bill barring Chinese cars until 2042 by a vote of 405 to 7.",
+        "The proposal includes restrictions on heavy trucks and buses by 2032.",
+        "It has been sent to the president and is not yet signed into law."
+      ],
+      "joke": "",
+      "vc": "Vehicle trade rules could reshape supply chains and competition.",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+      "linkLabel": "Al Jazeera",
+      "color": "#5e2323",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-18-x2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Consumer startups",
+      "emoji": "👔",
+      "stat": "$9M",
+      "statLabel": "reported seed round",
+      "headline": "Drip Club reportedly raises seed funding",
+      "body": [
+        "Menswear startup Drip Club has reportedly raised $9 million in seed funding.",
+        "Sources cited by Inc42 put the valuation at $30 million.",
+        "The company has not confirmed those figures in the report."
+      ],
+      "joke": "A little drip, a lot of capital.",
+      "vc": "The reported funding highlights investor interest in consumer fashion brands.",
+      "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+      "linkLabel": "Inc42",
+      "color": "#23345e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-18-x3",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Business",
+      "emoji": "💼",
+      "stat": "100+",
+      "statLabel": "corporate clients",
+      "headline": "Barclays agrees to buy Investec’s UK equities franchise",
+      "body": [
+        "Barclays agreed to acquire Investec’s UK corporate broking and equities business.",
+        "The transaction would add more than 100 corporate clients, with financial terms undisclosed.",
+        "Investec’s other banking operations are excluded."
+      ],
+      "joke": "",
+      "vc": "The takeover expands Barclays’ domestic investment banking reach.",
+      "url": "https://www.reuters.com/legal/transactional/barclays-bulks-up-uk-investment-bank-with-investec-broking-deal-2026-12-17/",
+      "linkLabel": "Reuters",
+      "color": "#3e4163",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-18-x4",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Business",
+      "emoji": "💼",
+      "stat": "$52.6B",
+      "statLabel": "listed-company deals",
+      "headline": "Japan and Australia drive Asian private equity recovery",
+      "body": [
+        "Private equity investors are driving a recovery in Asian deals by targeting listed companies in Japan and Australia.",
+        "LSEG data puts Asian listed-company PE deal value at $52.6 billion by December 15.",
+        "That represents a 20% increase from 2025."
+      ],
+      "joke": "",
+      "vc": "Taking listed firms private is a significant source of buyout activity.",
+      "url": "https://www.reuters.com/world/asia-pacific/japan-australia-drive-asia-pe-revival-with-surge-take-private-deals-2026-12-16/",
+      "linkLabel": "Reuters",
+      "color": "#315840",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-18-x5",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Business",
+      "emoji": "💼",
+      "stat": "$106.7B",
+      "statLabel": "2026 regional IPO proceeds",
+      "headline": "Asian IPO advisers expect greater diversification in 2027",
+      "body": [
+        "Bankers expect healthcare, consumer and traditional firms to gain attention in Asia’s 2027 IPO market.",
+        "Asia-Pacific IPOs raised $106.7 billion in the first eleven months of 2026.",
+        "The data show a 28% increase from a year earlier."
+      ],
+      "joke": "",
+      "vc": "Investors could become more selective about AI listings and focus on sustainable earnings.",
+      "url": "https://www.reuters.com/business/finance/ai-reality-check-shifts-asia-2027-ipo-spotlight-safer-bets-2026-12-15/",
+      "linkLabel": "Reuters",
+      "color": "#69432c",
+      "font": "finance"
+    }
+  ]
 }

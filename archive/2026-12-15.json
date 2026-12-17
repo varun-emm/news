@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T03:49:05+05:30",
+ "stories": [
+  {
+   "id": "2026-12-15-h1",
+   "section": "health",
+   "source": "AIR News",
+   "kicker": "Tamil Nadu",
+   "emoji": "🏥",
+   "stat": "500",
+   "statLabel": "beds planned",
+   "headline": "Apollo buys land in Coimbatore for a 500-bed hospital",
+   "body": [
+    "Apollo Hospitals bought 3.25 acres on Coimbatore's Tiruchy Road from Elgi Rubber for ₹172.25 crore, all in cash, on December 14.",
+    "It plans a multi-specialty hospital for complex, high-end care.",
+    "It will serve patients across western Tamil Nadu and nearby regions."
+   ],
+   "joke": "₹53 crore an acre: Coimbatore real estate is in great health.",
+   "vc": "Big chains are racing into fast-growing Tier-2 cities for complex care.",
+   "url": "https://www.airnews.in/articles/2759085669-apollo-hospitals-buys-3-25-acre-coimbatore-site-for-172-25-crore-plans-500-bed-hospital",
+   "linkLabel": "AIR News",
+   "color": "#0369a1",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-15-h2",
+   "section": "health",
+   "source": "ETV Bharat",
+   "kicker": "Uttar Pradesh",
+   "emoji": "🩺",
+   "stat": "100",
+   "statLabel": "beds",
+   "headline": "Kanpur's new 100-bed government hospital starts seeing patients",
+   "body": [
+    "The ₹45 crore hospital at Naubasta's Maurang Mandi had stood ready for about two years.",
+    "It opened with outpatient care only; 50–60 patients came on day one.",
+    "X-ray, ECG and pathology tests will take more time to start."
+   ],
+   "joke": "Two years ready, finally open. Better late than never.",
+   "vc": "South Kanpur families no longer have to travel to Hallet or Ursula for basic care.",
+   "url": "https://www.etvbharat.com/hi/state/kanpur-100-bed-hospital-stars-operating-in-kanpur-south-ups26121406715",
+   "linkLabel": "ETV Bharat",
+   "color": "#115e59",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-15-h3",
+   "section": "health",
+   "source": "UNI",
+   "kicker": "Bihar",
+   "emoji": "🎗️",
+   "stat": "PMCH",
+   "statLabel": "to be apex cancer centre",
+   "headline": "Bihar plans cancer centres in its medical colleges",
+   "body": [
+    "Health Minister Nishant Kumar said super-speciality blocks of medical colleges will become cancer centres.",
+    "Patna Medical College and Hospital will be the top cancer centre, with others upgraded in phases.",
+    "The focus is diagnosis, chemotherapy, radiotherapy and cancer surgery."
+   ],
+   "joke": "",
+   "vc": "Cancer care closer to home cuts long trips to Delhi or Mumbai.",
+   "url": "https://www.uniindia.com/east-india/health-bihar-cancer-centres/277000",
+   "linkLabel": "UNI",
+   "color": "#1e3a8a",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-15-h4",
+   "section": "health",
+   "source": "Medical Dialogues",
+   "kicker": "Assam",
+   "emoji": "🌿",
+   "stat": "50",
+   "statLabel": "beds",
+   "headline": "Assam announces a 50-bed Ayurvedic hospital in Goalpara",
+   "body": [
+    "Chief Minister Himanta Biswa Sarma announced it under the 'Healthy Assam' plan.",
+    "No cost, start date or timeline has been given yet.",
+    "The Centre has released ₹121.75 crore for AYUSH hospitals and clinics in Assam."
+   ],
+   "joke": "Details to follow. Possibly in the next life.",
+   "vc": "More state money is flowing into traditional-medicine hospitals.",
+   "url": "https://medicaldialogues.in/ayush/ayurveda/news/cm-himanta-biswa-sarma-announces-50-bed-ayurvedic-hospital-in-goalpara-185266",
+   "linkLabel": "Medical Dialogues",
+   "color": "#14532d",
+   "font": "news"
+  },
+  {
+   "id": "2026-12-15-m1",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "ClickHouse",
+   "emoji": "🗄️",
+   "stat": "$15B → $25B",
+   "statLabel": "valuation in a year",
+   "headline": "ClickHouse raises $500M at a $25 billion valuation",
+   "body": [
+    "The database startup for AI agents raised a $500M Series E led by Goldman Sachs Alternatives.",
+    "It was worth $15B in January and now has more than 5,000 customers.",
+    "It recently bought Langfuse, a tool for tracking AI apps. (TechCrunch's report, standing in for Unhedged, which had no new episode.)"
+   ],
+   "joke": "Even databases are getting rich off AI now.",
+   "vc": "Investors are betting the plumbing behind AI agents will be a huge market.",
+   "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+   "linkLabel": "TechCrunch",
+   "color": "#065f46",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-15-m2",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Perplexity",
+   "emoji": "🔎",
+   "stat": "$35B",
+   "statLabel": "valuation",
+   "headline": "Perplexity raises at a $35 billion valuation, backed by Nvidia",
+   "body": [
+    "CEO Aravind Srinivas announced the round on LinkedIn but didn't give its size.",
+    "Perplexity was valued at $20B in September 2025.",
+    "Enterprise is now 48% of revenue, and 74% of its tokens go to agent tasks. (TechCrunch's report, standing in for Axios.)"
+   ],
+   "joke": "Search engine finds the one thing it really wanted: money.",
+   "vc": "The pivot to business customers is where AI money is flowing.",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "linkLabel": "TechCrunch",
+   "color": "#b91c1c",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-m3",
+   "section": "money",
+   "source": "TechCrunch",
+   "kicker": "Nuclear",
+   "emoji": "⚛️",
+   "stat": "$935M",
+   "statLabel": "raised in under 5 months",
+   "headline": "Antares Nuclear raises $465M to build mini reactors",
+   "body": [
+    "The Series D, led by Paradigm, values the fission startup at $4 billion.",
+    "Its small reactors will make 100 kW to 1 MW; 1 MW is enough for about 750 homes.",
+    "The first commercial reactor should go to a US military base in 2028. (TechCrunch's report, standing in for StrictlyVC.)"
+   ],
+   "joke": "Small reactors, very big cheques.",
+   "vc": "AI's power hunger is reviving investor interest in nuclear.",
+   "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+   "linkLabel": "TechCrunch",
+   "color": "#6d28d9",
+   "font": "finance",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Idaho_National_Lab_CAES.jpg/1280px-Idaho_National_Lab_CAES.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Whharris917 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Idaho_National_Lab_CAES.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-15-m4",
+   "section": "money",
+   "source": "Stratechery",
+   "kicker": "AI computers",
+   "emoji": "🛠️",
+   "stat": "231 lb",
+   "statLabel": "his new 'computer'",
+   "headline": "Stratechery: the new paradigm is one AI and many devices",
+   "body": [
+    "Ben Thompson turned his workbench into a computer for his AI agent, built on a Raspberry Pi 5.",
+    "A camera is the agent's eyes, a mic is how he talks to it, and foot pedals take photos or move to the next step.",
+    "His argument: the old model was one device with many apps; the new one is one AI across many devices."
+   ],
+   "joke": "Finally, a computer you operate with your feet.",
+   "vc": "If AI lives across many devices, the value moves from phones to the agent.",
+   "url": "https://stratechery.com/2026/ai-computers/",
+   "linkLabel": "Stratechery",
+   "color": "#15803d",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-15-m5",
+   "section": "money",
+   "source": "Al Jazeera",
+   "kicker": "Oil",
+   "emoji": "🛢️",
+   "stat": "2.4M bpd",
+   "statLabel": "demand growth OPEC sees",
+   "headline": "OPEC says it can handle the Iran and Yemen wars",
+   "body": [
+    "OPEC chief Haitham Al Ghais rejected the IEA's forecast of an oil surplus in 2027.",
+    "The IEA now sees a 2.5M barrels-a-day surplus next year, down from 3.8M.",
+    "OPEC expects demand to grow by about 2.4M barrels a day. (Al Jazeera's report, standing in for the Economist.)"
+   ],
+   "joke": "Two forecasters, one barrel, zero agreement.",
+   "vc": "The surplus-or-shortage question decides where fuel prices go next year.",
+   "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais",
+   "linkLabel": "Al Jazeera",
+   "color": "#a16207",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-15-w1",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "China",
+   "emoji": "🏚️",
+   "stat": "61+",
+   "statLabel": "killed",
+   "headline": "Earthquake in China's Gansu kills at least 61",
+   "body": [
+    "A magnitude 5.8 quake hit Huining County early on Monday, at a shallow depth of 10 km.",
+    "More than 6,300 houses were damaged or destroyed.",
+    "Rescuers searched the rubble in sub-zero temperatures."
+   ],
+   "joke": "",
+   "vc": "Rebuilding rural homes will be costly in one of China's poorer provinces.",
+   "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+   "linkLabel": "Al Jazeera",
+   "color": "#7f1d1d",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-15-w2",
+   "section": "world",
+   "source": "NPR",
+   "kicker": "Israel",
+   "emoji": "🔎",
+   "stat": "3",
+   "statLabel": "years after the attack",
+   "headline": "Israel's new government orders an inquiry into October 7",
+   "body": [
+    "New PM Gadi Eisenkot's government approved an independent state commission of inquiry.",
+    "It will look at the failures before the Hamas-led attack of October 7, 2023.",
+    "Netanyahu had refused to set one up for years."
+   ],
+   "joke": "",
+   "vc": "An inquiry could reshape Israel's military and intelligence leadership.",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "linkLabel": "NPR",
+   "color": "#334155",
+   "font": "serious"
+  },
+  {
+   "id": "2026-12-15-w3",
+   "section": "world",
+   "source": "Al Jazeera",
+   "kicker": "Russia",
+   "emoji": "🕊️",
+   "stat": "3",
+   "statLabel": "holiday pauses",
+   "headline": "Russia adds a Christmas pause in its attacks on Ukraine",
+   "body": [
+    "Russia says it will pause attacks from December 24 to 26, after a request from Trump.",
+    "That adds to pauses already set for New Year and Orthodox Christmas.",
+    "Talks on a full ceasefire are still stuck."
+   ],
+   "joke": "",
+   "vc": "Short pauses fall far short of the ceasefire markets and Europe want.",
+   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+   "linkLabel": "Al Jazeera",
+   "color": "#1e40af",
+   "font": "serious",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vista_general_del_Kremlin%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_18-19_HDR.jpg/1280px-Vista_general_del_Kremlin%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_18-19_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diego Delso / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-15-i1",
+   "section": "india",
+   "source": "Al Jazeera",
+   "kicker": "Trade",
+   "emoji": "🤝",
+   "stat": "$500B",
+   "statLabel": "Indian purchases over 5 years",
+   "headline": "India and the US sign a trade deal at the G20",
+   "body": [
+    "India will buy $500bn of US goods over five years, including energy, aircraft and GPUs, Reuters reported.",
+    "Indian toys and leather get a lower-tariff route into the US.",
+    "Indian diamonds and jewellery get preferential access."
+   ],
+   "joke": "Shopping list: planes, chips and a lot of oil.",
+   "vc": "Lower US tariffs help India's job-heavy export sectors.",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+   "linkLabel": "Al Jazeera",
+   "color": "#9f1239",
+   "font": "news",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_%2855707216097%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lula Oficial / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_(55707216097).jpg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-15-i2",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "AI infra",
+   "emoji": "🖥️",
+   "stat": "14%",
+   "statLabel": "Nvidia's stake",
+   "headline": "Nvidia buys a stake in L&T's AI computing arm",
+   "body": [
+    "Nvidia will take up to 14.04% of LTN Compute for ₹218.6 crore.",
+    "The L&T unit will use the money to build 'AI factory' infrastructure in India.",
+    "Its parent, Vyoma AI, is also putting in ₹1,238.5 crore."
+   ],
+   "joke": "Nvidia: selling the shovels and now buying the mine.",
+   "vc": "Nvidia's backing helps India build its own AI computing capacity.",
+   "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+   "linkLabel": "Inc42",
+   "color": "#7c2d12",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-i3",
+   "section": "india",
+   "source": "Inc42",
+   "kicker": "Travel",
+   "emoji": "✈️",
+   "stat": "₹1,408 cr",
+   "statLabel": "deal size",
+   "headline": "ixigo to buy control of rival Yatra",
+   "body": [
+    "ixigo will buy a 55.59% stake in Yatra Online (India) at ₹110 a share for about ₹959.55 crore.",
+    "It will also make an open offer for up to 26% more, costing up to ₹448.78 crore.",
+    "The all-cash deal still needs regulatory approval."
+   ],
+   "joke": "Two travel apps, one itinerary.",
+   "vc": "Consolidation could give India's online travel market a stronger No. 2 player.",
+   "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
+   "linkLabel": "Inc42",
+   "color": "#be185d",
+   "font": "finance"
+  },
+  {
+   "id": "2026-12-15-a1",
+   "section": "ai",
+   "source": "TechCrunch",
+   "kicker": "OpenAI",
+   "emoji": "🗣️",
+   "stat": "17×",
+   "statLabel": "faster than its old Voice",
+   "headline": "OpenAI's Skydive lets you run your computer by talking",
+   "body": [
+    "Skydive, in the ChatGPT desktop app, lets you control your computer by speaking to OpenAI's models.",
+    "OpenAI says it works 17 times faster than its existing Voice feature.",
+    "It runs on OpenAI's Astra model; a live demo had it write an email and draw a diagram."
+   ],
+   "joke": "Talking to your laptop is officially not weird anymore.",
+   "vc": "Fast voice control could make AI agents a daily habit for office work.",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "linkLabel": "TechCrunch",
+   "color": "#4338ca",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-a2",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "Google",
+   "emoji": "🤖",
+   "stat": "70+",
+   "statLabel": "languages for Live",
+   "headline": "Google launches Gemini agent, an assistant that acts on its own",
+   "body": [
+    "The Gemini agent keeps questions, plans and background tasks in one conversation.",
+    "It connects to Calendar, Gmail and Drive, and can place orders and call businesses for you.",
+    "It's rolling out in the US, Canada, Australia and South Korea; new Live features reach 70+ languages."
+   ],
+   "joke": "Your new assistant will call the dentist so you don't have to.",
+   "vc": "Big Tech is racing to own the always-on personal agent.",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "linkLabel": "The Decoder",
+   "color": "#0f766e",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-a3",
+   "section": "ai",
+   "source": "The Decoder",
+   "kicker": "3D",
+   "emoji": "🧊",
+   "stat": "8K",
+   "statLabel": "textures",
+   "headline": "ByteDance's Seed3D 3.0 makes 3D objects ready for robot tests",
+   "body": [
+    "It generates 3D objects with up to 4K geometry and 8K textures, at five levels of detail.",
+    "It splits objects into parts that can be edited separately.",
+    "AI agents can add mass, friction and joints, making models ready for robot simulations."
+   ],
+   "joke": "3D printing just got a very good imagination.",
+   "vc": "Cheap 3D assets speed up product design and robot training.",
+   "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "linkLabel": "The Decoder",
+   "color": "#b45309",
+   "font": "tech"
+  },
+  {
+   "id": "2026-12-15-r1",
+   "section": "f1",
+   "source": "Autosport",
+   "kicker": "Ferrari",
+   "emoji": "🐎",
+   "stat": "4",
+   "statLabel": "years in charge",
+   "headline": "Fred Vasseur resigns as Ferrari team principal",
+   "body": [
+    "Vasseur quit with immediate effect after four years in charge.",
+    "CEO Benedetto Vigna will run the team for now.",
+    "Ferrari won one race in 2023 and five in 2024 under him; Hamilton named him as a reason he joined."
+   ],
+   "joke": "Ferrari's hottest seat isn't in the car.",
+   "vc": "Leadership churn makes it harder for Ferrari to keep sponsors and stars happy.",
+   "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/",
+   "linkLabel": "Autosport",
+   "color": "#dc2626",
+   "font": "news"
+  }
+ ]
+}

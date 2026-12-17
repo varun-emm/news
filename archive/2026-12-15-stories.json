@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T03:49:05+05:30",
+ "circles": [
+  {
+   "id": "dynasty",
+   "title": "Dynasties",
+   "emoji": "👑",
+   "color": "#7a5a12",
+   "accent": "#f5c451",
+   "slides": [
+    {
+     "id": "d1",
+     "kind": "latest",
+     "label": "Kalyani",
+     "title": "Supreme Court proposes an arbitrator for the Kalyani family feud",
+     "body": [
+      "The fight is over family assets estimated at more than ₹1 lakh crore.",
+      "On 14 December the court suggested a former Chief Justice of India as sole arbitrator.",
+      "It also proposed a time limit and told the family to stop 'mud-slinging' in the media.",
+      "The next hearing is on 18 January 2027."
+     ],
+     "source": "Deccan Herald · 14 Dec",
+     "url": "https://www.deccanherald.com/india/supreme-court-suggests-former-cji-as-sole-arbitrator-to-settle-rs-1-lakh-crore-kalyani-family-dispute-4253545"
+    },
+    {
+     "id": "d2",
+     "kind": "latest",
+     "label": "TVS",
+     "title": "TVS heirs' feud deepens as father and son reject mediation",
+     "body": [
+      "Venu Srinivasan and son Sudarshan turned down the Madras High Court's mediation offer.",
+      "Mallika Srinivasan and daughter Lakshmi Venu were open to it.",
+      "The fight centres on the VS Trust, which holds stakes including TVS Holdings.",
+      "Their side argues the family HUF was dissolved in 2017; the next hearing is 16 December."
+     ],
+     "source": "The Week · 10 Dec",
+     "url": "https://theweek.in/news/biz-tech/2026/12/10/tvs-family-dispute-mediation-rejected.html"
+    },
+    {
+     "id": "d3",
+     "kind": "latest",
+     "label": "Ananya Birla",
+     "title": "Ananya Birla's Svatantra Microfin heads to the stock market",
+     "body": [
+      "The ₹2,115 crore IPO opens on 16 December at ₹104–110 a share.",
+      "It values the microfinance lender at about ₹10,200 crore.",
+      "The issue was cut from the ₹3,000 crore planned in August.",
+      "Ananya Birla, of the Aditya Birla family, is its chairperson."
+     ],
+     "source": "ETV Bharat · 12 Dec",
+     "url": "https://www.etvbharat.com/en/business/ananya-birla-led-svatantra-microfin-ipo-opens-on-december-16-what-investors-need-to-know-before-subscribing-enn26121203383"
+    },
+    {
+     "id": "d4",
+     "kind": "latest",
+     "label": "Samsung",
+     "title": "Samsung's heirs skip the family business, for now",
+     "body": [
+      "Lee Won-ju, daughter of Samsung chairman Lee Jae-yong, joined Google as a data scientist.",
+      "Her brother, Lee Jee-ho, a navy officer, will deploy with Korea's unit in the UAE.",
+      "At SK, Chey Min-jung left to co-found a US health startup.",
+      "Her sister Chey Yoon-jung is rising inside SK Group."
+     ],
+     "source": "The Korea Times · 13 Dec",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261213/chaebol-heirs-take-unconventional-career-paths"
+    },
+    {
+     "id": "d5",
+     "kind": "past",
+     "label": "Mahindra",
+     "title": "Mahindra & Mahindra began as Mahindra & Mohammed",
+     "body": [
+      "Brothers K.C. and J.C. Mahindra founded it with Malik Ghulam Muhammad on 2 October 1945.",
+      "It started as a steel trading firm.",
+      "After Partition, Ghulam Muhammad went to Pakistan and became its first finance minister.",
+      "In 1948 the firm became Mahindra & Mahindra, keeping the initials M&M."
+     ],
+     "source": "Wikipedia · Mahindra annual report",
+     "url": "https://en.wikipedia.org/wiki/Kailash_Chandra_Mahindra",
+     "era": "1945–48"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History & Art",
+   "emoji": "🏛️",
+   "color": "#5b2333",
+   "accent": "#ff9e7a",
+   "slides": [
+    {
+     "id": "h1",
+     "kind": "latest",
+     "label": "Sahure",
+     "title": "A pharaoh's real burial chamber found after 190 years",
+     "body": [
+      "Pharaoh Sahure ruled Egypt around 2458–2446 BC and built a pyramid at Abusir.",
+      "Since 1837, scholars had taken the wrong room for his burial chamber; it was an antechamber.",
+      "A University of Würzburg team found the real one under more than 16 feet of debris.",
+      "They found pieces of his basalt sarcophagus and a pit that held his organs."
+     ],
+     "source": "Archaeology Magazine · 14 Dec",
+     "url": "https://archaeology.org/news/2026/12/14/old-kingdom-pharaohs-tomb-explored-in-abusir/",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Procession_of_deities_at_the_mortuary_temple_of_Pharaoh_Sahure._From_the_Pyramid_Complex_of_Sahure%2C_Abusir._Neues_Museum.jpg/1280px-Procession_of_deities_at_the_mortuary_temple_of_Pharaoh_Sahure._From_the_Pyramid_Complex_of_Sahure%2C_Abusir._Neues_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Procession_of_deities_at_the_mortuary_temple_of_Pharaoh_Sahure._From_the_Pyramid_Complex_of_Sahure,_Abusir._Neues_Museum.jpg",
+      "license": "CC BY-SA 4.0"
+     },
+     "hue": "#699ed3"
+    },
+    {
+     "id": "h2",
+     "kind": "latest",
+     "label": "Great Wave",
+     "title": "Hokusai's Great Wave print sets a record at €2.7 million",
+     "body": [
+      "It sold at Hôtel Drouot in Paris on 11 December.",
+      "That is the highest price ever for a Japanese print at auction.",
+      "It went for 4.5 times its top estimate of €600,000.",
+      "The print dates to the 1830s, from Thirty-six Views of Mount Fuji."
+     ],
+     "source": "Arts & Voices · 13 Dec",
+     "url": "https://artsandvoices.com/articles/hokusais-the-great-wave-sold-for-2-7-million-at-hotel-drouot",
+     "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Katsushika Hokusai / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+      "license": "Public domain"
+     },
+     "hue": "#e3b55a"
+    },
+    {
+     "id": "h3",
+     "kind": "latest",
+     "label": "Iron armour",
+     "title": "China's oldest complete iron armour found near the Terracotta Army",
+     "body": [
+      "It came from a tomb in the First Emperor's burial complex.",
+      "The clay warriors wear leather-style armour, though they were made in China's Iron Age.",
+      "The find suggests the real army was more varied than the statues show.",
+      "The study was published in the journal Antiquity on 26 November."
+     ],
+     "source": "Live Science · 11 Dec",
+     "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb"
+    },
+    {
+     "id": "h4",
+     "kind": "past",
+     "label": "Senate House",
+     "title": "Madras's Senate House, a landmark of Indo-Saracenic style",
+     "body": [
+      "Robert Chisholm designed it for the University of Madras.",
+      "It was built between 1874 and 1879.",
+      "Inside are stained glass, frescoes, murals and painted panels.",
+      "It was restored and reopened in 2006 for the university's 150th year."
+     ],
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Senate_House_(University_of_Madras)",
+     "era": "1874–79"
+    },
+    {
+     "id": "h5",
+     "kind": "past",
+     "label": "Bharat Mata",
+     "title": "Abanindranath Tagore's Bharat Mata, painted in 1905",
+     "body": [
+      "It is one of the earliest pictures of Mother India as a political symbol.",
+      "It was first called Banga Mata, 'Mother Bengal', during the Swadeshi movement.",
+      "It launched the Bengal School, which looked to Indian traditions over British academic art.",
+      "The small painting is at the Victoria Memorial Hall in Kolkata."
+     ],
+     "source": "Smarthistory · Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Mata_(painting)",
+     "era": "1905",
+     "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bharat_Mata_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Abanindranath Tagore / Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_cropped.jpg",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ]
+  }
+ ]
+}

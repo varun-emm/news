@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T03:49:05+05:30",
+ "items": [
+  {
+   "id": "2026-12-15-fw1",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🧥",
+   "color": "#1e3a8a",
+   "headline": "GQ's five coats to wear this winter",
+   "caption": "A good winter coat can get you through the year-end slog.",
+   "body": [
+    "The picks come from autumn/winter '26 runway coat trends.",
+    "There are options for every type, from preppy to bolder.",
+    "How to wear it: choose one coat that is warm, versatile and has a bit of bite."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b0566d442ffaa696a27182e/16:9/w_1280,c_limit/coats%20(1).jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/coat-trends-2026",
+    "preview": true,
+    "bg": "#e99c92"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-fw2",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "🧥",
+   "color": "#44403c",
+   "headline": "The season's most elegant coat belongs to a fictional pickpocket",
+   "caption": "The costume designer of 'The Only Living Pickpocket in New York' sandpapered a Zegna coat.",
+   "body": [
+    "The custom wool-cashmere coat was made for star John Turturro.",
+    "Cailey Breneman wore it down so it looked lived-in.",
+    "Style lesson: well-worn clothes can look even better than new."
+   ],
+   "url": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b119943ecf6dff0d4a30991/16:9/w_1280,c_limit/The-Only-Living-Pickpocket-in-New-York-Lede.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/only-living-pickpocket-in-new-york-costumes-john-turturro-12-3-2026",
+    "preview": true,
+    "bg": "#36261b"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-fw3",
+   "type": "fashion",
+   "source": "Esquire UK",
+   "emoji": "🎤",
+   "color": "#6b21a8",
+   "headline": "Richard Gadd on life after 'Baby Reindeer'",
+   "caption": "He wore Dunhill to his first Fashion Awards.",
+   "body": [
+    "Gadd's red-carpet ritual: 'hold my breath and hope'.",
+    "He has attended shows like Loewe since the series came out.",
+    "Style lesson: classic British tailoring is a safe first red-carpet bet."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
+   "linkLabel": "Esquire UK",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/8e8a062b-6936-4a4e-9a81-041efeb36a57.jpg?crop=1.00xw:0.334xh;0,0.0620xh&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74589262/richard-gadd-fashion-awards-interview/",
+    "preview": true,
+    "bg": "#979795"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-fw4",
+   "type": "fashion",
+   "source": "Esquire UK",
+   "emoji": "🍸",
+   "color": "#1e293b",
+   "headline": "How to dress like James Bond on a budget",
+   "caption": "Esquire picks affordable pieces inspired by Connery, Brosnan and Craig.",
+   "body": [
+    "The guide includes a Boss suit and an M&S shirt.",
+    "It comes as Robert Pattinson is confirmed as the next Bond.",
+    "Style lesson: fit matters more than price."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
+   "linkLabel": "Esquire UK",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/df1e5e78-13b4-4b5d-83f9-a018a20eafe2.jpg?crop=0.5307251531317921xw:1xh;center,top&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/g74384076/how-to-dress-like-your-favourite-james-bond-on-a-budget/",
+    "preview": true,
+    "bg": "#b45241"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-fw5",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🖤",
+   "color": "#27272a",
+   "headline": "Virginia Burlina is Alexander McQueen's new creative director",
+   "caption": "The Italian designer replaces Seán McGirr and started on December 2.",
+   "body": [
+    "Her debut show will be during London Fashion Week, says owner Kering.",
+    "Rumoured names had included John Galliano.",
+    "Style lesson: new designers can bring a house back to life."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1175/449-172-1175-783/azure/dazed-prod/1070/9/1079046.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
+    "preview": true,
+    "bg": "#131119"
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-15-fw6",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "🔧",
+   "color": "#065f46",
+   "headline": "Ex-Eddie Bauer CEO launches repairable outdoor brand Maveral",
+   "caption": "Damien Huang's down jackets are built to be repaired, not replaced.",
+   "body": [
+    "He was CEO of Eddie Bauer and president of Cotopaxi.",
+    "His motto: design 'for the passage of time, not a moment in time'.",
+    "Style lesson: buy outerwear you can fix and keep for years."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/12/A-look-from-Maveral.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510/",
+    "preview": true,
+    "bg": "#e9e6e9"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-fw7",
+   "type": "fashion",
+   "source": "Harper's BAZAAR",
+   "emoji": "🌟",
+   "color": "#7e22ce",
+   "headline": "The best-dressed stars at the Gotham Awards",
+   "caption": "The indie-film awards kick off the season, with Ayo Edebiri in Chanel.",
+   "body": [
+    "Monica Barbaro and Sarah Pidgeon wore Colleen Allen, the CFDA's emerging designer of the year.",
+    "Barbaro's look had a black tank and a deep purple skirt.",
+    "Style lesson: new designers often give the freshest red-carpet looks."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
+   "linkLabel": "Harper's BAZAAR",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/d2795062-f032-4849-a664-1190d4df9816.jpg?crop=0.968xw:0.861xh;0.012xw,0.03xh&resize=1200:*",
+    "credit": "Harper's BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/a74570488/2026-gotham-awards-best-dressed-celebrities-photos/",
+    "preview": true,
+    "bg": "#172704"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-15-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "❄️",
+   "color": "#0c4a6e",
+   "headline": "An off-duty plow driver leads an ambulance with a newborn through a blizzard",
+   "caption": "Deloy Kunz cleared about 50 miles of snowy Idaho road ahead of the ambulance.",
+   "body": [
+    "Mother and baby are home and doing well.",
+    "He says he would do it again."
+   ],
+   "url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/snowplow_driver_tight_16x9_12_11_26.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-15-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🌺",
+   "color": "#14532d",
+   "headline": "Hawaiian land once meant for a resort becomes a permanent preserve",
+   "caption": "Pierre and Pam Omidyar gave 122 acres in Hanalei, Kauaʻi, to the Hawaiʻi Land Trust.",
+   "body": [
+    "It includes a historic fishpond with a sea wall dating back to around 1390.",
+    "Public access to the shoreline stays open."
+   ],
+   "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-15-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🦉",
+   "color": "#7c2d12",
+   "headline": "A squirrel ambushing an owl wins the Comedy Wildlife Photo Awards",
+   "caption": "Kevin Lohman's shot shows a squirrel knocking a young owl off its perch.",
+   "body": [
+    "The contest had more than 10,000 entries from 112 countries.",
+    "It raises money for the charity Born Free."
+   ],
+   "url": "https://www.goodnewsnetwork.org/244772-2/",
+   "linkLabel": "GNN",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/244772-2/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}
