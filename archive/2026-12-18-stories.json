@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:49:27+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "Armani",
+          "title": "Armani foundation begins ownership transition",
+          "body": [
+            "The Armani foundation announced the sale of 15% of Giorgio Armani SpA.",
+            "L’Oréal will take 10%, EssilorLuxottica 2% and family members 3%.",
+            "The transaction follows Giorgio Armani’s succession arrangements while the foundation retains majority control."
+          ],
+          "source": "L’Oréal · Dec 2026",
+          "url": "https://www.loreal-finance.com/eng/press-release/fondazione-giorgio-armani-announces-sale-15-stake-giorgio-armani-spa-loreal"
+        },
+        {
+          "id": "d2",
+          "kind": "latest",
+          "label": "Tata Sons",
+          "title": "Listing debate raises questions about Tata control",
+          "body": [
+            "A new report examines the debate around listing Tata Sons.",
+            "The holding company is central to ownership of the group’s businesses.",
+            "The discussion concerns the balance between its ownership structure and public-market oversight."
+          ],
+          "source": "Times of India · 17 Dec",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-ipo-a-battle-that-goes-beyond-listing-raises-questions-over-who-controls-the-tata-empire/articleshow/136820291.cms"
+        },
+        {
+          "id": "d3",
+          "kind": "latest",
+          "label": "Chaebols",
+          "title": "New book examines Korean family business succession",
+          "body": [
+            "A new book by Sea-Jin Chang explores family control in Korean business groups.",
+            "It describes how regulatory changes after the Asian financial crisis reshaped those groups.",
+            "The focus is on transferring control across generations within networks of affiliated companies."
+          ],
+          "source": "Cambridge University Press · 10 Dec",
+          "url": "https://www.cambridge.org/core/books/family-control-and-succession-in-korean-business-groups/32384B4A469B5F036CFABC8D0032BB7B"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "Cargill",
+          "title": "Cargill and MacMillan build an enduring enterprise",
+          "body": [
+            "Cargill began with a grain warehouse in 1865.",
+            "The MacMillan family joined the business through marriage and leadership.",
+            "The company grew into a global agricultural trading enterprise."
+          ],
+          "source": "Cargill · Company timeline",
+          "url": "https://www.cargill.com/doc/1432078093613/pdf-cargill-timeline.pdf#page=1",
+          "era": "1865",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2009-0612-07-CargillLakeOffice.jpg/1280px-2009-0612-07-CargillLakeOffice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Bobak Ha'Eri / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:2009-0612-07-CargillLakeOffice.jpg",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "Ferrero",
+          "title": "Ferrero passes confectionery expertise across generations",
+          "body": [
+            "The Ferrero brothers worked from a pastry shop in Alba in 1946.",
+            "Pietro Ferrero experimented with new products and his son Michele expanded the business.",
+            "The group remains family-owned across three generations."
+          ],
+          "source": "Ferrero · Family history",
+          "url": "https://www.ferrero.com/us/en/about-us/a-story-of-a-family",
+          "era": "1946"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "Pratyagam",
+          "title": "India opens gallery for returned antiquities",
+          "body": [
+            "A new gallery in New Delhi houses repatriated Indian antiquities.",
+            "Objects include a Ganesha returned from the United States and Chola plates from the Netherlands.",
+            "The display brings previously dispersed objects into a shared public setting."
+          ],
+          "source": "ThePrint · Dec 2026",
+          "url": "https://theprint.in/feature/ganesha-from-us-chola-plates-from-netherlands-indias-repatriated-antiquities-get-a-home/3128865/"
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Istanbul",
+          "title": "Istanbul museum exhibits recovered antiquities",
+          "body": [
+            "Istanbul Archaeological Museum presents around 100 returned antiquities.",
+            "The new exhibition highlights cultural objects recovered from abroad.",
+            "It brings restitution into public view rather than leaving objects in storage."
+          ],
+          "source": "The Art Newspaper · 16 Dec",
+          "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Istanbularcheology.jpg/1280px-Istanbularcheology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Metuboy / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Istanbularcheology.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Anant",
+          "title": "Anant brings a Mahabharata scroll into view",
+          "body": [
+            "An eighteenth-century Mahabharata scroll is featured in the India Art, Architecture and Design Biennale.",
+            "The exhibition opened on December 4.",
+            "It continues through March 21, 2027."
+          ],
+          "source": "India Biennale · Dec 2026",
+          "url": "https://indiabiennale.culture.gov.in/iaadb-web/exhibition-detail.html?slug=anant-a-rare"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "Egmore",
+          "title": "Madras founded its Government Museum in 1851",
+          "body": [
+            "The Government Museum in Chennai was established in 1851.",
+            "The historic institution is located in Egmore.",
+            "Its collections preserve archaeological, artistic and natural-history material."
+          ],
+          "source": "Chennai District · Government Museum",
+          "url": "https://chennai.nic.in/tourist-place/government-museum/",
+          "era": "1851",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Government_Museum_Egmore_Chennai_India.jpg/1280px-Government_Museum_Egmore_Chennai_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "N. Vivekananthamoorthy / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Government_Museum_Egmore_Chennai_India.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Jahangir",
+          "title": "A Mughal album combines portraits and elephant studies",
+          "body": [
+            "An album folio from the early seventeenth century combines three compositions.",
+            "The upper section depicts Jahangir with a courtier.",
+            "The lower painting shows an elephant family, with the calf reaching towards its father."
+          ],
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/825727",
+          "era": "Early 17th c."
+        }
+      ]
+    }
+  ]
+}

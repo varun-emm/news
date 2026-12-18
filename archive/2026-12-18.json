@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:49:27+05:30",
+  "stories": [
+    {
+      "id": "2026-12-18-h1",
+      "section": "health",
+      "source": "Express Healthcare",
+      "kicker": "Punjab",
+      "emoji": "🏥",
+      "stat": "405",
+      "statLabel": "additional beds",
+      "headline": "Fortis Mohali expands towards 800 beds",
+      "body": [
+        "Fortis Hospital Mohali has started a 405-bed expansion from its existing 395 beds.",
+        "Its plans include increasing operating theatres from 19 to 37.",
+        "Two new operating theatres have already opened."
+      ],
+      "joke": "",
+      "vc": "The project expands private tertiary-care capacity and creates demand for clinical infrastructure.",
+      "url": "https://www.expresshealthcare.in/news/fortis-hospital-mohali-begins-405-bed-expansion-plans-to-increase-capacity-to-800-beds/456282/",
+      "linkLabel": "Express Healthcare",
+      "color": "#5e2323",
+      "font": "impact"
+    },
+    {
+      "id": "2026-12-18-h2",
+      "section": "health",
+      "source": "Times of India",
+      "kicker": "Karnataka",
+      "emoji": "👶",
+      "stat": "66",
+      "statLabel": "NICU beds",
+      "headline": "Mysuru hospital adds 30 neonatal beds",
+      "body": [
+        "Cheluvamba Hospital in Mysuru has expanded its neonatal intensive care capacity from 36 to 66 beds.",
+        "The reported project cost is ₹85 lakh.",
+        "The new facilities include infant warmers and monitoring equipment."
+      ],
+      "joke": "",
+      "vc": "More neonatal capacity can reduce pressure at a busy public maternity hospital.",
+      "url": "https://timesofindia.indiatimes.com/city/mysuru/mysurus-cheluvamba-hospital-expands-neonatal-care-with-30-additional-nicu-beds/articleshow/136798628.cms",
+      "linkLabel": "Times of India",
+      "color": "#23345e",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cheluvamba_Hospital%2C_Mysore.jpg/1280px-Cheluvamba_Hospital%2C_Mysore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Christopher J. Fynn / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Cheluvamba_Hospital,_Mysore.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-18-h3",
+      "section": "health",
+      "source": "PIB",
+      "kicker": "Tamil Nadu",
+      "emoji": "🏗️",
+      "stat": "₹238.47 cr",
+      "statLabel": "equipment procurement",
+      "headline": "AIIMS Madurai sets January opening for outpatient care",
+      "body": [
+        "The health ministry said outpatient services at AIIMS Madurai will begin on January 15, 2027.",
+        "Inpatient services are targeted for April 14.",
+        "Both construction phases are targeted for completion by December 2027."
+      ],
+      "joke": "",
+      "vc": "The ministry reports procurement of 402 equipment items worth ₹238.47 crore.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351078&lang=1&reg=1",
+      "linkLabel": "PIB",
+      "color": "#455e23",
+      "font": "impact"
+    },
+    {
+      "id": "2026-12-18-h4",
+      "section": "health",
+      "source": "India Health News",
+      "kicker": "West Bengal",
+      "emoji": "🏥",
+      "stat": "960",
+      "statLabel": "operational beds",
+      "headline": "AIIMS Kalyani activates all sanctioned hospital beds",
+      "body": [
+        "AIIMS Kalyani has brought all 960 sanctioned hospital beds into operation.",
+        "The milestone follows the opening of a 30-bed oncology and haematology ward.",
+        "The institute operates across 42 departments."
+      ],
+      "joke": "",
+      "vc": "Completing the sanctioned capacity expands access to specialist care.",
+      "url": "https://www.indiahealthnews.com/news/aiims-kalyani-marks-major-milestone-with-operationalisation-of-all-960-sanctioned-hospital",
+      "linkLabel": "India Health News",
+      "color": "#5e2357",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/All_India_Institute_of_Medical_Sciences_campus_inside%2C_at_Kalyani%2C_Nadia_36.jpg/1280px-All_India_Institute_of_Medical_Sciences_campus_inside%2C_at_Kalyani%2C_Nadia_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Pinakpani / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:All_India_Institute_of_Medical_Sciences_campus_inside,_at_Kalyani,_Nadia_36.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-18-h5",
+      "section": "health",
+      "source": "Times of India",
+      "kicker": "Chandigarh",
+      "emoji": "🩺",
+      "stat": "16",
+      "statLabel": "PICU beds",
+      "headline": "PGIMER opens AI-enabled paediatric intensive care unit",
+      "body": [
+        "PGIMER Chandigarh has opened a new 16-bed paediatric intensive care unit.",
+        "The facility combines advanced monitoring and equipment for children needing critical care.",
+        "It also includes integrated medical service pendants."
+      ],
+      "joke": "",
+      "vc": "Dedicated critical-care beds increase the institute’s treatment capacity.",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/smart-care-for-little-lives-pgimer-opens-ai-enabled-16-bed-paediatric-icu/articleshow/136802364.cms",
+      "linkLabel": "Times of India",
+      "color": "#235e54",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-18-h6",
+      "section": "health",
+      "source": "Times of India",
+      "kicker": "Uttar Pradesh",
+      "emoji": "🏥",
+      "stat": "200",
+      "statLabel": "children’s beds",
+      "headline": "Prayagraj children’s hospital prepares for trial run",
+      "body": [
+        "SRN Hospital plans a trial run of its new 200-bed children’s hospital by December 23.",
+        "The current children’s facility has 120 beds.",
+        "A further 20-bed cardiac intensive care unit is planned for the new year."
+      ],
+      "joke": "",
+      "vc": "This is a specific commissioning milestone for the new paediatric building.",
+      "url": "https://timesofindia.indiatimes.com/city/allahabad/srn-hospitals-new-200-bed-childrens-hospital-set-for-trial-run-by-dec-23/articleshow/136824236.cms",
+      "linkLabel": "Times of India",
+      "color": "#5e4323",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-18-m1",
+      "section": "money",
+      "source": "FT Unhedged",
+      "kicker": "Markets",
+      "emoji": "📉",
+      "stat": "2026",
+      "statLabel": "year’s gains at risk",
+      "headline": "US stocks face a bleak Christmas",
+      "body": [
+        "FT’s Unhedged podcast describes US stocks as close to losing their gains for 2026.",
+        "The hosts discuss how rising rates and weakening enthusiasm for AI have pressured valuations.",
+        "They question whether prices still need to fall before the outlook improves."
+      ],
+      "joke": "Santa may need a balance sheet.",
+      "vc": "High valuations leave equities vulnerable to further pressure from rates.",
+      "url": "https://www.ft.com/content/9bfc1075-f9e7-4b07-a152-b9763a577d92",
+      "linkLabel": "FT Unhedged",
+      "color": "#32235e",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-18-m2",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Banking",
+      "emoji": "🏦",
+      "stat": "12",
+      "statLabel": "consecutive losing sessions",
+      "headline": "US bank stocks slide into a deep rout",
+      "body": [
+        "Reuters reports that major US bank stocks and a regional bank index have fallen sharply from their highs.",
+        "Bank exchange-traded funds had fallen for 12 consecutive sessions through Tuesday.",
+        "Analysts now project slower bank earnings growth in 2027 than in 2026."
+      ],
+      "joke": "Interest rates are not always interesting.",
+      "vc": "Bank margins, credit conditions and valuation risk are drawing scrutiny.",
+      "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/",
+      "linkLabel": "Reuters",
+      "color": "#265e23",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-18-m3",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Venture capital",
+      "emoji": "💰",
+      "stat": "$1.5B",
+      "statLabel": "fundraising target",
+      "headline": "Ribbit Capital targets three new fintech funds",
+      "body": [
+        "Ribbit Capital is targeting $1.5 billion across three new investment funds.",
+        "The filings list a $500 million target for each fund without reporting money already raised.",
+        "The firm has backed Indian fintech companies including Razorpay and Groww."
+      ],
+      "joke": "Three funds, one very large piggy bank.",
+      "vc": "The proposed funds suggest continued investor interest in fintech despite volatility.",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "linkLabel": "TechCrunch",
+      "color": "#5e2337",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-18-m4",
+      "section": "money",
+      "source": "Stratechery",
+      "kicker": "Amazon",
+      "emoji": "☁️",
+      "stat": "2021",
+      "statLabel": "Jassy became CEO",
+      "headline": "Amazon CEO explains his huge AI bet",
+      "body": [
+        "Andy Jassy discusses Amazon’s large investment in AI infrastructure with Ben Thompson.",
+        "The interview traces his journey from creating AWS to taking over as CEO in 2021.",
+        "It also explores Amazon’s relationship with Anthropic and shopping through AI agents."
+      ],
+      "joke": "The cloud has a very real electricity bill.",
+      "vc": "AI infrastructure and agent-led commerce could reshape Amazon’s two major businesses.",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "linkLabel": "Stratechery",
+      "color": "#23485e",
+      "font": "tech",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Andy_Jassy.jpg/1280px-Andy_Jassy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Lisi Mezistrano Wolf / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-18-m5",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Central banks",
+      "emoji": "🏦",
+      "stat": "4%",
+      "statLabel": "UK policy rate",
+      "headline": "ECB raises rates while Britain holds steady",
+      "body": [
+        "The European Central Bank raised interest rates by a quarter percentage point on December 17.",
+        "The Bank of England held its rate at 4% in a narrow 5–4 vote.",
+        "The different decisions highlight uncertainty around global monetary policy."
+      ],
+      "joke": "Same weather forecast, different umbrellas.",
+      "vc": "Diverging rates matter for currency markets and corporate financing costs.",
+      "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/",
+      "linkLabel": "Reuters",
+      "color": "#595e23",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "DXR / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-18-w1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "United Kingdom",
+      "emoji": "🏛️",
+      "stat": "700",
+      "statLabel": "years of history",
+      "headline": "Burnham proposes replacing the House of Lords",
+      "body": [
+        "UK Prime Minister Andy Burnham announced a proposal to replace the House of Lords with an indirectly elected Senate.",
+        "The change is planned for after the next general election, due by 2029.",
+        "It would require parliamentary approval."
+      ],
+      "joke": "A very overdue seating-plan update.",
+      "vc": "The proposal would change how legislation and regional representation work.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+      "linkLabel": "Al Jazeera",
+      "color": "#52235e",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-18-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Nigeria",
+      "emoji": "⚡",
+      "stat": "2",
+      "statLabel": "grid failures in 24h",
+      "headline": "Nigeria suffers two nationwide grid collapses",
+      "body": [
+        "Nigeria suffered two nationwide grid collapses within 24 hours.",
+        "The latest breakdown was the fourth grid failure reported this year.",
+        "The country has roughly 13,000 MW of installed capacity but delivers about 5,000 MW."
+      ],
+      "joke": "",
+      "vc": "Reliable supply remains a crucial constraint for households and industry.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours",
+      "linkLabel": "Al Jazeera",
+      "color": "#235e41",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-18-w3",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "United States",
+      "emoji": "🌐",
+      "stat": "0.15%",
+      "statLabel": "population growth",
+      "headline": "US migration falls to a 72-year low",
+      "body": [
+        "US Census Bureau estimates show net migration fell below zero for the year ending July 2026.",
+        "Net migration was estimated at minus 28,344 people.",
+        "The total population still increased by 0.15% to 342.3 million."
+      ],
+      "joke": "",
+      "vc": "Population growth affects long-term labour supply and housing demand.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
+      "linkLabel": "Al Jazeera",
+      "color": "#5e2f23",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-18-i1",
+      "section": "india",
+      "source": "Reuters",
+      "kicker": "Markets",
+      "emoji": "📊",
+      "stat": "25,660.25",
+      "statLabel": "Nifty close",
+      "headline": "Indian shares finish mixed as oil climbs",
+      "body": [
+        "The Nifty slipped 0.03% to 25,660.25 on Thursday.",
+        "The Sensex gained 0.06% while Indian technology shares weakened.",
+        "Rising crude prices overshadowed optimism about the EU trade agreement."
+      ],
+      "joke": "The two indexes agreed to disagree.",
+      "vc": "Costlier oil puts pressure on import costs and business margins.",
+      "url": "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/",
+      "linkLabel": "Reuters",
+      "color": "#23285e",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1280px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Niyantha Shekhar / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "id": "2026-12-18-i2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Bengaluru",
+      "emoji": "🔌",
+      "stat": "$5M",
+      "statLabel": "funding raised",
+      "headline": "Dynolt raises $5 million for Bengaluru manufacturing",
+      "body": [
+        "Bengaluru power electronics startup Dynolt raised $5 million in a mix of debt and equity.",
+        "Existing investor Transition VC led the round.",
+        "The firm plans a new city manufacturing facility with annual capacity exceeding one million units."
+      ],
+      "joke": "Finally, a startup that actually needs more chargers.",
+      "vc": "Local production could support the EV charging and energy storage supply chains.",
+      "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+      "linkLabel": "Inc42",
+      "color": "#395e23",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-18-i3",
+      "section": "india",
+      "source": "European Commission",
+      "kicker": "Trade policy",
+      "emoji": "🤝",
+      "stat": "99%+",
+      "statLabel": "Indian exports covered",
+      "headline": "India and EU sign landmark trade agreement",
+      "body": [
+        "India and the European Union signed their free trade agreement on December 16 in Brussels.",
+        "The European Commission says the deal liberalises trade covering over 99% of Indian exports to the EU.",
+        "The pact also addresses services and intellectual property."
+      ],
+      "joke": "That is one exceptionally long shopping list.",
+      "vc": "The agreement could improve trade access once implementation takes effect.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+      "linkLabel": "European Commission",
+      "color": "#5e234a",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-18-a1",
+      "section": "ai",
+      "source": "Reuters",
+      "kicker": "Robotics",
+      "emoji": "🤖",
+      "stat": "7 min",
+      "statLabel": "task horizon",
+      "headline": "Physical Intelligence extends robot task horizon",
+      "body": [
+        "Physical Intelligence launched its new pi1 robotics model.",
+        "The company says robots can now work on tasks lasting roughly seven minutes, up from 39 seconds eight months earlier.",
+        "Testing covered about 300 instructions over more than 10,000 trials."
+      ],
+      "joke": "The robot finally has time to finish its coffee break.",
+      "vc": "Longer reliable task sequences would help robots take on more complex commercial work.",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "linkLabel": "Reuters",
+      "color": "#235c5e",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-18-a2",
+      "section": "ai",
+      "source": "The Decoder",
+      "kicker": "Science",
+      "emoji": "🧬",
+      "stat": "$120K",
+      "statLabel": "research prize",
+      "headline": "Anthropic opens AI-generated biology hypotheses to testing",
+      "body": [
+        "Anthropic published several hundred biological hypotheses generated with AI.",
+        "The work includes analysis of long DNA sequences and a prize to encourage experimental testing.",
+        "The proposed hypotheses are not established scientific discoveries."
+      ],
+      "joke": "The lab coat still needs a human scientist.",
+      "vc": "Experimental validation will determine whether AI-generated ideas have practical research value.",
+      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "linkLabel": "The Decoder",
+      "color": "#5e4f23",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-18-a3",
+      "section": "ai",
+      "source": "NVIDIA Developer",
+      "kicker": "Open models",
+      "emoji": "🧠",
+      "stat": "8B",
+      "statLabel": "model parameters",
+      "headline": "NVIDIA releases compact decision-making AI model",
+      "body": [
+        "NVIDIA introduced Nemotron 3.5 Decision 8B, an open model focused on rapid decisions.",
+        "Its outputs are designed to express probabilities for possible choices.",
+        "The approach is intended to make decision-making faster than lengthy reasoning in suitable workflows."
+      ],
+      "joke": "Sometimes the shortest meeting is the best meeting.",
+      "vc": "Efficient decision models could reduce latency in AI agent pipelines.",
+      "url": "https://developer.nvidia.com/blog/?p=126405",
+      "linkLabel": "NVIDIA Developer",
+      "color": "#3e235e",
+      "font": "tech",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nvidia_HQ.jpg/1280px-Nvidia_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Kevin McCarthy / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_HQ.jpg",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "id": "2026-12-18-r1",
+      "section": "f1",
+      "source": "Formula 1",
+      "kicker": "Ferrari",
+      "emoji": "🏎️",
+      "stat": "17 Feb",
+      "statLabel": "launch date",
+      "headline": "Ferrari names SF-27 and sets February launch",
+      "body": [
+        "Ferrari CEO Benedetto Vigna revealed that its 2027 challenger will be called the SF-27.",
+        "It will be unveiled in Maranello on February 17 ahead of the F1 event in Milan the following day.",
+        "Vigna is acting as interim team boss following Fred Vasseur’s resignation."
+      ],
+      "joke": "The red car has a date with the calendar.",
+      "vc": "Launch timing helps Ferrari build sponsor and fan attention before the new season.",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+      "linkLabel": "Formula 1",
+      "color": "#235e2d",
+      "font": "impact"
+    }
+  ]
+}
