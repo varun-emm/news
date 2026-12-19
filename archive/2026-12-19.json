@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T03:44:36+05:30",
+  "stories": [
+    {
+      "id": "2026-12-19-h1",
+      "section": "health",
+      "source": "ETHealthworld",
+      "kicker": "India hospital expansion",
+      "emoji": "🏥",
+      "stat": "22,000+",
+      "statLabel": "beds planned by FY29",
+      "headline": "Hospital chains plan over 22,000 extra beds",
+      "body": [
+        "CareEdge Ratings says 13 listed Indian hospital chains plan to add more than 22,000 beds by FY29.",
+        "The investment is estimated at ₹32,000–35,000 crore, taking their combined capacity to around 79,000–80,000 beds.",
+        "Much of the expansion is expected in smaller cities and metro outskirts."
+      ],
+      "joke": "",
+      "vc": "A major planned expansion cycle for clinical infrastructure, furniture and equipment.",
+      "url": "https://health.economictimes.indiatimes.com/amp/news/industry/hospital-chains-line-up-35k-cr-capex-to-add-22000-beds-by-fy29/136847023",
+      "linkLabel": "ETHealthworld",
+      "color": "#5e2323",
+      "font": "impact"
+    },
+    {
+      "id": "2026-12-19-h2",
+      "section": "health",
+      "source": "The Tribune",
+      "kicker": "Punjab",
+      "emoji": "🏗️",
+      "stat": "100",
+      "statLabel": "planned beds",
+      "headline": "Ferozepur PGI centre prepares to start outpatient care",
+      "body": [
+        "The PGI satellite centre in Ferozepur is set to start outpatient services on December 24.",
+        "Five departments will initially offer consultations even though construction is not complete.",
+        "The ₹550 crore project is designed for 100 beds."
+      ],
+      "joke": "",
+      "vc": "The planned centre extends specialised care closer to Punjab’s border districts.",
+      "url": "https://www.tribuneindia.com/news/bathinda/healthcare-boost-opd-services-at-ferozepur-pgi-centre-from-dec-24/amp/",
+      "linkLabel": "The Tribune",
+      "color": "#23345e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-19-h3",
+      "section": "health",
+      "source": "The Sentinel",
+      "kicker": "Assam",
+      "emoji": "🏥",
+      "stat": "200",
+      "statLabel": "upgraded bed capacity",
+      "headline": "Assam announces upgraded Tolaram Bafna Civil Hospital",
+      "body": [
+        "Assam announced the inauguration of the upgraded 200-bed Tolaram Bafna Civil Hospital in Kamrup for December 17.",
+        "The infrastructure investment was stated as ₹21.65 crore.",
+        "Four additional dialysis units were also announced."
+      ],
+      "joke": "",
+      "vc": "The expansion strengthens district-level public healthcare capacity.",
+      "url": "https://www.sentinelassam.com/amp/story/breakingnews/assam-government-upgrades-tolaram-bafna-civil-hospital-to-200-beds-adds-four-dialysis-units",
+      "linkLabel": "The Sentinel",
+      "color": "#455e23",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-19-h4",
+      "section": "health",
+      "source": "Highland Post",
+      "kicker": "Meghalaya",
+      "emoji": "👶",
+      "stat": "80",
+      "statLabel": "nursing appointments",
+      "headline": "Umsning opens maternal and child health hospital",
+      "body": [
+        "Meghalaya inaugurated a maternal and child health hospital at Umsning in Ri-Bhoi district on December 17.",
+        "The government also issued appointment letters to 80 nurses and auxiliary nurse midwives.",
+        "The new hospital is part of the state’s effort to expand public healthcare access."
+      ],
+      "joke": "",
+      "vc": "A new dedicated public facility creates capacity for maternal and child care.",
+      "url": "https://highlandpost.com/umsning-gets-its-mch-hospital-80-nurses-get-appointment-letters/",
+      "linkLabel": "Highland Post",
+      "color": "#5e2357",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-19-h5",
+      "section": "health",
+      "source": "Express Healthcare",
+      "kicker": "Maharashtra",
+      "emoji": "🛏️",
+      "stat": "16",
+      "statLabel": "geriatric beds",
+      "headline": "Nanavati Max opens dedicated elderly care ward",
+      "body": [
+        "Nanavati Max Hospital in Mumbai opened a 16-bed geriatric ward.",
+        "A geriatric physician and specially trained nursing staff will support patients around the clock.",
+        "The hospital has also trained housekeeping staff to meet older patients’ needs."
+      ],
+      "joke": "",
+      "vc": "The facility expands specialised elderly care services.",
+      "url": "https://www.expresshealthcare.in/news/nanavati-max-hospital-opens-16-bed-geriatric-ward-in-mumbai/456266/",
+      "linkLabel": "Express Healthcare",
+      "color": "#235e54",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nanavati_Super_Speciality_Hospital%2C_Mumbai%2C_Maharashtra%2C_India.jpg/1280px-Nanavati_Super_Speciality_Hospital%2C_Mumbai%2C_Maharashtra%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Nanavati Hospital / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nanavati_Super_Speciality_Hospital,_Mumbai,_Maharashtra,_India.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-19-h6",
+      "section": "health",
+      "source": "Express Healthcare",
+      "kicker": "Telangana",
+      "emoji": "🫀",
+      "stat": "2",
+      "statLabel": "specialist clinics",
+      "headline": "AIG Hospitals opens two specialist heart clinics",
+      "body": [
+        "AIG Hospitals opened dedicated clinics for atrial fibrillation and anticoagulation.",
+        "The clinics will coordinate specialists and follow patients over time.",
+        "Care will include assessment of stroke risk and review of treatment plans."
+      ],
+      "joke": "",
+      "vc": "Dedicated outpatient services increase access to specialist cardiac care.",
+      "url": "https://www.expresshealthcare.in/news/aig-hospitals-launches-dedicated-atrial-fibrillation-and-anticoagulation-clinics/456288/",
+      "linkLabel": "Express Healthcare",
+      "color": "#5e4323",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/AIG_Hospitals%2C_Hyderabad.jpg/1280px-AIG_Hospitals%2C_Hyderabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "iMahesh / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:AIG_Hospitals,_Hyderabad.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-19-h7",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Himachal Pradesh",
+      "emoji": "🏥",
+      "stat": "₹50 cr",
+      "statLabel": "automated lab plan",
+      "headline": "Tanda Medical College announces specialised facility upgrades",
+      "body": [
+        "Himachal Pradesh announced an angiography machine and automated laboratory for Tanda Medical College, with the reported investment at ₹50 crore.",
+        "The chief minister also announced a robot for cardiovascular and thoracic surgery.",
+        "The state is pursuing photon therapy and additional robotic services."
+      ],
+      "joke": "",
+      "vc": "The announced investment would upgrade the public teaching hospital’s clinical capabilities.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/himachal-cm-announces-photon-therapy-plans-automated-lab-for-tanda-medical-college-185484",
+      "linkLabel": "Medical Dialogues",
+      "color": "#32235e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-19-h8",
+      "section": "health",
+      "source": "Zerodha",
+      "kicker": "Mumbai",
+      "emoji": "🏗️",
+      "stat": "2,500",
+      "statLabel": "square yards",
+      "headline": "Foce subsidiary agrees to acquire hospital land",
+      "body": [
+        "Foce India’s subsidiary agreed to acquire three plots in Goregaon West for a proposed hospital.",
+        "The combined land area is 2,500 square yards, according to the corporate update summarised by Zerodha.",
+        "Hospital development remains subject to required approvals."
+      ],
+      "joke": "",
+      "vc": "The deal signals a potential new private hospital site, not a confirmed bed order.",
+      "url": "https://zerodha.com/markets/stocks/NSE/FOCE/",
+      "linkLabel": "Zerodha",
+      "color": "#265e23",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-19-m1",
+      "section": "money",
+      "source": "FT Unhedged",
+      "kicker": "Markets",
+      "emoji": "📈",
+      "stat": "2 days",
+      "statLabel": "tech rally",
+      "headline": "Unhedged asks whether tech stocks can sustain their rebound",
+      "body": [
+        "FT Unhedged discusses a two-day rally led by technology and AI stocks.",
+        "The hosts ask whether the recovery is durable or simply a temporary bounce.",
+        "They also consider predictions for the coming year."
+      ],
+      "joke": "Even robots can bounce.",
+      "vc": "A rally alone does not establish a change in the broader market trend.",
+      "url": "https://shows.acast.com/unhedged/episodes/do-dead-robots-bounce",
+      "linkLabel": "FT Unhedged",
+      "color": "#5e2337",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-19-m2",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Japan",
+      "emoji": "🏦",
+      "stat": "1.5%",
+      "statLabel": "policy rate",
+      "headline": "Bank of Japan lifts rates to 31-year high",
+      "body": [
+        "Japan’s central bank raised its policy rate by a quarter percentage point on Friday.",
+        "The decision passed by seven votes to two.",
+        "The bank aims to contain inflation relative to its 2% target."
+      ],
+      "joke": "A long wait for a higher number.",
+      "vc": "Higher Japanese borrowing costs may affect currency and financing markets.",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "linkLabel": "Reuters",
+      "color": "#23485e",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg/1280px-Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Unknown / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "2026-12-19-m3",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Venture capital",
+      "emoji": "💸",
+      "stat": "-53%",
+      "statLabel": "first-time deep tech funding deals",
+      "headline": "India’s deep tech funding concentrates in fewer startups",
+      "body": [
+        "TechCrunch reports that 84 Indian deep tech startups received their first investment in 2026, down 53%, citing Tracxn.",
+        "Total funding nevertheless rose to $3.1 billion.",
+        "The largest ten rounds accounted for more than half the capital raised."
+      ],
+      "joke": "The funding pie grew; the slices got fewer.",
+      "vc": "Early-stage founders face a more concentrated funding market despite rising total investment.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "linkLabel": "TechCrunch",
+      "color": "#595e23",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-19-m4",
+      "section": "money",
+      "source": "Stratechery",
+      "kicker": "Media business",
+      "emoji": "🎙️",
+      "stat": "2",
+      "statLabel": "video platforms",
+      "headline": "Sharp Tech expands its podcast into video",
+      "body": [
+        "Stratechery announced that its Sharp Tech podcast is now available in video format.",
+        "The show can be watched on YouTube and Spotify.",
+        "Its latest episode covers emerging computer interfaces, AI apps and physical-world advantages."
+      ],
+      "joke": "The podcast finally found the camera button.",
+      "vc": "Video distribution adds another audience channel to a subscription-led media business.",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "linkLabel": "Stratechery",
+      "color": "#52235e",
+      "font": "editorial",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ben_Thompson_-_Innholdprodusentens_d%C3%B8d_og_mulige_gjenoppstandelse_-_NMD_2016_%2826890581672%29_%28cropped%29.jpg/1280px-Ben_Thompson_-_Innholdprodusentens_d%C3%B8d_og_mulige_gjenoppstandelse_-_NMD_2016_%2826890581672%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Thor Brødreskift  /  Nordiske Mediedager / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ben_Thompson_-_Innholdprodusentens_d%C3%B8d_og_mulige_gjenoppstandelse_-_NMD_2016_(26890581672)_(cropped).jpg",
+        "license": "CC BY-SA 2.0"
+      }
+    },
+    {
+      "id": "2026-12-19-m5",
+      "section": "money",
+      "source": "Reuters",
+      "kicker": "Fund flows",
+      "emoji": "💶",
+      "stat": "$13.59B",
+      "statLabel": "European equity fund inflows",
+      "headline": "European equity funds lead a global money inflow",
+      "body": [
+        "European equity funds drew $13.59 billion in the week ending December 16, according to LSEG Lipper.",
+        "Global equity funds gained $12.54 billion in total, reversing the previous week’s outflows.",
+        "US equity funds had net withdrawals of $8.1 billion."
+      ],
+      "joke": "Money travels without a passport.",
+      "vc": "The flows illustrate investors rotating between regional equity markets.",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-18/",
+      "linkLabel": "Reuters",
+      "color": "#235e41",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-19-w1",
+      "section": "world",
+      "source": "Reuters",
+      "kicker": "Europe",
+      "emoji": "🇪🇺",
+      "stat": "6",
+      "statLabel": "negotiation clusters open",
+      "headline": "Ukraine opens all six EU accession negotiation clusters",
+      "body": [
+        "Ukraine has begun talks with the European Union across all six policy clusters.",
+        "The EU enlargement commissioner called for progress on judicial independence, anti-corruption measures and fundamental rights.",
+        "Membership still requires reforms and approval from all existing EU members."
+      ],
+      "joke": "",
+      "vc": "Accession would deepen economic and institutional integration, but its timing remains uncertain.",
+      "url": "https://www.reuters.com/world/rule-law-key-advancing-ukraines-eu-membership-talks-commissioner-says-2026-12-18/",
+      "linkLabel": "Reuters",
+      "color": "#5e2f23",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-19-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "United States",
+      "emoji": "🌾",
+      "stat": "88–9",
+      "statLabel": "Senate vote",
+      "headline": "US Senate passes long-delayed farm bill",
+      "body": [
+        "The US Senate approved a broad agriculture and food-aid bill on Friday.",
+        "It expands access to farm loans and delays a change to food-aid cost sharing by two years.",
+        "The legislation awaits the president’s signature."
+      ],
+      "joke": "",
+      "vc": "The legislation could affect farm finance, ethanol demand and state welfare budgets.",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature",
+      "linkLabel": "Al Jazeera",
+      "color": "#23285e",
+      "font": "serious",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/1280px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Martin Falbisoner / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "id": "2026-12-19-w3",
+      "section": "world",
+      "source": "Reuters",
+      "kicker": "Mauritius",
+      "emoji": "🌊",
+      "stat": "2 months",
+      "statLabel": "target timeframe",
+      "headline": "Mauritius and Britain agree Chagos roadmap",
+      "body": [
+        "Mauritius and Britain have agreed a roadmap to resolve the status of the Chagos Islands.",
+        "Mauritian Prime Minister Navin Ramgoolam announced the plan on December 18.",
+        "He said the target was a resolution within two months."
+      ],
+      "joke": "",
+      "vc": "The agreement concerns the future governance of the Indian Ocean archipelago.",
+      "url": "https://www.reuters.com/world/uk/mauritius-pm-says-roadmap-agreed-chagos-solution-within-two-months-2026-12-18/",
+      "linkLabel": "Reuters",
+      "color": "#395e23",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-19-i1",
+      "section": "india",
+      "source": "Reuters",
+      "kicker": "Markets",
+      "emoji": "📊",
+      "stat": "-0.8%",
+      "statLabel": "Nifty weekly move",
+      "headline": "Indian shares end week lower as crude rises",
+      "body": [
+        "The Nifty fell 0.8% over the week ending Friday, finishing at 25,728.55.",
+        "The Sensex declined 1.1% for the week even as both benchmarks rose on Friday.",
+        "Brent crude rose 5.1% over the week to about $89 a barrel."
+      ],
+      "joke": "The weekly chart spoiled Friday’s party.",
+      "vc": "Costlier imported crude can pressure business margins and India’s external finances.",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/",
+      "linkLabel": "Reuters",
+      "color": "#5e234a",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1280px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Niyantha Shekhar / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "id": "2026-12-19-i2",
+      "section": "india",
+      "source": "ETEntrepreneur",
+      "kicker": "Bengaluru",
+      "emoji": "🏏",
+      "stat": "₹100 cr+",
+      "statLabel": "planned investment",
+      "headline": "Playbook Partners invests in RCB ownership vehicle",
+      "body": [
+        "Playbook Partners is investing more than ₹100 crore in Times Cricket LLP, the vehicle for part of the Times Group’s proposed RCB investment.",
+        "A consortium including Aditya Birla Group, Times Group, Bolt Ventures and Blackstone proposes to buy the franchise owner.",
+        "Playbook views the franchise as a media and entertainment business."
+      ],
+      "joke": "The scoreboard now has a cap table.",
+      "vc": "Investors are increasingly treating cricket franchises as long-term media assets.",
+      "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/playbook-partners-invests-over-100-crore-in-rcb-ownership-vehicle/136842169",
+      "linkLabel": "ETEntrepreneur",
+      "color": "#235c5e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-19-i3",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Digital policy",
+      "emoji": "📱",
+      "stat": "2",
+      "statLabel": "named competing assistants",
+      "headline": "India seeks explanation for WhatsApp AI restrictions",
+      "body": [
+        "India’s IT minister said the government plans to seek an explanation from Meta over restrictions on rival AI assistants in WhatsApp.",
+        "Inc42 reports that affected assistants include Instinct and Twin.",
+        "The restrictions come shortly after Meta launched its Muse assistant in India."
+      ],
+      "joke": "",
+      "vc": "Platform access can determine which AI services reach Indian users.",
+      "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+      "linkLabel": "Inc42",
+      "color": "#5e4f23",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-19-a1",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "Real-time models",
+      "emoji": "🎧",
+      "stat": "3",
+      "statLabel": "input modes",
+      "headline": "Thinking Machines previews live multimodal AI model",
+      "body": [
+        "Thinking Machines Lab launched a limited public preview of Inkling Interaction.",
+        "The model can observe voice, video and screen sharing while responding continuously.",
+        "It can also send harder tasks to background agents as the conversation continues."
+      ],
+      "joke": "An AI that has learned when to interrupt.",
+      "vc": "Real-time interaction could enable more natural tutoring, design and support tools.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "linkLabel": "TechCrunch",
+      "color": "#3e235e",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-19-a2",
+      "section": "ai",
+      "source": "Mistral",
+      "kicker": "Open weights",
+      "emoji": "🧠",
+      "stat": "1M",
+      "statLabel": "context tokens",
+      "headline": "Mistral releases two open-weight reasoning models",
+      "body": [
+        "Mistral released Nano and Flash 5 in public preview with downloadable weights.",
+        "The models have 95 billion and 422 billion total parameters respectively, with fewer parameters activated per request.",
+        "Both support text and images and a million-token context window."
+      ],
+      "joke": "Small model, very large reading list.",
+      "vc": "Open weights and selective computation give developers more options for deployment.",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "linkLabel": "Mistral",
+      "color": "#235e2d",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-19-a3",
+      "section": "ai",
+      "source": "OpenAI Help Center",
+      "kicker": "Multimodal AI",
+      "emoji": "📹",
+      "stat": "15",
+      "statLabel": "new voices",
+      "headline": "ChatGPT adds live video and screen sharing",
+      "body": [
+        "OpenAI is rolling out Live 1.2, adding real-time camera and screen sharing to eligible paid mobile plans.",
+        "The assistant can discuss what the user shows while speaking.",
+        "The release also adds 15 new voices across eligible plans."
+      ],
+      "joke": "Finally, no need to describe that mysterious cable.",
+      "vc": "Live video enables new workflows in hands-on assistance and accessibility.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "linkLabel": "OpenAI Help Center",
+      "color": "#5e232b",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-19-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "Ferrari",
+      "emoji": "🏎️",
+      "stat": "11",
+      "statLabel": "seasons as track engineering head",
+      "headline": "Ferrari loses veteran engineering chief Togninalli",
+      "body": [
+        "Ferrari confirmed the departure of track engineering chief Matteo Togninalli with immediate effect.",
+        "He joined the team in 2003 and held his most recent role for 11 seasons.",
+        "His exit follows the departure of team principal Fred Vasseur."
+      ],
+      "joke": "",
+      "vc": "Leadership stability will be important as Ferrari prepares for 2027.",
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/",
+      "linkLabel": "Autosport",
+      "color": "#233c5e",
+      "font": "impact"
+    }
+  ]
+}

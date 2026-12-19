@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T03:44:36+05:30",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T03:41:50+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,87 +12,81 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "TVS shares",
-          "title": "Court records undertaking in TVS family dispute",
+          "label": "Icahn",
+          "title": "Brett Icahn steps away from his father’s firm",
           "body": [
-            "Lawyers for Venu Srinivasan and Sudarshan Venu agreed to leave one-third of the disputed shares untouched.",
-            "The Madras High Court recorded the undertaking on December 18.",
-            "The dispute involves Lakshmi Venu’s request for a temporary injunction; the next hearing is scheduled for January 7."
+            "Brett Icahn resigned from Icahn Enterprises on December 15.",
+            "He is moving to manage his own family office and foundation.",
+            "The firm says he is still expected to succeed Carl Icahn as chairman."
           ],
-          "source": "The Tribune · 18 Dec",
-          "url": "https://www.tribuneindia.com/news/tvs-family-dispute-madras-hc-records-undertaking-to-keep-one-third-of-disputed-shares-untouched/",
+          "source": "Citywealth · 16 Dec",
+          "url": "https://www.citywealthmag.com/news/citywealth-hot-news-wednesday-16-december-2026/",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Venu_Srinivasan_TVS_Motor_Chairman.jpg/1280px-Venu_Srinivasan_TVS_Motor_Chairman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Jishnuzz / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Venu_Srinivasan_TVS_Motor_Chairman.jpg",
-            "license": "CC BY-SA 3.0"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Carl_Icahn%2C_1980s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "AviateHistory / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Carl_Icahn,_1980s.jpg",
+            "license": "CC0"
           }
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Hinduja",
-          "title": "Hinduja family ownership dispute returns to court",
+          "label": "Chevalier",
+          "title": "Hong Kong court upholds founder’s 2015 will",
           "body": [
-            "A company owned by Prakash Hinduja has brought a $5 million loan-repayment claim against Vinoo Hinduja.",
-            "Vinoo and her sister have claimed a quarter of their family’s shared assets.",
-            "The new litigation raises uncertainty about the wider family settlement."
+            "The High Court upheld the will of Chevalier founder Chow Yei-ching.",
+            "His eldest daughter lost her claim to the controlling stake, worth HK$796 million.",
+            "The judgment leaves the stake to his daughter Violet."
           ],
-          "source": "The Sunday Times · 12 Dec",
-          "url": "https://www.thetimes.com/business/companies-markets/article/high-court-row-hinduja-britain-richest-family-tj9jvjdj2"
+          "source": "SCMP · 10 Dec",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377631/hong-kong-court-upholds-tycoons-will-daughter-loses-battle-over-hk796m-stake?module=top_story&pgtype=homepage",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Chevalier_Commercial_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "Baycrest / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chevalier_Commercial_Centre.jpg",
+            "license": "CC BY-SA 2.5"
+          }
         },
         {
           "id": "d3",
           "kind": "latest",
-          "label": "Porsche SE",
-          "title": "Investors press Porsche-Piëch family over succession",
+          "label": "Nazara",
+          "title": "Founder and father leave Nazara board",
           "body": [
-            "Volkswagen investors have called for clearer succession plans and changes to governance.",
-            "Family-controlled Porsche SE holds 53.3% of Volkswagen’s voting rights.",
-            "The supervisory board terms of Wolfgang Porsche and Hans Michel Piëch expire in 2027."
+            "Nitish Mittersain and his father Vikash resigned from Nazara’s board on December 18.",
+            "Nitish had already stepped down from his executive roles earlier this year.",
+            "Both cited the substantially completed leadership transition."
           ],
-          "source": "Reuters · 17 Dec",
-          "url": "https://www.reuters.com/business/finance/volkswagen-investors-challenge-porsche-piech-dynasty-over-succession-2026-12-17/"
+          "source": "Inc42 · 19 Dec",
+          "url": "https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "IKEA",
-          "title": "Kamprad transferred store ownership to a foundation",
+          "label": "Mars",
+          "title": "How Mars kept ownership across generations",
           "body": [
-            "Ingvar Kamprad transferred Ingka Group to a foundation in 1982.",
-            "Its ownership structure was intended to protect long-term independence and fund charity.",
-            "The Kamprad family can hold up to two of five IKEA Foundation board seats."
+            "Frank Mars began selling sweets from home in 1911.",
+            "Later generations expanded the company internationally.",
+            "Professional managers have run the family-owned company since 2001."
           ],
-          "source": "IKEA Foundation",
-          "url": "https://www.ikeafoundation.org/who-we-are/funding-governance",
-          "era": "1982",
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ingvar_Kamprad_Haparanda_June_2010_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "credit": "Ministry of Enterprise, Energy and Communications of Sweden/ / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Ingvar_Kamprad_Haparanda_June_2010_002.jpg",
-            "license": "CC BY 2.0"
-          }
+          "source": "Mars company history",
+          "url": "https://www.mars.com/about/history",
+          "era": "1911–2001"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "LEGO",
-          "title": "LEGO family completes fourth-generation leadership transition",
+          "label": "Bosch",
+          "title": "Why Bosch separates economic ownership and voting power",
           "body": [
-            "Ole Kirk Kristiansen founded the LEGO Group in 1932.",
-            "The family holding company KIRKBI oversees its long-term ownership.",
-            "Thomas Kirk Kristiansen took over as KIRKBI chair in 2023 after a gradual transition."
+            "The Bosch charitable foundation holds about 94% of the company’s equity.",
+            "A separate industrial trust holds roughly 93% of voting rights.",
+            "The founder’s family holds around 5% of shares and 7% of votes."
           ],
-          "source": "KIRKBI · Family Ownership",
-          "url": "https://www.kirkbi.com/about-us/family-ownership",
-          "era": "1932–2023",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Lego_corporate_headquarters_2024-08-02.jpg/1280px-Lego_corporate_headquarters_2024-08-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Quinntropy / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Lego_corporate_headquarters_2024-08-02.jpg",
-            "license": "CC BY-SA 4.0"
-          }
+          "source": "Bosch India",
+          "url": "https://www.bosch.in/our-company/bosch-group-worldwide/",
+          "era": "1964 onward"
         }
       ]
     },
@@ -106,69 +100,81 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Kulturkreis",
-          "title": "German cultural collection recalls works from public museums",
+          "label": "Tutankhamun",
+          "title": "Rare royal feather fan goes on public display",
           "body": [
-            "The Kulturkreis association put more than 600 artworks up for sale.",
-            "Some of the works had been on loan to museums for decades.",
-            "The association says proceeds will support emerging artists."
+            "Egypt’s Grand Egyptian Museum unveiled the restored fan.",
+            "It contains thirty ostrich feathers and an ivory handle decorated with gold.",
+            "A specially controlled display case protects the delicate object."
           ],
-          "source": "The Art Newspaper · 18 Dec",
-          "url": "https://www.theartnewspaper.com/2026/12/18/german-association-recalls-works-from-museums-as-it-sells-collection"
+          "source": "Egypt State Information Service · 17 Dec",
+          "url": "https://sis.gov.eg/en/media-center/news/gem-displays-tutankhamuns-royal-fan-for-first-time/"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Artlab",
-          "title": "Adelaide tests dogs to protect museum collections",
+          "label": "Metro art",
+          "title": "Delhi Metro exhibition looks at Russian rail heritage",
           "body": [
-            "A trial at Adelaide’s Artlab conservation facility trained two Labradors to detect harmful insects.",
-            "The dogs, Stan and Tarlie, searched stored artworks and artefacts.",
-            "The full research results are expected in early 2027."
+            "Delhi Metro’s museum opened a photographic exhibition on Russian metro heritage.",
+            "Pictures feature stations, architecture and works of art in cities including Moscow and St Petersburg.",
+            "The exhibition runs until December 31."
           ],
-          "source": "The Art Newspaper · 18 Dec",
-          "url": "https://www.theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections"
+          "source": "The Tribune · 19 Dec",
+          "url": "https://www.tribuneindia.com/news/delhi/photo-exhibition-on-russian-metro-systems-opens-in-delhi/",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Delhi_Metro_Museum.jpg/1280px-Delhi_Metro_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "VartamanVarta / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Delhi_Metro_Museum.jpg",
+            "license": "CC BY 4.0"
+          }
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Manga",
-          "title": "Museums elevate manga and anime as art forms",
+          "label": "Folk theatre",
+          "title": "Bihar works to preserve Bhikhari Thakur’s legacy",
           "body": [
-            "Major museums are exhibiting artwork influenced by manga and anime.",
-            "Hong Kong’s M+ museum commissioned an ink mural by Oscar Chan Yik-long.",
-            "The display explores fantasy and fear through imagery inspired by Asian legends."
+            "A new gallery is proposed to celebrate Bhojpuri playwright Bhikhari Thakur.",
+            "Plans include material about his plays, manuscripts and folk songs.",
+            "The space is intended to recognise his contribution to theatre and social reform."
           ],
-          "source": "The Art Newspaper · 17 Dec",
-          "url": "https://www.theartnewspaper.com/2026/12/17/manga-anime-art-world-seal-approval-blockbuster-museum-shows"
+          "source": "Times of India · 16 Dec",
+          "url": "https://timesofindia.indiatimes.com/city/patna/govt-steps-up-efforts-to-preserve-bhikhari-thakurs-legacy/articleshow/136792323.cms"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Armenian St",
-          "title": "Madras Armenian Church preserves a merchant community’s heritage",
+          "label": "Madras rail",
+          "title": "The Gothic landmark that became Madras Central",
           "body": [
-            "The Armenian Church was first constructed in 1712.",
-            "The current building on Armenian Street was erected in 1772 and dedicated to the Virgin Mary.",
-            "It is among the oldest churches in the Indian subcontinent."
+            "Madras Central opened in 1873 to ease pressure on Royapuram station.",
+            "Its original terminus had four platforms in Park Town.",
+            "The station was subsequently expanded, with work completed in 1900."
           ],
-          "source": "Embassy of Armenia to India",
-          "url": "https://india.mfa.am/en/community-overview",
-          "era": "1772"
+          "source": "Wikipedia history",
+          "url": "https://en.wikipedia.org/wiki/Chennai_Central_railway_station",
+          "era": "1873–1900",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Chennai_Central_Station_panorama.jpg/1280px-Chennai_Central_Station_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_Central_Station_panorama.jpg",
+            "license": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Ragamala",
-          "title": "A Ragamala painting turns a storm into longing",
+          "label": "Tanjore",
+          "title": "A nineteenth-century Krishna painting from Thanjavur",
           "body": [
-            "This Bilaspur painting depicts Andhrayaki Ragini, dating to around 1710.",
-            "A restless woman lies inside a palace while attendants shelter from a storm.",
-            "The turbulent sky represents the emotion of separation."
+            "A surviving Thanjavur painting shows Krishna playing his flute.",
+            "The late nineteenth-century work was painted on paper attached to wood.",
+            "It is held by the Museum of International Folk Art."
           ],
-          "source": "Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/art/collection/search/73148",
-          "era": "c. 1710"
+          "source": "Museum of International Folk Art",
+          "url": "https://collection.internationalfolkart.org/objects/62780/tanjore-painting-with-image-of-krishna",
+          "era": "Late 19th c."
         }
       ]
     }
