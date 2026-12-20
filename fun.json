@@ -1,260 +1,238 @@
 {
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T03:41:50+05:30",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T03:44:02+05:30",
  "items": [
   {
-   "id": "2026-12-20-fw1",
+   "id": "2026-12-21-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "🧣",
+   "emoji": "✨",
    "color": "#203f50",
-   "headline": "Brad Pitt brings cashmere to outdoor caps",
-   "caption": "Luxury knitwear meets an American fishing and sporting brand.",
+   "headline": "Finland’s president brings sharp tailoring to G20",
+   "caption": "The summit provided a showcase for formal menswear.",
    "body": [
-    "God’s True Cashmere has collaborated with Bass Pro Shops.",
-    "The capsule includes hats priced at about $500.",
-    "Style lesson: A classic cap can add a casual edge without luxury spending."
+    "GQ examines Alexander Stubb’s tailoring at the Miami G20.",
+    "The group’s opening photo also showed a revival of neckties.",
+    "Style lesson: Fit and proportion matter more than an expensive suit."
    ],
-   "url": "https://www.gq.com/story/brad-pitt-gods-true-cashmere-bass-pro-shops-12-15-2026",
+   "url": "https://www.gq.com/story/g20-style-president-alexander-stubb-suits-12-14-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b2181bcb6c82107a5839275/16:9/w_1280,c_limit/cashmere-hat.jpg",
+    "url": "https://media.gq.com/photos/6b204b9421e78c7448671b74/16:9/w_1280,c_limit/finnish-fit.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/brad-pitt-gods-true-cashmere-bass-pro-shops-12-15-2026",
+    "creditUrl": "https://www.gq.com/story/g20-style-president-alexander-stubb-suits-12-14-2026",
     "preview": true,
-    "bg": "#16150b"
+    "bg": "#453a37"
    },
    "embed": false
   },
   {
-   "id": "2026-12-20-fw2",
+   "id": "2026-12-21-fw2",
    "type": "fashion",
-   "source": "GQ",
+   "source": "GQ UK",
    "emoji": "🧥",
    "color": "#3f3655",
-   "headline": "Valstar mixes Italian suede with LA design",
-   "caption": "Spencer Phipps brings American influence to a historic outerwear maker.",
+   "headline": "Long-sleeve polos bridge casual and formal",
+   "caption": "A collared knit gives a relaxed outfit structure.",
    "body": [
-    "Valstar has invited Los Angeles designer Spencer Phipps to collaborate.",
-    "The Italian brand is known for soft suede button-front jackets.",
-    "Style lesson: Combine a suede blouson with a plain tee and wool trousers."
+    "GQ UK recommends long-sleeve polos for events between casual and formal dress.",
+    "The piece is especially useful for men who prefer a less restrictive alternative to a suit.",
+    "Style lesson: Wear one tucked into relaxed tailored trousers."
    ],
-   "url": "https://www.gq.com/story/valstar-phipps-collaboration-12-15-2026",
-   "linkLabel": "GQ",
+   "url": "https://www.gq-magazine.co.uk/article/why-the-long-sleeve-polo-is-a-big-guys-best-friend-12-12-26",
+   "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq.com/photos/6b21495b9181607a6112d3a2/16:9/w_1280,c_limit/NOUAUNU_PhippsxValstar_5169.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/valstar-phipps-collaboration-12-15-2026",
+    "url": "https://media.gq-magazine.co.uk/photos/6b1c25dbf2b057c23f903c87/16:9/w_1280,c_limit/044-muscle-tops_1024.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/why-the-long-sleeve-polo-is-a-big-guys-best-friend-12-12-26",
     "preview": true,
-    "bg": "#d8c8c4"
+    "bg": "#fdfcf9"
    },
    "embed": false
   },
   {
-   "id": "2026-12-20-fw3",
+   "id": "2026-12-21-fw3",
    "type": "fashion",
    "source": "Esquire",
-   "emoji": "🪵",
+   "emoji": "🧥",
    "color": "#344d38",
-   "headline": "Incense fragrances suit the colder months",
-   "caption": "Smoky and resinous notes offer a different winter scent profile.",
+   "headline": "Warm jackets can stay light and compact",
+   "caption": "Technical insulation helps avoid a bulky winter silhouette.",
    "body": [
-    "Esquire highlights Tom Ford’s Ébène Fumé among its incense-inspired fragrances.",
-    "Its blend includes labdanum, smoky wood and black pepper.",
-    "Style lesson: Apply stronger smoky scents sparingly."
+    "Esquire reviews lightweight outerwear including an L.L.Bean down jacket.",
+    "Its high-loft 850-fill-power insulation is designed to retain warmth with less bulk.",
+    "Style lesson: Choose a compact insulating layer under a roomy coat."
    ],
-   "url": "https://www.esquire.com/style/grooming/a74709703/best-incense-colognes/",
+   "url": "https://www.esquire.com/style/a74666518/warmest-winter-jackets-not-bulky/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/33801bdc-9dd2-4152-89b4-351113037e1f.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/07edae2c-1cd0-45b2-a3d3-5b43b7647d5a.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/grooming/a74709703/best-incense-colognes/",
+    "creditUrl": "https://www.esquire.com/style/a74666518/warmest-winter-jackets-not-bulky/",
     "preview": true,
-    "bg": "#fcfcfc"
+    "bg": "#181813"
    },
    "embed": false
   },
   {
-   "id": "2026-12-20-fw4",
+   "id": "2026-12-21-fw4",
    "type": "fashion",
    "source": "Esquire UK",
    "emoji": "✨",
    "color": "#573b45",
-   "headline": "Stephen Graham makes tonal dressing look easy",
-   "caption": "The British actor shows why restrained combinations look put together.",
+   "headline": "Tom Hardy shows how bigger frames can dress",
+   "caption": "Good proportions beat restrictive muscle-fit garments.",
    "body": [
-    "Graham attended a carol event in a deliberately simple tonal outfit.",
-    "Esquire highlights his preference for considered combinations rather than excessive detail.",
-    "Style lesson: Mix shades of one colour and vary their textures."
+    "Esquire UK examines how Hardy’s wardrobe evolved with his broader build.",
+    "The actor provides a reference for clothing that accommodates chest and shoulders.",
+    "Style lesson: Select a relaxed cut that follows the shoulders without pulling."
    ],
-   "url": "https://www.esquire.com/uk/style/a74640751/stephen-graham-tonal-dressing-guide/",
+   "url": "https://www.esquire.com/uk/style/fashion/a74295996/tom-hardy-muscle-dressing/",
    "linkLabel": "Esquire UK",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/2c1a6d54-069d-4db5-9ad4-4e298f2cf423.jpeg?crop=1.00xw:0.502xh;0,0.0456xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/446c8c81-5504-4c6e-a43d-e22a4644e53b.jpeg?crop=1.00xw:0.334xh;0,0.120xh&resize=1200:*",
     "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/a74640751/stephen-graham-tonal-dressing-guide/",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74295996/tom-hardy-muscle-dressing/",
     "preview": true,
-    "bg": "#060709"
+    "bg": "#242528"
    },
    "embed": false
   },
   {
-   "id": "2026-12-20-fw5",
+   "id": "2026-12-21-fw5",
    "type": "fashion",
    "source": "Hypebeast",
    "emoji": "🪡",
    "color": "#5b431f",
-   "headline": "The North Face draws on Gannan for Lunar New Year",
-   "caption": "The outdoor collection translates regional patterns into technical clothing.",
+   "headline": "Ami Paris celebrates Lunar New Year",
+   "caption": "The campaign combines pastoral references and city-ready clothes.",
    "body": [
-    "The collection celebrates the Year of the Goat with climbers Alex Honnold and Emily Harrington.",
-    "Its design references the colours and webbing of Gannan’s Stone City.",
-    "Style lesson: Keep technical layers grounded with neutral everyday pieces."
+    "Ami Paris has released a Year of the Goat capsule featuring menswear and womenswear.",
+    "Actor Zhou Yiran fronts the campaign.",
+    "Style lesson: Use soft colours and practical layers for both city and weekend."
    ],
-   "url": "https://hypebeast.com/2026/12/the-north-face-spring-summer-2027-chinese-new-year-cny-campaign-new-year-new-trails-year-of-the-goat-exploration-collection-shanghai",
+   "url": "https://hypebeast.com/2026/12/ami-paris-year-of-the-goat-chinese-new-year-collection-campaign-release-info",
    "linkLabel": "Hypebeast",
    "image": {
-    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fthe-north-face-spring-summer-2027-chinese-new-year-cny-campaign-new-year-new-trails-year-of-the-goat-exploration-collection-shanghai-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2FTWami-paris-year-of-the-goat-chinese-new-year-collection-campaign-release-info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
     "credit": "Hypebeast",
-    "creditUrl": "https://hypebeast.com/2026/12/the-north-face-spring-summer-2027-chinese-new-year-cny-campaign-new-year-new-trails-year-of-the-goat-exploration-collection-shanghai",
+    "creditUrl": "https://hypebeast.com/2026/12/ami-paris-year-of-the-goat-chinese-new-year-collection-campaign-release-info",
     "preview": true,
-    "bg": "#080606"
+    "bg": "#181a1a"
    },
    "embed": false
   },
   {
-   "id": "2026-12-20-fw6",
+   "id": "2026-12-21-fw6",
    "type": "fashion",
-   "source": "Hypebeast",
-   "emoji": "🧥",
+   "source": "Dazed",
+   "emoji": "🪡",
    "color": "#274454",
-   "headline": "A Seattle-made pink puffer makes a statement",
-   "caption": "Hanover tests its first outerwear release through a specialist maker.",
+   "headline": "Kiko Kostadinov marks a decade of design",
+   "caption": "The anniversary reflects a decade of experimentation in clothing.",
    "body": [
-    "Hanover and Crescent Down Works have partnered on a limited jacket.",
-    "Its shell and lining use lightweight 44 GSM ripstop nylon.",
-    "Style lesson: Balance an expressive jacket with subdued trousers."
+    "Dazed interviews Kiko Kostadinov and designers Laura and Deanna Fanning.",
+    "The retrospective explores the fashion label’s approach to making clothes.",
+    "Style lesson: Experiment with one unusual proportion at a time."
    ],
-   "url": "https://hypebeast.com/2026/12/hanover-crescent-down-works-debut-limited-pink-city-puffer-jacket-release-info",
-   "linkLabel": "Hypebeast",
+   "url": "https://www.dazeddigital.com/fashion/article/71544/1/kiko-kostadinov-laura-deanna-fanning-10-year-anniversary-winter-2026-issue",
+   "linkLabel": "Dazed",
    "image": {
-    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fhanover-crescent-down-works-debut-limited-pink-city-puffer-jacket-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-    "credit": "Hypebeast",
-    "creditUrl": "https://hypebeast.com/2026/12/hanover-crescent-down-works-debut-limited-pink-city-puffer-jacket-release-info",
+    "url": "https://images-prod.dazeddigital.com/1200/0-0-1321-881/azure/dazed-prod/1460/1/1461681.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71544/1/kiko-kostadinov-laura-deanna-fanning-10-year-anniversary-winter-2026-issue",
     "preview": true,
-    "bg": "#75777a"
+    "bg": "#797375"
    },
-   "embed": false
+   "embed": true
   },
   {
-   "id": "2026-12-20-fw7",
+   "id": "2026-12-21-fw7",
    "type": "fashion",
    "source": "Vogue India",
    "emoji": "✨",
    "color": "#3b395e",
-   "headline": "Priyanka Chopra’s year of statement silhouettes",
-   "caption": "Her wardrobe moved between Hollywood tailoring and Indian craftsmanship.",
+   "headline": "Kareena revisits archival Yohji Yamamoto",
+   "caption": "Black asymmetry meets a striking emerald necklace.",
    "body": [
-    "Vogue India reviews Priyanka’s 2026 outfits from Dior to Torani.",
-    "Her looks include sculptural gowns and chikankari work.",
-    "Style lesson: Use a single craft detail to elevate a simple outfit."
+    "Kareena Kapoor Khan wore an ensemble that included a blazer from Yohji Yamamoto’s spring 2001 collection.",
+    "A 22-carat Colombian emerald provided a contrast to the dark outfit.",
+    "Style lesson: Let one rich accessory stand out against black tailoring."
    ],
-   "url": "https://www.vogue.in/content/from-oscars-in-dior-to-diwali-in-torani-priyanka-chopra-jonass-best-looks-of-2026",
+   "url": "https://www.vogue.in/content/kareena-kapoor-khan-wore-a-25-year-old-yohji-yamamoto-look-paired-with-a-22-carat-colombian-emerald-necklace",
    "linkLabel": "Vogue India",
    "image": {
-    "url": "https://assets.vogue.in/photos/6b23da705c901f0b39020a5a/16:9/w_1280,c_limit/689012858_18609792151041483_6986116401253212260_n.jpg",
+    "url": "https://assets.vogue.in/photos/6b226296b6aef7f7e34059ca/16:9/w_1280,c_limit/SnapInsta.to_964295937_18672823411010901_5056769765721288947_n.jpg",
     "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/from-oscars-in-dior-to-diwali-in-torani-priyanka-chopra-jonass-best-looks-of-2026",
+    "creditUrl": "https://www.vogue.in/content/kareena-kapoor-khan-wore-a-25-year-old-yohji-yamamoto-look-paired-with-a-22-carat-colombian-emerald-necklace",
     "preview": true,
-    "bg": "#082713"
+    "bg": "#b49a75"
    },
    "embed": false
   },
   {
-   "id": "2026-12-20-f1",
+   "id": "2026-12-21-f1",
    "type": "good",
-   "source": "Good Good Good",
-   "emoji": "🐕",
-   "headline": "Gibson gets seven extra years",
-   "caption": "A shelter dog defied his three-month prognosis.",
+   "source": "Good News Network",
+   "emoji": "🌌",
+   "headline": "NASA shares a celestial Christmas collection",
+   "caption": "Four cosmic scenes resemble festive decorations.",
    "body": [
-    "Gibson arrived at a Los Angeles adoption centre with a fast-growing tumour in 2019.",
-    "Seven years later he is alive and waiting for a permanent home."
+    "NASA released a seasonal selection of images from Chandra and other telescopes.",
+    "The star-forming regions resemble a Christmas tree, an angel and a reindeer.",
+    "The colours combine observations at different wavelengths."
    ],
-   "url": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
-   "linkLabel": "Good Good Good",
-   "color": "#614139",
+   "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+   "linkLabel": "Good News Network",
+   "color": "#17364b",
    "image": {
-    "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b259c6da4da14ba77d92042_6b259c6c734242a50ac4215b_shelter-dog-gibson-best-friends-animal-society-featured-2.webp",
-    "credit": "Good Good Good",
-    "creditUrl": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Snow-angel-and-xmas-tree-in-the-stars-NASA-CXC-SAO-SWNS.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-20-f2",
+   "id": "2026-12-21-f2",
    "type": "good",
-   "source": "Good Good Good",
-   "emoji": "🤝",
-   "headline": "American volunteering reaches record levels",
-   "caption": "Nearly 84 million people volunteered in 2025.",
+   "source": "Reading Daily",
+   "emoji": "🎁",
+   "headline": "Volunteers deliver gifts for 2,923 children",
+   "caption": "Reading’s annual toy appeal reaches more families.",
    "body": [
-    "AmeriCorps data show that 83.8 million Americans volunteered in 2025.",
-    "That is a record over the 24 years the agency has tracked volunteering."
+    "Reading Family Aid distributed Christmas gifts for 2,923 children, 9% more than in 2025.",
+    "More than 100 volunteers helped sort, pack and deliver gifts through 92 organisations."
    ],
-   "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
-   "linkLabel": "Good Good Good",
-   "color": "#255454",
+   "url": "https://www.readingdaily.co.uk/reading-family-aid-toy-appeal-2923-children/",
+   "linkLabel": "Reading Daily",
+   "color": "#51314d",
    "image": {
-    "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b24454fc7387764a4a4d0cd_6b24454e094abd9f5b332782_new-study-points-of-light-volunteering-rates-featured-2.webp",
-    "credit": "Good Good Good",
-    "creditUrl": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
+    "url": "https://readingdaily.co.uk/img/reading-family-aid-toy-appeal-2923-children.webp",
+    "credit": "Reading Daily",
+    "creditUrl": "https://www.readingdaily.co.uk/reading-family-aid-toy-appeal-2923-children/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-20-f3",
+   "id": "2026-12-21-f3",
    "type": "good",
-   "source": "Reasons to be Cheerful",
-   "emoji": "🌿",
-   "headline": "A mobile museum brings nature to communities",
-   "caption": "A travelling collection shares the natural heritage of Palestine.",
+   "source": "Wildlife India News",
+   "emoji": "🐐",
+   "headline": "Rare markhor rescued in Kashmir",
+   "caption": "The mountain goat is destined for a protected sanctuary.",
    "body": [
-    "A mobile museum carries preserved insects, plants and other specimens through the West Bank.",
-    "It brings the natural world to people whose lives have been disrupted by war."
+    "Wildlife officials, police and residents helped rescue a rare markhor in Baramulla district.",
+    "Officials intend to release the animal into Dachigam Wildlife Sanctuary."
    ],
-   "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-   "linkLabel": "Reasons to be Cheerful",
-   "color": "#44345b",
+   "url": "https://wildlifeindianews.com/2026/12/18/rare-markhor-rescued-near-line-of-control-in-kashmir-wild-goat-to-be-released-in-dachigam-wildlife-sanctuary/",
+   "linkLabel": "Wildlife India News",
+   "color": "#294638",
    "image": {
-    "url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
-    "credit": "Reasons to be Cheerful",
-    "creditUrl": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-20-f4",
-   "type": "good",
-   "source": "Reasons to be Cheerful",
-   "emoji": "🎶",
-   "headline": "Artists make music with living fungi",
-   "caption": "Sensors translate tiny changes inside mushrooms into musical signals.",
-   "body": [
-    "Bionic and the Wires use sensors to record bioelectrical signals from mushrooms.",
-    "The signals guide robotic instruments that play ambient music.",
-    "The project is one example of creative efforts to listen to nature."
-   ],
-   "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
-   "linkLabel": "Reasons to be Cheerful",
-   "color": "#3c4930",
-   "image": {
-    "url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/ei_svalbard.jpg",
-    "credit": "Reasons to be Cheerful",
-    "creditUrl": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
+    "url": "https://i0.wp.com/wildlifeindianews.com/wp-content/uploads/2026/12/pexels-photo-14681717.jpeg?fit=858%2C1200&ssl=1",
+    "credit": "Wildlife India News",
+    "creditUrl": "https://wildlifeindianews.com/2026/12/18/rare-markhor-rescued-near-line-of-control-in-kashmir-wild-goat-to-be-released-in-dachigam-wildlife-sanctuary/",
     "preview": true
    },
    "embed": true

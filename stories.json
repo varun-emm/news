@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T03:41:50+05:30",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T03:44:02+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,81 +12,81 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Icahn",
-          "title": "Brett Icahn steps away from his father’s firm",
+          "label": "Cosmen",
+          "title": "Mobico shareholders approve takeover plan",
           "body": [
-            "Brett Icahn resigned from Icahn Enterprises on December 15.",
-            "He is moving to manage his own family office and foundation.",
-            "The firm says he is still expected to succeed Carl Icahn as chairman."
+            "Mobico shareholders approved the proposed takeover on December 17.",
+            "The bidder is backed by the Cosmen family’s CMC Group and an Asterion infrastructure fund.",
+            "The scheme is a step toward private ownership."
           ],
-          "source": "Citywealth · 16 Dec",
-          "url": "https://www.citywealthmag.com/news/citywealth-hot-news-wednesday-16-december-2026/",
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Carl_Icahn%2C_1980s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "credit": "AviateHistory / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Carl_Icahn,_1980s.jpg",
-            "license": "CC0"
-          }
+          "source": "Mobico RNS · 17 Dec",
+          "url": "https://www.lse.co.uk/rns/results-of-court-meeting-and-general-meeting-incu0njlh9lshqe.html"
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Chevalier",
-          "title": "Hong Kong court upholds founder’s 2015 will",
+          "label": "Ciner",
+          "title": "Ciner and Orion pursue Rio Tinto borates",
           "body": [
-            "The High Court upheld the will of Chevalier founder Chow Yei-ching.",
-            "His eldest daughter lost her claim to the controlling stake, worth HK$796 million.",
-            "The judgment leaves the stake to his daughter Violet."
+            "Rio Tinto signed a non-binding agreement to sell 60% of its borates business.",
+            "Ciner Group and Orion funds would jointly own the buyer.",
+            "The proposed transaction values the entire business at $1.7 billion."
           ],
-          "source": "SCMP · 10 Dec",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377631/hong-kong-court-upholds-tycoons-will-daughter-loses-battle-over-hk796m-stake?module=top_story&pgtype=homepage",
+          "source": "Rio Tinto · 14 Dec",
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-enters-into-heads-of-agreement-for-proposed-transfer-of-majority-ownership-of-borates-business-to-freedom-borates",
           "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Chevalier_Commercial_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "credit": "Baycrest / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chevalier_Commercial_Centre.jpg",
-            "license": "CC BY-SA 2.5"
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Boron_mine_pit.jpg/1280px-Boron_mine_pit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Marcin Wichary / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Boron_mine_pit.jpg",
+            "license": "CC BY 2.0"
           }
         },
         {
           "id": "d3",
           "kind": "latest",
-          "label": "Nazara",
-          "title": "Founder and father leave Nazara board",
+          "label": "Agnelli",
+          "title": "Art becomes focus of Agnelli inheritance inquiry",
           "body": [
-            "Nitish Mittersain and his father Vikash resigned from Nazara’s board on December 18.",
-            "Nitish had already stepped down from his executive roles earlier this year.",
-            "Both cited the substantially completed leadership transition."
+            "Italian investigators seized three paintings believed to be copies of works formerly owned by Gianni Agnelli.",
+            "The inquiry concerns alleged unlawful export of the originals.",
+            "The Elkann family’s lawyer says the alleged offence is time-barred."
           ],
-          "source": "Inc42 · 19 Dec",
-          "url": "https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/"
+          "source": "Sky TG24 · 16 Dec",
+          "url": "https://tg24.sky.it/cronaca/2026/12/16/eredita-agnelli-sequestro-quadri-elkann"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Mars",
-          "title": "How Mars kept ownership across generations",
+          "label": "Wadia",
+          "title": "The Wadias built ships before textiles",
           "body": [
-            "Frank Mars began selling sweets from home in 1911.",
-            "Later generations expanded the company internationally.",
-            "Professional managers have run the family-owned company since 2001."
+            "Loeji Nusserwanjee Wadia began building ships in 1736.",
+            "The group built more than 355 vessels over the next century and a half.",
+            "A later generation founded Bombay Dyeing in 1879."
           ],
-          "source": "Mars company history",
-          "url": "https://www.mars.com/about/history",
-          "era": "1911–2001"
+          "source": "Wadia Group history",
+          "url": "https://www.wadiagroup.com/wadia_group.html",
+          "era": "1736–1879",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg/1280px-HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Dave Pickersgill / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg",
+            "license": "CC BY-SA 2.0"
+          }
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Bosch",
-          "title": "Why Bosch separates economic ownership and voting power",
+          "label": "Roberts",
+          "title": "Comcast’s special shares preserve family voting power",
           "body": [
-            "The Bosch charitable foundation holds about 94% of the company’s equity.",
-            "A separate industrial trust holds roughly 93% of voting rights.",
-            "The founder’s family holds around 5% of shares and 7% of votes."
+            "Brian Roberts holds Class B shares with one third of Comcast’s voting power.",
+            "The company’s articles generally protect that percentage from dilution.",
+            "The special class demonstrates how voting control can differ from economic ownership."
           ],
-          "source": "Bosch India",
-          "url": "https://www.bosch.in/our-company/bosch-group-worldwide/",
-          "era": "1964 onward"
+          "source": "Comcast 2025 proxy statement",
+          "url": "https://www.cmcsa.com/static-files/a326a549-ef4e-4fb9-93ad-15fe5226e1a6#page=58",
+          "era": "2025"
         }
       ]
     },
@@ -100,81 +100,81 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Tutankhamun",
-          "title": "Rare royal feather fan goes on public display",
+          "label": "George V",
+          "title": "Melbourne restores monument to King George V",
           "body": [
-            "Egypt’s Grand Egyptian Museum unveiled the restored fan.",
-            "It contains thirty ostrich feathers and an ivory handle decorated with gold.",
-            "A specially controlled display case protects the delicate object."
+            "A bronze statue of King George V in Kings Domain has been repaired.",
+            "Its head was removed during a 2024 attack on the monument.",
+            "The restoration renews discussion about Australia’s colonial public art."
           ],
-          "source": "Egypt State Information Service · 17 Dec",
-          "url": "https://sis.gov.eg/en/media-center/news/gem-displays-tutankhamuns-royal-fan-for-first-time/"
+          "source": "The Art Newspaper · 18 Dec",
+          "url": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/King_George_V_Monument-Angel_Side-Left_view.jpg/1280px-King_George_V_Monument-Angel_Side-Left_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Johntorcasio / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:King_George_V_Monument-Angel_Side-Left_view.jpg",
+            "license": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Metro art",
-          "title": "Delhi Metro exhibition looks at Russian rail heritage",
+          "label": "Gopi Gajwani",
+          "title": "Bengaluru retrospective spans six decades of Gajwani’s art",
           "body": [
-            "Delhi Metro’s museum opened a photographic exhibition on Russian metro heritage.",
-            "Pictures feature stations, architecture and works of art in cities including Moscow and St Petersburg.",
-            "The exhibition runs until December 31."
+            "NGMA Bengaluru opened an exhibition on December 20.",
+            "More than 200 works span painting, graphics, photographs and films.",
+            "The Listening Eye runs until January 31."
           ],
-          "source": "The Tribune · 19 Dec",
-          "url": "https://www.tribuneindia.com/news/delhi/photo-exhibition-on-russian-metro-systems-opens-in-delhi/",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Delhi_Metro_Museum.jpg/1280px-Delhi_Metro_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "VartamanVarta / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Delhi_Metro_Museum.jpg",
-            "license": "CC BY 4.0"
-          }
+          "source": "India Art Fair · 20 Dec",
+          "url": "https://indiaartfair.in/programme/the-listening-eye-gopi-gajwani"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Folk theatre",
-          "title": "Bihar works to preserve Bhikhari Thakur’s legacy",
+          "label": "Bihar silk",
+          "title": "Museum exhibition gives weavers a voice",
           "body": [
-            "A new gallery is proposed to celebrate Bhojpuri playwright Bhikhari Thakur.",
-            "Plans include material about his plays, manuscripts and folk songs.",
-            "The space is intended to recognise his contribution to theatre and social reform."
+            "Bihar Museum opened an exhibition exploring textile craft and migration.",
+            "Designer Samant Chauhan and curator Chinki Sinha use installations and storytelling.",
+            "The show highlights artisans behind Bihar’s weaving traditions."
           ],
-          "source": "Times of India · 16 Dec",
-          "url": "https://timesofindia.indiatimes.com/city/patna/govt-steps-up-efforts-to-preserve-bhikhari-thakurs-legacy/articleshow/136792323.cms"
+          "source": "Times of India · 20 Dec",
+          "url": "https://timesofindia.indiatimes.com/city/patna/exhibition-at-bihar-museum-explores-weavers-untold-stories/articleshow/136900434.cms"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Madras rail",
-          "title": "The Gothic landmark that became Madras Central",
+          "label": "San Thome",
+          "title": "Portuguese rebuild a church in old Mylapore",
           "body": [
-            "Madras Central opened in 1873 to ease pressure on Royapuram station.",
-            "Its original terminus had four platforms in Park Town.",
-            "The station was subsequently expanded, with work completed in 1900."
+            "Portuguese settlers arrived in San Thome in 1522.",
+            "The city’s official history describes the rebuilding of an earlier chapel associated with Saint Thomas.",
+            "The small church eventually developed into San Thome Cathedral."
           ],
-          "source": "Wikipedia history",
-          "url": "https://en.wikipedia.org/wiki/Chennai_Central_railway_station",
-          "era": "1873–1900",
+          "source": "Greater Chennai Corporation",
+          "url": "https://portal.chennaicorporation.gov.in/gcc/about-GCC/about-chennai/origin-and-growth/",
+          "era": "1522",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Chennai_Central_Station_panorama.jpg/1280px-Chennai_Central_Station_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_Central_Station_panorama.jpg",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Interior_of_San_Thome_Basilica.jpg/1280px-Interior_of_San_Thome_Basilica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Joe Ravi / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_San_Thome_Basilica.jpg",
             "license": "CC BY-SA 3.0"
           }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Tanjore",
-          "title": "A nineteenth-century Krishna painting from Thanjavur",
+          "label": "Company art",
+          "title": "Indian artists painted for East India Company patrons",
           "body": [
-            "A surviving Thanjavur painting shows Krishna playing his flute.",
-            "The late nineteenth-century work was painted on paper attached to wood.",
-            "It is held by the Museum of International Folk Art."
+            "British officials commissioned Indian artists as company rule expanded.",
+            "Artists adapted local painting traditions to European interest in plants, animals and landscapes.",
+            "These works became known as Company paintings."
           ],
-          "source": "Museum of International Folk Art",
-          "url": "https://collection.internationalfolkart.org/objects/62780/tanjore-painting-with-image-of-krishna",
-          "era": "Late 19th c."
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2017/company-school-painting",
+          "era": "c. 1770–1850"
         }
       ]
     }
