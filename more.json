@@ -1,96 +1,132 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T03:44:02+05:30",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:43:48+05:30",
   "stories": [
     {
-      "id": "2026-12-21-x1",
-      "section": "india",
-      "source": "Financial Express",
-      "kicker": "Tamil Nadu infrastructure",
-      "emoji": "🇮🇳",
-      "stat": "₹509 cr",
-      "statLabel": "project cost",
-      "headline": "Chennai–Bengaluru corridor gains six-lane highway stretch",
-      "body": [
-        "NHAI has completed six-laning of the 36-kilometre Karaipettai–Walajapet section of NH48.",
-        "The upgrade cost about ₹509 crore.",
-        "The corridor connects Kanchipuram and Ranipet."
-      ],
-      "joke": "",
-      "vc": "Better road capacity can improve logistics and travelling times.",
-      "url": "https://www.financialexpress.com/business/roadways-chennai-bengaluru-highway-stretch-gets-six-lane-upgrade-over-65-km-of-service-roads-4414277/lite/",
-      "linkLabel": "Financial Express",
-      "color": "#343b5b",
-      "font": "news"
-    },
-    {
-      "id": "2026-12-21-x2",
+      "id": "2026-12-22-x1",
       "section": "world",
       "source": "Al Jazeera",
-      "kicker": "North America",
+      "kicker": "Europe",
       "emoji": "🌍",
-      "stat": "2",
-      "statLabel": "local governments challenging renaming",
-      "headline": "Local governments challenge Lake Ontario renaming",
+      "stat": "8,853",
+      "statLabel": "breach notifications reported by Spain’s regulator",
+      "headline": "Spanish road authority reports cyber disruption",
       "body": [
-        "Monroe County and the city of Rochester have sued over the US government’s renaming of Lake Ontario.",
-        "They argue that the president lacks authority to make the change.",
-        "The lake is shared by the United States and Canada."
+        "Spain’s traffic authority reported a cyberattack affecting some of its services.",
+        "It says citizens’ data was protected and services will return gradually.",
+        "Spain’s data protection watchdog has received 8,853 personal data breach notifications, not all connected to this incident."
       ],
       "joke": "",
-      "vc": "The case illustrates uncertainty over federal authority and geographic naming.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change",
+      "vc": "Public infrastructure operators face persistent cyber resilience costs.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
       "linkLabel": "Al Jazeera",
-      "color": "#254e46",
+      "color": "#314b65",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-22-x2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Consumer startup",
+      "emoji": "🇮🇳",
+      "stat": "$7M",
+      "statLabel": "funding round",
+      "headline": "Yu Foods raises fresh venture capital",
+      "body": [
+        "Yu Foods secured $7 million from Capitar Ventures.",
+        "The business sells convenience meals including instant pasta, noodles and meal bowls.",
+        "It competes in the packaged ready-to-eat food category."
+      ],
+      "joke": "",
+      "vc": "Convenience food can scale through retail distribution and repeat purchases.",
+      "url": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+      "linkLabel": "Inc42",
+      "color": "#284e42",
       "font": "news"
     },
     {
-      "id": "2026-12-21-x3",
-      "section": "f1",
-      "source": "Autosport",
-      "kicker": "Pre-season",
-      "emoji": "🏎️",
-      "stat": "4",
-      "statLabel": "testing days scheduled",
-      "headline": "F1 prepares for four-day Bahrain test",
+      "id": "2026-12-22-x3",
+      "section": "ai",
+      "source": "Inc42",
+      "kicker": "Healthcare AI",
+      "emoji": "🤖",
+      "stat": "₹38 cr",
+      "statLabel": "capital raised",
+      "headline": "Lymph Labs raises capital for doctors’ AI platform",
       "body": [
-        "Formula 1 teams will test from February 24 to 27 in Bahrain in 2027.",
-        "The previous season had nine pre-season testing days after a major rule change.",
-        "The shorter programme reduces time to prepare new cars."
+        "Lymph Labs raised ₹38 crore from upGrad to develop its AI platform for doctors.",
+        "The startup plans to expand its clinical and engineering teams.",
+        "It also intends to invest in computing, retrieval systems and AI model development."
       ],
       "joke": "",
-      "vc": "Teams must allocate limited testing resources carefully.",
-      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/",
-      "linkLabel": "Autosport",
-      "color": "#354c60",
-      "font": "news",
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bahrain_International_Circuit_back_straight.jpg/1280px-Bahrain_International_Circuit_back_straight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Derek Morrison from Kuwait, Kuwait / Wikimedia Commons",
-        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit_back_straight.jpg",
-        "license": "CC BY 2.0"
-      }
+      "vc": "Clinical AI requires specialised data retrieval and domain validation.",
+      "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+      "linkLabel": "Inc42",
+      "color": "#663c51",
+      "font": "tech"
     },
     {
-      "id": "2026-12-21-x4",
-      "section": "ai",
-      "source": "Inworld AI",
-      "kicker": "Speech recognition",
-      "emoji": "🤖",
-      "stat": "34%",
-      "statLabel": "reported drop in conversational English errors",
-      "headline": "Inworld improves real-time speech recognition",
+      "id": "2026-12-22-x4",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Electric vehicles",
+      "emoji": "💰",
+      "stat": "$24,950",
+      "statLabel": "starting price",
+      "headline": "Slate starts building stripped-down electric pickups",
       "body": [
-        "Inworld has released Realtime STT-1.5, a speech recognition model for voice agents.",
-        "It reports 34% fewer word errors in conversational English.",
-        "The service includes turn detection and charges ten US cents per audio hour."
+        "Slate Auto has started producing its basic electric pickup in Warsaw, Indiana.",
+        "The truck starts at $24,950 and skips features such as power windows and a centre display.",
+        "The company offers an optional conversion into a five-seat SUV."
+      ],
+      "joke": "Finally, a pickup without a tablet dashboard.",
+      "vc": "Simplified manufacturing and fewer components could support lower vehicle prices.",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "linkLabel": "TechCrunch",
+      "color": "#364667",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-22-x5",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "AI commerce",
+      "emoji": "🤖",
+      "stat": "100M+",
+      "statLabel": "products in Amazon catalogue",
+      "headline": "Instinct’s AI can now browse Amazon",
+      "body": [
+        "Amazon reached an agreement allowing the Instinct AI assistant to browse its catalogue and recommend items.",
+        "Initially the feature is available in the US via messaging on iOS and Android.",
+        "Users switch to Alexa for shopping and checkout."
       ],
       "joke": "",
-      "vc": "Lower transcription errors and latency could improve voice-based customer service.",
-      "url": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
-      "linkLabel": "Inworld AI",
-      "color": "#553951",
+      "vc": "Amazon can gain leads from third-party agents without giving up the purchase experience.",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "linkLabel": "TechCrunch",
+      "color": "#533d27",
       "font": "tech"
+    },
+    {
+      "id": "2026-12-22-x6",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Beauty retail",
+      "emoji": "🇮🇳",
+      "stat": "₹1,945 cr",
+      "statLabel": "FY26 operating revenue",
+      "headline": "Purplle grows revenue while losses widen",
+      "body": [
+        "Beauty retailer Purplle reported operating revenue of ₹1,945 crore in FY26, up 42.3%.",
+        "Its loss widened by roughly 40% to ₹97 crore.",
+        "Total expenses also increased to nearly ₹2,077 crore."
+      ],
+      "joke": "",
+      "vc": "Fast growth does not automatically translate into profitability.",
+      "url": "https://inc42.com/buzz/purple-fy26-net-loss-surges-40-yoy-to-near-%e2%82%b9100-cr-revenue-jumps-42/",
+      "linkLabel": "Inc42",
+      "color": "#2c4560",
+      "font": "news"
     }
   ]
 }

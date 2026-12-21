@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T03:44:02+05:30",
+  "stories": [
+    {
+      "id": "2026-12-21-h1",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Karnataka",
+      "emoji": "🏥",
+      "stat": "60%",
+      "statLabel": "blood demand currently met",
+      "headline": "Mysuru district hospital plans its own blood bank",
+      "body": [
+        "Mysuru District Hospital on KRS Road expects to open its blood bank by February.",
+        "The facility currently relies on KR Hospital for blood supplies.",
+        "The district hospital typically needs five to six units each day."
+      ],
+      "joke": "",
+      "vc": "Local blood storage can support more emergency and surgical care.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/blood-bank-coming-up-at-mysuru-district-hospital-to-ease-shortages-185534",
+      "linkLabel": "Medical Dialogues",
+      "color": "#343b5b",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-21-h2",
+      "section": "health",
+      "source": "The Tribune",
+      "kicker": "Himachal Pradesh",
+      "emoji": "🏥",
+      "stat": "200",
+      "statLabel": "MBBS seats targeted",
+      "headline": "Shimla plans advanced robotic surgery centre",
+      "body": [
+        "Himachal Pradesh aims to develop IGMC Shimla into a robotic surgery hub within one year.",
+        "The chief minister also announced efforts to raise its intake of medical students to 200.",
+        "The plan forms part of a broader upgrade to the institution."
+      ],
+      "joke": "",
+      "vc": "A new surgical programme could require specialised theatre infrastructure and training.",
+      "url": "https://www.tribuneindia.com/news/himachal/robotic-surgery-hub-at-igmc-within-a-year-himachal-cm-sukhu/",
+      "linkLabel": "The Tribune",
+      "color": "#254e46",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-21-h3",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Odisha",
+      "emoji": "🏥",
+      "stat": "3",
+      "statLabel": "major infections screened",
+      "headline": "AIIMS Bhubaneswar opens advanced blood testing lab",
+      "body": [
+        "AIIMS Bhubaneswar opened a laboratory that checks donated blood individually for viral genetic material.",
+        "It screens for HIV and hepatitis B and C.",
+        "The institute says the separate testing of each donation improves transfusion safety."
+      ],
+      "joke": "",
+      "vc": "Advanced laboratory capacity strengthens hospital blood-bank services.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/aiims-bhubaneswar-launches-advanced-individual-donor-testing-laboratory-185627",
+      "linkLabel": "Medical Dialogues",
+      "color": "#59432f",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-21-h4",
+      "section": "health",
+      "source": "The Sentinel",
+      "kicker": "Assam",
+      "emoji": "🏥",
+      "stat": "1st",
+      "statLabel": "travel clinic of its kind in Northeast, says AIIMS",
+      "headline": "AIIMS Guwahati opens travel health clinic",
+      "body": [
+        "AIIMS Guwahati has opened a clinic for travellers in the Northeast.",
+        "The institute inaugurated it on December 17.",
+        "Services will include assessments before travel and destination-specific vaccines."
+      ],
+      "joke": "",
+      "vc": "The service broadens specialised outpatient care.",
+      "url": "https://www.sentinelassam.com/topheadlines/aiims-guwahati-launches-travel-health-clinic-for-international-and-domestic-travellers",
+      "linkLabel": "The Sentinel",
+      "color": "#354c60",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-21-m1",
+      "section": "money",
+      "source": "Reuters / Investing.com",
+      "kicker": "US markets",
+      "emoji": "💰",
+      "stat": "6%+",
+      "statLabel": "below October market peak",
+      "headline": "Wall Street watches inflation before the holiday",
+      "body": [
+        "US investors await Wednesday’s personal consumption expenditure price index.",
+        "The S&P 500 ended the week higher but remained more than 6% below its October high.",
+        "Inflation readings may shape expectations for interest rates in 2027."
+      ],
+      "joke": "",
+      "vc": "Cost of capital and AI infrastructure spending remain central market concerns.",
+      "url": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5097086",
+      "linkLabel": "Reuters / Investing.com",
+      "color": "#553951",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/1280px-Wall_Street_-_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Carlos Delgado / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "id": "2026-12-21-m2",
+      "section": "money",
+      "source": "Associated Press",
+      "kicker": "Retail",
+      "emoji": "💰",
+      "stat": "2nd",
+      "statLabel": "busiest shopping day expected",
+      "headline": "US retailers face the Christmas weekend rush",
+      "body": [
+        "The final Saturday before Christmas was expected to be the season’s second-busiest day for US stores.",
+        "Shoppers had six days left before the holiday.",
+        "Inflation made finding bargains especially important this year."
+      ],
+      "joke": "Santa has competition from the checkout queue.",
+      "vc": "Foot traffic alone does not guarantee stronger sales or margins.",
+      "url": "https://apnews.com/article/5e64cc04e2c0a309e88e63e9d3aca818",
+      "linkLabel": "Associated Press",
+      "color": "#344c34",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-21-m3",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Venture capital",
+      "emoji": "💰",
+      "stat": "$60B",
+      "statLabel": "reported Cursor exit",
+      "headline": "Three AI exits transform a16z partner’s year",
+      "body": [
+        "TechCrunch reports that Martin Casado’s portfolio included Cursor, acquired by SpaceX for $60 billion.",
+        "The report also describes exits for OpenRouter and World Labs.",
+        "Casado is now experimenting with persistent AI worlds and smarter home automation."
+      ],
+      "joke": "",
+      "vc": "Major exits can return capital to venture funds while new product categories remain unproven.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "linkLabel": "TechCrunch",
+      "color": "#483d65",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-21-m4",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Mobility",
+      "emoji": "💰",
+      "stat": "18 years",
+      "statLabel": "founder’s stated journey",
+      "headline": "Kodiak reaches driverless commercial trucking milestone",
+      "body": [
+        "Kodiak AI removed the human safety driver from a truck completing freight deliveries for Ikea this month.",
+        "Its founder told TechCrunch that proving the system was safe was a major hurdle.",
+        "He described the project as the culmination of 18 years of work."
+      ],
+      "joke": "",
+      "vc": "Commercial freight contracts put autonomous driving technology to a real-world business test.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "linkLabel": "TechCrunch",
+      "color": "#4c3931",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-21-m5",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Trade policy",
+      "emoji": "💰",
+      "stat": "3",
+      "statLabel": "previous bills incorporated",
+      "headline": "US Senate approves new chip export restrictions",
+      "body": [
+        "The US Senate passed a package of additional semiconductor export controls.",
+        "It combines provisions from three earlier bills.",
+        "The House could consider the proposal on Monday."
+      ],
+      "joke": "",
+      "vc": "Chip producers face greater compliance costs and possible limits on export markets.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "linkLabel": "TechCrunch",
+      "color": "#2c4955",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-21-w1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Middle East",
+      "emoji": "🌍",
+      "stat": "130M m³",
+      "statLabel": "extra daily gas shortfall",
+      "headline": "Iran’s winter energy supply comes under strain",
+      "body": [
+        "Iran faces a growing gas shortage as temperatures fall.",
+        "Officials report an additional daily shortfall of 130 million cubic metres linked to the war.",
+        "Reduced government office hours and remote university classes aim to conserve energy."
+      ],
+      "joke": "",
+      "vc": "The shortages disrupt normal economic activity and increase energy security risks.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
+      "linkLabel": "Al Jazeera",
+      "color": "#61405c",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-21-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "North America",
+      "emoji": "🌍",
+      "stat": "1.2M+",
+      "statLabel": "people under western winter storm warning",
+      "headline": "Winter weather threatens US Christmas travel",
+      "body": [
+        "A large storm is forecast to disrupt travel across the United States before Christmas.",
+        "Forecasters warn of dangerous weather, including snow and flooding.",
+        "Western states already had winter storm warnings affecting over 1.2 million people on Saturday."
+      ],
+      "joke": "",
+      "vc": "Airlines, retailers and logistics companies face disruption during a peak travel period.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
+      "linkLabel": "Al Jazeera",
+      "color": "#4d4931",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-21-w3",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Europe",
+      "emoji": "🌍",
+      "stat": "170+",
+      "statLabel": "reported shipping attacks since July",
+      "headline": "Black Sea shipping faces growing danger",
+      "body": [
+        "Commercial shipping in the Black Sea and Sea of Azov faces rising risks.",
+        "Al Jazeera reports more than 170 attacks on merchant shipping since July.",
+        "European governments are concerned about threats to maritime trade."
+      ],
+      "joke": "",
+      "vc": "Shipping disruptions increase insurance costs and threaten regional exports.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+      "linkLabel": "Al Jazeera",
+      "color": "#2d3a58",
+      "font": "serious",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Djangul%2C_Crimea%2C_Black_Sea_panorama.jpg/1280px-Djangul%2C_Crimea%2C_Black_Sea_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Djangul,_Crimea,_Black_Sea_panorama.jpg",
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "id": "2026-12-21-i1",
+      "section": "india",
+      "source": "PTI / Rediff",
+      "kicker": "Economy",
+      "emoji": "🇮🇳",
+      "stat": "$702.04B",
+      "statLabel": "foreign exchange reserves",
+      "headline": "India’s foreign exchange reserves rebound",
+      "body": [
+        "India’s foreign currency reserves rose by $3.45 billion in the week ending December 11.",
+        "The increase ended a four-week decline.",
+        "Foreign currency assets gained $4.12 billion while gold reserves fell in dollar terms."
+      ],
+      "joke": "",
+      "vc": "Reserves provide a cushion against international market volatility.",
+      "url": "https://www.rediff.com/business/report/indias-forex-reserves-jump-by-345-bn-to-70204-bn/20261218.htm",
+      "linkLabel": "PTI / Rediff",
+      "color": "#4e383f",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-21-i2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Startups",
+      "emoji": "🇮🇳",
+      "stat": "13",
+      "statLabel": "new unicorns in 2026",
+      "headline": "India adds thirteen billion-dollar startups this year",
+      "body": [
+        "Inc42 counts 13 new Indian unicorns this year, compared with eight in each of the previous two years.",
+        "The group includes AI, fintech and space technology businesses.",
+        "Funding and public market valuations helped companies reach the milestone."
+      ],
+      "joke": "",
+      "vc": "The cohort shows growing investor interest beyond traditional internet businesses.",
+      "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+      "linkLabel": "Inc42",
+      "color": "#244d52",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-21-i3",
+      "section": "india",
+      "source": "Times of India",
+      "kicker": "Tourism policy",
+      "emoji": "🇮🇳",
+      "stat": "20+",
+      "statLabel": "agencies to coordinate",
+      "headline": "Delhi approves unified tourism board",
+      "body": [
+        "Delhi’s cabinet has approved a new tourism board chaired by the chief minister.",
+        "The body will coordinate more than 20 agencies involved in the visitor economy.",
+        "It will help shape planning, investment and promotion."
+      ],
+      "joke": "",
+      "vc": "Better coordination could make tourism infrastructure investment easier.",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/govt-okays-apex-panel-to-drive-citys-tourism-makeover/articleshow/136901150.cms",
+      "linkLabel": "Times of India",
+      "color": "#463e2b",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lahori_Gate_Red_Fort_New_Delhi_India_2.jpg/1280px-Lahori_Gate_Red_Fort_New_Delhi_India_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Ranjeet Chauhan / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Lahori_Gate_Red_Fort_New_Delhi_India_2.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-21-a1",
+      "section": "ai",
+      "source": "Home of Bots",
+      "kicker": "Industrial robotics",
+      "emoji": "🤖",
+      "stat": "11 kg",
+      "statLabel": "maximum single-arm payload claimed",
+      "headline": "Beijing unveils stronger wheeled humanoid robot",
+      "body": [
+        "Beijing X-Humanoid unveiled TianYi 3.0 for industrial and warehouse work.",
+        "The company reports that its maximum single-arm payload increased from 4.5 kg to 11 kg.",
+        "Three related AI models were presented at the same event."
+      ],
+      "joke": "",
+      "vc": "Greater lifting capability could widen the set of economically useful robot tasks.",
+      "url": "https://homeofbots.com/news/beijing-x-humanoid-launches-tianyi-3-0-wheeled-humanoid-with-11-kg/",
+      "linkLabel": "Home of Bots",
+      "color": "#3a455e",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-21-a2",
+      "section": "ai",
+      "source": "Google Cloud",
+      "kicker": "Open models",
+      "emoji": "🤖",
+      "stat": "3,072",
+      "statLabel": "TPUs in training cluster",
+      "headline": "Google and Ai2 develop next open model",
+      "body": [
+        "Google Cloud and Ai2 are working together on the next Olmo model.",
+        "Their training effort uses a cluster of 3,072 TPUs, specialised AI processors.",
+        "The model is still in development, with an open release planned for early 2027."
+      ],
+      "joke": "",
+      "vc": "Open training methods can help researchers reproduce and improve large-scale AI systems.",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
+      "linkLabel": "Google Cloud",
+      "color": "#493d58",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-21-a3",
+      "section": "ai",
+      "source": "The Decoder",
+      "kicker": "Research oversight",
+      "emoji": "🤖",
+      "stat": "16×",
+      "statLabel": "rise in Codex design decisions",
+      "headline": "OpenAI study finds agents making more research decisions",
+      "body": [
+        "An OpenAI study found Codex made 16 times as many research design decisions in November as in April.",
+        "Researchers answered questions about important decisions correctly only about half the time when they attempted an answer.",
+        "The findings highlight the need for better visibility into agent choices."
+      ],
+      "joke": "",
+      "vc": "As agents take on sensitive work, auditability becomes a product requirement.",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/?cmpscreencustom=1",
+      "linkLabel": "The Decoder",
+      "color": "#31543c",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-21-r1",
+      "section": "f1",
+      "source": "RacingNews365",
+      "kicker": "2027 development",
+      "emoji": "🏎️",
+      "stat": "11 / 17",
+      "statLabel": "Verstappen’s late-season wins over two years",
+      "headline": "Red Bull plans bold 2027 design approach",
+      "body": [
+        "Red Bull boss Laurent Mekies says the team must take significant design risks for 2027.",
+        "He wants the chassis and power unit to be competitive from the start.",
+        "Verstappen won 11 of the 17 races after the Dutch Grand Prix across the past two seasons."
+      ],
+      "joke": "",
+      "vc": "Early-season competitiveness can shape prize money and sponsor exposure.",
+      "url": "https://racingnews365.com/exclusive-red-bull-to-take-huge-amount-of-risk-with-2027-f1-car",
+      "linkLabel": "RacingNews365",
+      "color": "#543e32",
+      "font": "impact"
+    }
+  ]
+}

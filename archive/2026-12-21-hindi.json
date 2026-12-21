@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T03:46:09+05:30",
+  "levels": {
+    "basic": [
+      {
+        "hi": "Yeh sambhar garam hai.",
+        "en": "This sambar is hot."
+      },
+      {
+        "hi": "Chawal thode aur hain.",
+        "en": "There is a little more rice."
+      },
+      {
+        "hi": "Mujhe ek katori chahiye.",
+        "en": "I need a bowl."
+      },
+      {
+        "hi": "Tum laptop par ho?",
+        "en": "Are you on your laptop?"
+      },
+      {
+        "hi": "Haan, kaam chal raha hai.",
+        "en": "Yes, work is going on."
+      },
+      {
+        "hi": "Mera charger yahin hai.",
+        "en": "My charger is right here."
+      },
+      {
+        "hi": "Bus ka stop saamne hai.",
+        "en": "The bus stop is ahead."
+      },
+      {
+        "hi": "Kya bus khaali hai?",
+        "en": "Is the bus empty?"
+      },
+      {
+        "hi": "Nahin, seaten bhari hain.",
+        "en": "No, the seats are occupied."
+      },
+      {
+        "hi": "Tumhe kaunsa rang pasand hai?",
+        "en": "Which colour do you like?"
+      },
+      {
+        "hi": "Mujhe gehra neela pasand hai.",
+        "en": "I like dark blue."
+      },
+      {
+        "hi": "Yeh kurta achha hai.",
+        "en": "This kurta is nice."
+      },
+      {
+        "hi": "Aaj mausam suhana hai.",
+        "en": "The weather is pleasant today."
+      },
+      {
+        "hi": "Bahar dhoop hai.",
+        "en": "It is sunny outside."
+      },
+      {
+        "hi": "Hum park mein hain.",
+        "en": "We are at the park."
+      },
+      {
+        "hi": "Tumhara bhai cricket khelta hai?",
+        "en": "Does your brother play cricket?"
+      },
+      {
+        "hi": "Haan, woh bowler hai.",
+        "en": "Yes, he is a bowler."
+      },
+      {
+        "hi": "Main uski team mein hoon.",
+        "en": "I am on his team."
+      },
+      {
+        "hi": "Yeh film mazedaar hai.",
+        "en": "This movie is fun."
+      },
+      {
+        "hi": "Mujhe gana pasand hai.",
+        "en": "I like the song."
+      },
+      {
+        "hi": "Papa bhi hans rahe hain.",
+        "en": "Dad is laughing too."
+      },
+      {
+        "hi": "Tum kuch udaas lagte ho.",
+        "en": "You seem a little sad."
+      },
+      {
+        "hi": "Bas thodi thakaan hai.",
+        "en": "I'm just a little tired."
+      },
+      {
+        "hi": "Mujhe aaram chahiye.",
+        "en": "I need rest."
+      }
+    ],
+    "acha": [
+      {
+        "hi": "Kal maine masala dosa mangwaya tha.",
+        "en": "I ordered masala dosa yesterday."
+      },
+      {
+        "hi": "Is baar chatni zyada mangana.",
+        "en": "Order extra chutney this time."
+      },
+      {
+        "hi": "Main tumhare liye bhi mangwa dunga.",
+        "en": "I'll order some for you too."
+      },
+      {
+        "hi": "Presentation khatam hui ya nahin?",
+        "en": "Is the presentation finished or not?"
+      },
+      {
+        "hi": "Do slide aur banani hain.",
+        "en": "I need to make two more slides."
+      },
+      {
+        "hi": "Main lunch ke baad bhej dunga.",
+        "en": "I'll send it after lunch."
+      },
+      {
+        "hi": "Aaj metro mein bahut jagah thi.",
+        "en": "There was plenty of room on the metro today."
+      },
+      {
+        "hi": "Kal bike se jaane ka soch raha hoon.",
+        "en": "I'm thinking of going by bike tomorrow."
+      },
+      {
+        "hi": "Helmet lena mat bhoolna.",
+        "en": "Don't forget to take your helmet."
+      },
+      {
+        "hi": "Weekend par kuch alag karte hain.",
+        "en": "Let's do something different this weekend."
+      },
+      {
+        "hi": "Yaar, bowling try karein kya?",
+        "en": "Hey, shall we try bowling?"
+      },
+      {
+        "hi": "Main Saturday ko jaldi free ho jaunga.",
+        "en": "I'll be free early on Saturday."
+      },
+      {
+        "hi": "Mummy ne aaj kya banaya tha?",
+        "en": "What did Mum cook today?"
+      },
+      {
+        "hi": "Unhone aloo parathe banaye the.",
+        "en": "She made potato-stuffed parathas."
+      },
+      {
+        "hi": "Agli baar mere liye bhi rakhna.",
+        "en": "Save one for me next time."
+      },
+      {
+        "hi": "Usne last over mein kamaal kar diya.",
+        "en": "He was brilliant in the last over."
+      },
+      {
+        "hi": "Maine replay teen baar dekha.",
+        "en": "I watched the replay three times."
+      },
+      {
+        "hi": "Agla match saath mein dekhte hain.",
+        "en": "Let's watch the next match together."
+      },
+      {
+        "hi": "Nayi dukaan mein jacket mili kya?",
+        "en": "Did you find a jacket in the new shop?"
+      },
+      {
+        "hi": "Mili, par meri size nahin thi.",
+        "en": "I did, but they didn't have my size."
+      },
+      {
+        "hi": "Online dekh kar order karunga.",
+        "en": "I'll look online and order it."
+      },
+      {
+        "hi": "Aaj subah se mann nahin lag raha tha.",
+        "en": "I couldn't concentrate all morning."
+      },
+      {
+        "hi": "Thoda chalne gaya toh achha laga.",
+        "en": "I went for a short walk and felt better."
+      },
+      {
+        "hi": "Shaam ko phir se chalte hain.",
+        "en": "Let's go for another walk in the evening."
+      }
+    ],
+    "bahut": [
+      {
+        "hi": "Itni der se menu ghoor rahe ho, kuch toh pasand aaya hoga.",
+        "en": "You've been staring at the menu for ages; something must have caught your eye."
+      },
+      {
+        "hi": "Mera mann toh tikke ka hai, baaki tum dekh lo.",
+        "en": "I'm in the mood for tikka; you decide the rest."
+      },
+      {
+        "hi": "Ek plate se kaam nahin chalega, do mangwa lete hain.",
+        "en": "One plate won't be enough; let's order two."
+      },
+      {
+        "hi": "Kaam toh nipat gaya, par boss ne aakhri waqt par nai file pakda di.",
+        "en": "The work was done, but the boss handed me another file at the last minute."
+      },
+      {
+        "hi": "Pehle saans toh lene do, phir se lag jaunga.",
+        "en": "Let me catch my breath first, then I'll get back to it."
+      },
+      {
+        "hi": "Kal ki deadline hai, aaj hi raasta nikalna padega.",
+        "en": "It's due tomorrow, so we need to figure it out today."
+      },
+      {
+        "hi": "Silk Board ke paas gaadi reng rahi thi, poora ghanta nikal gaya.",
+        "en": "Traffic near Silk Board was crawling; a whole hour went by."
+      },
+      {
+        "hi": "Agar pehle pata hota toh seedha metro pakad leta.",
+        "en": "If I'd known earlier, I'd have just taken the metro."
+      },
+      {
+        "hi": "Agli baar nikalne se pehle traffic ka haal dekh lena.",
+        "en": "Next time check the traffic before leaving."
+      },
+      {
+        "hi": "Weekend bhar ghar mein pade rehne se achha kahin nikalte hain.",
+        "en": "Rather than spending the whole weekend at home, let's go somewhere."
+      },
+      {
+        "hi": "Plan banate banate shaam ho jaati hai, bas ab nikalte hain.",
+        "en": "We spend so long planning that evening comes; let's just go now."
+      },
+      {
+        "hi": "Jahan achhi coffee milegi, wahin apna adda jama lenge.",
+        "en": "Wherever we find good coffee, we'll make ourselves at home there."
+      },
+      {
+        "hi": "Ghar jaate hi sabne sawalon ki jhadi laga di.",
+        "en": "As soon as I got home, everyone bombarded me with questions."
+      },
+      {
+        "hi": "Unko bas yeh tasalli chahiye thi ki main theek hoon.",
+        "en": "They just wanted reassurance that I'm okay."
+      },
+      {
+        "hi": "Maine kaha fikar mat karo, apna khayal rakhta hoon.",
+        "en": "I told them not to worry, I take care of myself."
+      },
+      {
+        "hi": "Match haath se nikalta nazar aa raha tha, phir palat gaya.",
+        "en": "The match looked like it was slipping away, then it turned around."
+      },
+      {
+        "hi": "Ek chhakke ne poora mahaul badal diya.",
+        "en": "One six changed the whole atmosphere."
+      },
+      {
+        "hi": "Abhi se jeet ka jashn mat manao, ek over baaki hai.",
+        "en": "Don't celebrate the win yet; there's one over left."
+      },
+      {
+        "hi": "Dukaan wale ne pehle itna daam bataya ki mere hosh ud gaye.",
+        "en": "The shopkeeper named such a high price at first that I was stunned."
+      },
+      {
+        "hi": "Thodi mol bhaav kiya toh baat ban gayi.",
+        "en": "I bargained a little and we reached a deal."
+      },
+      {
+        "hi": "Jo paise bache hain unse kuch khane chalte hain.",
+        "en": "Let's get something to eat with the money we saved."
+      },
+      {
+        "hi": "Kabhi kabhi bina kisi wajah ke mann bhaari sa lagta hai.",
+        "en": "Sometimes you feel weighed down for no particular reason."
+      },
+      {
+        "hi": "Har baat ka hal turant nikalna zaroori nahin hota.",
+        "en": "Not every problem needs an immediate solution."
+      },
+      {
+        "hi": "Thoda waqt do khud ko, phir dekhna sab sambhal jayega.",
+        "en": "Give yourself some time and you'll see things settle down."
+      }
+    ]
+  }
+}

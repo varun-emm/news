@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T03:44:02+05:30",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:43:48+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,81 +12,81 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Cosmen",
-          "title": "Mobico shareholders approve takeover plan",
+          "label": "Shetty",
+          "title": "Viren Shetty moves out of executive leadership",
           "body": [
-            "Mobico shareholders approved the proposed takeover on December 17.",
-            "The bidder is backed by the Cosmen family’s CMC Group and an Asterion infrastructure fund.",
-            "The scheme is a step toward private ownership."
+            "Viren Shetty stepped down as Narayana Health’s executive vice-chairman on December 18.",
+            "The board approved his appointment as a non-executive director from December 19, subject to shareholder approval.",
+            "He remains on the board while pursuing opportunities outside the company."
           ],
-          "source": "Mobico RNS · 17 Dec",
-          "url": "https://www.lse.co.uk/rns/results-of-court-meeting-and-general-meeting-incu0njlh9lshqe.html"
+          "source": "Narayana Health NSE filing · 18 Dec",
+          "url": "https://nsearchives.nseindia.com/corporate/Narayana_18122026195438_SE_Disclosure_under_Regualtion_30-_Dec_18_2026__1_.pdf#page=1"
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Ciner",
-          "title": "Ciner and Orion pursue Rio Tinto borates",
+          "label": "Wertheimer",
+          "title": "The Chanel family’s investment arm has a new president",
           "body": [
-            "Rio Tinto signed a non-binding agreement to sell 60% of its borates business.",
-            "Ciner Group and Orion funds would jointly own the buyer.",
-            "The proposed transaction values the entire business at $1.7 billion."
+            "Arthur Heilbronn became president of Mousse Partners earlier in 2026, CPP-Luxury reported December 11.",
+            "He has spent eight years at the firm founded by his father Charles in 1991.",
+            "Mousse oversees investments for the family behind Chanel."
           ],
-          "source": "Rio Tinto · 14 Dec",
-          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-enters-into-heads-of-agreement-for-proposed-transfer-of-majority-ownership-of-borates-business-to-freedom-borates",
+          "source": "CPP-Luxury · 11 Dec",
+          "url": "https://cpp-luxury.com/chanel-owning-family-appoints-arthur-heilbronn-40-to-president/",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Boron_mine_pit.jpg/1280px-Boron_mine_pit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Marcin Wichary / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Boron_mine_pit.jpg",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chanel_boutique%2C_Rue_Cambon%2C_Paris_2009.jpg/1280px-Chanel_boutique%2C_Rue_Cambon%2C_Paris_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "ashton / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chanel_boutique,_Rue_Cambon,_Paris_2009.jpg",
             "license": "CC BY 2.0"
           }
         },
         {
           "id": "d3",
           "kind": "latest",
-          "label": "Agnelli",
-          "title": "Art becomes focus of Agnelli inheritance inquiry",
+          "label": "Mahagitsiri",
+          "title": "Thai court dismisses coffee venture damages claim",
           "body": [
-            "Italian investigators seized three paintings believed to be copies of works formerly owned by Gianni Agnelli.",
-            "The inquiry concerns alleged unlawful export of the originals.",
-            "The Elkann family’s lawyer says the alleged offence is time-barred."
+            "Three Mahagitsiri family members sought 100 billion baht in damages from Nestlé and other defendants.",
+            "The dispute concerned their stake in Quality Coffee Products.",
+            "The court found that the defendants had not jointly committed the alleged wrongdoing."
           ],
-          "source": "Sky TG24 · 16 Dec",
-          "url": "https://tg24.sky.it/cronaca/2026/12/16/eredita-agnelli-sequestro-quadri-elkann"
+          "source": "Kaohoon International · 21 Dec",
+          "url": "https://www.kaohooninternational.com/markets/596822"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Wadia",
-          "title": "The Wadias built ships before textiles",
+          "label": "Pritzker",
+          "title": "How a single motel grew into Hyatt",
           "body": [
-            "Loeji Nusserwanjee Wadia began building ships in 1736.",
-            "The group built more than 355 vessels over the next century and a half.",
-            "A later generation founded Bombay Dyeing in 1879."
+            "Jay Pritzker bought a motel near Los Angeles International Airport in 1957.",
+            "He and brother Donald expanded the business into hotel management and ownership.",
+            "Family interests took the hotel groups private, combined them in 2004 and listed Hyatt in 2009."
           ],
-          "source": "Wadia Group history",
-          "url": "https://www.wadiagroup.com/wadia_group.html",
-          "era": "1736–1879",
+          "source": "Hyatt corporate history",
+          "url": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html",
+          "era": "1957–2009",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg/1280px-HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Dave Pickersgill / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg",
-            "license": "CC BY-SA 2.0"
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hyatt_Regency_Atlanta_Hotel%2C_Atlanta%2C_GA_%2846750903724%29.jpg/1280px-Hyatt_Regency_Atlanta_Hotel%2C_Atlanta%2C_GA_%2846750903724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Warren LeMay from Cincinnati, OH, United States / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Atlanta_Hotel,_Atlanta,_GA_(46750903724).jpg",
+            "license": "CC0"
           }
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Roberts",
-          "title": "Comcast’s special shares preserve family voting power",
+          "label": "Lauder",
+          "title": "How the Lauder family built a beauty empire",
           "body": [
-            "Brian Roberts holds Class B shares with one third of Comcast’s voting power.",
-            "The company’s articles generally protect that percentage from dilution.",
-            "The special class demonstrates how voting control can differ from economic ownership."
+            "Estée and Joseph Lauder launched their cosmetics company in 1946.",
+            "Estée led product development and sales, while Joseph managed finances and operations.",
+            "Their family celebrated the company’s New York Stock Exchange listing in 1995."
           ],
-          "source": "Comcast 2025 proxy statement",
-          "url": "https://www.cmcsa.com/static-files/a326a549-ef4e-4fb9-93ad-15fe5226e1a6#page=58",
-          "era": "2025"
+          "source": "Estée Lauder Companies heritage",
+          "url": "https://www.elcompanies.com/en/who-we-are/our-heritage",
+          "era": "1946–1995"
         }
       ]
     },
@@ -100,81 +100,75 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "George V",
-          "title": "Melbourne restores monument to King George V",
+          "label": "Smithsonian",
+          "title": "Smithsonian appoints its next acting secretary",
           "body": [
-            "A bronze statue of King George V in Kings Domain has been repaired.",
-            "Its head was removed during a 2024 attack on the monument.",
-            "The restoration renews discussion about Australia’s colonial public art."
+            "Christopher U. Browne will become acting secretary on January 14, 2027.",
+            "He currently directs the National Air and Space Museum.",
+            "Lonnie Bunch is retiring after seven years as Smithsonian secretary."
           ],
-          "source": "The Art Newspaper · 18 Dec",
-          "url": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/King_George_V_Monument-Angel_Side-Left_view.jpg/1280px-King_George_V_Monument-Angel_Side-Left_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Johntorcasio / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:King_George_V_Monument-Angel_Side-Left_view.jpg",
-            "license": "CC BY-SA 3.0"
-          }
+          "source": "Smithsonian · 17 Dec",
+          "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Gopi Gajwani",
-          "title": "Bengaluru retrospective spans six decades of Gajwani’s art",
+          "label": "Limoges",
+          "title": "Archaeologists uncover a buried Roman arena in France",
           "body": [
-            "NGMA Bengaluru opened an exhibition on December 20.",
-            "More than 200 works span painting, graphics, photographs and films.",
-            "The Listening Eye runs until January 31."
+            "Excavations in Limoges revealed remains of the ancient Augustoritum amphitheatre.",
+            "Researchers estimate the venue could hold up to 25,000 spectators.",
+            "Coins from the second and third centuries help date its use."
           ],
-          "source": "India Art Fair · 20 Dec",
-          "url": "https://indiaartfair.in/programme/the-listening-eye-gopi-gajwani"
+          "source": "Archaeology Magazine · 18 Dec",
+          "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Bihar silk",
-          "title": "Museum exhibition gives weavers a voice",
+          "label": "Tribes Art",
+          "title": "Bengaluru gallery brings tribal art into focus",
           "body": [
-            "Bihar Museum opened an exhibition exploring textile craft and migration.",
-            "Designer Samant Chauhan and curator Chinki Sinha use installations and storytelling.",
-            "The show highlights artisans behind Bihar’s weaving traditions."
+            "The National Gallery of Modern Art in Bengaluru has scheduled Tribes Art Fest for December 22–31.",
+            "The exhibition is organised with TRIFED under the Ministry of Tribal Affairs.",
+            "It takes place at Manikyavelu Mansion on Palace Road."
           ],
-          "source": "Times of India · 20 Dec",
-          "url": "https://timesofindia.indiatimes.com/city/patna/exhibition-at-bihar-museum-explores-weavers-untold-stories/articleshow/136900434.cms"
+          "source": "NGMA Bengaluru · 22 Dec",
+          "url": "https://www.ngmaindia.gov.in/ngma_bangaluru_activities.asp"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "San Thome",
-          "title": "Portuguese rebuild a church in old Mylapore",
+          "label": "Madras Rail",
+          "title": "The colonial origins of Chennai Central",
           "body": [
-            "Portuguese settlers arrived in San Thome in 1522.",
-            "The city’s official history describes the rebuilding of an earlier chapel associated with Saint Thomas.",
-            "The small church eventually developed into San Thome Cathedral."
+            "Chennai Central railway station was built in 1873.",
+            "Its name has changed several times across its history.",
+            "The heritage building remains part of the city’s everyday railway life."
           ],
-          "source": "Greater Chennai Corporation",
-          "url": "https://portal.chennaicorporation.gov.in/gcc/about-GCC/about-chennai/origin-and-growth/",
-          "era": "1522",
+          "source": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/cities/chennai/2023/Mar/02/on-the-right-track-2552144.html",
+          "era": "1873",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Interior_of_San_Thome_Basilica.jpg/1280px-Interior_of_San_Thome_Basilica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Joe Ravi / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_San_Thome_Basilica.jpg",
-            "license": "CC BY-SA 3.0"
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chennai_train_station.jpg/1280px-Chennai_train_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Arian Zwegers\nderivative work: MrPanyGoff / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_train_station.jpg",
+            "license": "CC BY 2.0"
           }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Company art",
-          "title": "Indian artists painted for East India Company patrons",
+          "label": "Tanjore Art",
+          "title": "How Thanjavur panel paintings acquired their glow",
           "body": [
-            "British officials commissioned Indian artists as company rule expanded.",
-            "Artists adapted local painting traditions to European interest in plants, animals and landscapes.",
-            "These works became known as Company paintings."
+            "The Thanjavur school flourished under Serfoji II, who ruled from 1798 to 1832.",
+            "Artists prepared wooden supports with cloth and built raised decorative relief.",
+            "They applied delicate gold foil to raised sections for the distinctive finish."
           ],
-          "source": "Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/exhibitions/listings/2017/company-school-painting",
-          "era": "c. 1770–1850"
+          "source": "Government Museum Chennai",
+          "url": "https://govtmuseumchennai.org/uploads/topics/16529644724794.pdf#page=80",
+          "era": "1798–1832"
         }
       ]
     }

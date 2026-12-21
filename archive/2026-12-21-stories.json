@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T03:44:02+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "Cosmen",
+          "title": "Mobico shareholders approve takeover plan",
+          "body": [
+            "Mobico shareholders approved the proposed takeover on December 17.",
+            "The bidder is backed by the Cosmen family’s CMC Group and an Asterion infrastructure fund.",
+            "The scheme is a step toward private ownership."
+          ],
+          "source": "Mobico RNS · 17 Dec",
+          "url": "https://www.lse.co.uk/rns/results-of-court-meeting-and-general-meeting-incu0njlh9lshqe.html"
+        },
+        {
+          "id": "d2",
+          "kind": "latest",
+          "label": "Ciner",
+          "title": "Ciner and Orion pursue Rio Tinto borates",
+          "body": [
+            "Rio Tinto signed a non-binding agreement to sell 60% of its borates business.",
+            "Ciner Group and Orion funds would jointly own the buyer.",
+            "The proposed transaction values the entire business at $1.7 billion."
+          ],
+          "source": "Rio Tinto · 14 Dec",
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-enters-into-heads-of-agreement-for-proposed-transfer-of-majority-ownership-of-borates-business-to-freedom-borates",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Boron_mine_pit.jpg/1280px-Boron_mine_pit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Marcin Wichary / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Boron_mine_pit.jpg",
+            "license": "CC BY 2.0"
+          }
+        },
+        {
+          "id": "d3",
+          "kind": "latest",
+          "label": "Agnelli",
+          "title": "Art becomes focus of Agnelli inheritance inquiry",
+          "body": [
+            "Italian investigators seized three paintings believed to be copies of works formerly owned by Gianni Agnelli.",
+            "The inquiry concerns alleged unlawful export of the originals.",
+            "The Elkann family’s lawyer says the alleged offence is time-barred."
+          ],
+          "source": "Sky TG24 · 16 Dec",
+          "url": "https://tg24.sky.it/cronaca/2026/12/16/eredita-agnelli-sequestro-quadri-elkann"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "Wadia",
+          "title": "The Wadias built ships before textiles",
+          "body": [
+            "Loeji Nusserwanjee Wadia began building ships in 1736.",
+            "The group built more than 355 vessels over the next century and a half.",
+            "A later generation founded Bombay Dyeing in 1879."
+          ],
+          "source": "Wadia Group history",
+          "url": "https://www.wadiagroup.com/wadia_group.html",
+          "era": "1736–1879",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg/1280px-HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Dave Pickersgill / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:HMS_Trincomalee_-_geograph.org.uk_-_2938543.jpg",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "Roberts",
+          "title": "Comcast’s special shares preserve family voting power",
+          "body": [
+            "Brian Roberts holds Class B shares with one third of Comcast’s voting power.",
+            "The company’s articles generally protect that percentage from dilution.",
+            "The special class demonstrates how voting control can differ from economic ownership."
+          ],
+          "source": "Comcast 2025 proxy statement",
+          "url": "https://www.cmcsa.com/static-files/a326a549-ef4e-4fb9-93ad-15fe5226e1a6#page=58",
+          "era": "2025"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "George V",
+          "title": "Melbourne restores monument to King George V",
+          "body": [
+            "A bronze statue of King George V in Kings Domain has been repaired.",
+            "Its head was removed during a 2024 attack on the monument.",
+            "The restoration renews discussion about Australia’s colonial public art."
+          ],
+          "source": "The Art Newspaper · 18 Dec",
+          "url": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/King_George_V_Monument-Angel_Side-Left_view.jpg/1280px-King_George_V_Monument-Angel_Side-Left_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Johntorcasio / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:King_George_V_Monument-Angel_Side-Left_view.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Gopi Gajwani",
+          "title": "Bengaluru retrospective spans six decades of Gajwani’s art",
+          "body": [
+            "NGMA Bengaluru opened an exhibition on December 20.",
+            "More than 200 works span painting, graphics, photographs and films.",
+            "The Listening Eye runs until January 31."
+          ],
+          "source": "India Art Fair · 20 Dec",
+          "url": "https://indiaartfair.in/programme/the-listening-eye-gopi-gajwani"
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Bihar silk",
+          "title": "Museum exhibition gives weavers a voice",
+          "body": [
+            "Bihar Museum opened an exhibition exploring textile craft and migration.",
+            "Designer Samant Chauhan and curator Chinki Sinha use installations and storytelling.",
+            "The show highlights artisans behind Bihar’s weaving traditions."
+          ],
+          "source": "Times of India · 20 Dec",
+          "url": "https://timesofindia.indiatimes.com/city/patna/exhibition-at-bihar-museum-explores-weavers-untold-stories/articleshow/136900434.cms"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "San Thome",
+          "title": "Portuguese rebuild a church in old Mylapore",
+          "body": [
+            "Portuguese settlers arrived in San Thome in 1522.",
+            "The city’s official history describes the rebuilding of an earlier chapel associated with Saint Thomas.",
+            "The small church eventually developed into San Thome Cathedral."
+          ],
+          "source": "Greater Chennai Corporation",
+          "url": "https://portal.chennaicorporation.gov.in/gcc/about-GCC/about-chennai/origin-and-growth/",
+          "era": "1522",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Interior_of_San_Thome_Basilica.jpg/1280px-Interior_of_San_Thome_Basilica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Joe Ravi / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_San_Thome_Basilica.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Company art",
+          "title": "Indian artists painted for East India Company patrons",
+          "body": [
+            "British officials commissioned Indian artists as company rule expanded.",
+            "Artists adapted local painting traditions to European interest in plants, animals and landscapes.",
+            "These works became known as Company paintings."
+          ],
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2017/company-school-painting",
+          "era": "c. 1770–1850"
+        }
+      ]
+    }
+  ]
+}
