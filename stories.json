@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:43:48+05:30",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T03:51:17+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,81 +12,75 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Shetty",
-          "title": "Viren Shetty moves out of executive leadership",
+          "label": "McCain",
+          "title": "An heiress seeks an exit from McCain Foods",
           "body": [
-            "Viren Shetty stepped down as Narayana Health’s executive vice-chairman on December 18.",
-            "The board approved his appointment as a non-executive director from December 19, subject to shareholder approval.",
-            "He remains on the board while pursuing opportunities outside the company."
+            "Eleanor McCain is asking a Canadian court to force a buyout of her shares in McCain Foods Group.",
+            "She owns 8.7% of the private frozen-food business, according to the New York Post.",
+            "The dispute illustrates the difficulty of selling inherited equity in a closely held company."
           ],
-          "source": "Narayana Health NSE filing · 18 Dec",
-          "url": "https://nsearchives.nseindia.com/corporate/Narayana_18122026195438_SE_Disclosure_under_Regualtion_30-_Dec_18_2026__1_.pdf#page=1"
-        },
-        {
-          "id": "d2",
-          "kind": "latest",
-          "label": "Wertheimer",
-          "title": "The Chanel family’s investment arm has a new president",
-          "body": [
-            "Arthur Heilbronn became president of Mousse Partners earlier in 2026, CPP-Luxury reported December 11.",
-            "He has spent eight years at the firm founded by his father Charles in 1991.",
-            "Mousse oversees investments for the family behind Chanel."
-          ],
-          "source": "CPP-Luxury · 11 Dec",
-          "url": "https://cpp-luxury.com/chanel-owning-family-appoints-arthur-heilbronn-40-to-president/",
+          "source": "New York Post · 22 Dec",
+          "url": "https://nypost.com/2026/12/22/business/french-fry-heiress-eleanor-mccain-sues-family-over-1-2b-stake-in-mcdonalds-supplier/",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chanel_boutique%2C_Rue_Cambon%2C_Paris_2009.jpg/1280px-Chanel_boutique%2C_Rue_Cambon%2C_Paris_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "ashton / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chanel_boutique,_Rue_Cambon,_Paris_2009.jpg",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/McCain_reclamekaravaan_%28Tour_de_France%29_%2823113305596%29.jpg/1280px-McCain_reclamekaravaan_%28Tour_de_France%29_%2823113305596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "www.snack-nieuws.nl / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:McCain_reclamekaravaan_(Tour_de_France)_(23113305596).jpg",
             "license": "CC BY 2.0"
           }
         },
         {
+          "id": "d2",
+          "kind": "latest",
+          "label": "Jain",
+          "title": "Endurance promoter transfers shares to immediate family",
+          "body": [
+            "Endurance Technologies disclosed a gift of shares within its promoter group.",
+            "Managing director Anurang Jain transferred shares to family members Varsha, Rhea and Rohan Jain.",
+            "His ownership fell from 30.85% to 30.57%, according to the filing reported on December 22."
+          ],
+          "source": "Business Upturn · 22 Dec",
+          "url": "https://businessupturn.com/business/endurance-technologies-inter-se-transfer-of-2-00-000-equity-shares/"
+        },
+        {
           "id": "d3",
           "kind": "latest",
-          "label": "Mahagitsiri",
-          "title": "Thai court dismisses coffee venture damages claim",
+          "label": "Dell",
+          "title": "How Dell’s family office finances a major buyout",
           "body": [
-            "Three Mahagitsiri family members sought 100 billion baht in damages from Nestlé and other defendants.",
-            "The dispute concerned their stake in Quality Coffee Products.",
-            "The court found that the defendants had not jointly committed the alleged wrongdoing."
+            "DFO Management, Michael Dell’s family investment office, is tapping a $2.3 billion debt package, according to a December report.",
+            "The financing is intended to support its planned acquisition of insurance distributor Baldwin alongside Sequence Holdings.",
+            "The proposed transaction is worth around $7.7 billion including debt."
           ],
-          "source": "Kaohoon International · 21 Dec",
-          "url": "https://www.kaohooninternational.com/markets/596822"
+          "source": "Billionaires.Africa · 17 Dec",
+          "url": "https://www.billionaires.africa/2026/12/17/american-billionaire-michael-dells-family-office-borrows-2-3-billion-for-insurance-buyout/"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Pritzker",
-          "title": "How a single motel grew into Hyatt",
+          "label": "Michelin",
+          "title": "Two brothers saved a family business with rubber innovation",
           "body": [
-            "Jay Pritzker bought a motel near Los Angeles International Airport in 1957.",
-            "He and brother Donald expanded the business into hotel management and ownership.",
-            "Family interests took the hotel groups private, combined them in 2004 and listed Hyatt in 2009."
+            "The Barbier-Daubrée family firm began making farm machinery in 1832.",
+            "When it faced financial difficulties, Adèle Michelin asked her two sons to help.",
+            "Édouard took charge in 1889 and the brothers developed new uses for rubber."
           ],
-          "source": "Hyatt corporate history",
-          "url": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html",
-          "era": "1957–2009",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hyatt_Regency_Atlanta_Hotel%2C_Atlanta%2C_GA_%2846750903724%29.jpg/1280px-Hyatt_Regency_Atlanta_Hotel%2C_Atlanta%2C_GA_%2846750903724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Warren LeMay from Cincinnati, OH, United States / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Atlanta_Hotel,_Atlanta,_GA_(46750903724).jpg",
-            "license": "CC0"
-          }
+          "source": "Michelin corporate history",
+          "url": "https://www.michelin.com/en/group/heritage",
+          "era": "1832–1889"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Lauder",
-          "title": "How the Lauder family built a beauty empire",
+          "label": "Kikkoman",
+          "title": "Eight family companies joined forces to create Kikkoman",
           "body": [
-            "Estée and Joseph Lauder launched their cosmetics company in 1946.",
-            "Estée led product development and sales, while Joseph managed finances and operations.",
-            "Their family celebrated the company’s New York Stock Exchange listing in 1995."
+            "In 1917 eight family companies merged to form Noda Shoyu in Japan.",
+            "The business adopted Kikkoman as its national brand name in 1940.",
+            "It opened a sales and marketing company in San Francisco in 1957."
           ],
-          "source": "Estée Lauder Companies heritage",
-          "url": "https://www.elcompanies.com/en/who-we-are/our-heritage",
-          "era": "1946–1995"
+          "source": "Kikkoman corporate history",
+          "url": "https://www.kikkoman.com/en/corporate/history/01/",
+          "era": "1917–1957"
         }
       ]
     },
@@ -100,75 +94,81 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Smithsonian",
-          "title": "Smithsonian appoints its next acting secretary",
+          "label": "Van Gogh",
+          "title": "Dutch masterpieces arrive at Delhi’s national gallery",
           "body": [
-            "Christopher U. Browne will become acting secretary on January 14, 2027.",
-            "He currently directs the National Air and Space Museum.",
-            "Lonnie Bunch is retiring after seven years as Smithsonian secretary."
+            "More than 60 works from the Drents Museum are being displayed at the National Gallery of Modern Art in New Delhi.",
+            "The exhibition includes works by Van Gogh, Piet Mondrian and other Dutch artists.",
+            "It is open to the public from December 23 until April 4, 2027."
           ],
-          "source": "Smithsonian · 17 Dec",
-          "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
+          "source": "PIB · 22 Dec",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353414&lang=2&reg=48",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/National_Gallery_of_modern_art_DELHI_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "Pardeep / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_modern_art_DELHI_(2).jpg",
+            "license": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Limoges",
-          "title": "Archaeologists uncover a buried Roman arena in France",
+          "label": "Mieza",
+          "title": "Ancient pebble mosaic emerges in northern Greece",
           "body": [
-            "Excavations in Limoges revealed remains of the ancient Augustoritum amphitheatre.",
-            "Researchers estimate the venue could hold up to 25,000 spectators.",
-            "Coins from the second and third centuries help date its use."
+            "Archaeologists discovered a pebble mosaic in the banquet hall of Mieza’s royal gymnasium.",
+            "The floor spans more than 1,600 square feet, with about half uncovered.",
+            "The complex dates to the middle of the fourth century BCE."
           ],
-          "source": "Archaeology Magazine · 18 Dec",
-          "url": "https://archaeology.org/news/2026/12/18/archaeologists-revisit-roman-amphitheater-in-france/"
+          "source": "Archaeology Magazine · 22 Dec",
+          "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Tribes Art",
-          "title": "Bengaluru gallery brings tribal art into focus",
+          "label": "Saqqara",
+          "title": "Sarcophagi reveal links to the family of Ramesses II",
           "body": [
-            "The National Gallery of Modern Art in Bengaluru has scheduled Tribes Art Fest for December 22–31.",
-            "The exhibition is organised with TRIFED under the Ministry of Tribal Affairs.",
-            "It takes place at Manikyavelu Mansion on Palace Road."
+            "Researchers uncovered a tomb with multiple chambers in Egypt’s Saqqara necropolis.",
+            "Two pink granite sarcophagi carry the names of Queen Isetnofret I and Prince Khaemwaset.",
+            "The prince was a son of Ramesses II and high priest of Ptah."
           ],
-          "source": "NGMA Bengaluru · 22 Dec",
-          "url": "https://www.ngmaindia.gov.in/ngma_bangaluru_activities.asp"
+          "source": "Archaeology Magazine · 22 Dec",
+          "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Madras Rail",
-          "title": "The colonial origins of Chennai Central",
+          "label": "The Kirk",
+          "title": "St Andrew’s Kirk reflects Madras’s Scottish heritage",
           "body": [
-            "Chennai Central railway station was built in 1873.",
-            "Its name has changed several times across its history.",
-            "The heritage building remains part of the city’s everyday railway life."
+            "St Andrew’s Church in colonial Madras served the city’s Scottish Presbyterian community.",
+            "The church was consecrated in 1821 near what is now Egmore station.",
+            "Its familiar nickname, the Kirk, reflects its Scottish origins."
           ],
-          "source": "The New Indian Express",
-          "url": "https://www.newindianexpress.com/cities/chennai/2023/Mar/02/on-the-right-track-2552144.html",
-          "era": "1873",
+          "source": "Origins · Ohio State University",
+          "url": "https://origins.osu.edu/connecting-history/postcard-madras-city-born-colonial-encounter",
+          "era": "1821",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chennai_train_station.jpg/1280px-Chennai_train_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Arian Zwegers\nderivative work: MrPanyGoff / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_train_station.jpg",
-            "license": "CC BY 2.0"
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/St_Andrews_Church_-_The_Kirk.jpg/1280px-St_Andrews_Church_-_The_Kirk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:St_Andrews_Church_-_The_Kirk.jpg",
+            "license": "CC BY-SA 3.0"
           }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Tanjore Art",
-          "title": "How Thanjavur panel paintings acquired their glow",
+          "label": "Kangra Art",
+          "title": "Kangra painters created vivid scenes of Krishna and Radha",
           "body": [
-            "The Thanjavur school flourished under Serfoji II, who ruled from 1798 to 1832.",
-            "Artists prepared wooden supports with cloth and built raised decorative relief.",
-            "They applied delicate gold foil to raised sections for the distinctive finish."
+            "A nineteenth-century Kangra painting at Princeton depicts Krishna and Radha.",
+            "The school flourished in the northern Indian princely court and often explored romantic themes.",
+            "Painters paid close attention to foliage, graceful poses and the shapes of the figures’ eyes."
           ],
-          "source": "Government Museum Chennai",
-          "url": "https://govtmuseumchennai.org/uploads/topics/16529644724794.pdf#page=80",
-          "era": "1798–1832"
+          "source": "Princeton University Art Museum",
+          "url": "https://artmuseum.princeton.edu/art/collections/objects/16350",
+          "era": "19th c."
         }
       ]
     }

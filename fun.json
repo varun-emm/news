@@ -1,240 +1,263 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T03:43:48+05:30",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T03:51:17+05:30",
  "items": [
   {
-   "id": "2026-12-22-fw1",
+   "id": "2026-12-23-fw1",
    "type": "fashion",
-   "source": "GQ UK",
-   "emoji": "🪡",
+   "source": "GQ",
+   "emoji": "✨",
    "color": "#203f50",
-   "headline": "An East London jacket shop builds a community",
-   "caption": "Jake Burt turns a shop into a small gathering place.",
+   "headline": "Tommy Ton reflects on his everyday wardrobe",
+   "caption": "The photographer shares his personal view of practical fashion.",
    "body": [
-    "Jake’s is the solo venture of designer Jake Burt from Stefan Cooke.",
-    "The shop opens weekly and its jackets sell quickly, according to GQ UK.",
-    "Style lesson: Seek well-made outerwear with a distinctive cut."
+    "Street-style photographer Tommy Ton discusses Japanese technical clothes with GQ.",
+    "He also reflects on how photographing Fashion Week has changed.",
+    "Style lesson: Combine practical technical fabrics with relaxed tailoring."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/jakes-shop-profile-11-12-26",
-   "linkLabel": "GQ UK",
+   "url": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
+   "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b1bf9633c9ba526a3e85d8d/16:9/w_1280,c_limit/5.jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/jakes-shop-profile-11-12-26",
+    "url": "https://media.gq.com/photos/6b1b100f32ecfd31680e041a/16:9/w_1280,c_limit/GQ%20RLW-%20TOMMY%20TON.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
     "preview": true,
-    "bg": "#fdf9f5"
+    "bg": "#fefffe"
    },
    "embed": false
   },
   {
-   "id": "2026-12-22-fw2",
+   "id": "2026-12-23-fw2",
    "type": "fashion",
-   "source": "GQ UK",
-   "emoji": "🧥",
+   "source": "GQ",
+   "emoji": "🧣",
    "color": "#3f3655",
-   "headline": "Conkers revisits traditional British shirtmaking",
-   "caption": "One young label is focusing on local production.",
+   "headline": "Tyler revives the classic Supreme camp cap",
+   "caption": "A familiar accessory gets a new role in his courtside look.",
    "body": [
-    "Founder Oliver Warner began Conkers with a shirt called the Farmer.",
-    "The project explores making clothing in Britain from pattern to finishing.",
-    "Style lesson: Look at stitching and fabric before buying a shirt."
+    "Tyler, the Creator has worn Supreme camp caps since the early 2010s.",
+    "GQ notices another appearance of the cap in his recent courtside outfit.",
+    "Style lesson: Repeat accessories you genuinely like rather than chasing every drop."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/conkers-is-making-this-years-best-shirts-the-old-fashioned-way",
-   "linkLabel": "GQ UK",
+   "url": "https://www.gq.com/story/tyler-the-creator-supreme-cap-12-9-2026",
+   "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b1c16a2b7dd063fc03ea774/16:9/w_1280,c_limit/Conkers.jpg",
-    "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/conkers-is-making-this-years-best-shirts-the-old-fashioned-way",
+    "url": "https://media.gq.com/photos/6b198227995e18634b21940a/16:9/w_1280,c_limit/2308394078",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/tyler-the-creator-supreme-cap-12-9-2026",
     "preview": true,
-    "bg": "#545553"
+    "bg": "#1b1a17"
    },
    "embed": false
   },
   {
-   "id": "2026-12-22-fw3",
+   "id": "2026-12-23-fw3",
+   "type": "fashion",
+   "source": "Esquire UK",
+   "emoji": "✨",
+   "color": "#344d38",
+   "headline": "Stephen Graham champions the tailored track top",
+   "caption": "A refined sports jacket combines comfort and character.",
+   "body": [
+    "Graham has been wearing more carefully made, comfortable clothing as his style has evolved.",
+    "Esquire UK focuses on his Louis Vuitton track jacket.",
+    "Style lesson: Pair a clean track top with tailored trousers."
+   ],
+   "url": "https://www.esquire.com/uk/style/fashion/a74675644/stephen-graham-jacket/",
+   "linkLabel": "Esquire UK",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/9ad98c3e-cf5d-4fd4-8b39-b39023a33a01.jpg?crop=1xw:0.7503001200480192xh;center,top&resize=1200:*",
+    "credit": "Esquire UK",
+    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74675644/stephen-graham-jacket/",
+    "preview": true,
+    "bg": "#d4a858"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-23-fw4",
    "type": "fashion",
    "source": "Esquire",
    "emoji": "🧥",
-   "color": "#344d38",
-   "headline": "Build a winter wardrobe around useful pieces",
-   "caption": "A focused selection can simplify cold-weather dressing.",
+   "color": "#573b45",
+   "headline": "Flannel linings add warmth to work jackets",
+   "caption": "The classic winter layer mixes durable fabric with a softer interior.",
    "body": [
-    "Esquire identifies 14 clothing essentials for the cooler months.",
-    "Its guide treats winter dressing as a balance of function and style.",
-    "Style lesson: Build layers that can be combined in several ways."
+    "Esquire includes a Filson insulated canvas jacket in its guide.",
+    "It uses a corduroy collar and cotton flannel lining.",
+    "Style lesson: Wear lined canvas with jeans or heavy chinos."
    ],
-   "url": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/",
+   "url": "https://www.esquire.com/style/mens-fashion/a74615620/best-flannel-lined-jackets/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/e7e46fbe-986f-4043-aa3c-6483866a26af.jpg?crop=1xw:0.5xh;0xw,0.002xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/5402cdbb-6bf4-4f9b-ac23-5317e6651e5a.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74615620/best-flannel-lined-jackets/",
     "preview": true,
-    "bg": "#e7e7e7"
+    "bg": "#978467"
    },
    "embed": false
   },
   {
-   "id": "2026-12-22-fw4",
+   "id": "2026-12-23-fw5",
    "type": "fashion",
-   "source": "Hodinkee",
-   "emoji": "⌚",
-   "color": "#573b45",
-   "headline": "Independent watch designs shine at IAMWATCH",
-   "caption": "An enthusiast fair offers a close view of unusual watches.",
-   "body": [
-    "Hodinkee published a photo report from IAMWATCH 2026.",
-    "Its gallery contains more than 325 photographs from the event.",
-    "Style lesson: Save inspiration from independent dials, not only familiar luxury names."
-   ],
-   "url": "https://www.hodinkee.com/articles/watch-spotting-madness-at-iamwatch-2026",
-   "linkLabel": "Hodinkee",
-   "image": {
-    "url": "https://hodinkee.imgix.net/uploads/articles/e9363361-79bc-4b9c-b16a-4439507dc41d/IAMWATCH-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "credit": "Hodinkee",
-    "creditUrl": "https://www.hodinkee.com/articles/watch-spotting-madness-at-iamwatch-2026",
-    "preview": true,
-    "bg": "#c59579"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-22-fw5",
-   "type": "fashion",
-   "source": "The Rake",
-   "emoji": "✨",
+   "source": "Dazed",
+   "emoji": "🪡",
    "color": "#5b431f",
-   "headline": "Robert Downey Jr. covers The Rake",
-   "caption": "The actor’s longtime screen and fashion career takes centre stage.",
+   "headline": "adidas Originals takes its collection to Jaipur",
+   "caption": "The sportswear label previews design in a historic Indian setting.",
    "body": [
-    "The Rake features Robert Downey Jr. on its 109th issue.",
-    "The profile arrives as he returns to Marvel as Doctor Doom.",
-    "Style lesson: Use a strong tailored silhouette for special occasions."
+    "adidas Originals presented its spring-summer 2027 collection at a fort in Jaipur.",
+    "Dazed puts the event among recent fashion presentations held in distinctive cities.",
+    "Style lesson: Pair sporty pieces with local craft-inspired textures."
    ],
-   "url": "https://therake.com/default/stories/to-victor-the-spoils-robert-downey-jr-is-the-rake-s-issue-109-cover-star",
-   "linkLabel": "The Rake",
+   "url": "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27",
+   "linkLabel": "Dazed",
    "image": {
-    "url": "https://therake.com/media/blog/RDJ_04_316_RF_S.jpg",
-    "credit": "The Rake",
-    "creditUrl": "https://therake.com/default/stories/to-victor-the-spoils-robert-downey-jr-is-the-rake-s-issue-109-cover-star",
+    "url": "https://images-prod.dazeddigital.com/1200/175-0-2532-1688/azure/dazed-prod/1460/1/1461442.jpeg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27",
     "preview": true,
-    "bg": "#36302b"
+    "bg": "#080b03"
    },
-   "embed": false
+   "embed": true
   },
   {
-   "id": "2026-12-22-fw6",
-   "type": "fashion",
-   "source": "Vogue India",
-   "emoji": "🎨",
-   "color": "#274454",
-   "headline": "Indian fashion stores embrace immersive design",
-   "caption": "New stores use distinctive crafted interiors to create an experience.",
-   "body": [
-    "Vogue India explores newer retail spaces from Delhi to Hyderabad.",
-    "Examples include péro’s terracotta tiles and Gaurav Gupta’s sculptural mirrors.",
-    "Style lesson: Notice textures and material contrasts that can inspire your wardrobe."
-   ],
-   "url": "https://www.vogue.in/content/from-new-delhi-to-hyderabad-these-are-indias-most-beautiful-new-stores",
-   "linkLabel": "Vogue India",
-   "image": {
-    "url": "https://assets.vogue.in/photos/6b22509c1e0a2910919eabfb/16:9/w_1280,c_limit/Anushree%20Reddy_2.jpeg",
-    "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/from-new-delhi-to-hyderabad-these-are-indias-most-beautiful-new-stores",
-    "preview": true,
-    "bg": "#261c19"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-22-fw7",
+   "id": "2026-12-23-fw6",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🧣",
-   "color": "#3b395e",
-   "headline": "A scarf can shape the whole outfit",
-   "caption": "Try styling the winter accessory rather than treating it as an afterthought.",
+   "emoji": "🧥",
+   "color": "#274454",
+   "headline": "Street style makes sweaters the main event",
+   "caption": "Knitwear can be the foundation rather than a hidden layer.",
    "body": [
-    "Vogue examines different ways to wear a scarf.",
-    "The options range from draping it over a shoulder to wrapping it around the head.",
-    "Style lesson: Experiment with a loose drape over a simple coat."
+    "Vogue collects street-style examples of winter knitwear.",
+    "The feature suggests a pullover can sometimes replace a coat when temperatures permit.",
+    "Style lesson: Layer a chunky sweater over a visible shirt collar."
    ],
-   "url": "https://www.vogue.com/article/how-to-style-a-scarf-winter-fashion-ideas",
+   "url": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b23f3f477d328f60f511bf3/16:9/w_1280,c_limit/0916-VO-FRNT19-01%20copy-1.jpg",
+    "url": "https://assets.vogue.com/photos/69b18f32faa06ce459f4b4d7/16:9/w_1280,c_limit/PFW_fw26_streetstyle_day8_philoh_21.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/how-to-style-a-scarf-winter-fashion-ideas",
+    "creditUrl": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
     "preview": true,
-    "bg": "#b3b5b9"
+    "bg": "#494946"
    },
    "embed": false
   },
   {
-   "id": "2026-12-22-f1",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🎄",
-   "headline": "Singing delivery driver gets a Christmas surprise",
-   "caption": "A festive song turned into a community gift.",
-   "body": [
-    "Amos Jackson sang a Christmas carol at a Georgia family’s doorstep while delivering packages.",
-    "The video led to a fundraising campaign with more than 190 donors.",
-    "He received $5,170 from the family and others."
-   ],
-   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-   "linkLabel": "Good News Network",
-   "color": "#314b65",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-22-f2",
-   "type": "good",
-   "source": "Good News Network",
+   "id": "2026-12-23-fw7",
+   "type": "fashion",
+   "source": "Vogue India",
    "emoji": "✨",
-   "headline": "Prague turns children’s drawings into Christmas lights",
-   "caption": "Kindergarten art now lights up two Prague streets.",
+   "color": "#3b395e",
+   "headline": "Archival fashion takes the 2026 spotlight",
+   "caption": "Vintage designer pieces returned to contemporary red carpets.",
    "body": [
-    "Prague’s third district has installed seven new light designs based on children’s drawings.",
-    "Five earlier designs bring the total to twelve.",
-    "Local residents helped select the festive artwork."
+    "Vogue India revisits archival outfits worn throughout the year.",
+    "Its review includes Zendaya in Alexander McQueen and Isha Ambani in Chanel.",
+    "Style lesson: Revisit quality pieces already in your wardrobe before buying new ones."
    ],
-   "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-   "linkLabel": "Good News Network",
-   "color": "#284e42",
+   "url": "https://www.vogue.in/content/from-zendayas-alexander-mcqueen-to-isha-ambanis-chanel-the-archival-fashion-moments-that-defined-2026",
+   "linkLabel": "Vogue India",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Prague-3-municipal-district-e1797844078503.jpg",
+    "url": "https://assets.vogue.in/photos/6b1fb8cf02522f3d88d04cc5/16:9/w_1280,c_limit/2309345326",
+    "credit": "Vogue India",
+    "creditUrl": "https://www.vogue.in/content/from-zendayas-alexander-mcqueen-to-isha-ambanis-chanel-the-archival-fashion-moments-that-defined-2026",
+    "preview": true,
+    "bg": "#998878"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-23-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🌊",
+   "headline": "Submerged ancient forests shelter marine life",
+   "caption": "Mozambique’s underwater peat reefs support thriving marine ecosystems.",
+   "body": [
+    "Researchers found ancient submerged peat deposits off Mozambique that provide habitat for diverse marine species.",
+    "The discovery raises questions about how these ecosystems store carbon and how they can be protected.",
+    "Scientists observed marine life including fish, turtles and lobsters."
+   ],
+   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+   "linkLabel": "Good News Network",
+   "color": "#304962",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+    "creditUrl": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-22-f3",
+   "id": "2026-12-23-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "♻️",
-   "headline": "Canberra recycler reaches one million containers",
-   "caption": "One million bottles and cans became a force for good.",
+   "emoji": "🎁",
+   "headline": "Anonymous donors drop gold coins into charity kettles",
+   "caption": "Holiday donations arrived in an unexpectedly precious form.",
    "body": [
-    "Ryan Gilligan has collected more than a million cans and bottles through RecycleAbilities in Canberra.",
-    "His recycling initiative began in 2021 and has grown through community partners.",
-    "The money raised supports charity."
+    "A donor left a gold coin appraised at $2,000 in a Salvation Army kettle in Cranberry Township, Pennsylvania.",
+    "Another gold coin was reported in Springfield.",
+    "The anonymous donation tradition dates back to 1982 in the Chicago area."
    ],
-   "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
    "linkLabel": "Good News Network",
-   "color": "#663c51",
+   "color": "#275747",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-by-Ryan-Gilligan.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Salvation-Army-of-Springfield.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+    "creditUrl": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-23-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "☕",
+   "headline": "Utah students raise money for their teacher’s family",
+   "caption": "Three fifth graders turned hot chocolate into practical support.",
+   "body": [
+    "Three students at Polk Elementary School in Ogden organised a hot chocolate stand after learning their teacher’s husband had brain cancer.",
+    "With help from their families, they raised more than $4,500.",
+    "Their project gave the family support during a difficult time."
+   ],
+   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+   "linkLabel": "Good News Network",
+   "color": "#573747",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-21.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-23-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "💛",
+   "headline": "Rescuers find missing child alive in Arizona",
+   "caption": "A community search ended with a safe reunion.",
+   "body": [
+    "A six-year-old boy became separated from family members during a hike near Tucson.",
+    "More than 50 people helped search after temperatures dropped below freezing overnight.",
+    "Rescuers found him alive the next day."
+   ],
+   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+   "linkLabel": "Good News Network",
+   "color": "#39496e",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Geghis-on-a-hiking-trip-to-France-with-his-family-credit-family-photo.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
     "preview": true
    },
    "embed": true

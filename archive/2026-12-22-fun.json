@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T03:43:48+05:30",
+ "items": [
+  {
+   "id": "2026-12-22-fw1",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🪡",
+   "color": "#203f50",
+   "headline": "An East London jacket shop builds a community",
+   "caption": "Jake Burt turns a shop into a small gathering place.",
+   "body": [
+    "Jake’s is the solo venture of designer Jake Burt from Stefan Cooke.",
+    "The shop opens weekly and its jackets sell quickly, according to GQ UK.",
+    "Style lesson: Seek well-made outerwear with a distinctive cut."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/jakes-shop-profile-11-12-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b1bf9633c9ba526a3e85d8d/16:9/w_1280,c_limit/5.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/jakes-shop-profile-11-12-26",
+    "preview": true,
+    "bg": "#fdf9f5"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "🧥",
+   "color": "#3f3655",
+   "headline": "Conkers revisits traditional British shirtmaking",
+   "caption": "One young label is focusing on local production.",
+   "body": [
+    "Founder Oliver Warner began Conkers with a shirt called the Farmer.",
+    "The project explores making clothing in Britain from pattern to finishing.",
+    "Style lesson: Look at stitching and fabric before buying a shirt."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/conkers-is-making-this-years-best-shirts-the-old-fashioned-way",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b1c16a2b7dd063fc03ea774/16:9/w_1280,c_limit/Conkers.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/conkers-is-making-this-years-best-shirts-the-old-fashioned-way",
+    "preview": true,
+    "bg": "#545553"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-fw3",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🧥",
+   "color": "#344d38",
+   "headline": "Build a winter wardrobe around useful pieces",
+   "caption": "A focused selection can simplify cold-weather dressing.",
+   "body": [
+    "Esquire identifies 14 clothing essentials for the cooler months.",
+    "Its guide treats winter dressing as a balance of function and style.",
+    "Style lesson: Build layers that can be combined in several ways."
+   ],
+   "url": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/e7e46fbe-986f-4043-aa3c-6483866a26af.jpg?crop=1xw:0.5xh;0xw,0.002xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/",
+    "preview": true,
+    "bg": "#e7e7e7"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-fw4",
+   "type": "fashion",
+   "source": "Hodinkee",
+   "emoji": "⌚",
+   "color": "#573b45",
+   "headline": "Independent watch designs shine at IAMWATCH",
+   "caption": "An enthusiast fair offers a close view of unusual watches.",
+   "body": [
+    "Hodinkee published a photo report from IAMWATCH 2026.",
+    "Its gallery contains more than 325 photographs from the event.",
+    "Style lesson: Save inspiration from independent dials, not only familiar luxury names."
+   ],
+   "url": "https://www.hodinkee.com/articles/watch-spotting-madness-at-iamwatch-2026",
+   "linkLabel": "Hodinkee",
+   "image": {
+    "url": "https://hodinkee.imgix.net/uploads/articles/e9363361-79bc-4b9c-b16a-4439507dc41d/IAMWATCH-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "credit": "Hodinkee",
+    "creditUrl": "https://www.hodinkee.com/articles/watch-spotting-madness-at-iamwatch-2026",
+    "preview": true,
+    "bg": "#c59579"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-fw5",
+   "type": "fashion",
+   "source": "The Rake",
+   "emoji": "✨",
+   "color": "#5b431f",
+   "headline": "Robert Downey Jr. covers The Rake",
+   "caption": "The actor’s longtime screen and fashion career takes centre stage.",
+   "body": [
+    "The Rake features Robert Downey Jr. on its 109th issue.",
+    "The profile arrives as he returns to Marvel as Doctor Doom.",
+    "Style lesson: Use a strong tailored silhouette for special occasions."
+   ],
+   "url": "https://therake.com/default/stories/to-victor-the-spoils-robert-downey-jr-is-the-rake-s-issue-109-cover-star",
+   "linkLabel": "The Rake",
+   "image": {
+    "url": "https://therake.com/media/blog/RDJ_04_316_RF_S.jpg",
+    "credit": "The Rake",
+    "creditUrl": "https://therake.com/default/stories/to-victor-the-spoils-robert-downey-jr-is-the-rake-s-issue-109-cover-star",
+    "preview": true,
+    "bg": "#36302b"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-fw6",
+   "type": "fashion",
+   "source": "Vogue India",
+   "emoji": "🎨",
+   "color": "#274454",
+   "headline": "Indian fashion stores embrace immersive design",
+   "caption": "New stores use distinctive crafted interiors to create an experience.",
+   "body": [
+    "Vogue India explores newer retail spaces from Delhi to Hyderabad.",
+    "Examples include péro’s terracotta tiles and Gaurav Gupta’s sculptural mirrors.",
+    "Style lesson: Notice textures and material contrasts that can inspire your wardrobe."
+   ],
+   "url": "https://www.vogue.in/content/from-new-delhi-to-hyderabad-these-are-indias-most-beautiful-new-stores",
+   "linkLabel": "Vogue India",
+   "image": {
+    "url": "https://assets.vogue.in/photos/6b22509c1e0a2910919eabfb/16:9/w_1280,c_limit/Anushree%20Reddy_2.jpeg",
+    "credit": "Vogue India",
+    "creditUrl": "https://www.vogue.in/content/from-new-delhi-to-hyderabad-these-are-indias-most-beautiful-new-stores",
+    "preview": true,
+    "bg": "#261c19"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-fw7",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🧣",
+   "color": "#3b395e",
+   "headline": "A scarf can shape the whole outfit",
+   "caption": "Try styling the winter accessory rather than treating it as an afterthought.",
+   "body": [
+    "Vogue examines different ways to wear a scarf.",
+    "The options range from draping it over a shoulder to wrapping it around the head.",
+    "Style lesson: Experiment with a loose drape over a simple coat."
+   ],
+   "url": "https://www.vogue.com/article/how-to-style-a-scarf-winter-fashion-ideas",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b23f3f477d328f60f511bf3/16:9/w_1280,c_limit/0916-VO-FRNT19-01%20copy-1.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/how-to-style-a-scarf-winter-fashion-ideas",
+    "preview": true,
+    "bg": "#b3b5b9"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-22-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎄",
+   "headline": "Singing delivery driver gets a Christmas surprise",
+   "caption": "A festive song turned into a community gift.",
+   "body": [
+    "Amos Jackson sang a Christmas carol at a Georgia family’s doorstep while delivering packages.",
+    "The video led to a fundraising campaign with more than 190 donors.",
+    "He received $5,170 from the family and others."
+   ],
+   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+   "linkLabel": "Good News Network",
+   "color": "#314b65",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-22-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "✨",
+   "headline": "Prague turns children’s drawings into Christmas lights",
+   "caption": "Kindergarten art now lights up two Prague streets.",
+   "body": [
+    "Prague’s third district has installed seven new light designs based on children’s drawings.",
+    "Five earlier designs bring the total to twelve.",
+    "Local residents helped select the festive artwork."
+   ],
+   "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+   "linkLabel": "Good News Network",
+   "color": "#284e42",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Prague-3-municipal-district-e1797844078503.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-22-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "♻️",
+   "headline": "Canberra recycler reaches one million containers",
+   "caption": "One million bottles and cans became a force for good.",
+   "body": [
+    "Ryan Gilligan has collected more than a million cans and bottles through RecycleAbilities in Canberra.",
+    "His recycling initiative began in 2021 and has grown through community partners.",
+    "The money raised supports charity."
+   ],
+   "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+   "linkLabel": "Good News Network",
+   "color": "#663c51",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-by-Ryan-Gilligan.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}
