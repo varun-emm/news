@@ -1,263 +1,236 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T03:51:17+05:30",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T03:46:28+05:30",
  "items": [
   {
-   "id": "2026-12-23-fw1",
+   "id": "2026-12-24-fw1",
    "type": "fashion",
    "source": "GQ",
    "emoji": "✨",
    "color": "#203f50",
-   "headline": "Tommy Ton reflects on his everyday wardrobe",
-   "caption": "The photographer shares his personal view of practical fashion.",
+   "headline": "David Corenswet offers holiday party inspiration",
+   "caption": "His look provides a smart option for informal festive gatherings.",
    "body": [
-    "Street-style photographer Tommy Ton discusses Japanese technical clothes with GQ.",
-    "He also reflects on how photographing Fashion Week has changed.",
-    "Style lesson: Combine practical technical fabrics with relaxed tailoring."
+    "GQ highlights Corenswet’s American-style party outfit.",
+    "The article tackles the difficulty of dressing for events without a clear dress code.",
+    "Style lesson: Start with a textured jacket and keep the rest restrained."
    ],
-   "url": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
+   "url": "https://www.gq.com/story/david-corenswet-tweed-jacket-holiday-party-outfit-12-9-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b1b100f32ecfd31680e041a/16:9/w_1280,c_limit/GQ%20RLW-%20TOMMY%20TON.jpg",
+    "url": "https://media.gq.com/photos/6b1975973a5591a253caddb8/16:9/w_1280,c_limit/2308950168",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/real-life-wardrobe-tommy-ton",
+    "creditUrl": "https://www.gq.com/story/david-corenswet-tweed-jacket-holiday-party-outfit-12-9-2026",
     "preview": true,
-    "bg": "#fefffe"
+    "bg": "#05090c"
    },
    "embed": false
   },
   {
-   "id": "2026-12-23-fw2",
+   "id": "2026-12-24-fw2",
    "type": "fashion",
-   "source": "GQ",
-   "emoji": "🧣",
+   "source": "GQ UK",
+   "emoji": "🎨",
    "color": "#3f3655",
-   "headline": "Tyler revives the classic Supreme camp cap",
-   "caption": "A familiar accessory gets a new role in his courtside look.",
+   "headline": "When your date really cares about clothes",
+   "caption": "Personal style can become a big part of dating.",
    "body": [
-    "Tyler, the Creator has worn Supreme camp caps since the early 2010s.",
-    "GQ notices another appearance of the cap in his recent courtside outfit.",
-    "Style lesson: Repeat accessories you genuinely like rather than chasing every drop."
+    "GQ UK speaks with men whose wardrobes play an important role in their relationships.",
+    "One interview describes a difference of opinion over a baseball cap on a date.",
+    "Style lesson: Dress in a way that feels authentic rather than performing a costume."
    ],
-   "url": "https://www.gq.com/story/tyler-the-creator-supreme-cap-12-9-2026",
-   "linkLabel": "GQ",
+   "url": "https://www.gq-magazine.co.uk/article/guys-who-care-about-clothes-14-12-26",
+   "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq.com/photos/6b198227995e18634b21940a/16:9/w_1280,c_limit/2308394078",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/tyler-the-creator-supreme-cap-12-9-2026",
+    "url": "https://media.gq-magazine.co.uk/photos/6b2016504df0edcc54a16dc4/16:9/w_1280,c_limit/dating%20a%20man%20who%20cares%20about%20clothes%20copy.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/guys-who-care-about-clothes-14-12-26",
     "preview": true,
-    "bg": "#1b1a17"
+    "bg": "#f8dbb2"
    },
    "embed": false
   },
   {
-   "id": "2026-12-23-fw3",
-   "type": "fashion",
-   "source": "Esquire UK",
-   "emoji": "✨",
-   "color": "#344d38",
-   "headline": "Stephen Graham champions the tailored track top",
-   "caption": "A refined sports jacket combines comfort and character.",
-   "body": [
-    "Graham has been wearing more carefully made, comfortable clothing as his style has evolved.",
-    "Esquire UK focuses on his Louis Vuitton track jacket.",
-    "Style lesson: Pair a clean track top with tailored trousers."
-   ],
-   "url": "https://www.esquire.com/uk/style/fashion/a74675644/stephen-graham-jacket/",
-   "linkLabel": "Esquire UK",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/9ad98c3e-cf5d-4fd4-8b39-b39023a33a01.jpg?crop=1xw:0.7503001200480192xh;center,top&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/style/fashion/a74675644/stephen-graham-jacket/",
-    "preview": true,
-    "bg": "#d4a858"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-23-fw4",
+   "id": "2026-12-24-fw3",
    "type": "fashion",
    "source": "Esquire",
-   "emoji": "🧥",
-   "color": "#573b45",
-   "headline": "Flannel linings add warmth to work jackets",
-   "caption": "The classic winter layer mixes durable fabric with a softer interior.",
+   "emoji": "⌚",
+   "color": "#344d38",
+   "headline": "G-Shock 2100 works beyond weekends",
+   "caption": "The robust watch can earn a regular place in a rotation.",
    "body": [
-    "Esquire includes a Filson insulated canvas jacket in its guide.",
-    "It uses a corduroy collar and cotton flannel lining.",
-    "Style lesson: Wear lined canvas with jeans or heavy chinos."
+    "An Esquire reviewer bought the Casio G-Shock 2100 for occasional travel and weekends.",
+    "It became one of the watches they wore most frequently.",
+    "Style lesson: A tough everyday watch works well with relaxed clothing."
    ],
-   "url": "https://www.esquire.com/style/mens-fashion/a74615620/best-flannel-lined-jackets/",
+   "url": "https://www.esquire.com/style/mens-accessories/a74652175/g-shock-2100-casio-watch-review/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/5402cdbb-6bf4-4f9b-ac23-5317e6651e5a.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/9f7546c3-ff39-4957-b46e-4f8eab3fc38a.jpg?crop=1xw:0.5xh;0xw,0.144xh&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74615620/best-flannel-lined-jackets/",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74652175/g-shock-2100-casio-watch-review/",
     "preview": true,
-    "bg": "#978467"
+    "bg": "#c5c7ca"
    },
    "embed": false
   },
   {
-   "id": "2026-12-23-fw5",
+   "id": "2026-12-24-fw4",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "⌚",
+   "color": "#573b45",
+   "headline": "Ressence rethinks the mechanical watch display",
+   "caption": "Belgian design combines traditional movements with an unconventional face.",
+   "body": [
+    "Benoît Mintiens started Ressence in Antwerp in 2010.",
+    "The brand set out to make mechanical watches with an appearance closer to a digital display.",
+    "Style lesson: Choose a distinctive dial when the rest of your outfit is simple."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74076301/ressence-type-2-watch/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/8AA74B33-B21B-44BE-A5FB761FB08423C8.jpg?crop=1xw:0.535xh;0xw,0.29xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74076301/ressence-type-2-watch/",
+    "preview": true,
+    "bg": "#000000"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-24-fw5",
    "type": "fashion",
    "source": "Dazed",
-   "emoji": "🪡",
+   "emoji": "🎨",
    "color": "#5b431f",
-   "headline": "adidas Originals takes its collection to Jaipur",
-   "caption": "The sportswear label previews design in a historic Indian setting.",
+   "headline": "The year in fashion’s bigger proportions",
+   "caption": "Dazed reviews the style shifts that shaped 2026.",
    "body": [
-    "adidas Originals presented its spring-summer 2027 collection at a fort in Jaipur.",
-    "Dazed puts the event among recent fashion presentations held in distinctive cities.",
-    "Style lesson: Pair sporty pieces with local craft-inspired textures."
+    "The review highlights oversized shapes and changing runway influences.",
+    "It examines how broader cultural moods changed clothing trends.",
+    "Style lesson: Try one oversized item instead of making every piece large."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27",
+   "url": "https://www.dazeddigital.com/fashion/article/71512/1/bras-bookworms-and-ballhogs-the-2026-fashion-style-trend-report-is-here",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/175-0-2532-1688/azure/dazed-prod/1460/1/1461442.jpeg",
+    "url": "https://images-prod.dazeddigital.com/1200/157-0-1620-1080/azure/dazed-prod/1460/1/1461399.png",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71512/1/bras-bookworms-and-ballhogs-the-2026-fashion-style-trend-report-is-here",
     "preview": true,
-    "bg": "#080b03"
+    "bg": "#fefefe"
    },
    "embed": true
   },
   {
-   "id": "2026-12-23-fw6",
+   "id": "2026-12-24-fw6",
    "type": "fashion",
    "source": "Vogue",
-   "emoji": "🧥",
+   "emoji": "🎨",
    "color": "#274454",
-   "headline": "Street style makes sweaters the main event",
-   "caption": "Knitwear can be the foundation rather than a hidden layer.",
+   "headline": "Search data reveals fashion’s changing interests",
+   "caption": "Online searches provide another lens on style trends.",
    "body": [
-    "Vogue collects street-style examples of winter knitwear.",
-    "The feature suggests a pullover can sometimes replace a coat when temperatures permit.",
-    "Style lesson: Layer a chunky sweater over a visible shirt collar."
+    "Vogue analyses fashion search data from platforms including eBay, Depop and Google.",
+    "The review links the year’s popular search terms to broader consumer tastes.",
+    "Style lesson: Use trend data for ideas, but prioritise what fits your own style."
    ],
-   "url": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
+   "url": "https://www.vogue.com/article/most-searched-fashion-2026",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/69b18f32faa06ce459f4b4d7/16:9/w_1280,c_limit/PFW_fw26_streetstyle_day8_philoh_21.jpg",
+    "url": "https://assets.vogue.com/photos/6b1b1ffc0f564d2c9e1fd685/16:9/w_1280,c_limit/Searches.mp4",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
-    "preview": true,
-    "bg": "#494946"
+    "creditUrl": "https://www.vogue.com/article/most-searched-fashion-2026",
+    "preview": true
    },
    "embed": false
   },
   {
-   "id": "2026-12-23-fw7",
+   "id": "2026-12-24-fw7",
    "type": "fashion",
    "source": "Vogue India",
    "emoji": "✨",
    "color": "#3b395e",
-   "headline": "Archival fashion takes the 2026 spotlight",
-   "caption": "Vintage designer pieces returned to contemporary red carpets.",
+   "headline": "Isha Ambani pairs couture with family jewellery",
+   "caption": "A custom look gains meaning through inherited accessories.",
    "body": [
-    "Vogue India revisits archival outfits worn throughout the year.",
-    "Its review includes Zendaya in Alexander McQueen and Isha Ambani in Chanel.",
-    "Style lesson: Revisit quality pieces already in your wardrobe before buying new ones."
+    "Isha Ambani chose a pink one-shoulder sari gown by Matières Fécales for a Mumbai event.",
+    "The gown was embroidered by Swadesh artisans and paired with family earrings.",
+    "Style lesson: Use one meaningful accessory to personalise special-occasion clothing."
    ],
-   "url": "https://www.vogue.in/content/from-zendayas-alexander-mcqueen-to-isha-ambanis-chanel-the-archival-fashion-moments-that-defined-2026",
+   "url": "https://www.vogue.in/content/isha-ambani-paired-her-pink-one-shoulder-sari-gown-with-matching-earrings-from-her-mothers-collection",
    "linkLabel": "Vogue India",
    "image": {
-    "url": "https://assets.vogue.in/photos/6b1fb8cf02522f3d88d04cc5/16:9/w_1280,c_limit/2309345326",
+    "url": "https://assets.vogue.in/photos/6b1f8e93df28aa87cb902770/16:9/w_1280,c_limit/954687144_18662396359018748_3252373001451008524_n.jpg",
     "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/from-zendayas-alexander-mcqueen-to-isha-ambanis-chanel-the-archival-fashion-moments-that-defined-2026",
+    "creditUrl": "https://www.vogue.in/content/isha-ambani-paired-her-pink-one-shoulder-sari-gown-with-matching-earrings-from-her-mothers-collection",
     "preview": true,
-    "bg": "#998878"
+    "bg": "#c8c7c7"
    },
    "embed": false
   },
   {
-   "id": "2026-12-23-f1",
+   "id": "2026-12-24-f1",
    "type": "good",
    "source": "Good News Network",
    "emoji": "🌊",
-   "headline": "Submerged ancient forests shelter marine life",
-   "caption": "Mozambique’s underwater peat reefs support thriving marine ecosystems.",
+   "headline": "Volunteer finishes seven-year Portuguese coastal cleanup",
+   "caption": "One long journey brought communities together to remove coastal waste.",
    "body": [
-    "Researchers found ancient submerged peat deposits off Mozambique that provide habitat for diverse marine species.",
-    "The discovery raises questions about how these ecosystems store carbon and how they can be protected.",
-    "Scientists observed marine life including fish, turtles and lobsters."
+    "Andreas Noe finished a seven-year litter collection project around mainland Portugal and its islands.",
+    "He estimates he collected 1.6 tons of plastic and 1.1 million cigarette ends."
    ],
-   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
    "linkLabel": "Good News Network",
-   "color": "#304962",
+   "color": "#254b58",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+    "creditUrl": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-23-f2",
+   "id": "2026-12-24-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🎁",
-   "headline": "Anonymous donors drop gold coins into charity kettles",
-   "caption": "Holiday donations arrived in an unexpectedly precious form.",
+   "emoji": "🎄",
+   "headline": "102-year-old keeps a family Christmas tradition alive",
+   "caption": "Nine great-grandchildren receive handmade ornaments from their great-grandmother.",
    "body": [
-    "A donor left a gold coin appraised at $2,000 in a Salvation Army kettle in Cranberry Township, Pennsylvania.",
-    "Another gold coin was reported in Springfield.",
-    "The anonymous donation tradition dates back to 1982 in the Chicago area."
+    "Toni Tuttle has stitched around 129 Christmas ornaments for her great-grandchildren across 22 years.",
+    "This year’s nine ornaments are already in the mail, and she is working on next year’s designs."
    ],
-   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
    "linkLabel": "Good News Network",
-   "color": "#275747",
+   "color": "#593b49",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Salvation-Army-of-Springfield.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+    "creditUrl": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-23-f3",
+   "id": "2026-12-24-f4",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "☕",
-   "headline": "Utah students raise money for their teacher’s family",
-   "caption": "Three fifth graders turned hot chocolate into practical support.",
+   "emoji": "🌬️",
+   "headline": "East Anglia offshore wind project ramps up",
+   "caption": "A huge offshore wind development begins contributing electricity to Britain.",
    "body": [
-    "Three students at Polk Elementary School in Ogden organised a hot chocolate stand after learning their teacher’s husband had brain cancer.",
-    "With help from their families, they raised more than $4,500.",
-    "Their project gave the family support during a difficult time."
+    "East Anglia Three has begun bringing 85 offshore wind turbines into operation.",
+    "When all 95 are operating, the project is expected to generate 1.4 gigawatts of capacity, enough for an estimated 1.3 million homes."
    ],
-   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
    "linkLabel": "Good News Network",
-   "color": "#573747",
+   "color": "#29493d",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-21.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-23-f4",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "💛",
-   "headline": "Rescuers find missing child alive in Arizona",
-   "caption": "A community search ended with a safe reunion.",
-   "body": [
-    "A six-year-old boy became separated from family members during a hike near Tucson.",
-    "More than 50 people helped search after temperatures dropped below freezing overnight.",
-    "Rescuers found him alive the next day."
-   ],
-   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
-   "linkLabel": "Good News Network",
-   "color": "#39496e",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Geghis-on-a-hiking-trip-to-France-with-his-family-credit-family-photo.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+    "creditUrl": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
     "preview": true
    },
    "embed": true

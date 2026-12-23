@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T03:51:17+05:30",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T03:46:28+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,75 +12,76 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "McCain",
-          "title": "An heiress seeks an exit from McCain Foods",
+          "label": "Arnault",
+          "title": "Arnault family plans to buy remaining Dior shares",
           "body": [
-            "Eleanor McCain is asking a Canadian court to force a buyout of her shares in McCain Foods Group.",
-            "She owns 8.7% of the private frozen-food business, according to the New York Post.",
-            "The dispute illustrates the difficulty of selling inherited equity in a closely held company."
+            "The family proposes paying €426 per outstanding Christian Dior share.",
+            "The offer forms part of a plan to merge family holding company Agache into Dior.",
+            "Minority shareholders may choose to keep their holdings."
           ],
-          "source": "New York Post · 22 Dec",
-          "url": "https://nypost.com/2026/12/22/business/french-fry-heiress-eleanor-mccain-sues-family-over-1-2b-stake-in-mcdonalds-supplier/",
+          "source": "Reuters · 23 Dec",
+          "url": "https://live.euronext.com/en/financial-news/arnault-family-offer-eur426-share-remaining-christian-dior-stake",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/McCain_reclamekaravaan_%28Tour_de_France%29_%2823113305596%29.jpg/1280px-McCain_reclamekaravaan_%28Tour_de_France%29_%2823113305596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "www.snack-nieuws.nl / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:McCain_reclamekaravaan_(Tour_de_France)_(23113305596).jpg",
-            "license": "CC BY 2.0"
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bernard_Arnault_et_Julien_Spiewak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "ED / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Bernard_Arnault_et_Julien_Spiewak.jpg",
+            "license": "CC BY-SA 4.0"
           }
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Jain",
-          "title": "Endurance promoter transfers shares to immediate family",
+          "label": "Dhanuka",
+          "title": "Dhanuka family obtains trust transfer exemption",
           "body": [
-            "Endurance Technologies disclosed a gift of shares within its promoter group.",
-            "Managing director Anurang Jain transferred shares to family members Varsha, Rhea and Rohan Jain.",
-            "His ownership fell from 30.85% to 30.57%, according to the filing reported on December 22."
+            "SEBI issued an exemption for a proposed transfer of Naga Dhunseri Group shares into a family trust.",
+            "The planned settlement covers 131,586 shares, or 13.16% of the company.",
+            "CA Toolbox reports that the transaction will not change overall promoter control."
           ],
-          "source": "Business Upturn · 22 Dec",
-          "url": "https://businessupturn.com/business/endurance-technologies-inter-se-transfer-of-2-00-000-equity-shares/"
+          "source": "CA Toolbox · 23 Dec",
+          "url": "https://catoolbox.in/news/sebi-exemption-order-naga-dhunseri-group-sast-2026/"
         },
         {
           "id": "d3",
-          "kind": "latest",
-          "label": "Dell",
-          "title": "How Dell’s family office finances a major buyout",
+          "kind": "past",
+          "label": "Zildjian",
+          "title": "Fifteen generations keep a cymbal business alive",
           "body": [
-            "DFO Management, Michael Dell’s family investment office, is tapping a $2.3 billion debt package, according to a December report.",
-            "The financing is intended to support its planned acquisition of insurance distributor Baldwin alongside Sequence Holdings.",
-            "The proposed transaction is worth around $7.7 billion including debt."
+            "Zildjian traces its origins to 1623 and moved its business to the US in 1929.",
+            "Craigie Zildjian became its first woman CEO in 1999.",
+            "By 2023, 15th-generation Cady Zildjian was vice chair of its board."
           ],
-          "source": "Billionaires.Africa · 17 Dec",
-          "url": "https://www.billionaires.africa/2026/12/17/american-billionaire-michael-dells-family-office-borrows-2-3-billion-for-insurance-buyout/"
+          "source": "Family Business Magazine",
+          "url": "https://www.familybusinessmagazine.com/succession/business-leadership/zildjian-400-years-later-beat-goes/",
+          "era": "1623–2023"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Michelin",
-          "title": "Two brothers saved a family business with rubber innovation",
+          "label": "Barilla",
+          "title": "Barilla bought its family enterprise back",
           "body": [
-            "The Barbier-Daubrée family firm began making farm machinery in 1832.",
-            "When it faced financial difficulties, Adèle Michelin asked her two sons to help.",
-            "Édouard took charge in 1889 and the brothers developed new uses for rubber."
+            "The Barilla family sold its Italian pasta business to WR Grace in 1971.",
+            "Pietro Barilla bought it back in 1979.",
+            "Fourth-generation brothers Guido, Luca and Paolo later led the family-owned company."
           ],
-          "source": "Michelin corporate history",
-          "url": "https://www.michelin.com/en/group/heritage",
-          "era": "1832–1889"
+          "source": "Barilla corporate history",
+          "url": "https://www.barillagroup.com/en/stories/stories-list/barilla-italian-1877/",
+          "era": "1971–1979"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Kikkoman",
-          "title": "Eight family companies joined forces to create Kikkoman",
+          "label": "Brown",
+          "title": "Brown family governance earns business recognition",
           "body": [
-            "In 1917 eight family companies merged to form Noda Shoyu in Japan.",
-            "The business adopted Kikkoman as its national brand name in 1940.",
-            "It opened a sales and marketing company in San Francisco in 1957."
+            "Brown-Forman won the IMD Global Family Business Award in 2020.",
+            "The jury recognised its approach to family ownership and corporate governance.",
+            "Its chairman Garvin Brown IV was a fifth-generation family shareholder."
           ],
-          "source": "Kikkoman corporate history",
-          "url": "https://www.kikkoman.com/en/corporate/history/01/",
-          "era": "1917–1957"
+          "source": "IMD",
+          "url": "https://www.imd.org/news/family-business/updates-brown-forman-wins-25th-imd-global-family-business-award/",
+          "era": "2020"
         }
       ]
     },
@@ -94,81 +95,69 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Van Gogh",
-          "title": "Dutch masterpieces arrive at Delhi’s national gallery",
+          "label": "Perre",
+          "title": "Roman portrait uncovered at ancient Perre",
           "body": [
-            "More than 60 works from the Drents Museum are being displayed at the National Gallery of Modern Art in New Delhi.",
-            "The exhibition includes works by Van Gogh, Piet Mondrian and other Dutch artists.",
-            "It is open to the public from December 23 until April 4, 2027."
+            "Archaeologists uncovered a limestone portrait at Perre in southeastern Turkey.",
+            "The site once served as a stop on routes to the Commagene kingdom’s capital.",
+            "Researchers think the distinctive features portray a particular man."
           ],
-          "source": "PIB · 22 Dec",
-          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353414&lang=2&reg=48",
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/National_Gallery_of_modern_art_DELHI_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "credit": "Pardeep / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_modern_art_DELHI_(2).jpg",
-            "license": "CC BY-SA 3.0"
-          }
+          "source": "Archaeology · 23 Dec",
+          "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Mieza",
-          "title": "Ancient pebble mosaic emerges in northern Greece",
+          "label": "Persian lime",
+          "title": "Medieval dried lime reveals ancient food connections",
           "body": [
-            "Archaeologists discovered a pebble mosaic in the banquet hall of Mieza’s royal gymnasium.",
-            "The floor spans more than 1,600 square feet, with about half uncovered.",
-            "The complex dates to the middle of the fourth century BCE."
+            "Researchers identified a dried citrus fruit excavated in the Judean Desert in 1953.",
+            "Radiocarbon dating places it in the late 1200s.",
+            "Comparison with modern dried fruit identified it as a type of Persian lime."
           ],
-          "source": "Archaeology Magazine · 22 Dec",
-          "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/"
+          "source": "Archaeology · 23 Dec",
+          "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Saqqara",
-          "title": "Sarcophagi reveal links to the family of Ramesses II",
+          "label": "Peru walls",
+          "title": "Ancient Peruvian walls may have protected ceremonial plazas",
           "body": [
-            "Researchers uncovered a tomb with multiple chambers in Egypt’s Saqqara necropolis.",
-            "Two pink granite sarcophagi carry the names of Queen Isetnofret I and Prince Khaemwaset.",
-            "The prince was a son of Ramesses II and high priest of Ptah."
+            "Researchers studied a massive wall at Las Salinas de Chao in northern Peru.",
+            "The ceremonial site was used between 4,200 and 3,500 years ago.",
+            "Computer modelling suggests the walls could have stopped storm debris from reaching the site."
           ],
-          "source": "Archaeology Magazine · 22 Dec",
-          "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+          "source": "Archaeology · 21 Dec",
+          "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "The Kirk",
-          "title": "St Andrew’s Kirk reflects Madras’s Scottish heritage",
+          "label": "Luz Church",
+          "title": "Portuguese church gave Chennai neighbourhood its name",
           "body": [
-            "St Andrew’s Church in colonial Madras served the city’s Scottish Presbyterian community.",
-            "The church was consecrated in 1821 near what is now Egmore station.",
-            "Its familiar nickname, the Kirk, reflects its Scottish origins."
+            "Mylapore’s Church of Our Lady of Light dates to 1516.",
+            "Luz means light in Portuguese, the origin of the district’s name.",
+            "The church survived damage in the seventeenth century and later underwent restoration."
           ],
-          "source": "Origins · Ohio State University",
-          "url": "https://origins.osu.edu/connecting-history/postcard-madras-city-born-colonial-encounter",
-          "era": "1821",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/St_Andrews_Church_-_The_Kirk.jpg/1280px-St_Andrews_Church_-_The_Kirk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "This Image was created by User:PlaneMad.\nIf you are using th / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:St_Andrews_Church_-_The_Kirk.jpg",
-            "license": "CC BY-SA 3.0"
-          }
+          "source": "Archdiocese of Madras",
+          "url": "https://anbinmadal.org/chennai/p041.html",
+          "era": "1516"
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Kangra Art",
-          "title": "Kangra painters created vivid scenes of Krishna and Radha",
+          "label": "Basohli art",
+          "title": "Krishna approaches his lover in a Rasamanjari painting",
           "body": [
-            "A nineteenth-century Kangra painting at Princeton depicts Krishna and Radha.",
-            "The school flourished in the northern Indian princely court and often explored romantic themes.",
-            "Painters paid close attention to foliage, graceful poses and the shapes of the figures’ eyes."
+            "This Rasamanjari illustration belongs to the Indian miniature painting tradition.",
+            "Krishna appears against a vivid red field while a woman sits in a pavilion.",
+            "The Cleveland Museum of Art holds the work in its collection."
           ],
-          "source": "Princeton University Art Museum",
-          "url": "https://artmuseum.princeton.edu/art/collections/objects/16350",
-          "era": "19th c."
+          "source": "Cleveland Museum of Art",
+          "url": "https://www.clevelandart.org/print/art/1965.249",
+          "era": "c. 1690"
         }
       ]
     }

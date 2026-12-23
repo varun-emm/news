@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T03:51:17+05:30",
+  "stories": [
+    {
+      "id": "2026-12-23-h1",
+      "section": "health",
+      "source": "PIB / DD India",
+      "kicker": "Uttar Pradesh",
+      "emoji": "🏥",
+      "stat": "100",
+      "statLabel": "beds at new eye hospital",
+      "headline": "Varanasi opens a dedicated 100-bed eye hospital",
+      "body": [
+        "The Prime Minister inaugurated Sadguru Netra Chikitsalaya in Varanasi on December 22.",
+        "The specialist eye hospital has 100 beds and dedicated care facilities for children and older patients.",
+        "It expands the Sadguru Seva Sangh Trust’s eye-care network."
+      ],
+      "joke": "",
+      "vc": "A dedicated eye hospital creates new demand for examination, surgical and inpatient infrastructure.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352980&lang=1&reg=3",
+      "linkLabel": "PIB / DD India",
+      "color": "#304962",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-h2",
+      "section": "health",
+      "source": "The Times of India",
+      "kicker": "Maharashtra",
+      "emoji": "🏥",
+      "stat": "430",
+      "statLabel": "planned hospital beds",
+      "headline": "Wardha awards contract for new medical college hospital",
+      "body": [
+        "Maharashtra’s public works department awarded a ₹376 crore construction contract for a medical college and hospital at Jam, Hinganghat.",
+        "The hospital is planned for 430 beds and the college for 100 medical students.",
+        "Officials expect the project work order by mid-January."
+      ],
+      "joke": "",
+      "vc": "The contract marks a step toward procurement and construction of new public medical facilities.",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/wardha-dists-first-govt-medical-college-430-bed-hospital-in-jam-at-execution-stage/amp_articleshow/136932894.cms",
+      "linkLabel": "The Times of India",
+      "color": "#275747",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-h3",
+      "section": "health",
+      "source": "Healthcare Planning & Infrastructure",
+      "kicker": "Andhra Pradesh",
+      "emoji": "🏥",
+      "stat": "1",
+      "statLabel": "specialist centre launched",
+      "headline": "AIIMS Mangalagiri launches advanced sickle cell centre",
+      "body": [
+        "AIIMS Mangalagiri opened a specialised centre for sickle cell disease and other inherited blood disorders.",
+        "The site combines molecular testing, screening and clinical care.",
+        "The Ministry of Tribal Affairs supported its development under the national sickle cell mission."
+      ],
+      "joke": "",
+      "vc": "Regional diagnostic and treatment infrastructure may improve access for underserved communities.",
+      "url": "https://healthcareplanninginfrastructure.com/aiims-mangalagiri-establishes-advanced-sickle-cell-disease-centre-in-andhra-pradesh/",
+      "linkLabel": "Healthcare Planning & Infrastructure",
+      "color": "#573747",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-h4",
+      "section": "health",
+      "source": "Express Healthcare",
+      "kicker": "Healthcare chain",
+      "emoji": "🏥",
+      "stat": "5",
+      "statLabel": "new centres planned by January",
+      "headline": "Healing Hands plans five new specialist centres",
+      "body": [
+        "Healing Hands Clinic plans to open five centres by the end of January 2027, including in Hyderabad, Jabalpur and Mumbai.",
+        "The specialist network treats anorectal conditions through inpatient and outpatient care.",
+        "It aims to reach 100 centres nationwide within 18 months."
+      ],
+      "joke": "",
+      "vc": "Expansion of specialist chains creates opportunities for standardised fit-outs and clinical furniture.",
+      "url": "https://www.expresshealthcare.in/news/healing-hands-clinic-to-open-five-new-centres/456323/",
+      "linkLabel": "Express Healthcare",
+      "color": "#39496e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-m1",
+      "section": "money",
+      "source": "Associated Press",
+      "kicker": "Markets",
+      "emoji": "💰",
+      "stat": "-1.1%",
+      "statLabel": "Nasdaq on Tuesday",
+      "headline": "Chip stocks end Wall Street’s winning run",
+      "body": [
+        "The Nasdaq fell 1.1% on Tuesday as US chip stocks declined.",
+        "The S&P 500 lost 0.4%, ending four straight days of gains.",
+        "Congress approved tighter restrictions on exports of advanced chips to China."
+      ],
+      "joke": "",
+      "vc": "Semiconductor revenue expectations remain sensitive to export policy.",
+      "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+      "linkLabel": "Associated Press",
+      "color": "#51402b",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Arild Vågen / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-23-m2",
+      "section": "money",
+      "source": "FT Unhedged",
+      "kicker": "Year-end review",
+      "emoji": "💰",
+      "stat": "12",
+      "statLabel": "quiz questions",
+      "headline": "Unhedged revisits the year in markets",
+      "body": [
+        "The Financial Times’ Unhedged podcast released its annual finance quiz on December 22.",
+        "Katie Martin set twelve questions about the year’s market statistics and notable developments.",
+        "Rob Armstrong and Lex columnist John Foley compete in the edition."
+      ],
+      "joke": "",
+      "vc": "The episode offers a chance to revisit the year’s financial themes rather than a new market forecast.",
+      "url": "https://shows.acast.com/unhedged/episodes/the-unhedged-2026-year-end-quiz",
+      "linkLabel": "FT Unhedged",
+      "color": "#2a435e",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-23-m3",
+      "section": "money",
+      "source": "Mujin",
+      "kicker": "Robotics investment",
+      "emoji": "💰",
+      "stat": "$168M",
+      "statLabel": "Series D extension",
+      "headline": "Mujin secures funding for industrial automation",
+      "body": [
+        "Robotics software company Mujin raised $168 million in an extension of its Series D financing.",
+        "The package combines $70 million in equity with $98 million in debt.",
+        "Mujin plans to expand its software for coordinating factory and warehouse robots."
+      ],
+      "joke": "",
+      "vc": "Industrial automation offers a route to commercial returns from physical AI.",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "linkLabel": "Mujin",
+      "color": "#533a66",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-23-m4",
+      "section": "money",
+      "source": "ETEntrepreneur",
+      "kicker": "India VC",
+      "emoji": "💰",
+      "stat": "₹275 cr",
+      "statLabel": "Fund II final close",
+      "headline": "Triton closes second enterprise technology fund",
+      "body": [
+        "Triton Investment Advisors closed its second venture fund at ₹275 crore, above its ₹240 crore target.",
+        "The fund focuses on companies already earning revenue, chiefly at pre-Series A and Series A stages.",
+        "Target sectors include enterprise software, AI agents and deep technology."
+      ],
+      "joke": "",
+      "vc": "Early-stage investors are targeting businesses with customer traction rather than ideas alone.",
+      "url": "https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/triton-investment-advisors-closes-second-fund-at-275-crore/136945187",
+      "linkLabel": "ETEntrepreneur",
+      "color": "#1c515a",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-23-m5",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Autonomous mobility",
+      "emoji": "💰",
+      "stat": "15",
+      "statLabel": "additional cities planned by 2030",
+      "headline": "Uber and WeRide plan London robotaxi trials",
+      "body": [
+        "Uber and WeRide are preparing to map roads and test autonomous vehicles in London.",
+        "The partnership started in Abu Dhabi and expanded to Dubai.",
+        "The companies previously announced plans to take robotaxi services to 15 additional cities by 2030."
+      ],
+      "joke": "",
+      "vc": "Uber can grow its robotaxi marketplace by connecting competing autonomous vehicle suppliers.",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "linkLabel": "TechCrunch",
+      "color": "#673b40",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-23-w1",
+      "section": "world",
+      "source": "Reuters via Internazionale",
+      "kicker": "Europe",
+      "emoji": "🌍",
+      "stat": "186",
+      "statLabel": "combined PP and Vox seats",
+      "headline": "Spain’s Vox backs Feijoo for prime minister",
+      "body": [
+        "Spain’s Vox party says it will support People’s Party leader Alberto Núñez Feijóo for prime minister.",
+        "Together the parties hold 186 of 350 lower-house seats.",
+        "Vox has yet to decide whether to join the cabinet or offer outside parliamentary support."
+      ],
+      "joke": "",
+      "vc": "The coalition negotiations will shape the next government’s policy programme.",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/22/spain-s-far-right-vox-to-back-feijoo-as-pm-yet-to-decide-on-coalition",
+      "linkLabel": "Reuters via Internazionale",
+      "color": "#3d5034",
+      "font": "serious",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg/1280px-Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Vox España / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "2026-12-23-w2",
+      "section": "world",
+      "source": "Associated Press via Arab News",
+      "kicker": "Africa",
+      "emoji": "🌍",
+      "stat": "13,000",
+      "statLabel": "people recently crossed into Nigeria (approx.)",
+      "headline": "Nigeria closes some crossings with Niger",
+      "body": [
+        "Nigeria ordered selected border crossings closed following the arrival of thousands of Mahamid Arab people from Niger.",
+        "Niger had ordered members of the community to leave by year-end.",
+        "Nigerian authorities say nearly 13,000 crossed into Yobe State last week."
+      ],
+      "joke": "",
+      "vc": "Border management and humanitarian assistance require coordinated regional resources.",
+      "url": "https://www.arabnews.com/world/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads-3017337",
+      "linkLabel": "Associated Press via Arab News",
+      "color": "#2d3e69",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-23-w3",
+      "section": "world",
+      "source": "Reuters via Arab News",
+      "kicker": "South America",
+      "emoji": "🌍",
+      "stat": "2",
+      "statLabel": "mine executives named",
+      "headline": "Chile files complaint over copper mine damage",
+      "body": [
+        "A Chilean government body lodged a criminal complaint over alleged environmental damage at Anglo American’s Los Bronces copper mine.",
+        "It names two mine managers and alleges incomplete environmental reporting.",
+        "The allegations have not been established in court."
+      ],
+      "joke": "",
+      "vc": "Environmental compliance is a significant operational and legal risk for mining companies.",
+      "url": "https://www.arabnews.com/world/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-3017410",
+      "linkLabel": "Reuters via Arab News",
+      "color": "#654438",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-23-i1",
+      "section": "india",
+      "source": "Rediff / PTI",
+      "kicker": "Markets",
+      "emoji": "🇮🇳",
+      "stat": "-0.54%",
+      "statLabel": "Sensex daily change",
+      "headline": "Sensex loses 446 points as oil stays elevated",
+      "body": [
+        "The Sensex fell 446.26 points to close at 82,831.56 on Tuesday.",
+        "Indian stocks extended their losses into a second session as crude oil remained above $90 a barrel.",
+        "Banks and other financial stocks were among the laggards."
+      ],
+      "joke": "",
+      "vc": "High oil prices and foreign investor outflows can pressure domestic equities.",
+      "url": "https://money.rediff.com/news/market/stock-markets-fall-2nd-day-sensex-drops-446-pts-amid-rising-crude/60575920261222",
+      "linkLabel": "Rediff / PTI",
+      "color": "#51405c",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-i2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Rural finance",
+      "emoji": "🇮🇳",
+      "stat": "₹150 cr",
+      "statLabel": "Series B financing",
+      "headline": "Metafin raises capital for rural solar loans",
+      "body": [
+        "Solar-financing company Metafin raised ₹150 crore in a Series B round led by Lightrock.",
+        "The non-bank lender focuses on distributed solar financing.",
+        "The funding is intended to extend its rural clean-energy financing business."
+      ],
+      "joke": "",
+      "vc": "Credit access can unlock adoption of solar systems among customers without large upfront budgets.",
+      "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
+      "linkLabel": "Inc42",
+      "color": "#214658",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-i3",
+      "section": "india",
+      "source": "News Today",
+      "kicker": "Tamil Nadu",
+      "emoji": "🇮🇳",
+      "stat": "4",
+      "statLabel": "sites originally considered near Chennai",
+      "headline": "Tamil Nadu drops Parandur airport project",
+      "body": [
+        "Tamil Nadu has informed the Centre that it is dropping the proposed Parandur airport and will look for another site around Chennai.",
+        "The aviation ministry confirmed the decision in Parliament.",
+        "Parandur had received in-principle central approval in April 2025."
+      ],
+      "joke": "",
+      "vc": "The change resets the timeline for a major aviation infrastructure investment.",
+      "url": "https://newstodaynet.com/2026/12/22/tn-officially-scraps-parandur-airport-project/",
+      "linkLabel": "News Today",
+      "color": "#53462e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-23-a1",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "Frontier engineering",
+      "emoji": "🤖",
+      "stat": "16th",
+      "statLabel": "Starship test flight",
+      "headline": "SpaceX recovers both stages of Starship",
+      "body": [
+        "SpaceX recovered both Starship and its first-stage booster during the same test flight for the first time.",
+        "The spacecraft completed an orbital journey before returning safely.",
+        "The company achieved the milestone on its sixteenth test flight."
+      ],
+      "joke": "",
+      "vc": "Recovering both stages is a key engineering step toward lower-cost reusable space transport.",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "linkLabel": "TechCrunch",
+      "color": "#423661",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-23-a2",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "AI agents",
+      "emoji": "🤖",
+      "stat": "$25.99",
+      "statLabel": "monthly Devin Pro on iOS",
+      "headline": "Devin brings cloud coding agents to iPhone",
+      "body": [
+        "Cognition launched its Devin coding agent app for iPhone and iPad.",
+        "Developers can delegate work, review proposed code changes and merge them while away from their computers.",
+        "The agent runs in the cloud and can request human input through notifications."
+      ],
+      "joke": "",
+      "vc": "Mobile oversight could make coding agents easier to use across engineering workflows.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "linkLabel": "TechCrunch",
+      "color": "#255365",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-23-a3",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "AI safety",
+      "emoji": "🤖",
+      "stat": "2",
+      "statLabel": "models with matching initial perplexity",
+      "headline": "Researchers question proposed AI speed limits",
+      "body": [
+        "Researchers are examining whether perplexity can reliably measure frontier AI progress.",
+        "METR’s preliminary analysis found the base models behind GPT-4o and o1 had matching initial perplexity despite differences in reasoning ability.",
+        "The finding suggests a single predictive metric may miss important capabilities."
+      ],
+      "joke": "",
+      "vc": "AI governance may require multiple evaluation methods rather than one universal speed limit.",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "linkLabel": "TechCrunch",
+      "color": "#603139",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-23-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "Formula 1",
+      "emoji": "🏎️",
+      "stat": "2nd",
+      "statLabel": "Piastri’s Suzuka finish",
+      "headline": "Piastri explains why McLaren demanded driving changes",
+      "body": [
+        "Oscar Piastri told Autosport the Miami weekend exposed a need to adapt his driving style to the 2026 McLaren.",
+        "He finished second at Suzuka earlier in the season, when energy management masked some handling challenges.",
+        "Later regulation adjustments made those problems more apparent."
+      ],
+      "joke": "",
+      "vc": "The feedback illustrates how driver adaptation and chassis development affect competitiveness.",
+      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
+      "linkLabel": "Autosport",
+      "color": "#41515d",
+      "font": "impact",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2026_Chinese_GP_-_McLaren_-_Oscar_Piastri_-_Qualifying.jpg/1280px-2026_Chinese_GP_-_McLaren_-_Oscar_Piastri_-_Qualifying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Liauzh / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Oscar_Piastri_-_Qualifying.jpg",
+        "license": "CC BY 4.0"
+      }
+    }
+  ]
+}
