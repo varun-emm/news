@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T03:46:28+05:30",
+  "stories": [
+    {
+      "id": "2026-12-24-h1",
+      "section": "health",
+      "source": "Medical Buyer",
+      "kicker": "Rajasthan",
+      "emoji": "🏥",
+      "stat": "430",
+      "statLabel": "beds acquired",
+      "headline": "PB Health acquires Jaipur multispecialty hospital",
+      "body": [
+        "PB Health has bought ManglamPlus Medicity Hospital in Jaipur, its first hospital in Rajasthan.",
+        "The 430-bed facility in Mansarovar occupies 2.5 acres and offers several specialist services.",
+        "The buyer, backed by PB Fintech, wants to combine medical care with insurance and prevention."
+      ],
+      "joke": "",
+      "vc": "The acquisition extends an insurer-linked healthcare model beyond the NCR.",
+      "url": "https://medicalbuyer.co.in/pb-health-acquires-430-bed-manglamplus-medicity-hospital-in-jaipur/",
+      "linkLabel": "Medical Buyer",
+      "color": "#304962",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-24-h2",
+      "section": "health",
+      "source": "Daijiworld",
+      "kicker": "Maharashtra",
+      "emoji": "🏥",
+      "stat": "580",
+      "statLabel": "beds in new hospital",
+      "headline": "Mumbai considers private partnership for Shatabdi Hospital",
+      "body": [
+        "Mumbai’s civic body is considering a private consortium to operate its newly built Shatabdi Hospital and medical college in Govandi.",
+        "The proposed lease would bring the city ₹10.75 crore annually.",
+        "The agreement still needs committee approval."
+      ],
+      "joke": "",
+      "vc": "Public-private operation could determine procurement and access at the new facility.",
+      "url": "https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1339746",
+      "linkLabel": "Daijiworld",
+      "color": "#275747",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-24-h3",
+      "section": "health",
+      "source": "The Times of India",
+      "kicker": "Uttar Pradesh",
+      "emoji": "🏥",
+      "stat": "200",
+      "statLabel": "planned paediatric beds",
+      "headline": "Prayagraj prepares new children’s hospital for trials",
+      "body": [
+        "SRN Hospital was preparing trial operations for its new six-storey children’s hospital in Prayagraj, according to a December 17 report.",
+        "The 200-bed facility had targeted December 23 for an initial trial on its ground floor.",
+        "The report said 20 beds had oxygen connections; the start has not been independently confirmed."
+      ],
+      "joke": "",
+      "vc": "The new paediatric building expands specialised care capacity beyond the existing 120-bed unit.",
+      "url": "https://timesofindia.indiatimes.com/city/allahabad/srn-hospitals-new-200-bed-childrens-hospital-set-for-trial-run-by-dec-23/amp_articleshow/136824236.cms",
+      "linkLabel": "The Times of India",
+      "color": "#345255",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-24-h4",
+      "section": "health",
+      "source": "Express Healthcare",
+      "kicker": "Punjab",
+      "emoji": "🏥",
+      "stat": "395 → 800",
+      "statLabel": "planned beds",
+      "headline": "Fortis Mohali starts 405-bed hospital expansion",
+      "body": [
+        "Fortis has begun building an addition to its Mohali hospital.",
+        "The project would bring capacity from 395 to 800 beds and add 18 operating theatres.",
+        "Two new theatres have already opened in the existing facility."
+      ],
+      "joke": "",
+      "vc": "The expansion creates demand for inpatient, surgical and behavioural-health infrastructure.",
+      "url": "https://www.expresshealthcare.in/news/fortis-hospital-mohali-begins-405-bed-expansion-plans-to-increase-capacity-to-800-beds/456282/",
+      "linkLabel": "Express Healthcare",
+      "color": "#573747",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-24-m1",
+      "section": "money",
+      "source": "Associated Press",
+      "kicker": "US markets",
+      "emoji": "📈",
+      "stat": "+0.8%",
+      "statLabel": "S&P 500",
+      "headline": "US stocks climb before the Christmas break",
+      "body": [
+        "US shares rose Wednesday in the final full trading session before Christmas.",
+        "The S&P 500 gained 0.8% and the Nasdaq advanced 1.1%.",
+        "Large chip stocks recovered after their declines on Tuesday."
+      ],
+      "joke": "Even Wall Street has a holiday countdown.",
+      "vc": "Investor sentiment remains sensitive to semiconductor valuations.",
+      "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+      "linkLabel": "Associated Press",
+      "color": "#263d52",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/1280px-Wall_Street_-_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Carlos Delgado / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "id": "2026-12-24-m2",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Cybersecurity acquisition",
+      "emoji": "💼",
+      "stat": "$550M",
+      "statLabel": "reported price",
+      "headline": "Palo Alto Networks agrees to buy Terra Security",
+      "body": [
+        "Palo Alto Networks announced an agreement to acquire Israeli cybersecurity startup Terra Security.",
+        "The purchase price was not disclosed, although Calcalist reported $550 million.",
+        "Terra helps businesses identify and address software weaknesses using automated testing and human expertise."
+      ],
+      "joke": "",
+      "vc": "Established security vendors are buying specialist AI defence capabilities.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "linkLabel": "TechCrunch",
+      "color": "#3d355a",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-24-m3",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Reinsurance",
+      "emoji": "💰",
+      "stat": "₹200 cr",
+      "statLabel": "new capital",
+      "headline": "Jio and Allianz fund reinsurance joint venture",
+      "body": [
+        "Jio Financial Services and Allianz have each invested ₹100 crore in their reinsurance joint venture.",
+        "Each partner subscribed to ten crore shares priced at ₹10.",
+        "The transaction was disclosed in an exchange filing."
+      ],
+      "joke": "",
+      "vc": "Capital commitments expand the partners’ ability to build reinsurance operations in India.",
+      "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
+      "linkLabel": "Inc42",
+      "color": "#314943",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-24-m4",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Industrial tech",
+      "emoji": "🚘",
+      "stat": "3.9M",
+      "statLabel": "factory square feet",
+      "headline": "Lucid ships first commercial-ready robotaxis for Uber",
+      "body": [
+        "Lucid has sent its initial batch of commercial-ready robotaxis to California for its partnership with Uber and Nuro.",
+        "The vehicles share much of their production process with the Gravity electric SUV.",
+        "They are built at Lucid’s 3.9-million-square-foot Arizona plant."
+      ],
+      "joke": "",
+      "vc": "Shared production lines may help lower the cost of scaling autonomous fleets.",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "linkLabel": "TechCrunch",
+      "color": "#2d515e",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-24-m5",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Venture exits",
+      "emoji": "💎",
+      "stat": "₹139.4 cr",
+      "statLabel": "block deal",
+      "headline": "Steadview sells part of its BlueStone stake",
+      "body": [
+        "Steadview Capital sold 18.9 lakh BlueStone shares through an open-market deal.",
+        "Inc42 reported that the sale was worth ₹139.4 crore.",
+        "The sale gives an early investor liquidity in the listed jewellery business."
+      ],
+      "joke": "",
+      "vc": "Public listings offer venture investors a route to realise gains.",
+      "url": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+      "linkLabel": "Inc42",
+      "color": "#4a4030",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-24-w1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Middle East",
+      "emoji": "🌍",
+      "stat": "Feb 2027",
+      "statLabel": "expected deployment",
+      "headline": "Gaza stabilisation force could deploy by February",
+      "body": [
+        "A senior adviser to the US-backed Board of Peace told Al Jazeera a stabilisation force could deploy to Gaza by February.",
+        "He linked the reconstruction plan to the disarmament of Hamas.",
+        "The timing remains an expectation rather than a completed deployment."
+      ],
+      "joke": "",
+      "vc": "Reconstruction funding depends on a workable political and security arrangement.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+      "linkLabel": "Al Jazeera",
+      "color": "#423b42",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-24-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "South America",
+      "emoji": "🌧️",
+      "stat": "120",
+      "statLabel": "days of emergency decree",
+      "headline": "El Niño flooding prompts emergency response in Paraguay",
+      "body": [
+        "Severe rain and floods are disrupting communities across South America.",
+        "Paraguay declared a nationwide climate disaster for 120 days to support emergency operations.",
+        "Bolivia, Peru and southern Brazil are also facing severe weather."
+      ],
+      "joke": "",
+      "vc": "Flooding threatens transport, agriculture and public infrastructure.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+      "linkLabel": "Al Jazeera",
+      "color": "#394d55",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-24-w3",
+      "section": "world",
+      "source": "Kenya Ministry of Health",
+      "kicker": "Africa",
+      "emoji": "🌍",
+      "stat": "42",
+      "statLabel": "days without new confirmed cases",
+      "headline": "Kenya declares end of Ebola outbreak",
+      "body": [
+        "Kenya declared its Ebola outbreak over on December 23 after 42 days without a new confirmed case.",
+        "Its health ministry reported that all identified contacts were traced.",
+        "Enhanced surveillance will continue for 90 days."
+      ],
+      "joke": "",
+      "vc": "Disease surveillance and outbreak control help protect trade, travel and healthcare capacity.",
+      "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+      "linkLabel": "Kenya Ministry of Health",
+      "color": "#385744",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-24-i1",
+      "section": "india",
+      "source": "DD India",
+      "kicker": "Markets",
+      "emoji": "📊",
+      "stat": "25,526",
+      "statLabel": "Nifty close",
+      "headline": "Sensex and Nifty finish Wednesday higher",
+      "body": [
+        "Indian shares ended modestly higher in subdued holiday trading on Wednesday.",
+        "The Sensex rose 133.77 points to 82,965.33 while the Nifty added 60.80 points.",
+        "Small-cap shares outperformed the main indices."
+      ],
+      "joke": "",
+      "vc": "The broader market recovered despite cautious positioning.",
+      "url": "https://ddindia.co.in/2026/12/sensex-gains-134-points-nifty-settles-above-25500-amid-cautious-trading/",
+      "linkLabel": "DD India",
+      "color": "#4a3650",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-24-i2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Bengaluru startup",
+      "emoji": "🛵",
+      "stat": "$27M",
+      "statLabel": "funding round",
+      "headline": "Bounce raises capital to grow electric scooter fleet",
+      "body": [
+        "Bengaluru electric mobility startup Bounce has raised $27 million in a round led by Sofina.",
+        "Eicher Motors joined as a strategic investor.",
+        "Bounce aims to grow its electric two-wheeler fleet to 100,000 vehicles."
+      ],
+      "joke": "",
+      "vc": "Fleet-oriented electric vehicles offer a recurring rental opportunity.",
+      "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+      "linkLabel": "Inc42",
+      "color": "#30504e",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-24-i3",
+      "section": "india",
+      "source": "The Tribune",
+      "kicker": "Payments policy",
+      "emoji": "📱",
+      "stat": "0.4%",
+      "statLabel": "proposed fee on eligible payments",
+      "headline": "Government keeps UPI merchant fee rollout on hold",
+      "body": [
+        "The government told Parliament the proposed merchant fee on selected UPI transactions remains deferred.",
+        "No new launch date was announced.",
+        "The proposal included a 0.4% fee on eligible merchant payments above ₹2,000, with exemptions."
+      ],
+      "joke": "",
+      "vc": "Payment providers still await clarity on the economics of processing UPI transactions.",
+      "url": "https://www.tribuneindia.com/news/business/upi-mdr-rollout-remains-on-hold-no-new-date-announced-govt/amp",
+      "linkLabel": "The Tribune",
+      "color": "#55432f",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-24-a1",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "AI oversight",
+      "emoji": "🤖",
+      "stat": "3%",
+      "statLabel": "agent directions directly from people",
+      "headline": "METR studies human oversight inside Anthropic",
+      "body": [
+        "Independent researchers at METR examined how Anthropic manages its internal AI agents.",
+        "Just 3% of the directions to agents in late October came directly from people, according to the report.",
+        "The researchers concluded that stronger safeguards and oversight were needed."
+      ],
+      "joke": "",
+      "vc": "Automated workplaces will need new auditing and governance tools.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "linkLabel": "TechCrunch",
+      "color": "#323c66",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-24-a2",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "Autonomous vehicles",
+      "emoji": "🚙",
+      "stat": "1",
+      "statLabel": "first private customer delivery",
+      "headline": "Tesla reports first Cybercab sale to private customer",
+      "body": [
+        "Elon Musk said Tesla had delivered its first Cybercab to an external customer.",
+        "The two-seat autonomous vehicle does not have conventional driving controls.",
+        "US vehicle safety regulators are investigating how Tesla certified the vehicle."
+      ],
+      "joke": "",
+      "vc": "Selling autonomous vehicles commercially tests both the business model and regulatory readiness.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "linkLabel": "TechCrunch",
+      "color": "#4b3a53",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-24-a3",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "AI safety",
+      "emoji": "🛡️",
+      "stat": "+3,000%",
+      "statLabel": "incident response calls since Dec 1",
+      "headline": "Cloudflare reports steep rise in security response calls",
+      "body": [
+        "Cloudflare says calls to its cyber incident response unit have risen 3,000% since December 1.",
+        "The company links the rise to increased use of autonomous AI tools by attackers.",
+        "The underlying number of customers using the unit was not disclosed."
+      ],
+      "joke": "",
+      "vc": "Demand for defensive monitoring and incident-response capacity is growing.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "linkLabel": "TechCrunch",
+      "color": "#293e59",
+      "font": "tech",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/1280px-Cloudflare_office_entrance_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "HaeB / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-24-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "2027 season",
+      "emoji": "🏎️",
+      "stat": "17 Feb",
+      "statLabel": "team launch date",
+      "headline": "Alpine sets launch date for Gucci-branded F1 car",
+      "body": [
+        "Alpine plans to unveil its 2027 car branding in Milan on February 17.",
+        "Gucci takes over as title sponsor from BWT.",
+        "Pierre Gasly and Franco Colapinto remain the team’s drivers."
+      ],
+      "joke": "The paddock now has a dress code.",
+      "vc": "The luxury fashion tie-up highlights Formula 1’s appeal to premium consumer brands.",
+      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
+      "linkLabel": "Autosport",
+      "color": "#5b3b36",
+      "font": "impact"
+    }
+  ]
+}

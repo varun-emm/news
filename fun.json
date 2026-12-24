@@ -1,236 +1,237 @@
 {
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T03:46:28+05:30",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T03:45:10+05:30",
  "items": [
   {
-   "id": "2026-12-24-fw1",
+   "id": "2026-12-25-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "✨",
-   "color": "#203f50",
-   "headline": "David Corenswet offers holiday party inspiration",
-   "caption": "His look provides a smart option for informal festive gatherings.",
+   "emoji": "👟",
+   "color": "#264857",
+   "headline": "Chalamet gets bespoke Adidas Dune boots",
+   "caption": "A Sand Walker silhouette made with the actor and his stylist.",
    "body": [
-    "GQ highlights Corenswet’s American-style party outfit.",
-    "The article tackles the difficulty of dressing for events without a clear dress code.",
-    "Style lesson: Start with a textured jacket and keep the rest restrained."
+    "Adidas developed a special Sand Walker boot with input from Timothée Chalamet and Taylor McNeill.",
+    "The exclusive design follows his long-running relationship with the sportswear label.",
+    "Style lesson: Pair dramatic boots with plain trousers and a clean upper layer."
    ],
-   "url": "https://www.gq.com/story/david-corenswet-tweed-jacket-holiday-party-outfit-12-9-2026",
+   "url": "https://www.gq.com/story/adidas-sand-walker-boot-timothee-chalamet-12-24-2026",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b1975973a5591a253caddb8/16:9/w_1280,c_limit/2308950168",
+    "url": "https://media.gq.com/photos/6b2d32b62a57b4ff29880e1c/16:9/w_1280,c_limit/GettyImages-2309422692.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/david-corenswet-tweed-jacket-holiday-party-outfit-12-9-2026",
+    "creditUrl": "https://www.gq.com/story/adidas-sand-walker-boot-timothee-chalamet-12-24-2026",
     "preview": true,
-    "bg": "#05090c"
+    "bg": "#050504"
    },
    "embed": false
   },
   {
-   "id": "2026-12-24-fw2",
+   "id": "2026-12-25-fw2",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "🎨",
-   "color": "#3f3655",
-   "headline": "When your date really cares about clothes",
-   "caption": "Personal style can become a big part of dating.",
+   "emoji": "🧵",
+   "color": "#42394e",
+   "headline": "Twelve smaller fashion brands worth knowing",
+   "caption": "Stylish insiders share their discoveries from the year.",
    "body": [
-    "GQ UK speaks with men whose wardrobes play an important role in their relationships.",
-    "One interview describes a difference of opinion over a baseball cap on a date.",
-    "Style lesson: Dress in a way that feels authentic rather than performing a costume."
+    "British GQ asked fashion insiders about smaller labels that impressed them in 2026.",
+    "Their recommendations span different approaches to menswear, from tailoring to streetwear.",
+    "Style lesson: Look beyond big logos and judge unfamiliar labels by fabric and fit."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/guys-who-care-about-clothes-14-12-26",
+   "url": "https://www.gq-magazine.co.uk/article/brands-stylish-people-discovered-2026-17-12-26",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b2016504df0edcc54a16dc4/16:9/w_1280,c_limit/dating%20a%20man%20who%20cares%20about%20clothes%20copy.jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b23d2f619e3e02f4805bbe2/16:9/w_1280,c_limit/Best-Brandsjpg.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/guys-who-care-about-clothes-14-12-26",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/brands-stylish-people-discovered-2026-17-12-26",
     "preview": true,
-    "bg": "#f8dbb2"
+    "bg": "#f73254"
    },
    "embed": false
   },
   {
-   "id": "2026-12-24-fw3",
+   "id": "2026-12-25-fw3",
    "type": "fashion",
    "source": "Esquire",
-   "emoji": "⌚",
-   "color": "#344d38",
-   "headline": "G-Shock 2100 works beyond weekends",
-   "caption": "The robust watch can earn a regular place in a rotation.",
+   "emoji": "🌲",
+   "color": "#51422f",
+   "headline": "Woodland fragrance notes for every season",
+   "caption": "Pine and fir can offer freshness beyond Christmas.",
    "body": [
-    "An Esquire reviewer bought the Casio G-Shock 2100 for occasional travel and weekends.",
-    "It became one of the watches they wore most frequently.",
-    "Style lesson: A tough everyday watch works well with relaxed clothing."
+    "Esquire explores men's fragrances with pine and fir notes.",
+    "Its selection treats evergreen scents as something to wear throughout the year, not just at Christmas.",
+    "Style lesson: Try a green woody scent with simple outdoor-inspired clothing."
    ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74652175/g-shock-2100-casio-watch-review/",
+   "url": "https://www.esquire.com/style/grooming/a74773869/best-pine-and-fir-colognes/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/9f7546c3-ff39-4957-b46e-4f8eab3fc38a.jpg?crop=1xw:0.5xh;0xw,0.144xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/183d429f-fdbf-4986-b6bb-d7ef3b2f6626.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74652175/g-shock-2100-casio-watch-review/",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74773869/best-pine-and-fir-colognes/",
     "preview": true,
-    "bg": "#c5c7ca"
+    "bg": "#ece9e4"
    },
    "embed": false
   },
   {
-   "id": "2026-12-24-fw4",
+   "id": "2026-12-25-fw4",
    "type": "fashion",
-   "source": "Esquire",
-   "emoji": "⌚",
-   "color": "#573b45",
-   "headline": "Ressence rethinks the mechanical watch display",
-   "caption": "Belgian design combines traditional movements with an unconventional face.",
+   "source": "Vogue",
+   "emoji": "✨",
+   "color": "#30534b",
+   "headline": "Vogue readers reveal favourite celebrity style icons",
+   "caption": "Performers and actors shaped readers' fashion interests this year.",
    "body": [
-    "Benoît Mintiens started Ressence in Antwerp in 2010.",
-    "The brand set out to make mechanical watches with an appearance closer to a digital display.",
-    "Style lesson: Choose a distinctive dial when the rest of your outfit is simple."
+    "Vogue looks back at ten celebrities whose outfits drew particular attention from its audience.",
+    "The selection includes singers and actors as well as magazine cover stars.",
+    "Style lesson: Use celebrity outfits for one idea rather than copying them head to toe."
    ],
-   "url": "https://www.esquire.com/style/mens-accessories/a74076301/ressence-type-2-watch/",
-   "linkLabel": "Esquire",
+   "url": "https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026",
+   "linkLabel": "Vogue",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/8AA74B33-B21B-44BE-A5FB761FB08423C8.jpg?crop=1xw:0.535xh;0xw,0.29xh&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74076301/ressence-type-2-watch/",
+    "url": "https://assets.vogue.com/photos/6b24451697821f6c36d6d4b5/16:9/w_1280,c_limit/Stylish_Celebs.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026",
+    "preview": true,
+    "bg": "#161514"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-25-fw5",
+   "type": "fashion",
+   "source": "Vogue India",
+   "emoji": "🎨",
+   "color": "#553a44",
+   "headline": "Marodi embroidery returns with fresh Indian designs",
+   "caption": "Designers reinterpret a centuries-old cord embroidery technique.",
+   "body": [
+    "Vogue India explores marodi, a technique involving heavy thread or cord placed on fabric.",
+    "The craft originated centuries ago in Gujarat and Rajasthan and is inspiring new designs.",
+    "Style lesson: Let textured embroidery be the focus of an otherwise simple occasion outfit."
+   ],
+   "url": "https://www.vogue.in/content/how-indian-designers-are-giving-centuries-old-marodi-embroidery-a-new-twist",
+   "linkLabel": "Vogue India",
+   "image": {
+    "url": "https://assets.vogue.in/photos/6b2cc2e01ab46c687a302fe2/16:9/w_1280,c_limit/Janhvi%20Kapoor%20in%20Rimle%20Harpreet%20lehenga.jpg",
+    "credit": "Vogue India",
+    "creditUrl": "https://www.vogue.in/content/how-indian-designers-are-giving-centuries-old-marodi-embroidery-a-new-twist",
+    "preview": true,
+    "bg": "#5b4225"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-25-fw6",
+   "type": "fashion",
+   "source": "Harper’s BAZAAR",
+   "emoji": "👔",
+   "color": "#394c60",
+   "headline": "Runway ideas for New Year’s Eve dressing",
+   "caption": "Fashion shows offer alternatives to standard party clichés.",
+   "body": [
+    "Harper’s BAZAAR gathers seven runway-inspired ideas for dressing on New Year's Eve.",
+    "The article looks beyond predictable combinations of sequins and metallic fabrics.",
+    "Style lesson: Use a single striking garment and keep the remaining pieces understated."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/a74782605/nye-2026-outfit-ideas-runway/",
+   "linkLabel": "Harper’s BAZAAR",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/6f21f598-b8a0-403f-92af-7ce71810d8c6.gif?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
+    "credit": "Harper’s BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/a74782605/nye-2026-outfit-ideas-runway/",
     "preview": true,
     "bg": "#000000"
    },
    "embed": false
   },
   {
-   "id": "2026-12-24-fw5",
+   "id": "2026-12-25-fw7",
    "type": "fashion",
-   "source": "Dazed",
-   "emoji": "🎨",
-   "color": "#5b431f",
-   "headline": "The year in fashion’s bigger proportions",
-   "caption": "Dazed reviews the style shifts that shaped 2026.",
+   "source": "Hodinkee",
+   "emoji": "⌚",
+   "color": "#454331",
+   "headline": "Hodinkee editors choose their standout watches of 2026",
+   "caption": "A watch-enthusiast perspective on a busy year.",
    "body": [
-    "The review highlights oversized shapes and changing runway influences.",
-    "It examines how broader cultural moods changed clothing trends.",
-    "Style lesson: Try one oversized item instead of making every piece large."
+    "Hodinkee's editors recall personal favourites from 2026.",
+    "Among the watches discussed are models from Doxa and the Porsche Design Chronograph 1 Utility.",
+    "Style lesson: Choose a watch whose proportions and purpose fit your own daily routine."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71512/1/bras-bookworms-and-ballhogs-the-2026-fashion-style-trend-report-is-here",
-   "linkLabel": "Dazed",
+   "url": "https://www.hodinkee.com/articles/our-favorite-watches-of-2026",
+   "linkLabel": "Hodinkee",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/157-0-1620-1080/azure/dazed-prod/1460/1/1461399.png",
-    "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71512/1/bras-bookworms-and-ballhogs-the-2026-fashion-style-trend-report-is-here",
+    "url": "https://hodinkee.imgix.net/uploads/articles/a933b909-d5e9-4bf5-80a0-f7ad6f1d6c5a/fave-2026.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "credit": "Hodinkee",
+    "creditUrl": "https://www.hodinkee.com/articles/our-favorite-watches-of-2026",
     "preview": true,
-    "bg": "#fefefe"
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-24-fw6",
-   "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🎨",
-   "color": "#274454",
-   "headline": "Search data reveals fashion’s changing interests",
-   "caption": "Online searches provide another lens on style trends.",
-   "body": [
-    "Vogue analyses fashion search data from platforms including eBay, Depop and Google.",
-    "The review links the year’s popular search terms to broader consumer tastes.",
-    "Style lesson: Use trend data for ideas, but prioritise what fits your own style."
-   ],
-   "url": "https://www.vogue.com/article/most-searched-fashion-2026",
-   "linkLabel": "Vogue",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b1b1ffc0f564d2c9e1fd685/16:9/w_1280,c_limit/Searches.mp4",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/most-searched-fashion-2026",
-    "preview": true
+    "bg": "#bba6ba"
    },
    "embed": false
   },
   {
-   "id": "2026-12-24-fw7",
-   "type": "fashion",
-   "source": "Vogue India",
-   "emoji": "✨",
-   "color": "#3b395e",
-   "headline": "Isha Ambani pairs couture with family jewellery",
-   "caption": "A custom look gains meaning through inherited accessories.",
-   "body": [
-    "Isha Ambani chose a pink one-shoulder sari gown by Matières Fécales for a Mumbai event.",
-    "The gown was embroidered by Swadesh artisans and paired with family earrings.",
-    "Style lesson: Use one meaningful accessory to personalise special-occasion clothing."
-   ],
-   "url": "https://www.vogue.in/content/isha-ambani-paired-her-pink-one-shoulder-sari-gown-with-matching-earrings-from-her-mothers-collection",
-   "linkLabel": "Vogue India",
-   "image": {
-    "url": "https://assets.vogue.in/photos/6b1f8e93df28aa87cb902770/16:9/w_1280,c_limit/954687144_18662396359018748_3252373001451008524_n.jpg",
-    "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/isha-ambani-paired-her-pink-one-shoulder-sari-gown-with-matching-earrings-from-her-mothers-collection",
-    "preview": true,
-    "bg": "#c8c7c7"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-24-f1",
+   "id": "2026-12-25-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🌊",
-   "headline": "Volunteer finishes seven-year Portuguese coastal cleanup",
-   "caption": "One long journey brought communities together to remove coastal waste.",
+   "emoji": "🌳",
+   "headline": "An app puts ancient trees on the map",
+   "caption": "A tree-loving coder helps people discover remarkable old trees.",
    "body": [
-    "Andreas Noe finished a seven-year litter collection project around mainland Portugal and its islands.",
-    "He estimates he collected 1.6 tons of plastic and 1.1 million cigarette ends."
+    "Hidde Burgmans built an app that maps noteworthy trees near users.",
+    "Contributors have added thousands of trees around the world, including 608 in 125 US cities."
    ],
-   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
    "linkLabel": "Good News Network",
-   "color": "#254b58",
+   "color": "#315944",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Harlington-Yew-of-London-credit-Ethan-Doyle-White-CC-BY-SA-4.0.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+    "creditUrl": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2026-12-24-f3",
+   "id": "2026-12-25-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🦦",
+   "headline": "Otters return to Seoul’s Han River",
+   "caption": "River restoration is making room for wildlife in a huge city.",
+   "body": [
+    "Researchers recorded one Eurasian otter in 2016 and at least 27 in 2026.",
+    "Greener riverbanks have helped reconnect habitat along Seoul’s waterfront."
+   ],
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "linkLabel": "Good News Network",
+   "color": "#345969",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-©-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-25-f3",
    "type": "good",
    "source": "Good News Network",
    "emoji": "🎄",
-   "headline": "102-year-old keeps a family Christmas tradition alive",
-   "caption": "Nine great-grandchildren receive handmade ornaments from their great-grandmother.",
+   "headline": "Texas twins celebrate Christmas at home together",
+   "caption": "Case and Cooper Brown can finally share Christmas under one roof.",
    "body": [
-    "Toni Tuttle has stitched around 129 Christmas ornaments for her great-grandchildren across 22 years.",
-    "This year’s nine ornaments are already in the mail, and she is working on next year’s designs."
+    "Cooper spent 509 days in neonatal intensive care after the brothers were born prematurely.",
+    "This Christmas the family can celebrate with both children at home."
    ],
-   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
    "linkLabel": "Good News Network",
-   "color": "#593b49",
+   "color": "#695041",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-    "preview": true
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-24-f4",
-   "type": "good",
-   "source": "Good News Network",
-   "emoji": "🌬️",
-   "headline": "East Anglia offshore wind project ramps up",
-   "caption": "A huge offshore wind development begins contributing electricity to Britain.",
-   "body": [
-    "East Anglia Three has begun bringing 85 offshore wind turbines into operation.",
-    "When all 95 are operating, the project is expected to generate 1.4 gigawatts of capacity, enough for an estimated 1.3 million homes."
-   ],
-   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-   "linkLabel": "Good News Network",
-   "color": "#29493d",
-   "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg",
-    "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+    "creditUrl": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
     "preview": true
    },
    "embed": true

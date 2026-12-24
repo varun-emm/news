@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T03:46:28+05:30",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T03:45:10+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,76 +12,77 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Arnault",
-          "title": "Arnault family plans to buy remaining Dior shares",
+          "label": "YCH",
+          "title": "Robert Yap separates ownership from management",
           "body": [
-            "The family proposes paying €426 per outstanding Christian Dior share.",
-            "The offer forms part of a plan to merge family holding company Agache into Dior.",
-            "Minority shareholders may choose to keep their holdings."
+            "The Singapore logistics chairman has six children, about three of whom are interested in the business.",
+            "He says management positions should depend on capability.",
+            "YCH is considering listing property assets through a REIT while keeping its operating company private."
           ],
-          "source": "Reuters · 23 Dec",
-          "url": "https://live.euronext.com/en/financial-news/arnault-family-offer-eur426-share-remaining-christian-dior-stake",
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bernard_Arnault_et_Julien_Spiewak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "credit": "ED / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Bernard_Arnault_et_Julien_Spiewak.jpg",
-            "license": "CC BY-SA 4.0"
-          }
+          "source": "Generational · 15 Dec",
+          "url": "https://www.gogenerational.com/stories/robert-yap-ych-succession-reit-2026"
         },
         {
           "id": "d2",
-          "kind": "latest",
-          "label": "Dhanuka",
-          "title": "Dhanuka family obtains trust transfer exemption",
+          "kind": "past",
+          "label": "Goh family",
+          "title": "Nippon Paint heirs separate financial stakes and control",
           "body": [
-            "SEBI issued an exemption for a proposed transfer of Naga Dhunseri Group shares into a family trust.",
-            "The planned settlement covers 131,586 shares, or 13.16% of the company.",
-            "CA Toolbox reports that the transaction will not change overall promoter control."
+            "Six grandchildren received shares in family holding company Nipsea International.",
+            "Their combined shareholdings were valued at more than S$10 billion in the report.",
+            "The second-generation chairman retained 90.9% of votes through a preference share."
           ],
-          "source": "CA Toolbox · 23 Dec",
-          "url": "https://catoolbox.in/news/sebi-exemption-order-naga-dhunseri-group-sast-2026/"
+          "source": "The Business Times · 27 Oct 2025",
+          "url": "https://www.businesstimes.com.sg/companies-markets/skipping-generation-lessons-late-nippon-paint-tycoons-inheritance-play/",
+          "era": "2024–2025"
         },
         {
           "id": "d3",
           "kind": "past",
-          "label": "Zildjian",
-          "title": "Fifteen generations keep a cymbal business alive",
+          "label": "SC Johnson",
+          "title": "Five generations grow a Wisconsin cleaning products company",
           "body": [
-            "Zildjian traces its origins to 1623 and moved its business to the US in 1929.",
-            "Craigie Zildjian became its first woman CEO in 1999.",
-            "By 2023, 15th-generation Cady Zildjian was vice chair of its board."
+            "Samuel Curtis Johnson started a flooring business in 1886.",
+            "He developed floor wax two years later.",
+            "Fisk Johnson represents the fifth generation in charge; his sister leads Johnson Outdoors."
           ],
-          "source": "Family Business Magazine",
-          "url": "https://www.familybusinessmagazine.com/succession/business-leadership/zildjian-400-years-later-beat-goes/",
-          "era": "1623–2023"
+          "source": "Forbes",
+          "url": "https://tollbit.forbes.com/profile/sc-johnson/",
+          "era": "1886–2026",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Frank_Lloyd_Wright_-_Racine%2C_WI_-_Johnson_Wax_Headquarters_%28A%29.jpg/1280px-Frank_Lloyd_Wright_-_Racine%2C_WI_-_Johnson_Wax_Headquarters_%28A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Bmzuckerman / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_Racine,_WI_-_Johnson_Wax_Headquarters_(A).jpg",
+            "license": "CC BY 4.0"
+          }
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Barilla",
-          "title": "Barilla bought its family enterprise back",
+          "label": "JCB",
+          "title": "Anthony Bamford turns a family factory into global manufacturer",
           "body": [
-            "The Barilla family sold its Italian pasta business to WR Grace in 1971.",
-            "Pietro Barilla bought it back in 1979.",
-            "Fourth-generation brothers Guido, Luca and Paolo later led the family-owned company."
+            "Bamford joined the business on the shop floor in 1964 after an engineering apprenticeship.",
+            "He succeeded his father as chairman in 1975.",
+            "He expanded JCB’s manufacturing footprint and began bringing key components in-house."
           ],
-          "source": "Barilla corporate history",
-          "url": "https://www.barillagroup.com/en/stories/stories-list/barilla-italian-1877/",
-          "era": "1971–1979"
+          "source": "Centre for Policy Studies",
+          "url": "https://cps.org.uk/our-board/lord-bamford/",
+          "era": "1964–1978"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Brown",
-          "title": "Brown family governance earns business recognition",
+          "label": "Henkel",
+          "title": "Henkel founder divided wealth among three family branches",
           "body": [
-            "Brown-Forman won the IMD Global Family Business Award in 2020.",
-            "The jury recognised its approach to family ownership and corporate governance.",
-            "Its chairman Garvin Brown IV was a fifth-generation family shareholder."
+            "Fritz Henkel established the company in 1876 with partners.",
+            "His will allocated capital to his sons Fritz Junior and Hugo and daughter Emmy.",
+            "In 2023 the company reported that their descendants held most ordinary shares."
           ],
-          "source": "IMD",
-          "url": "https://www.imd.org/news/family-business/updates-brown-forman-wins-25th-imd-global-family-business-award/",
-          "era": "2020"
+          "source": "Henkel North America",
+          "url": "https://www.henkel-northamerica.com/press/press-releases-and-kits/2023-15-03-fritz-henkel-a-pioneer-turns-175-1810562",
+          "era": "1876–2023"
         }
       ]
     },
@@ -95,69 +96,75 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Perre",
-          "title": "Roman portrait uncovered at ancient Perre",
+          "label": "Dubba",
+          "title": "Excavation reveals traces of Buddhist monastery near Gaya",
           "body": [
-            "Archaeologists uncovered a limestone portrait at Perre in southeastern Turkey.",
-            "The site once served as a stop on routes to the Commagene kingdom’s capital.",
-            "Researchers think the distinctive features portray a particular man."
+            "Archaeologists from Magadh University uncovered three parallel brick walls.",
+            "The structure is thought to span the post-Gupta to Pala period.",
+            "Decorative bricks carry lotus motifs resembling those at major Buddhist complexes."
           ],
-          "source": "Archaeology · 23 Dec",
-          "url": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/"
+          "source": "Hindustan Times · 24 Dec",
+          "url": "https://www.hindustantimes.com/cities/others/buddhist-monastery-vihara-unearthed-during-excavation-in-gaya-101798100949233.html"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Persian lime",
-          "title": "Medieval dried lime reveals ancient food connections",
+          "label": "Venetic",
+          "title": "Ancient bronze inscription goes on display in Slovenia",
           "body": [
-            "Researchers identified a dried citrus fruit excavated in the Judean Desert in 1953.",
-            "Radiocarbon dating places it in the late 1200s.",
-            "Comparison with modern dried fruit identified it as a type of Persian lime."
+            "A conical bronze sleeve from the fourth or third century BCE bears 65 letters.",
+            "Its five-line text is an unusually long surviving Venetic inscription.",
+            "The National Museum of Slovenia has displayed the artefact for the first time."
           ],
-          "source": "Archaeology · 23 Dec",
-          "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
+          "source": "HeritageDaily · 23 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/rare-2300-year-old-venetic-inscription-reveals-previously-unknown-ancient-words/160466"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Peru walls",
-          "title": "Ancient Peruvian walls may have protected ceremonial plazas",
+          "label": "Pomy",
+          "title": "Neolithic village discovered on Swiss hillside",
           "body": [
-            "Researchers studied a massive wall at Las Salinas de Chao in northern Peru.",
-            "The ceremonial site was used between 4,200 and 3,500 years ago.",
-            "Computer modelling suggests the walls could have stopped storm debris from reaching the site."
+            "Excavations at Pomy in the canton of Vaud revealed a previously unknown settlement.",
+            "The team found evidence of dwellings, hearths and pottery.",
+            "Unlike better-known lakeside villages, this 6,300-year-old settlement sat on dry land."
           ],
-          "source": "Archaeology · 21 Dec",
-          "url": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/"
+          "source": "HeritageDaily · 23 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/6300-year-old-neolithic-village-discovered-in-western-switzerland/160469"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Luz Church",
-          "title": "Portuguese church gave Chennai neighbourhood its name",
+          "label": "Madras Mus.",
+          "title": "Madras museum grew from a collection of geological specimens",
           "body": [
-            "Mylapore’s Church of Our Lady of Light dates to 1516.",
-            "Luz means light in Portuguese, the origin of the district’s name.",
-            "The church survived damage in the seventeenth century and later underwent restoration."
+            "The Madras Literary Society proposed a museum in 1846.",
+            "The Government Museum opened in 1851 with 1,100 geological specimens.",
+            "It moved to the Pantheon building in 1854."
           ],
-          "source": "Archdiocese of Madras",
-          "url": "https://anbinmadal.org/chennai/p041.html",
-          "era": "1516"
+          "source": "Government Museum Chennai",
+          "url": "https://govtmuseumchennai.org/chennai-museum",
+          "era": "1846–1854",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Madras_museum_theatre_in_October_2007.jpg/1280px-Madras_museum_theatre_in_October_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "L.vivian.richard at English Wikipedia / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_museum_theatre_in_October_2007.jpg",
+            "license": "Public domain"
+          }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Basohli art",
-          "title": "Krishna approaches his lover in a Rasamanjari painting",
+          "label": "Islam Khan",
+          "title": "Mughal portrait preserves courtly dress and ornament",
           "body": [
-            "This Rasamanjari illustration belongs to the Indian miniature painting tradition.",
-            "Krishna appears against a vivid red field while a woman sits in a pavilion.",
-            "The Cleveland Museum of Art holds the work in its collection."
+            "Payag painted the court official Islam Khan Mashhadi in profile.",
+            "The painting formed part of the Late Shah Jahan Album.",
+            "Its clothing, jewels and carefully rendered objects chronicle Mughal material culture."
           ],
-          "source": "Cleveland Museum of Art",
-          "url": "https://www.clevelandart.org/print/art/1965.249",
-          "era": "c. 1690"
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/451313",
+          "era": "17th c."
         }
       ]
     }
