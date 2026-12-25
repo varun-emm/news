@@ -1,132 +1,213 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T03:45:10+05:30",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T03:45:35+05:30",
   "stories": [
     {
-      "id": "2026-12-25-x1",
+      "id": "2026-12-26-x1",
       "section": "world",
-      "source": "TechCrunch",
-      "kicker": "Netherlands",
+      "source": "Associated Press",
+      "kicker": "Vatican",
       "emoji": "🌍",
-      "stat": "€100,000",
-      "statLabel": "possible daily fine",
-      "headline": "Dutch court halts Meta smart glasses sales",
+      "stat": "25,000",
+      "statLabel": "people in St Peter’s Square",
+      "headline": "Pope Leo calls for human dignity at Christmas",
       "body": [
-        "An Amsterdam court banned sales of Meta’s smart glasses in the Netherlands over privacy concerns.",
-        "The ruling also restricts using recordings of Dutch residents to train AI models.",
-        "Violations may bring daily penalties of up to €100,000."
+        "Pope Leo XIV addressed about 25,000 people at St Peter’s Square on Christmas Day.",
+        "He drew attention to children suffering amid conflicts in Ukraine, Gaza and Sudan.",
+        "The pontiff urged audiences to respond with humanity."
       ],
       "joke": "",
-      "vc": "Wearables makers face growing privacy obligations.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "linkLabel": "TechCrunch",
+      "vc": "The message highlighted humanitarian needs across several regions.",
+      "url": "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e",
+      "linkLabel": "Associated Press",
       "color": "#214e50",
-      "font": "news"
+      "font": "serious",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pope_Leo_XIV_blessing_the_crowd_at_Montserrat%2C_10_June_2026.jpg/1280px-Pope_Leo_XIV_blessing_the_crowd_at_Montserrat%2C_10_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Sergio López Prieto / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_blessing_the_crowd_at_Montserrat,_10_June_2026.jpg",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
-      "id": "2026-12-25-x2",
+      "id": "2026-12-26-x2",
       "section": "world",
-      "source": "TechCrunch",
-      "kicker": "Texas",
+      "source": "The Guardian",
+      "kicker": "Brazil",
       "emoji": "🌍",
-      "stat": "$75M",
-      "statLabel": "settlement",
-      "headline": "Roblox agrees to child safety settlement",
+      "stat": "12+",
+      "statLabel": "UK-inspired carnival groups",
+      "headline": "Brazil’s carnival bands reinterpret British rock",
       "body": [
-        "Roblox agreed to pay $75 million to settle a lawsuit from Texas.",
-        "The agreement requires improved age verification, parental controls and independent audits.",
-        "It also calls for stronger restrictions on communications between adults and children."
+        "Brazilian carnival groups are combining local percussion traditions with classic British rock music.",
+        "At least a dozen groups dedicated to British acts have emerged in recent years.",
+        "Preparations are under way for street celebrations that begin in February."
       ],
       "joke": "",
-      "vc": "Safety compliance is a material operating cost for platforms serving children.",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "linkLabel": "TechCrunch",
+      "vc": "Music events can support local tourism and independent creative industries.",
+      "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
+      "linkLabel": "The Guardian",
       "color": "#34495e",
-      "font": "news"
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bola_Preta.jpg/1280px-Bola_Preta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "OsvaldoROVE / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bola_Preta.jpg",
+        "license": "CC BY 2.0"
+      }
     },
     {
-      "id": "2026-12-25-x3",
+      "id": "2026-12-26-x3",
+      "section": "money",
+      "source": "The Guardian",
+      "kicker": "UK housing",
+      "emoji": "💰",
+      "stat": "4%",
+      "statLabel": "Bank of England rate in November",
+      "headline": "UK housing market faces regional divide in 2027",
+      "body": [
+        "Analysts expect northern England and Scotland to outperform the softer property markets in southern England.",
+        "The Bank of England raised its base rate to 4% in November.",
+        "Higher mortgage rates have slowed transactions and affected affordability."
+      ],
+      "joke": "",
+      "vc": "Housing demand and financing costs vary sharply by region.",
+      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "linkLabel": "The Guardian",
+      "color": "#594652",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sanford_housing_coop_street_view.jpg/1280px-Sanford_housing_coop_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Sandrika19 / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Sanford_housing_coop_street_view.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-26-x4",
       "section": "india",
       "source": "Inc42",
-      "kicker": "Digital policy",
+      "kicker": "Cybersecurity",
       "emoji": "🇮🇳",
-      "stat": "31 Jan",
-      "statLabel": "feedback deadline",
-      "headline": "IT ministry proposes messaging platform interoperability",
+      "stat": "100+",
+      "statLabel": "state websites temporarily offline",
+      "headline": "Rajasthan restricts websites after suspected cyber threat",
       "body": [
-        "India’s IT ministry is seeking input on whether online communications platforms should interoperate.",
-        "The proposal also addresses stronger user verification and fake accounts.",
-        "The consultation closes on January 31, 2027; the measures are not final."
+        "Rajasthan took more than 100 government websites offline after detecting signs of a suspected ransomware threat.",
+        "The state IT department said its precautionary action prevented data loss.",
+        "Services were being restored in stages following security checks."
       ],
       "joke": "",
-      "vc": "Interoperability could change network effects for messaging businesses.",
-      "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
-      "linkLabel": "Inc42",
-      "color": "#594652",
-      "font": "news"
-    },
-    {
-      "id": "2026-12-25-x4",
-      "section": "money",
-      "source": "Inc42",
-      "kicker": "Wearables",
-      "emoji": "💰",
-      "stat": "₹10,000",
-      "statLabel": "preorder price",
-      "headline": "Gabit launches subscription-free fitness band",
-      "body": [
-        "Gabit introduced a fitness band priced at ₹13,500, with preorders at ₹10,000.",
-        "The tracker works with a companion app and does not require a recurring subscription.",
-        "The company is also developing a broader platform combining multiple data sources."
-      ],
-      "joke": "",
-      "vc": "Subscription-free pricing is a distinct approach to wearable monetisation.",
-      "url": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
+      "vc": "Government networks require resilient backup and incident-response systems.",
+      "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
       "linkLabel": "Inc42",
       "color": "#344c36",
-      "font": "news"
+      "font": "serious"
     },
     {
-      "id": "2026-12-25-x5",
-      "section": "world",
-      "source": "Al Jazeera",
-      "kicker": "West Africa",
-      "emoji": "🌍",
-      "stat": "500B CFA",
-      "statLabel": "announced bank capital",
-      "headline": "Sahel states pursue regional economic cooperation",
+      "id": "2026-12-26-x5",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Foodtech",
+      "emoji": "💰",
+      "stat": "₹98.51 cr",
+      "statLabel": "GST demand including interest and penalty",
+      "headline": "Eternal receives new Maharashtra tax demand",
       "body": [
-        "Burkina Faso, Mali and Niger discussed economic cooperation through their new confederation.",
-        "The countries have announced a development bank with initial capital of 500 billion CFA francs.",
-        "All three still depend on trade routes through coastal neighbours."
+        "Eternal received a ₹98.51 crore tax demand for alleged short payment in FY23.",
+        "The notice includes tax, interest and a penalty.",
+        "The company says it intends to appeal and does not expect a financial impact."
       ],
       "joke": "",
-      "vc": "Existing cross-border commercial links remain important despite institutional separation.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split",
-      "linkLabel": "Al Jazeera",
+      "vc": "Unresolved tax disputes remain a risk for large delivery platforms.",
+      "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+      "linkLabel": "Inc42",
       "color": "#4c3960",
-      "font": "news"
+      "font": "finance"
     },
     {
-      "id": "2026-12-25-x6",
-      "section": "world",
+      "id": "2026-12-26-x6",
+      "section": "ai",
       "source": "Al Jazeera",
-      "kicker": "Satellite internet",
-      "emoji": "🌍",
+      "kicker": "Semiconductors",
+      "emoji": "🤖",
       "stat": "2026",
-      "statLabel": "year of restrictions",
-      "headline": "SpaceX defends Starlink service limits in Ukraine",
+      "statLabel": "year of proposed legislation",
+      "headline": "US prepares tighter AI chip export controls",
       "body": [
-        "SpaceX defended restrictions on Starlink service in Ukraine, citing a dispute about permitted uses.",
-        "Ukraine maintains its use complied with agreements with the United States.",
-        "The disagreement highlights the tension between commercial connectivity and government requirements."
+        "The United States president said he would sign legislation tightening export controls on advanced chips and chipmaking equipment.",
+        "Congress passed the bill unanimously during the week.",
+        "China criticised the proposal amid a fragile trade truce."
       ],
       "joke": "",
-      "vc": "Satellite providers need clear terms for critical connectivity contracts.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
+      "vc": "Export restrictions influence where compute infrastructure can be deployed.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
       "linkLabel": "Al Jazeera",
       "color": "#4a3940",
-      "font": "news"
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-26-x7",
+      "section": "ai",
+      "source": "arXiv preprint",
+      "kicker": "Video rendering",
+      "emoji": "🤖",
+      "stat": "25.65 fps",
+      "statLabel": "reported two-GPU rendering speed",
+      "headline": "PixRenderer speeds AI-assisted photorealistic rendering",
+      "body": [
+        "Researchers introduced PixRenderer, a five-billion-parameter streaming image-to-video rendering system.",
+        "It generates pixels directly from internal features instead of using a separate VAE decoder at inference.",
+        "The authors report twice the speed of a matched model on one GPU and 25.65 frames per second on two workstation GPUs."
+      ],
+      "joke": "",
+      "vc": "Faster rendering may make AI video tools more practical in production workflows.",
+      "url": "https://arxiv.org/abs/2612.41443",
+      "linkLabel": "arXiv preprint",
+      "color": "#2f4f60",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-26-x8",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "Consumer hardware",
+      "emoji": "🤖",
+      "stat": "7 days",
+      "statLabel": "baseline observation period",
+      "headline": "Pet tracker combines wearables with AI summaries",
+      "body": [
+        "TechCrunch reviewed Maven Pet, a collar sensor that monitors activity and other signals.",
+        "The device builds a seven-day baseline for the animal.",
+        "Its AI interface helps owners explore changes in their pet’s recorded data, rather than replace veterinary care."
+      ],
+      "joke": "",
+      "vc": "Consumer AI interfaces may make wearable data more accessible.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "linkLabel": "TechCrunch",
+      "color": "#594b30",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-26-x9",
+      "section": "money",
+      "source": "Prime Focus / NSE filing",
+      "kicker": "AI investment",
+      "emoji": "💰",
+      "stat": "$65M",
+      "statLabel": "completed first investment tranche",
+      "headline": "Brahma AI completes initial funding tranche",
+      "body": [
+        "Prime Focus reported that Brahma AI completed the first $65 million tranche of a $150 million investment round led by Multiples Private Equity.",
+        "The exchange filing said funding conditions under definitive agreements had been satisfied.",
+        "The update was dated December 24."
+      ],
+      "joke": "",
+      "vc": "The staged investment reflects investor interest in AI businesses.",
+      "url": "https://nsearchives.nseindia.com/corporate/PFOCUS_24122026121457_PFLReg30Multiples24122026.pdf",
+      "linkLabel": "NSE filing",
+      "color": "#544352",
+      "font": "finance"
     }
   ]
 }

@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T03:45:10+05:30",
+  "stories": [
+    {
+      "id": "2026-12-25-h1",
+      "section": "health",
+      "source": "DeshGujarat",
+      "kicker": "Gujarat",
+      "emoji": "🏥",
+      "stat": "1,400",
+      "statLabel": "proposed hospital beds",
+      "headline": "Karnavati University plans 1,400-bed hospital",
+      "body": [
+        "Karnavati University signed an agreement with Gujarat to build a hospital and medical college.",
+        "The agreement was part of 59 MoUs announced in Gandhinagar on December 24.",
+        "The institution is proposed, not yet open."
+      ],
+      "joke": "",
+      "vc": "A large greenfield project could create demand for hospital infrastructure.",
+      "url": "https://deshgujarat.com/2026/12/24/karnavati-university-to-set-up-1400-bed-hospital-and-medical-college/",
+      "linkLabel": "DeshGujarat",
+      "color": "#214e50",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-25-h2",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Haryana",
+      "emoji": "🏥",
+      "stat": "₹419.13 cr",
+      "statLabel": "third-phase expansion",
+      "headline": "Haryana medical college prepares to audit new facilities",
+      "body": [
+        "BPS Women’s Medical College will require independent inspection of 14 new buildings before accepting them.",
+        "The expansion includes a 250-bed mother and child hospital and another 150-bed facility.",
+        "Any defects must be repaired before handover."
+      ],
+      "joke": "",
+      "vc": "The handover milestone matters for commissioning and equipment procurement.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/haryanas-bps-medical-college-to-audit-14-new-buildings-before-handover-185947",
+      "linkLabel": "Medical Dialogues",
+      "color": "#34495e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-25-h3",
+      "section": "health",
+      "source": "Current Bokaro",
+      "kicker": "Jharkhand",
+      "emoji": "🏥",
+      "stat": "2027",
+      "statLabel": "opening year sought",
+      "headline": "Bokaro seeks opening of newly built hospital",
+      "body": [
+        "MLA Umakant Rajak asked Jharkhand to speed up staffing and other preparations at Jagannath Mahto Hospital.",
+        "He wants the facility operational in 2027.",
+        "The appointment of doctors, nurses and other healthcare workers remains a priority."
+      ],
+      "joke": "",
+      "vc": "Staffing and commissioning will determine when the new infrastructure serves patients.",
+      "url": "https://currentbokaro.com/demand-to-start-jagarnath-mahato-hospital-in-2027-government-should-speed-up-the-appointment-process-umakant-rajak/",
+      "linkLabel": "Current Bokaro",
+      "color": "#594652",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-25-m1",
+      "section": "money",
+      "source": "Reuters / Kitco",
+      "kicker": "US markets",
+      "emoji": "💰",
+      "stat": "6 months",
+      "statLabel": "trade truce extension",
+      "headline": "Wall Street gains in shortened Christmas Eve session",
+      "body": [
+        "US stocks finished higher on Thursday as large technology shares rose.",
+        "The United States and China agreed to extend their trade truce for six months.",
+        "Trading volumes were lower than usual ahead of Christmas."
+      ],
+      "joke": "",
+      "vc": "The trade truce relieved some pressure on global equities, though chip risks remain.",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains",
+      "linkLabel": "Reuters / Kitco",
+      "color": "#344c36",
+      "font": "finance",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Arild Vågen / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-25-m2",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Consumer brands",
+      "emoji": "💰",
+      "stat": "₹135 cr",
+      "statLabel": "Series C raise",
+      "headline": "Zouk raises capital for brick-and-mortar expansion",
+      "body": [
+        "Bag and lifestyle startup Zouk raised ₹135 crore in a round led by Tata Capital Growth Fund III.",
+        "It aims to expand from 30 exclusive outlets to 100 in 18 months.",
+        "The Mumbai company also plans overseas growth and new categories."
+      ],
+      "joke": "",
+      "vc": "Digital-first brands are using physical retail to expand distribution.",
+      "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+      "linkLabel": "Inc42",
+      "color": "#4c3960",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-25-m3",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Manufacturing",
+      "emoji": "💰",
+      "stat": "₹20 cr",
+      "statLabel": "funding raised",
+      "headline": "Five Lasercut raises funds to expand manufacturing",
+      "body": [
+        "Precision engineering startup Five Lasercut raised ₹20 crore in a round led by Negen Capital.",
+        "The money will support land purchase, machinery expansion and working capital.",
+        "Its products include precision parts, lightweight trailers and tipper trolleys."
+      ],
+      "joke": "",
+      "vc": "Industrial component makers can scale by adding production capacity.",
+      "url": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
+      "linkLabel": "Inc42",
+      "color": "#4a3940",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-25-m4",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "AI economics",
+      "emoji": "💰",
+      "stat": "₹366.1 cr",
+      "statLabel": "FY26 standalone loss",
+      "headline": "Sarvam’s spending surges alongside revenue growth",
+      "body": [
+        "Bengaluru-based Sarvam reported a standalone net loss of ₹366.1 crore in FY26.",
+        "Revenue from operations grew to ₹45.1 crore from ₹1.5 crore.",
+        "GPU costs rose to ₹340 crore, its largest expense."
+      ],
+      "joke": "",
+      "vc": "Building frontier AI products requires substantial compute investment.",
+      "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+      "linkLabel": "Inc42",
+      "color": "#2f4f60",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-25-m5",
+      "section": "money",
+      "source": "FT Unhedged",
+      "kicker": "Christmas special",
+      "emoji": "💰",
+      "stat": "2",
+      "statLabel": "podcast hosts",
+      "headline": "FT revisits money in the time of Jesus",
+      "body": [
+        "Unhedged shared a Christmas episode from its sister podcast The Story of Money.",
+        "Hosts Gillian Tett and Robin Wigglesworth examine the historical relationship between Jesus and money with scholar Tom Thatcher.",
+        "They ask whether silver scarcity influenced tensions with currency traders."
+      ],
+      "joke": "",
+      "vc": "The episode explores how money, institutions and belief have intersected across history.",
+      "url": "https://shows.acast.com/unhedged/episodes/from-the-story-of-money-was-jesus-an-anticapitalist",
+      "linkLabel": "FT Unhedged",
+      "color": "#594b30",
+      "font": "editorial"
+    },
+    {
+      "id": "2026-12-25-w1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "United States",
+      "emoji": "🌍",
+      "stat": "250,000+",
+      "statLabel": "customers without power",
+      "headline": "Winter storm disrupts US Christmas travel",
+      "body": [
+        "A major storm knocked out power for more than 250,000 US electricity customers by Thursday morning.",
+        "Snow, rain and damaging winds disrupted the country’s holiday travel.",
+        "Utility crews were working to restore service as outage figures changed."
+      ],
+      "joke": "",
+      "vc": "Weather resilience matters for utilities, airports and holiday logistics.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
+      "linkLabel": "Al Jazeera",
+      "color": "#32465b",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-25-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Malaysia",
+      "emoji": "🌍",
+      "stat": "126/218",
+      "statLabel": "lawmakers pledging support",
+      "headline": "Anwar holds majority after coalition partner exits",
+      "body": [
+        "Malaysia’s prime minister retained parliamentary support after Barisan Nasional quit his coalition.",
+        "Anwar said 126 of 218 sitting lawmakers supported him.",
+        "Allies from Sabah and Sarawak helped keep his government in power."
+      ],
+      "joke": "",
+      "vc": "Political stability influences policy continuity and investor confidence.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
+      "linkLabel": "Al Jazeera",
+      "color": "#28574e",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-25-w3",
+      "section": "world",
+      "source": "Associated Press",
+      "kicker": "West Bank",
+      "emoji": "🌍",
+      "stat": "1,000s",
+      "statLabel": "Christmas Eve visitors",
+      "headline": "Bethlehem welcomes Christmas crowds with cautious hope",
+      "body": [
+        "Thousands gathered in Bethlehem’s Manger Square on Christmas Eve.",
+        "Scout bands, families and visitors filled streets around the Church of the Nativity.",
+        "Residents expressed hope as local tourism slowly returned."
+      ],
+      "joke": "",
+      "vc": "Visitors are important to Bethlehem’s hospitality and small businesses.",
+      "url": "https://apnews.com/article/33ce245cdd17082c8544603ff3b6232a",
+      "linkLabel": "Associated Press",
+      "color": "#513c4e",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Manger_Square.jpg/1280px-Manger_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Alexey Goral / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Manger_Square.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-25-i1",
+      "section": "india",
+      "source": "Upstox",
+      "kicker": "Markets",
+      "emoji": "🇮🇳",
+      "stat": "−1.03%",
+      "statLabel": "Nifty 50 on Thursday",
+      "headline": "Indian indices fall before Christmas holiday",
+      "body": [
+        "The Nifty 50 fell about 262 points to 25,263 on December 24.",
+        "The Sensex closed around 82,123, down 1.01%.",
+        "Profit-taking and high crude prices weighed on sentiment."
+      ],
+      "joke": "",
+      "vc": "Market weakness reflects risk aversion heading into the holiday.",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-24-nifty-50-sensex-decline-1-as-it-fmcg-stocks-extend-losses-tech-mahindra-top-loser/article-205622/",
+      "linkLabel": "Upstox",
+      "color": "#3d4d33",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-25-i2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Deep technology",
+      "emoji": "🇮🇳",
+      "stat": "₹1,214 cr",
+      "statLabel": "RDI support committed",
+      "headline": "India backs 23 deep-tech projects",
+      "body": [
+        "The Centre committed ₹1,214 crore to 23 technology companies under the second RDI cohort.",
+        "Projects include robotics, quantum technology, advanced diagnostics and battery technologies.",
+        "The programme aims to move locally developed technology towards commercial use."
+      ],
+      "joke": "",
+      "vc": "Patient capital can fund difficult engineering projects with long development cycles.",
+      "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+      "linkLabel": "Inc42",
+      "color": "#544352",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-25-i3",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "AI regulation",
+      "emoji": "🇮🇳",
+      "stat": "31 Jan",
+      "statLabel": "2027 consultation deadline",
+      "headline": "India seeks rules for AI agents handling payments",
+      "body": [
+        "The IT ministry is consulting on accountability for AI agents that execute transactions or share data.",
+        "Proposed safeguards include verifiable identities, revocable permissions and records of actions.",
+        "Feedback is due by January 31, 2027."
+      ],
+      "joke": "",
+      "vc": "Agentic commerce will need trustworthy permission and liability systems.",
+      "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+      "linkLabel": "Inc42",
+      "color": "#344968",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-25-a1",
+      "section": "ai",
+      "source": "The Decoder",
+      "kicker": "Agent research",
+      "emoji": "🤖",
+      "stat": "27.5%",
+      "statLabel": "lower cost in one test",
+      "headline": "Coding agents learn to improve their own harness",
+      "body": [
+        "Microsoft and university researchers tested Boxbox, an agent system that can revise its own operating instructions and tools.",
+        "On 14 ablation tasks, a Grok configuration reduced average cost by 27.5% against a fixed harness, according to the research project.",
+        "The approach still needs safeguards before production use."
+      ],
+      "joke": "",
+      "vc": "Adaptive agent infrastructure may reduce the cost of long engineering tasks.",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "linkLabel": "The Decoder",
+      "color": "#3d4c4a",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-25-a2",
+      "section": "ai",
+      "source": "TechCrunch",
+      "kicker": "Productivity agents",
+      "emoji": "🤖",
+      "stat": "2",
+      "statLabel": "MCP server options",
+      "headline": "Things opens task management to AI assistants",
+      "body": [
+        "Task manager Things released public beta support for Model Context Protocol.",
+        "ChatGPT and Claude can create tasks, organize projects and read existing lists.",
+        "The developer offers Mac-local and cloud server options."
+      ],
+      "joke": "",
+      "vc": "Standard agent connections let productivity tools retain value as interfaces change.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "linkLabel": "TechCrunch",
+      "color": "#663a36",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-25-a3",
+      "section": "ai",
+      "source": "Inc42",
+      "kicker": "India compute",
+      "emoji": "🤖",
+      "stat": "1,800 MW",
+      "statLabel": "data centre capacity",
+      "headline": "India expands data centre capacity nearly fivefold",
+      "body": [
+        "The government says India’s data centre capacity has reached 1,800 MW, almost five times its 2020 level.",
+        "Major hubs include Bengaluru, Chennai, Mumbai and Hyderabad.",
+        "The Central Electricity Authority expects demand from the sector to reach 26.3 GW by FY32."
+      ],
+      "joke": "",
+      "vc": "Compute growth raises the need for power and cooling infrastructure.",
+      "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt/",
+      "linkLabel": "Inc42",
+      "color": "#4b4866",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-25-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "Season analysis",
+      "emoji": "🏎️",
+      "stat": "4",
+      "statLabel": "career world championships",
+      "headline": "Verstappen turns disliked energy rules into an advantage",
+      "body": [
+        "Autosport examined how Max Verstappen managed energy strategically in Las Vegas and Abu Dhabi.",
+        "The four-time champion saved energy before deploying it where rivals had less available.",
+        "He won the Abu Dhabi finale despite his continuing objections to the regulations."
+      ],
+      "joke": "",
+      "vc": "Efficient power management can influence competitiveness and engineering investment.",
+      "url": "https://www.autosport.com/f1/news/how-verstappen-mastered-the-very-f1-regulations-he-hates/10884588/",
+      "linkLabel": "Autosport",
+      "color": "#285268",
+      "font": "impact",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7669%29.jpg/1280px-Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7669%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Yu Chu Chin / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk,_Melbourne_(028A7669).jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ]
+}
