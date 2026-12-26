@@ -1,6 +1,518 @@
 {
   "tenders": [
     {
+      "id": "t122223512",
+      "tid": "122223512",
+      "state": "West Bengal",
+      "org": "West Bengal Small Industries Development Corporation Limited",
+      "title": "Tender For 788/Mkt Of 2026-27 Supply Of Hospital Furniture And Equipments",
+      "name": "WBSIDC hospital furniture 788/Mkt",
+      "items": [
+        "Hospital furniture and equipment"
+      ],
+      "work": "Tender for 788/Mkt Of 2026-27 Supply Of Hospital Furniture And Equipments",
+      "value": "INR 180,000",
+      "published": "2026-12-24",
+      "closes": "2026-12-31",
+      "address": "SHILPA BHAWAN",
+      "url": "https://www.biddetail.com/latest-tenders/122223512$d3e0faaa-92f9-482e-99ce-7f4401e3083a",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Hospital furniture and equipment under tender 788/Mkt; exact items are in the tender document.",
+      "checked": true
+    },
+    {
+      "id": "t122223352",
+      "tid": "122223352",
+      "state": "West Bengal",
+      "org": "West Bengal Small Industries Development Corporation Limited",
+      "title": "Tender For 789/Mkt Of 2026-27 Supply Of Hospital Furniture And Equipment",
+      "name": "WBSIDC hospital furniture 789/Mkt",
+      "items": [
+        "Hospital furniture and equipment"
+      ],
+      "work": "Tender for 789/Mkt Of 2026-27 Supply Of Hospital Furniture And Equipment",
+      "value": "INR 187,842",
+      "published": "2026-12-24",
+      "closes": "2026-12-31",
+      "address": "SHILPA BHAWAN",
+      "url": "https://www.biddetail.com/latest-tenders/122223352$1759dd44-91af-4b2c-85d3-adb350c9c211",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Hospital furniture and equipment under tender 789/Mkt; exact items are in the tender document.",
+      "checked": true
+    },
+    {
+      "id": "t122211886",
+      "tid": "122211886",
+      "state": "West Bengal",
+      "org": "West Bengal Industrial Development Corporation Limited",
+      "title": "Tender For Supply Of Hospital Furniture & Equipment",
+      "name": "West Bengal hospital chairs and tables",
+      "items": [
+        "Armchairs",
+        "Teak office tables"
+      ],
+      "work": "Tender for Supply Of Hospital Furniture & Equipment , Supply Of Hospital Furniture & Equipment , Chair With Arms 22 X 17 X 16 , Office Table 47 X 29 X 30 (C.P.Teak)",
+      "value": "INR 330,000",
+      "published": "2026-12-23",
+      "closes": "2026-12-30",
+      "address": "SHILPA BHAVAN",
+      "url": "https://www.biddetail.com/latest-tenders/122211886$f90acb9c-5756-4e9c-b073-f1bf5b08ad04",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Supply of armchairs and teak office tables for a health institution.",
+      "checked": true
+    },
+    {
+      "id": "t122211881",
+      "tid": "122211881",
+      "state": "West Bengal",
+      "org": "West Bengal Industrial Development Corporation Limited",
+      "title": "Tender For Supply Of Hospital Furniture & Equipment",
+      "name": "West Bengal hospital office furniture lot",
+      "items": [
+        "Armchairs",
+        "Teak office tables"
+      ],
+      "work": "Tender for Supply Of Hospital Furniture & Equipment , Supply Of Hospital Furniture & Equipment , Chair With Arms 22 X 17 X 16 , Office Table 47 X 29 X 30 (C.P.Teak)",
+      "value": "INR 375,000",
+      "published": "2026-12-23",
+      "closes": "2026-12-30",
+      "address": "SHILPA BHAVAN",
+      "url": "https://www.biddetail.com/latest-tenders/122211881$30cb2608-7087-4081-a279-af7fff6bf3df",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Separate lot for armchairs and teak office tables.",
+      "checked": true
+    },
+    {
+      "id": "t122211878",
+      "tid": "122211878",
+      "state": "West Bengal",
+      "org": "West Bengal Industrial Development Corporation Limited",
+      "title": "Tender For Supply Of Hospital Furniture And Equipment",
+      "name": "West Bengal hospital benches and chairs",
+      "items": [
+        "Benches with arms",
+        "Teak office tables",
+        "Armchairs"
+      ],
+      "work": "Tender for Supply Of Hospital Furniture And Equipment , Supply Of Hospital Furniture And Equipment , Bench With Armed 8 X 18 X 18 -3-3 , Office Table 47 X 29 X 30 (C.P.Teak) , Chair With Arms 22 X 17 X 16",
+      "value": "INR 360,000",
+      "published": "2026-12-23",
+      "closes": "2026-12-30",
+      "address": "SHILPA BHAVAN",
+      "url": "https://www.biddetail.com/latest-tenders/122211878$60ed0b98-e197-461d-b712-a12362c409a9",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Supply of benches, office tables and armchairs.",
+      "checked": true
+    },
+    {
+      "id": "t122211876",
+      "tid": "122211876",
+      "state": "West Bengal",
+      "org": "West Bengal Industrial Development Corporation Limited",
+      "title": "Tender For Supply Of Hospital Furniture And Equipment",
+      "name": "West Bengal hospital tables and shelving",
+      "items": [
+        "Teak office tables",
+        "Open shelves",
+        "Moulded cushion armchairs"
+      ],
+      "work": "Tender for Supply Of Hospital Furniture And Equipment , Supply Of Hospital Furniture And Equipment , Office Table 47 X 29 X 30 (C.P.Teak) , Whatnot 33 X 14 X 34 (C.P.Teak) , Moulded Cushion Arm Chair",
+      "value": "INR 424,000",
+      "published": "2026-12-23",
+      "closes": "2026-12-30",
+      "address": "SHILPA BHAVAN",
+      "url": "https://www.biddetail.com/latest-tenders/122211876$cbab3205-f726-4cd0-80a8-4433688bf75f",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Supply of office tables, open shelves and cushioned armchairs.",
+      "checked": true
+    },
+    {
+      "id": "t122191592",
+      "tid": "122191592",
+      "state": "Jharkhand",
+      "org": "Health Medical Education And Family Welfare Department",
+      "title": "Bids Are invited for Hospital Furniture",
+      "name": "Jharkhand beds tender extension",
+      "items": [
+        "ICU beds with IV rods",
+        "Labour tables",
+        "Fowler beds with IV rods",
+        "Overbed tables",
+        "Mayo trolleys"
+      ],
+      "work": "Bids Are invited for Icu Bed With Iv Rod , Labour Table , Fowler Bed With Iv Rod , Over Bed Table , Mayo Trolley",
+      "value": "INR 145,428,990",
+      "published": "2026-12-23",
+      "closes": "2026-12-30",
+      "address": "834010,JMHIDPCL OFFICE,GVI C US,RCH NAMKUM",
+      "url": "https://www.biddetail.com/latest-tenders/122191592$48df0185-6626-48fc-9252-b4043eaf2f6b",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Hospital beds and clinical furniture for JMHIDPCL; this extends an earlier listing to 30 December.",
+      "checked": true
+    },
+    {
+      "id": "t122197775",
+      "tid": "122197775",
+      "state": "Chhattisgarh",
+      "org": "Health And Family Welfare Department",
+      "title": "Bids Are invited for Medical Furniture",
+      "name": "Manendragarh hospital furniture and linen",
+      "items": [
+        "Blankets",
+        "Bedsheets",
+        "Stools",
+        "Revolving chairs",
+        "Stretcher trolleys",
+        "Clinical storage cabinets"
+      ],
+      "work": "Bids Are invited for Blanket , Bed Sheet , Stool , Revolving Chair , Stretcher Trolley",
+      "value": "",
+      "published": "2026-12-23",
+      "closes": "2027-01-07",
+      "address": "497442,NEAR COMMIUNITY HEALTH CENTER CIVIL LINE MANENDRAGARH",
+      "url": "https://www.biddetail.com/latest-tenders/122197775$977721ba-4c96-423d-87a7-08e7a7de5f5b",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Mixed medical furniture and textiles; the listing on GeM covers 593 units in total, not 593 furniture units.",
+      "estimate": {
+        "low": 300000,
+        "high": 12000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Mixed lot with 593 units and an unknown split. Earlier ESIC Jharkhand hospital furniture and West Bengal cot/trolley lots were roughly INR 25 lakh and INR 5.84 lakh; the broad range allows for textiles and furniture."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122229562",
+      "tid": "122229562",
+      "state": "Uttar Pradesh",
+      "org": "Dr. Ram Manohar Lohia Institute Of Medical Sciences",
+      "title": "Short dated tender - Bids Are invited for Patient Bed (Fowler)",
+      "name": "RML Lucknow Fowler beds",
+      "items": [
+        "Fowler patient beds"
+      ],
+      "work": "Short dated tender - Bids Are invited for Patient Bed (Fowler)",
+      "value": "",
+      "published": "2026-12-24",
+      "closes": "2026-12-26",
+      "address": "",
+      "url": "https://www.biddetail.com/latest-tenders/122229562$ea186120-f4bb-411d-a034-1bf40942071a",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Short-dated Fowler bed bid at Dr RML Institute; the listed closing date of 26 December has passed.",
+      "estimate": {
+        "low": 30000,
+        "high": 6000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Quantity unknown. A comparable GeM lot of 90 Fowler beds was INR 51.3 lakh (about INR 57,000 each); allow for one bed to a large ward order."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122214293",
+      "tid": "122214293",
+      "state": "West Bengal",
+      "org": "South Eastern Railways",
+      "title": "Bids Are invited for Patient Bed (Fowler) (Q2)",
+      "name": "Kharagpur railway hospital Fowler beds",
+      "items": [
+        "Fowler patient beds"
+      ],
+      "work": "Bids Are invited for Patient Bed (Fowler) (Q2)",
+      "value": "",
+      "published": "2026-12-24",
+      "closes": "2027-01-05",
+      "address": "721301,OFFICE OF THE SOUTH EASTERN RAILWAY HOSPITAL, KHARAGPUR.",
+      "url": "https://www.biddetail.com/latest-tenders/122214293$7a4a1448-c24c-47ba-9687-ac72f21c3ce8",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "South Eastern Railway hospital tender for 25 Fowler beds.",
+      "estimate": {
+        "low": 500000,
+        "high": 1625000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. 25 beds at an indicative INR 20,000–65,000 each; a comparable 90-bed GeM tender was INR 51.3 lakh."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122213118",
+      "tid": "122213118",
+      "state": "Not stated",
+      "org": "Department Of Health And Family Welfare",
+      "title": "Short dated tender - Bids Are invited for Patient Bed (Fowler)",
+      "name": "Health department Fowler beds",
+      "items": [
+        "Fowler patient beds"
+      ],
+      "work": "Short dated tender - Bids Are invited for Patient Bed (Fowler)",
+      "value": "",
+      "published": "2026-12-24",
+      "closes": "2026-12-26",
+      "address": "",
+      "url": "https://www.biddetail.com/latest-tenders/122213118$3642111e-d09c-4289-b743-85f6167f1dad",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Short-dated patient bed tender; the listed closing date of 26 December has passed. Buyer location is not available.",
+      "estimate": {
+        "low": 30000,
+        "high": 6000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Quantity unknown. A comparable 90-bed GeM Fowler lot was INR 51.3 lakh; allow for one bed to a large ward order."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122277355",
+      "tid": "122277355",
+      "state": "Not stated",
+      "org": "Health Department",
+      "title": "Short dated tender - Bids Are invited for Icu Bed (V2)",
+      "name": "Health department ICU beds",
+      "items": [
+        "ICU beds"
+      ],
+      "work": "Short dated tender - Bids Are invited for Icu Bed (V2)",
+      "value": "",
+      "published": "2026-12-26",
+      "closes": "2026-12-28",
+      "address": "",
+      "url": "https://www.biddetail.com/latest-tenders/122277355$38f062e5-1ad7-448a-8346-a5548a968edb",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Short-dated ICU bed procurement; the listing does not identify the buyer location.",
+      "estimate": {
+        "low": 80000,
+        "high": 9000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Unknown quantity. Previously listed ICU bed tenders ranged from INR 15 lakh to INR 88 lakh; allow for a single bed or a larger lot."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122197654",
+      "tid": "122197654",
+      "state": "Gujarat",
+      "org": "Health And Family Welfare Department",
+      "title": "Bids Are invited for Icu Bed (V2) (Q2)",
+      "name": "Santrampur hospital ICU beds",
+      "items": [
+        "ICU beds"
+      ],
+      "work": "Bids Are invited for Icu Bed (V2) (Q2)",
+      "value": "",
+      "published": "2026-12-23",
+      "closes": "2027-01-04",
+      "address": "389260,Lunavada Santrampur Road Santrampur Dist Mahisagar Pin 389260",
+      "url": "https://www.biddetail.com/latest-tenders/122197654$90778cea-2eb4-47ef-a8db-1aaf53315116",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Two ICU beds for the health department in Mahisagar district.",
+      "estimate": {
+        "low": 400000,
+        "high": 1200000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Two beds, allowing INR 2–6 lakh per bed depending on ICU specifications; comparable Gujarat ICU bed procurement was INR 19.93 lakh for its lot."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122238037",
+      "tid": "122238037",
+      "state": "Not stated",
+      "org": "Central Railway",
+      "title": "Tender For Supply Of Patient Over Bed Table As Per Attached Specification With Installation Of Demonstration.",
+      "name": "Central Railway overbed tables January 19",
+      "items": [
+        "Overbed tables"
+      ],
+      "work": "Tender For Supply Of Patient Over Bed Table As Per Attached Specification With Installation Of Demonstration.",
+      "value": "",
+      "published": "2026-12-23",
+      "closes": "2027-01-19",
+      "address": "",
+      "url": "https://www.biddetail.com/latest-tenders/122238037$8a649c26-ea42-4755-ae10-a415aa95e987",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Patient overbed tables including installation and demonstration; location and quantity not disclosed.",
+      "estimate": {
+        "low": 8900,
+        "high": 1500000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A comparable GeM award for one overbed table was INR 8,900; quantity here is unknown, so range allows a larger hospital procurement."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122217371",
+      "tid": "122217371",
+      "state": "Not stated",
+      "org": "Central Railway",
+      "title": "Tender For Patient Over Bed Table As Per Attached Specification With Installation Of Demonstration.",
+      "name": "Central Railway overbed tables January 7",
+      "items": [
+        "Overbed tables"
+      ],
+      "work": "Tender For Patient Over Bed Table As Per Attached Specification With Installation Of Demonstration.",
+      "value": "",
+      "published": "2026-12-23",
+      "closes": "2027-01-07",
+      "address": "",
+      "url": "https://www.biddetail.com/latest-tenders/122217371$9f52f336-1141-414d-8f99-5e947e3026d8",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Separate bid for patient overbed tables, installation and demonstration; location and quantity not disclosed.",
+      "estimate": {
+        "low": 8900,
+        "high": 1500000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A comparable GeM award for one overbed table was INR 8,900; range allows a single unit or a larger hospital procurement."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122225215",
+      "tid": "122225215",
+      "state": "Assam",
+      "org": "Directorate Of Medical Education",
+      "title": "Bids Are invited for Resuscitation Crash Cart Console For Hospitals (V2) (Q2) , Stretcher Trolley Conforming To Is 4035 (Q2) , Foldable Wheelchair (Adult) (Q2)",
+      "name": "Assam medical education crash carts and trolleys",
+      "items": [
+        "Crash carts",
+        "Stretcher trolleys",
+        "Adult foldable wheelchairs"
+      ],
+      "work": "Bids Are invited for Resuscitation Crash Cart Console For Hospitals (V2) (Q2) , Stretcher Trolley Conforming To Is 4035 (Q2) , Foldable Wheelchair (Adult) (Q2)",
+      "value": "",
+      "published": "2026-12-24",
+      "closes": "2026-12-31",
+      "address": "781022,O/o The Director of Medical Education, Assam, Sixmile, Khanapara, Guwahati- 22",
+      "url": "https://www.biddetail.com/latest-tenders/122225215$cd3612ce-5057-4494-8fb4-313344821b7d",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Guwahati DME procurement of crash carts, stretcher trolleys and foldable wheelchairs.",
+      "estimate": {
+        "low": 1300000,
+        "high": 1950000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Reported EMD INR 39,000 for GeM/2026/B/8295760; assuming 2–3% gives INR 13–19.5 lakh, not an official tender value."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122191590",
+      "tid": "122191590",
+      "state": "Jharkhand",
+      "org": "Health Medical Education And Family Welfare Department",
+      "title": "Bids Are invited for Hospital Furniture",
+      "name": "Jharkhand trolleys tender extension",
+      "items": [
+        "Bedside lockers",
+        "Instrument trolleys",
+        "Nursing trolleys",
+        "Recovery stretchers",
+        "Wheelchairs",
+        "IV stands",
+        "Revolving stools"
+      ],
+      "work": "Bids Are invited for Bed Side Locker - Refer Specification , Instrument Trolley - Refer Specification , Nursing Trolley - Refer Specification , Recovery Trolley Stretcher - Refer Specification , Wheel Chair - Refer Specification , Saline Stand - Refer Specification , Revolving Stool - Refer Specification",
+      "value": "INR 76,143,828",
+      "published": "2026-12-23",
+      "closes": "2026-12-30",
+      "address": "834010,JMHIDPCL OFFICE,GVI C US,RCH NAMKUM",
+      "url": "https://www.biddetail.com/latest-tenders/122191590$97458823-1e3e-4fe0-8127-f27b4d24a51e",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Bedside and clinical furniture for JMHIDPCL; this extends an earlier listing to 30 December.",
+      "checked": true
+    },
+    {
+      "id": "t122191540",
+      "tid": "122191540",
+      "state": "Telangana",
+      "org": "Telangana State Medical Services And Infrastructure Development Corporation",
+      "title": "Tender for For Finalization of Rate Contract for purchase of furniture items to Government Hospitals / Institutions in Telangana for a period of 2 years",
+      "name": "Telangana government hospital furniture rate contract",
+      "items": [
+        "Patient cots with mattresses",
+        "Attendant cots with mattresses",
+        "Manual Fowler cots",
+        "Paediatric Fowler cots",
+        "Student cots",
+        "Paediatric cots",
+        "Examination tables with steps",
+        "Revolving stools",
+        "Demo-room chairs",
+        "Attendant stools",
+        "Visitor benches",
+        "Conference chairs",
+        "Computer chairs",
+        "Plastic chairs"
+      ],
+      "work": "For Finalization Of Rate Contract For Purchase Of Furniture Items To Government Hospitals / Institutions In Telangana For A Period Of 2 Years , Patient Cot With Mattress , Attendant Cot With Mattress , Full Fowler Cots Non Motorized With Mattresses , Paediatric Full Fowler Cots With Mattress , Student Cot With Mattress , Paediatric Cot With Mattress , Examination Table With Foot Step , Revolving Stool , Demo Room Chairs With Writing Pad , Patient Attendant Stool , 3 Seater Visitor Bench , Conference Hall Chairs Cushion Type , Computer Chair , Plastic Chair , Wheel Chair Fixed , Wheel Chair Foldable , Almirah Big Size With Out Locker , Almirah With Acrylic Door , Almirah With Safe Locker , 8 In 1 Lockers For Students / Staff , Almirah Small Size , Stretcher On Trolley Stainless Steel , Trolley For Linen , Office Table Small Size , Office Table Big Size , Student Study Table , 2 Seater Bench Cum Desk , 3 Seater Bench Cum Desk , Computer Table , 8 Seater Dining Table With Benches , Library Table , Bed Side Screens , Saline Stand Stainless Steel , Open Rack , Bed Side Locker , Foot Steps , Pillows",
+      "value": "",
+      "published": "2026-12-23",
+      "closes": "2027-01-02",
+      "address": "O/o TGMSIDC,2nd Floor, DM&amp;HS Campus, Sultan Bazar, Koti",
+      "url": "https://www.biddetail.com/latest-tenders/122191540$f84412f3-788f-437d-8346-e3c8a712a3bd",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Two-year rate contract for hospital and institutional furniture; order volumes are not guaranteed.",
+      "estimate": {
+        "low": 1000000,
+        "high": 350000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Statewide two-year rate contract with unknown order volumes. Comparable bulk medical furniture tenders in prior editions span INR 10.1 crore to INR 34.6 crore; actual call-offs could be far smaller."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122225333",
+      "tid": "122225333",
+      "state": "West Bengal",
+      "org": "All India Institute Of Medical Sciences",
+      "title": "Bids Are invited for Radioluscent Ot Table For Spine Surgery With Accesories",
+      "name": "AIIMS Kalyani spine surgery OT table",
+      "items": [
+        "Radiolucent spine surgery OT table",
+        "Accessories"
+      ],
+      "work": "Bids Are invited for Radioluscent Ot Table For Spine Surgery With Accesories",
+      "value": "",
+      "published": "2026-12-24",
+      "closes": "2027-01-05",
+      "address": "741245,NH-34 Connector, Basantapur, Saguna, Kalyani, District Nadia, West Bengal 741245",
+      "url": "https://www.biddetail.com/latest-tenders/122225333$63299e6f-0b9e-4869-a7bd-6229c8ab0103",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "One radiolucent operating table for spine surgery with accessories.",
+      "estimate": {
+        "low": 19300000,
+        "high": 28950000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Reported EMD INR 5.79 lakh for GeM/2026/B/8262109; 2–3% implies INR 1.93–2.895 crore, not an official tender value."
+      },
+      "checked": true
+    },
+    {
+      "id": "t122283506",
+      "tid": "122283506",
+      "state": "Gujarat",
+      "org": "Surat Municipal Corporation",
+      "title": "Short Dated Tender - Tender For Procurement Of Different Types Of Furniture For Smimer Hospital And Smimer Medical College (Work No.1)",
+      "name": "SMIMER Surat hospital furniture",
+      "items": [
+        "Hospital and medical college furniture"
+      ],
+      "work": "Short Dated Tender - Tender For Procurement Of Different Types Of Furniture For Smimer Hospital And Smimer Medical College (Work No.1)",
+      "value": "INR 6,700,000",
+      "published": "2026-12-26",
+      "closes": "2026-12-28",
+      "address": "Shri Tapi Bhavan, Shri Tapi Pura, Surat 395003",
+      "url": "https://www.biddetail.com/latest-tenders/122283506$df163973-1674-431b-b26f-8f9f70fad007",
+      "source": "Bid Detail",
+      "found": "2026-12-27",
+      "desc": "Furniture for SMIMER Hospital and Medical College, work number 1; item details are in the tender document.",
+      "checked": true
+    },
+    {
       "id": "t122171607",
       "tid": "122171607",
       "state": "West Bengal",
@@ -3309,7 +3821,7 @@
       }
     }
   ],
-  "lastSearched": "2026-12-24",
+  "lastSearched": "2026-12-27",
   "rejected": [
     "121050477",
     "121498628",
@@ -3331,6 +3843,9 @@
     "122113859",
     "122113925",
     "122141594",
-    "122160242"
+    "122160242",
+    "122205046",
+    "122214250",
+    "122243408"
   ]
 }

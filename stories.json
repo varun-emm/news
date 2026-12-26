@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T03:45:35+05:30",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T03:49:29+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,77 +12,70 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "India wealth",
-          "title": "Indian entrepreneurs rethink how family wealth is transferred",
+          "label": "Sindhu",
+          "title": "Sindhu promoters propose a family share transfer",
           "body": [
-            "BusinessToday reports that family business disputes are increasing interest in succession planning.",
-            "An HSBC survey found that only 32% of Indian entrepreneurs surveyed had legally formalised wealth-transfer plans.",
-            "Family constitutions and clearer ownership rules are among the responses."
+            "A December 22 exchange disclosure describes a proposed gift of shares among promoter-group members.",
+            "Up to about 86.5 lakh shares, or 0.47% of capital, are covered.",
+            "Aggregate promoter ownership is expected to stay unchanged."
           ],
-          "source": "BusinessToday · 23 Dec",
-          "url": "https://www.businesstoday.in/latest/corporate/story/from-tata-to-kalyani-why-indias-richest-families-are-rethinking-succession-planning-575329-2026-12-23"
+          "source": "NSE filing · 22 Dec",
+          "url": "https://nsearchives.nseindia.com/corporate/SINDHUTRAD_22122026173638_10_5_STLLSE.pdf#page=3"
         },
         {
           "id": "d2",
-          "kind": "past",
-          "label": "Benteler",
-          "title": "Fifth-generation Benteler heir enters joint chief executive role",
+          "kind": "latest",
+          "label": "Patel family",
+          "title": "Bharat Agri promoter proposes gifts within the family",
           "body": [
-            "Casper Benteler became co-chief executive of the industrial group on December 1, 2026.",
-            "He is the son of former CEO Hubertus Benteler.",
-            "The joint leadership arrangement is intended to support a transition during 2027."
+            "A filing reported on December 16 proposes a transfer of 27,35,500 shares to Vijal Patel from his mother.",
+            "The proposed gift involves no purchase price.",
+            "The intended transfer date was on or after December 23."
           ],
-          "source": "Benteler",
-          "url": "https://www.benteler.com/en/press-media/latest-news/casper-benteler-to-become-co-ceo-of-the-benteler-group/",
-          "era": "2026–2027"
+          "source": "ScoutQuest · 16 Dec",
+          "url": "https://crisp.scoutquest.in/bharat-agri-fert-and-realty/promoter-proposes-to-receive-27-36-lakh-shares-by-gift-from-mother-5-h1hte94t"
         },
         {
           "id": "d3",
           "kind": "past",
-          "label": "Miele",
-          "title": "Two founding families retain ownership of Miele",
+          "label": "Hallmark",
+          "title": "The Hall family goes from CEO roles to board seats",
           "body": [
-            "Miele has remained independently family-owned since 1899.",
-            "The Miele and Zinkann families share ownership.",
-            "A six-member executive board includes representatives of the families and external managers."
+            "J.C. Hall founded Hallmark in Kansas City in 1910.",
+            "He passed the chief executive role to his son Don after 56 years.",
+            "Grandsons later served in executive posts, while company veteran Mike Perry became CEO."
           ],
-          "source": "Miele",
-          "url": "https://www.miele.com/en/cs/about-miele/management-2093",
-          "era": "1899–2026"
+          "source": "Hallmark corporate leadership",
+          "url": "https://corporate.hallmark.com/about/hallmark-cards-company/leadership/",
+          "era": "1910 onward"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Oetker",
-          "title": "Oetker keeps business divisions under a family holding company",
+          "label": "L.L.Bean",
+          "title": "Leon Gorman learned the family business from the floor",
           "body": [
-            "The business was founded in Bielefeld in 1891 and remains entirely family-owned.",
-            "Its holding company coordinates finance, tax and central services across group companies.",
-            "The group encompasses food, drinks and other interests."
+            "The founder’s grandson entered L.L.Bean in 1961.",
+            "He learned the business by working with customers and studying its catalogues.",
+            "After his grandfather died in 1967, Gorman became president."
           ],
-          "source": "Dr Oetker",
-          "url": "https://www.oetker.com/about-us/who-we-are/corporate-structure",
-          "era": "1891–2026",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Oetker_Konzern_Bielefeld.jpg/1280px-Oetker_Konzern_Bielefeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Hakanneu / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Oetker_Konzern_Bielefeld.jpg",
-            "license": "CC BY-SA 4.0"
-          }
+          "source": "L.L.Bean leadership",
+          "url": "https://www.llbean.com/llb/shop/516919?page=leadership",
+          "era": "1961–67"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "OFS",
-          "title": "OFS separates day-to-day leadership from long-term stewardship",
+          "label": "Roca",
+          "title": "Roca grows a family business around bathroom products",
           "body": [
-            "The family-owned contract furniture maker named Cory Menke as president and chief operating officer.",
-            "Hank Menke, who led OFS for 44 years, remains CEO and chairman.",
-            "The board and fellow owners supported the succession process."
+            "The company was established in Barcelona in 1917.",
+            "It remains family-owned and operates internationally in bathroom products.",
+            "Its stated strategy emphasises independence and reinvesting for long-term growth."
           ],
-          "source": "OFS",
-          "url": "https://ofs.com/announcement/ofs-appoints-cory-menke-president-and-chief-operating-officer",
-          "era": "2026"
+          "source": "Roca Group",
+          "url": "https://rocagroup.com/about-us",
+          "era": "1917 onward"
         }
       ]
     },
@@ -96,75 +89,75 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Antiquities",
-          "title": "India reports the return of 862 cultural antiquities",
+          "label": "Dendera",
+          "title": "Excavation reveals traces of Coptic domestic life",
           "body": [
-            "The culture minister reported that 862 antiquities had been repatriated to India.",
-            "Of those, 849 returned during the last 12 years.",
-            "The figures were provided in a written parliamentary response."
+            "Ain Shams University archaeologists found mudbrick rooms at Dendera in Egypt.",
+            "Surviving red and white plaster suggests how the interiors were decorated.",
+            "Storage vessels and pottery remains offer clues to local economic life."
           ],
-          "source": "PTI / The Week · 24 Dec",
-          "url": "https://www.theweek.in/wire-updates/national/2026/12/24/862-antiquities-repatriated-from-different-countries-to-india-govt.html"
+          "source": "HeritageDaily · 26 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/ancient-residential-building-reveals-evidence-of-coptic-life-at-dendera/160489"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Sarnath",
-          "title": "Sarnath recognised on UNESCO World Heritage List in 2026",
+          "label": "Urartu",
+          "title": "Ancient Armenian ovens suggest a large bakery",
           "body": [
-            "A year-end review highlights the Buddhist archaeological site of Sarnath in Uttar Pradesh.",
-            "Its inclusion on UNESCO’s list was one of India’s major cultural milestones this year.",
-            "The review also notes a national manuscript documentation and conservation initiative."
+            "Excavations at Argishtikhinili revealed three cylindrical ovens.",
+            "Charred wheat, barley, millet and lentils survived alongside grinding equipment.",
+            "The researchers suggest that production may have supplied a wider population."
           ],
-          "source": "PTI / The Week · 24 Dec",
-          "url": "https://www.theweek.in/wire-updates/national/2026/12/24/2026-sarnath-site-got-unesco-tag-india-returned-to-venice-biennale-after-7-years.html"
+          "source": "HeritageDaily · 26 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/2700-year-old-bread-ovens-reveal-possible-urartian-bakery-in-armenia/160486"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Jerusalem",
-          "title": "Ancient Jerusalem water channel reveals urban infrastructure",
+          "label": "Gunma tombs",
+          "title": "Volcanic deposits preserve four ancient Japanese tombs",
           "body": [
-            "Excavators have documented 156 metres of an underground channel from the First Temple period.",
-            "The system carried surface runoff towards a reservoir.",
-            "Researchers suggest a major traffic route ran above the channel."
+            "A burial site in Gunma contains four unusually square, stone-built mounds.",
+            "Volcanic layers date the monuments to the sixth century.",
+            "Pottery left on the outside of two tombs survived in its original position."
           ],
-          "source": "Friends of Israel Antiquities Authority · 17 Dec",
-          "url": "https://www.friendsofiaa.org/news-in-antiquities/2026/12/17/a-2800-year-old-royal-waterworks-has-been-uncovered-attesting-to-knowledge-ability-and-advanced-urban-planning-in-jerusalem-during-the-reign-of-the-kings-of-judah"
+          "source": "HeritageDaily · 25 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/1500-year-old-tombs-buried-by-volcanic-eruption-uncovered-in-japan/160482"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Presidency",
-          "title": "Presidency College opens its Marina building in 1870",
+          "label": "Art Gallery",
+          "title": "Madras turns Victoria Memorial Hall into an art gallery",
           "body": [
-            "Designs for the college building were invited in 1864.",
-            "The foundation stone was laid in October 1867.",
-            "The Duke of Edinburgh opened the completed building on March 25, 1870."
+            "The Indo-Saracenic building was opened in 1909.",
+            "The army occupied it during the 1940s.",
+            "In November 1951 the building opened to the public as the National Art Gallery."
           ],
-          "source": "Presidency College",
-          "url": "https://www.pcc.ac.in/AboutUs/History",
-          "era": "1864–1870",
+          "source": "Government Museum Chennai conservation manual",
+          "url": "https://govtmuseumchennai.org/uploads/topics/16567469701292.pdf#page=172",
+          "era": "1909–1951",
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Chennai_Presidency_College_building_in_Chennai_14.jpg/1280px-Chennai_Presidency_College_building_in_Chennai_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Pinakpani / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_Presidency_College_building_in_Chennai_14.jpg",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/National-Art-Gallery-Egmore_Chennai_India.jpg/1280px-National-Art-Gallery-Egmore_Chennai_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "N. Vivekananthamoorthy / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:National-Art-Gallery-Egmore_Chennai_India.jpg",
             "license": "CC BY-SA 4.0"
           }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Ramkali",
-          "title": "Udaipur court painting portrays a royal elephant",
+          "label": "Nainsukh",
+          "title": "A quiet court portrait by the Guler master",
           "body": [
-            "The painting of Ramkali and her mahout dates to around 1761.",
-            "It belongs to a series portraying individual elephants in the royal stables.",
-            "The artist used gum tempera, ink and gold on paper."
+            "The Metropolitan Museum attributes this drawing to Nainsukh.",
+            "It depicts his patron Raja Balwant Singh in profile, holding a sheathed sword.",
+            "Fine lines and restrained colour make the subject’s posture especially expressive."
           ],
-          "source": "Cleveland Museum of Art",
-          "url": "https://www.clevelandart.org/art/2005.202",
-          "era": "c. 1761"
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/825668?amp=&ft=India+%28Himachal+Pradesh%2C+Guler%29",
+          "era": "18th c."
         }
       ]
     }

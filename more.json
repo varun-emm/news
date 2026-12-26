@@ -1,213 +1,69 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T03:45:35+05:30",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T03:49:29+05:30",
   "stories": [
     {
-      "id": "2026-12-26-x1",
-      "section": "world",
-      "source": "Associated Press",
-      "kicker": "Vatican",
-      "emoji": "🌍",
-      "stat": "25,000",
-      "statLabel": "people in St Peter’s Square",
-      "headline": "Pope Leo calls for human dignity at Christmas",
-      "body": [
-        "Pope Leo XIV addressed about 25,000 people at St Peter’s Square on Christmas Day.",
-        "He drew attention to children suffering amid conflicts in Ukraine, Gaza and Sudan.",
-        "The pontiff urged audiences to respond with humanity."
-      ],
-      "joke": "",
-      "vc": "The message highlighted humanitarian needs across several regions.",
-      "url": "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e",
-      "linkLabel": "Associated Press",
-      "color": "#214e50",
-      "font": "serious",
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pope_Leo_XIV_blessing_the_crowd_at_Montserrat%2C_10_June_2026.jpg/1280px-Pope_Leo_XIV_blessing_the_crowd_at_Montserrat%2C_10_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Sergio López Prieto / Wikimedia Commons",
-        "creditUrl": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_blessing_the_crowd_at_Montserrat,_10_June_2026.jpg",
-        "license": "CC BY-SA 4.0"
-      }
-    },
-    {
-      "id": "2026-12-26-x2",
-      "section": "world",
-      "source": "The Guardian",
-      "kicker": "Brazil",
-      "emoji": "🌍",
-      "stat": "12+",
-      "statLabel": "UK-inspired carnival groups",
-      "headline": "Brazil’s carnival bands reinterpret British rock",
-      "body": [
-        "Brazilian carnival groups are combining local percussion traditions with classic British rock music.",
-        "At least a dozen groups dedicated to British acts have emerged in recent years.",
-        "Preparations are under way for street celebrations that begin in February."
-      ],
-      "joke": "",
-      "vc": "Music events can support local tourism and independent creative industries.",
-      "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
-      "linkLabel": "The Guardian",
-      "color": "#34495e",
-      "font": "news",
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bola_Preta.jpg/1280px-Bola_Preta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "OsvaldoROVE / Wikimedia Commons",
-        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bola_Preta.jpg",
-        "license": "CC BY 2.0"
-      }
-    },
-    {
-      "id": "2026-12-26-x3",
-      "section": "money",
-      "source": "The Guardian",
-      "kicker": "UK housing",
-      "emoji": "💰",
-      "stat": "4%",
-      "statLabel": "Bank of England rate in November",
-      "headline": "UK housing market faces regional divide in 2027",
-      "body": [
-        "Analysts expect northern England and Scotland to outperform the softer property markets in southern England.",
-        "The Bank of England raised its base rate to 4% in November.",
-        "Higher mortgage rates have slowed transactions and affected affordability."
-      ],
-      "joke": "",
-      "vc": "Housing demand and financing costs vary sharply by region.",
-      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-      "linkLabel": "The Guardian",
-      "color": "#594652",
-      "font": "finance",
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sanford_housing_coop_street_view.jpg/1280px-Sanford_housing_coop_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "credit": "Sandrika19 / Wikimedia Commons",
-        "creditUrl": "https://commons.wikimedia.org/wiki/File:Sanford_housing_coop_street_view.jpg",
-        "license": "CC BY-SA 4.0"
-      }
-    },
-    {
-      "id": "2026-12-26-x4",
+      "id": "2026-12-27-x1",
       "section": "india",
-      "source": "Inc42",
-      "kicker": "Cybersecurity",
-      "emoji": "🇮🇳",
-      "stat": "100+",
-      "statLabel": "state websites temporarily offline",
-      "headline": "Rajasthan restricts websites after suspected cyber threat",
+      "source": "Reuters",
+      "kicker": "Power supply",
+      "emoji": "⚡",
+      "stat": "4,000 MW",
+      "statLabel": "Mundra coal capacity",
+      "headline": "India extends full-output order for Mundra power plant",
       "body": [
-        "Rajasthan took more than 100 government websites offline after detecting signs of a suspected ransomware threat.",
-        "The state IT department said its precautionary action prevented data loss.",
-        "Services were being restored in stages following security checks."
+        "India extended its order for Tata Power’s imported-coal plant in Gujarat to operate at full capacity until May 2027.",
+        "The order cites electricity demand and covers the Mundra facility.",
+        "It is a continuation of the government’s effort to ensure available generation."
       ],
       "joke": "",
-      "vc": "Government networks require resilient backup and incident-response systems.",
-      "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
-      "linkLabel": "Inc42",
-      "color": "#344c36",
-      "font": "serious"
+      "vc": "Policy support can affect utilisation and fuel procurement for power producers.",
+      "url": "https://www.reuters.com/business/energy/india-extends-order-tata-powers-mundra-plant-run-full-capacity-until-may-2027-2026-12-25/",
+      "linkLabel": "Reuters",
+      "color": "#184b53",
+      "font": "news"
     },
     {
-      "id": "2026-12-26-x5",
-      "section": "money",
-      "source": "Inc42",
-      "kicker": "Foodtech",
-      "emoji": "💰",
-      "stat": "₹98.51 cr",
-      "statLabel": "GST demand including interest and penalty",
-      "headline": "Eternal receives new Maharashtra tax demand",
+      "id": "2026-12-27-x2",
+      "section": "india",
+      "source": "Financial Express",
+      "kicker": "Banking security",
+      "emoji": "🔒",
+      "stat": "1,800+",
+      "statLabel": "participants in recent security drill",
+      "headline": "Bank of India suspends some digital services",
       "body": [
-        "Eternal received a ₹98.51 crore tax demand for alleged short payment in FY23.",
-        "The notice includes tax, interest and a penalty.",
-        "The company says it intends to appeal and does not expect a financial impact."
+        "Bank of India temporarily halted electronic transfers and beneficiary additions after detecting a suspected cyber incident.",
+        "The bank said some customer credentials may have been compromised.",
+        "The wider financial sector recently conducted a cybersecurity drill involving more than 1,800 professionals."
       ],
       "joke": "",
-      "vc": "Unresolved tax disputes remain a risk for large delivery platforms.",
-      "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
-      "linkLabel": "Inc42",
-      "color": "#4c3960",
-      "font": "finance"
+      "vc": "Security and incident-response investment are increasingly necessary for digital banking.",
+      "url": "https://www.financialexpress.com/business/banking-finance/boi-halts-online-fund-transfers-after-cyber-scare-sbi-life-detects-suspicious-activity/4419047/",
+      "linkLabel": "Financial Express",
+      "color": "#305b45",
+      "font": "news"
     },
     {
-      "id": "2026-12-26-x6",
+      "id": "2026-12-27-x3",
       "section": "ai",
-      "source": "Al Jazeera",
-      "kicker": "Semiconductors",
-      "emoji": "🤖",
-      "stat": "2026",
-      "statLabel": "year of proposed legislation",
-      "headline": "US prepares tighter AI chip export controls",
+      "source": "Tom’s Hardware",
+      "kicker": "Local AI",
+      "emoji": "💻",
+      "stat": "11.2 months",
+      "statLabel": "average open-model lag",
+      "headline": "Laptop-sized AI models approach older frontier performance",
       "body": [
-        "The United States president said he would sign legislation tightening export controls on advanced chips and chipmaking equipment.",
-        "Congress passed the bill unanimously during the week.",
-        "China criticised the proposal amid a fragile trade truce."
+        "Epoch AI researchers measured the time it takes small open models to reach earlier frontier performance levels.",
+        "The average gap since January 2024 was roughly 11 months, though coding progressed faster than factual recall.",
+        "The study considered models that can fit in a high-memory laptop when compressed."
       ],
       "joke": "",
-      "vc": "Export restrictions influence where compute infrastructure can be deployed.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-      "linkLabel": "Al Jazeera",
-      "color": "#4a3940",
+      "vc": "Local models can offer lower dependency on remote AI services where their capabilities suffice.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "linkLabel": "Tom’s Hardware",
+      "color": "#4d3d5b",
       "font": "tech"
-    },
-    {
-      "id": "2026-12-26-x7",
-      "section": "ai",
-      "source": "arXiv preprint",
-      "kicker": "Video rendering",
-      "emoji": "🤖",
-      "stat": "25.65 fps",
-      "statLabel": "reported two-GPU rendering speed",
-      "headline": "PixRenderer speeds AI-assisted photorealistic rendering",
-      "body": [
-        "Researchers introduced PixRenderer, a five-billion-parameter streaming image-to-video rendering system.",
-        "It generates pixels directly from internal features instead of using a separate VAE decoder at inference.",
-        "The authors report twice the speed of a matched model on one GPU and 25.65 frames per second on two workstation GPUs."
-      ],
-      "joke": "",
-      "vc": "Faster rendering may make AI video tools more practical in production workflows.",
-      "url": "https://arxiv.org/abs/2612.41443",
-      "linkLabel": "arXiv preprint",
-      "color": "#2f4f60",
-      "font": "tech"
-    },
-    {
-      "id": "2026-12-26-x8",
-      "section": "ai",
-      "source": "TechCrunch",
-      "kicker": "Consumer hardware",
-      "emoji": "🤖",
-      "stat": "7 days",
-      "statLabel": "baseline observation period",
-      "headline": "Pet tracker combines wearables with AI summaries",
-      "body": [
-        "TechCrunch reviewed Maven Pet, a collar sensor that monitors activity and other signals.",
-        "The device builds a seven-day baseline for the animal.",
-        "Its AI interface helps owners explore changes in their pet’s recorded data, rather than replace veterinary care."
-      ],
-      "joke": "",
-      "vc": "Consumer AI interfaces may make wearable data more accessible.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "linkLabel": "TechCrunch",
-      "color": "#594b30",
-      "font": "tech"
-    },
-    {
-      "id": "2026-12-26-x9",
-      "section": "money",
-      "source": "Prime Focus / NSE filing",
-      "kicker": "AI investment",
-      "emoji": "💰",
-      "stat": "$65M",
-      "statLabel": "completed first investment tranche",
-      "headline": "Brahma AI completes initial funding tranche",
-      "body": [
-        "Prime Focus reported that Brahma AI completed the first $65 million tranche of a $150 million investment round led by Multiples Private Equity.",
-        "The exchange filing said funding conditions under definitive agreements had been satisfied.",
-        "The update was dated December 24."
-      ],
-      "joke": "",
-      "vc": "The staged investment reflects investor interest in AI businesses.",
-      "url": "https://nsearchives.nseindia.com/corporate/PFOCUS_24122026121457_PFLReg30Multiples24122026.pdf",
-      "linkLabel": "NSE filing",
-      "color": "#544352",
-      "font": "finance"
     }
   ]
 }

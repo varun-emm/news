@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T03:45:35+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "India wealth",
+          "title": "Indian entrepreneurs rethink how family wealth is transferred",
+          "body": [
+            "BusinessToday reports that family business disputes are increasing interest in succession planning.",
+            "An HSBC survey found that only 32% of Indian entrepreneurs surveyed had legally formalised wealth-transfer plans.",
+            "Family constitutions and clearer ownership rules are among the responses."
+          ],
+          "source": "BusinessToday · 23 Dec",
+          "url": "https://www.businesstoday.in/latest/corporate/story/from-tata-to-kalyani-why-indias-richest-families-are-rethinking-succession-planning-575329-2026-12-23"
+        },
+        {
+          "id": "d2",
+          "kind": "past",
+          "label": "Benteler",
+          "title": "Fifth-generation Benteler heir enters joint chief executive role",
+          "body": [
+            "Casper Benteler became co-chief executive of the industrial group on December 1, 2026.",
+            "He is the son of former CEO Hubertus Benteler.",
+            "The joint leadership arrangement is intended to support a transition during 2027."
+          ],
+          "source": "Benteler",
+          "url": "https://www.benteler.com/en/press-media/latest-news/casper-benteler-to-become-co-ceo-of-the-benteler-group/",
+          "era": "2026–2027"
+        },
+        {
+          "id": "d3",
+          "kind": "past",
+          "label": "Miele",
+          "title": "Two founding families retain ownership of Miele",
+          "body": [
+            "Miele has remained independently family-owned since 1899.",
+            "The Miele and Zinkann families share ownership.",
+            "A six-member executive board includes representatives of the families and external managers."
+          ],
+          "source": "Miele",
+          "url": "https://www.miele.com/en/cs/about-miele/management-2093",
+          "era": "1899–2026"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "Oetker",
+          "title": "Oetker keeps business divisions under a family holding company",
+          "body": [
+            "The business was founded in Bielefeld in 1891 and remains entirely family-owned.",
+            "Its holding company coordinates finance, tax and central services across group companies.",
+            "The group encompasses food, drinks and other interests."
+          ],
+          "source": "Dr Oetker",
+          "url": "https://www.oetker.com/about-us/who-we-are/corporate-structure",
+          "era": "1891–2026",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Oetker_Konzern_Bielefeld.jpg/1280px-Oetker_Konzern_Bielefeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Hakanneu / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Oetker_Konzern_Bielefeld.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "OFS",
+          "title": "OFS separates day-to-day leadership from long-term stewardship",
+          "body": [
+            "The family-owned contract furniture maker named Cory Menke as president and chief operating officer.",
+            "Hank Menke, who led OFS for 44 years, remains CEO and chairman.",
+            "The board and fellow owners supported the succession process."
+          ],
+          "source": "OFS",
+          "url": "https://ofs.com/announcement/ofs-appoints-cory-menke-president-and-chief-operating-officer",
+          "era": "2026"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "Antiquities",
+          "title": "India reports the return of 862 cultural antiquities",
+          "body": [
+            "The culture minister reported that 862 antiquities had been repatriated to India.",
+            "Of those, 849 returned during the last 12 years.",
+            "The figures were provided in a written parliamentary response."
+          ],
+          "source": "PTI / The Week · 24 Dec",
+          "url": "https://www.theweek.in/wire-updates/national/2026/12/24/862-antiquities-repatriated-from-different-countries-to-india-govt.html"
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Sarnath",
+          "title": "Sarnath recognised on UNESCO World Heritage List in 2026",
+          "body": [
+            "A year-end review highlights the Buddhist archaeological site of Sarnath in Uttar Pradesh.",
+            "Its inclusion on UNESCO’s list was one of India’s major cultural milestones this year.",
+            "The review also notes a national manuscript documentation and conservation initiative."
+          ],
+          "source": "PTI / The Week · 24 Dec",
+          "url": "https://www.theweek.in/wire-updates/national/2026/12/24/2026-sarnath-site-got-unesco-tag-india-returned-to-venice-biennale-after-7-years.html"
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Jerusalem",
+          "title": "Ancient Jerusalem water channel reveals urban infrastructure",
+          "body": [
+            "Excavators have documented 156 metres of an underground channel from the First Temple period.",
+            "The system carried surface runoff towards a reservoir.",
+            "Researchers suggest a major traffic route ran above the channel."
+          ],
+          "source": "Friends of Israel Antiquities Authority · 17 Dec",
+          "url": "https://www.friendsofiaa.org/news-in-antiquities/2026/12/17/a-2800-year-old-royal-waterworks-has-been-uncovered-attesting-to-knowledge-ability-and-advanced-urban-planning-in-jerusalem-during-the-reign-of-the-kings-of-judah"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "Presidency",
+          "title": "Presidency College opens its Marina building in 1870",
+          "body": [
+            "Designs for the college building were invited in 1864.",
+            "The foundation stone was laid in October 1867.",
+            "The Duke of Edinburgh opened the completed building on March 25, 1870."
+          ],
+          "source": "Presidency College",
+          "url": "https://www.pcc.ac.in/AboutUs/History",
+          "era": "1864–1870",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Chennai_Presidency_College_building_in_Chennai_14.jpg/1280px-Chennai_Presidency_College_building_in_Chennai_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Pinakpani / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_Presidency_College_building_in_Chennai_14.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Ramkali",
+          "title": "Udaipur court painting portrays a royal elephant",
+          "body": [
+            "The painting of Ramkali and her mahout dates to around 1761.",
+            "It belongs to a series portraying individual elephants in the royal stables.",
+            "The artist used gum tempera, ink and gold on paper."
+          ],
+          "source": "Cleveland Museum of Art",
+          "url": "https://www.clevelandart.org/art/2005.202",
+          "era": "c. 1761"
+        }
+      ]
+    }
+  ]
+}
