@@ -1,262 +1,240 @@
 {
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T03:49:29+05:30",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T03:43:37+05:30",
  "items": [
   {
-   "id": "2026-12-27-fw1",
+   "id": "2026-12-28-fw1",
    "type": "fashion",
    "source": "GQ",
-   "emoji": "👔",
+   "emoji": "🎨",
    "color": "#264857",
-   "headline": "GQ editors revisit their favourite outfits",
-   "caption": "A year of personal wardrobes, not just runway looks.",
+   "headline": "A collector chronicles rare Rolling Stones shirts",
+   "caption": "Vintage concert merchandise becomes a personal archive.",
    "body": [
-    "Sixteen GQ editors chose outfits from their own photographs in 2026.",
-    "The feature covers clothes worn for occasions and everyday routines.",
-    "Style lesson: Save photos of your favourite combinations to build a reliable personal uniform."
+    "GQ profiles photographer Max Bittle's collection of Rolling Stones merchandise.",
+    "It includes a Warhol-designed piece and a jersey from Bill Wyman's collection.",
+    "Style lesson: Wear a vintage graphic tee under a simple overshirt or tailored jacket."
    ],
-   "url": "https://www.gq.com/story/gq-staff-share-their-best-outfits-of-2026",
+   "url": "https://www.gq.com/story/rolling-stones-vintage-tees-max-bittle-collection-tour",
    "linkLabel": "GQ",
    "image": {
-    "url": "https://media.gq.com/photos/6b259eb7fea018cccb5ef45e/16:9/w_1280,c_limit/best%20fits%202026%20copy.jpg",
+    "url": "https://media.gq.com/photos/6b296ef6837de927fc90704a/16:9/w_1280,c_limit/rolling%20stones.jpg",
     "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/gq-staff-share-their-best-outfits-of-2026",
+    "creditUrl": "https://www.gq.com/story/rolling-stones-vintage-tees-max-bittle-collection-tour",
     "preview": true,
-    "bg": "#32373b"
+    "bg": "#c8c8c7"
    },
    "embed": false
   },
   {
-   "id": "2026-12-27-fw2",
+   "id": "2026-12-28-fw2",
    "type": "fashion",
    "source": "GQ UK",
    "emoji": "⌚",
    "color": "#42394e",
-   "headline": "Omega watches reflect a year of cultural moments",
-   "caption": "The brand's 2026 models go beyond space exploration.",
+   "headline": "Henry Cavill's year of Longines watches",
+   "caption": "The actor's watch choices reveal a consistent interest.",
    "body": [
-    "British GQ reviews eight Omega watches that stood out during 2026.",
-    "Its writers examine the Swiss brand's relevance across sport and popular culture.",
-    "Style lesson: Pair a restrained sports watch with a knit and tailored trousers."
+    "British GQ looks back at the Longines pieces worn by Henry Cavill this year.",
+    "The feature follows his watch choices across different appearances.",
+    "Style lesson: A vintage-inspired watch looks natural with a simple shirt and tailored coat."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/best-omega-watches-of-the-year-2026-21-12",
+   "url": "https://www.gq-magazine.co.uk/article/henry-cavill-watches-of-2026",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b28ff11d1a09e703fb9118a/16:9/w_1280,c_limit/055-Best-Omega-Watches.gif",
+    "url": "https://media.gq-magazine.co.uk/photos/6b23d1996444f9d20ffacc8a/16:9/w_1280,c_limit/052-Cavill-watches.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/best-omega-watches-of-the-year-2026-21-12",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/henry-cavill-watches-of-2026",
     "preview": true,
-    "bg": "#020201"
+    "bg": "#fcfcfc"
    },
    "embed": false
   },
   {
-   "id": "2026-12-27-fw3",
+   "id": "2026-12-28-fw3",
    "type": "fashion",
-   "source": "WWD",
-   "emoji": "👟",
+   "source": "Esquire",
+   "emoji": "🌲",
    "color": "#51422f",
-   "headline": "Nike’s retro Air Bakin gets a vivid colourway",
-   "caption": "Purple and orange revive an old basketball silhouette.",
+   "headline": "Cinnamon scent has year-round possibilities",
+   "caption": "Spice can suit woody or sweet fragrance profiles.",
    "body": [
-    "WWD reports that Nike plans a new Air Bakin colour combination for 2027.",
-    "The shoe revisits a basketball style from the 1990s in purple, orange and black.",
-    "Style lesson: Keep the rest of an outfit neutral when wearing bold retro trainers."
+    "Esquire explores cinnamon as a fragrance note for men.",
+    "Its feature considers versions that range from sweet to spicy and woody.",
+    "Style lesson: Use a restrained spicy scent with simple evening wear."
    ],
-   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/",
-   "linkLabel": "WWD",
+   "url": "https://www.esquire.com/style/grooming/a74746567/best-cinnamon-colognes/",
+   "linkLabel": "Esquire",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/nike-air-bakin-electro-purple.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/86cda758-f3e8-465c-a7c8-40ce2fc71567.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74746567/best-cinnamon-colognes/",
     "preview": true,
-    "bg": "#ce4b00"
+    "bg": "#e6ddd3"
    },
    "embed": false
   },
   {
-   "id": "2026-12-27-fw4",
+   "id": "2026-12-28-fw4",
    "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🎨",
+   "source": "Esquire",
+   "emoji": "👔",
    "color": "#30534b",
-   "headline": "Vintage fashion revisits the archive",
-   "caption": "Stylists and dealers reflect on demand for older designer pieces.",
+   "headline": "Alpaca sweaters offer another winter layer",
+   "caption": "Soft wool alternatives bring texture to cold-weather dressing.",
    "body": [
-    "Vogue interviews people working in vintage fashion about the year's enthusiasm for archives.",
-    "The feature discusses the attractions and pitfalls of collecting older fashion.",
-    "Style lesson: Shop for quality and condition rather than assuming every archival piece is valuable."
+    "Esquire examines alpaca-wool sweaters as an alternative to familiar wool garments.",
+    "The selection includes knitwear inspired by winter and ski style.",
+    "Style lesson: Wear a textured knit over a thin base layer and straight trousers."
    ],
-   "url": "https://www.vogue.com/article/a-year-in-vintage-2026",
-   "linkLabel": "Vogue",
+   "url": "https://www.esquire.com/style/mens-fashion/a74744499/best-alpaca-sweaters/",
+   "linkLabel": "Esquire",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b23f55feccccfc051b0e4b3/16:9/w_1280,c_limit/GettyImages-2305734807.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/a-year-in-vintage-2026",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/50010160-4d83-4e46-ac7e-31224906ac8f.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74744499/best-alpaca-sweaters/",
     "preview": true,
-    "bg": "#171619"
+    "bg": "#e8e6e5"
    },
    "embed": false
   },
   {
-   "id": "2026-12-27-fw5",
+   "id": "2026-12-28-fw5",
    "type": "fashion",
    "source": "Vogue",
    "emoji": "✨",
    "color": "#553a44",
-   "headline": "Clint Eastwood’s enduring relationship with denim",
-   "caption": "A career-long wardrobe staple becomes a study in simplicity.",
+   "headline": "Rihanna and Rocky rethink office-party style",
+   "caption": "Two interpretations of formal festive dressing meet.",
    "body": [
-    "Vogue traces Clint Eastwood's use of denim throughout his screen career.",
-    "The fabric appeared in his Western films and later screen wardrobe.",
-    "Style lesson: Combine a simple denim piece with muted colours and unfussy accessories."
+    "Vogue reports on Rihanna and A$AP Rocky's corporate holiday party outfits.",
+    "She chose archival Mugler and he wore new Chanel pieces.",
+    "Style lesson: Mix one classic office garment with a more distinctive evening accessory."
    ],
-   "url": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
+   "url": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
    "linkLabel": "Vogue",
    "image": {
-    "url": "https://assets.vogue.com/photos/6b2c7762d431780b7ec4c7be/16:9/w_1280,c_limit/GettyImages-524192136%20(2).jpg",
+    "url": "https://assets.vogue.com/photos/6b2a8f217816ad4da5f8ce78/16:9/w_1280,c_limit/BGUS_3765745_002.jpg",
     "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
+    "creditUrl": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
     "preview": true,
-    "bg": "#010101"
+    "bg": "#181a18"
    },
    "embed": false
   },
   {
-   "id": "2026-12-27-fw6",
+   "id": "2026-12-28-fw6",
    "type": "fashion",
    "source": "Dazed",
    "emoji": "🎨",
    "color": "#394c60",
-   "headline": "Dazed revisits its most-read fashion stories",
-   "caption": "Readers gravitated to cultural and clothing stories in 2026.",
+   "headline": "Fashion highlights craftsmanship in the AI era",
+   "caption": "The visible work behind luxury design becomes a marketing theme.",
    "body": [
-    "Dazed revisits ten fashion stories that drew its readers during the year.",
-    "The selection ranges across fashion, celebrities and subcultures.",
-    "Style lesson: Take inspiration from fashion's wider cultural context, not just its labels."
+    "Dazed examines the fashion industry's interest in showing traditional craft.",
+    "The article discusses campaigns from fashion houses including Loewe, Chanel and Prada.",
+    "Style lesson: Value visible workmanship, construction and repairability when choosing clothes."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya",
+   "url": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/0-675-1688-1125/azure/dazed-prod/1450/1/1451240.jpg",
+    "url": "https://images-prod.dazeddigital.com/1200/187-0-1620-1080/azure/dazed-prod/1460/1/1461971.png",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai",
     "preview": true,
-    "bg": "#857b26"
+    "bg": "#d7d7cb"
    },
    "embed": true
   },
   {
-   "id": "2026-12-27-fw7",
+   "id": "2026-12-28-fw7",
    "type": "fashion",
-   "source": "Harper’s BAZAAR",
+   "source": "WWD",
    "emoji": "👔",
    "color": "#454331",
-   "headline": "The pieces that shaped fashion in 2026",
-   "caption": "A year of notable jackets, denim and accessories.",
+   "headline": "A Savile Row tailoring family studies American taste",
+   "caption": "A father-daughter team adapts traditional tailoring to regional preferences.",
    "body": [
-    "Harper’s BAZAAR reviews 22 pieces that captured fashion interest in 2026.",
-    "Its coverage spans denim, outerwear, footwear and bags.",
-    "Style lesson: Try one updated silhouette with proven basics instead of buying a whole new wardrobe."
+    "WWD profiles Richard and Molly Anderson's work with American customers.",
+    "Their team tailors colourful checks and tweeds for some clients and more subdued tones for others.",
+    "Style lesson: Use lighter checks or richer textures to make a simple tailored outfit distinctive."
    ],
-   "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/",
-   "linkLabel": "Harper’s BAZAAR",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
+   "linkLabel": "WWD",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/940cbc47-294e-4f5e-b896-ecbff5009749.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
-    "credit": "Harper’s BAZAAR",
-    "creditUrl": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Molly-Richard-Anderson-Resized.jpg?crop=0px%2C415px%2C7728px%2C4324px&resize=1000%2C563",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
     "preview": true,
-    "bg": "#fdfdfd"
+    "bg": "#9b9cb6"
    },
    "embed": false
   },
   {
-   "id": "2026-12-27-f1",
-   "type": "good",
-   "source": "Good Good Good",
-   "emoji": "📚",
-   "headline": "Global literacy makes extraordinary long-term gains",
-   "caption": "Nearly nine out of ten adults can now read and write.",
-   "body": [
-    "A December 26 roundup highlighted the growth of literacy from around one in ten adults in 1820 to nearly nine in ten today.",
-    "Progress accelerated after the 1950s, though unequal access to schooling remains."
-   ],
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
-   "linkLabel": "Good Good Good",
-   "color": "#395c46",
-   "embed": true,
-   "image": {
-    "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2f875b2a89dbe9f3bf0e80_Good-News-This-Week-December-26-2026.jpg",
-    "credit": "Good Good Good",
-    "creditUrl": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
-    "preview": true
-   }
-  },
-  {
-   "id": "2026-12-27-f2",
+   "id": "2026-12-28-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🎱",
-   "headline": "Retired tradesman earns a world pool title",
-   "caption": "Regular practice helped Neil Jones become a Blackball champion.",
+   "emoji": "🎓",
+   "color": "#245c49",
+   "headline": "Wisconsin expands tuition support",
+   "caption": "More Wisconsin students can afford university.",
    "body": [
-    "Neil Jones, 62, won the WPA Blackball World Finals in South Africa in October.",
-    "The December 26 profile describes how he spends about ten hours each week practising his sport."
+    "UW–Madison is extending its tuition promise to eligible Wisconsin families earning no more than $100,000 a year.",
+    "Since 2018, the programme has already helped 8,462 students with tuition and fees."
    ],
-   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
    "linkLabel": "Good News Network",
-   "color": "#503b5b",
-   "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/billiard-pool-champion-Neil-Jones-by-Tom-Maddick-via-SWNS.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/University-of-Wisconsin-Madison-campus-by-Taylor-Wolfram-and-UW–Madison-cropped.jpeg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+    "creditUrl": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
     "preview": true
-   }
+   },
+   "embed": true
   },
   {
-   "id": "2026-12-27-f3",
-   "type": "good",
-   "source": "The Guardian",
-   "emoji": "🐈",
-   "headline": "Washington rescue cats find a new purpose",
-   "caption": "A nonprofit matches less-social cats with appropriate homes and businesses.",
-   "body": [
-    "The Humane Rescue Alliance runs a programme for cats unsuitable for typical indoor adoption.",
-    "Since 2017 it has placed more than 500 such cats across the Washington region."
-   ],
-   "url": "https://www.theguardian.com/us-news/2026/dec/26/washington-dc-rats-blue-collar-cats",
-   "linkLabel": "The Guardian",
-   "color": "#495a69",
-   "embed": false,
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/b630caca0e9818842b5ee86f9a7f9ade77274753/0_784_2796_2235/master/2796.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6d54d86d078a607c7c22dbd9eaa1c54b",
-    "credit": "The Guardian",
-    "creditUrl": "https://www.theguardian.com/us-news/2026/dec/26/washington-dc-rats-blue-collar-cats",
-    "preview": true
-   }
-  },
-  {
-   "id": "2026-12-27-f4",
+   "id": "2026-12-28-f2",
    "type": "good",
    "source": "Good News Network",
    "emoji": "🤝",
-   "headline": "Kentucky work crew rescues family from fire",
-   "caption": "Three men spotted smoke and helped a family reach safety.",
+   "color": "#345672",
+   "headline": "Minnesota couple helps stranded motorists",
+   "caption": "A detour turned into an unexpected rescue.",
    "body": [
-    "Three men serving sentences at a Kentucky jail rescued two children and their grandmother from a house fire while travelling to a work assignment.",
-    "All six escaped uninjured, according to local reporting."
+    "Gabby and Andrew Ryski spotted two people stranded on a car that had fallen through lake ice.",
+    "The couple helped both motorists safely reach shore."
    ],
-   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
    "linkLabel": "Good News Network",
-   "color": "#6a493b",
-   "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/stranded-atop-car-in-lake-by-Gabby-Ryski.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+    "creditUrl": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
     "preview": true
-   }
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-28-f3",
+   "type": "good",
+   "source": "BBC / AOL",
+   "emoji": "🐾",
+   "color": "#725036",
+   "headline": "Rescued animals enjoy brighter holidays",
+   "caption": "A Cornish seal is recovering well after eye surgery.",
+   "body": [
+    "Jarvis the seal is regaining confidence after an operation at the Cornish Seal Sanctuary.",
+    "In Devon, many cats rescued from one property have also found new homes."
+   ],
+   "url": "https://www.aol.com/articles/animal-rescue-stars-doing-072039000.html",
+   "linkLabel": "BBC / AOL",
+   "image": {
+    "url": "https://hermes.media.static.aol.com/media/2026/12/27/f9382636-dd16-35fa-9234-e7e4c0d3cc04/4bd0c8fa-c923-4abb-b2c0-fc7b98f88a06.jpg",
+    "credit": "BBC / AOL",
+    "creditUrl": "https://www.aol.com/articles/animal-rescue-stars-doing-072039000.html",
+    "preview": true
+   },
+   "embed": false
   }
  ]
 }

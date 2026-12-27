@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T03:49:29+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "Sindhu",
+          "title": "Sindhu promoters propose a family share transfer",
+          "body": [
+            "A December 22 exchange disclosure describes a proposed gift of shares among promoter-group members.",
+            "Up to about 86.5 lakh shares, or 0.47% of capital, are covered.",
+            "Aggregate promoter ownership is expected to stay unchanged."
+          ],
+          "source": "NSE filing · 22 Dec",
+          "url": "https://nsearchives.nseindia.com/corporate/SINDHUTRAD_22122026173638_10_5_STLLSE.pdf#page=3"
+        },
+        {
+          "id": "d2",
+          "kind": "latest",
+          "label": "Patel family",
+          "title": "Bharat Agri promoter proposes gifts within the family",
+          "body": [
+            "A filing reported on December 16 proposes a transfer of 27,35,500 shares to Vijal Patel from his mother.",
+            "The proposed gift involves no purchase price.",
+            "The intended transfer date was on or after December 23."
+          ],
+          "source": "ScoutQuest · 16 Dec",
+          "url": "https://crisp.scoutquest.in/bharat-agri-fert-and-realty/promoter-proposes-to-receive-27-36-lakh-shares-by-gift-from-mother-5-h1hte94t"
+        },
+        {
+          "id": "d3",
+          "kind": "past",
+          "label": "Hallmark",
+          "title": "The Hall family goes from CEO roles to board seats",
+          "body": [
+            "J.C. Hall founded Hallmark in Kansas City in 1910.",
+            "He passed the chief executive role to his son Don after 56 years.",
+            "Grandsons later served in executive posts, while company veteran Mike Perry became CEO."
+          ],
+          "source": "Hallmark corporate leadership",
+          "url": "https://corporate.hallmark.com/about/hallmark-cards-company/leadership/",
+          "era": "1910 onward"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "L.L.Bean",
+          "title": "Leon Gorman learned the family business from the floor",
+          "body": [
+            "The founder’s grandson entered L.L.Bean in 1961.",
+            "He learned the business by working with customers and studying its catalogues.",
+            "After his grandfather died in 1967, Gorman became president."
+          ],
+          "source": "L.L.Bean leadership",
+          "url": "https://www.llbean.com/llb/shop/516919?page=leadership",
+          "era": "1961–67"
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "Roca",
+          "title": "Roca grows a family business around bathroom products",
+          "body": [
+            "The company was established in Barcelona in 1917.",
+            "It remains family-owned and operates internationally in bathroom products.",
+            "Its stated strategy emphasises independence and reinvesting for long-term growth."
+          ],
+          "source": "Roca Group",
+          "url": "https://rocagroup.com/about-us",
+          "era": "1917 onward"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "Dendera",
+          "title": "Excavation reveals traces of Coptic domestic life",
+          "body": [
+            "Ain Shams University archaeologists found mudbrick rooms at Dendera in Egypt.",
+            "Surviving red and white plaster suggests how the interiors were decorated.",
+            "Storage vessels and pottery remains offer clues to local economic life."
+          ],
+          "source": "HeritageDaily · 26 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/ancient-residential-building-reveals-evidence-of-coptic-life-at-dendera/160489"
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Urartu",
+          "title": "Ancient Armenian ovens suggest a large bakery",
+          "body": [
+            "Excavations at Argishtikhinili revealed three cylindrical ovens.",
+            "Charred wheat, barley, millet and lentils survived alongside grinding equipment.",
+            "The researchers suggest that production may have supplied a wider population."
+          ],
+          "source": "HeritageDaily · 26 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/2700-year-old-bread-ovens-reveal-possible-urartian-bakery-in-armenia/160486"
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Gunma tombs",
+          "title": "Volcanic deposits preserve four ancient Japanese tombs",
+          "body": [
+            "A burial site in Gunma contains four unusually square, stone-built mounds.",
+            "Volcanic layers date the monuments to the sixth century.",
+            "Pottery left on the outside of two tombs survived in its original position."
+          ],
+          "source": "HeritageDaily · 25 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/1500-year-old-tombs-buried-by-volcanic-eruption-uncovered-in-japan/160482"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "Art Gallery",
+          "title": "Madras turns Victoria Memorial Hall into an art gallery",
+          "body": [
+            "The Indo-Saracenic building was opened in 1909.",
+            "The army occupied it during the 1940s.",
+            "In November 1951 the building opened to the public as the National Art Gallery."
+          ],
+          "source": "Government Museum Chennai conservation manual",
+          "url": "https://govtmuseumchennai.org/uploads/topics/16567469701292.pdf#page=172",
+          "era": "1909–1951",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/National-Art-Gallery-Egmore_Chennai_India.jpg/1280px-National-Art-Gallery-Egmore_Chennai_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "N. Vivekananthamoorthy / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:National-Art-Gallery-Egmore_Chennai_India.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Nainsukh",
+          "title": "A quiet court portrait by the Guler master",
+          "body": [
+            "The Metropolitan Museum attributes this drawing to Nainsukh.",
+            "It depicts his patron Raja Balwant Singh in profile, holding a sheathed sword.",
+            "Fine lines and restrained colour make the subject’s posture especially expressive."
+          ],
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/825668?amp=&ft=India+%28Himachal+Pradesh%2C+Guler%29",
+          "era": "18th c."
+        }
+      ]
+    }
+  ]
+}

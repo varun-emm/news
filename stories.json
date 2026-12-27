@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T03:49:29+05:30",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T03:43:37+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,70 +12,76 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Sindhu",
-          "title": "Sindhu promoters propose a family share transfer",
+          "label": "Agarwal",
+          "title": "Agarwal proposes share gift to family trust",
           "body": [
-            "A December 22 exchange disclosure describes a proposed gift of shares among promoter-group members.",
-            "Up to about 86.5 lakh shares, or 0.47% of capital, are covered.",
-            "Aggregate promoter ownership is expected to stay unchanged."
+            "Suryalakshmi Cotton Mills disclosed a proposed gift of 11,33,794 shares.",
+            "The transfer represents 6.03% of company equity.",
+            "The family trust would rise to 15% ownership if completed."
           ],
-          "source": "NSE filing · 22 Dec",
-          "url": "https://nsearchives.nseindia.com/corporate/SINDHUTRAD_22122026173638_10_5_STLLSE.pdf#page=3"
+          "source": "Kalkine · 24 Dec",
+          "url": "https://kalkinemedia.com/in/news/announcements/suryalakshmi-cotton-mills-nsesuryalaxmi-promoter-transfers-603-shares-to-family-trust-via-gift"
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Patel family",
-          "title": "Bharat Agri promoter proposes gifts within the family",
+          "label": "Kanani",
+          "title": "Neogen promoter shifts shares into family trust",
           "body": [
-            "A filing reported on December 16 proposes a transfer of 27,35,500 shares to Vijal Patel from his mother.",
-            "The proposed gift involves no purchase price.",
-            "The intended transfer date was on or after December 23."
+            "Managing director Harin Kanani gifted 26,38,250 shares on December 22.",
+            "The shares represent 8.78% of Neogen Chemicals equity.",
+            "The family trust is part of the promoter group."
           ],
-          "source": "ScoutQuest · 16 Dec",
-          "url": "https://crisp.scoutquest.in/bharat-agri-fert-and-realty/promoter-proposes-to-receive-27-36-lakh-shares-by-gift-from-mother-5-h1hte94t"
+          "source": "MarketsMojo · 24 Dec",
+          "url": "https://www.marketsmojo.com/first-bell/category/company-update/page/7"
         },
         {
           "id": "d3",
           "kind": "past",
-          "label": "Hallmark",
-          "title": "The Hall family goes from CEO roles to board seats",
+          "label": "Swire",
+          "title": "Swire sustains control through a family holding company",
           "body": [
-            "J.C. Hall founded Hallmark in Kansas City in 1910.",
-            "He passed the chief executive role to his son Don after 56 years.",
-            "Grandsons later served in executive posts, while company veteran Mike Perry became CEO."
+            "John Swire & Sons describes itself as a sixth-generation family business.",
+            "The UK-based holding company operates across multiple industries.",
+            "Its roughly 64% stake in listed Swire Pacific holds much of its Asian business."
           ],
-          "source": "Hallmark corporate leadership",
-          "url": "https://corporate.hallmark.com/about/hallmark-cards-company/leadership/",
-          "era": "1910 onward"
+          "source": "Swire corporate site",
+          "url": "https://www.swire.com/our-group",
+          "era": "1810s onward"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "L.L.Bean",
-          "title": "Leon Gorman learned the family business from the floor",
+          "label": "Kongo Gumi",
+          "title": "Japanese temple builders preserve centuries of inherited craft",
           "body": [
-            "The founder’s grandson entered L.L.Bean in 1961.",
-            "He learned the business by working with customers and studying its catalogues.",
-            "After his grandfather died in 1967, Gorman became president."
+            "Kongo Gumi traces its history to a temple carpenter appointed in 578.",
+            "The firm joined Takamatsu Construction Group in 2005, according to the group.",
+            "Generations of Kongo family heads took part in the ceremonial duties at Shiten-no-ji."
           ],
-          "source": "L.L.Bean leadership",
-          "url": "https://www.llbean.com/llb/shop/516919?page=leadership",
-          "era": "1961–67"
+          "source": "Takamatsu Construction Group",
+          "url": "https://www.takamatsu-cg.co.jp/eng/about/esg/social/culture/post-3.html",
+          "era": "578 onward",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kongo_Gumi_workers_in_early_20th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "撮影者　不明　http://www.kongogumi.co.jp/enkaku.html / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Kongo_Gumi_workers_in_early_20th_century.jpg",
+            "license": "Public domain"
+          }
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Roca",
-          "title": "Roca grows a family business around bathroom products",
+          "label": "Marriott",
+          "title": "Marriott grew from a family-run root beer stand",
           "body": [
-            "The company was established in Barcelona in 1917.",
-            "It remains family-owned and operates internationally in bathroom products.",
-            "Its stated strategy emphasises independence and reinvesting for long-term growth."
+            "J. Willard and Alice Marriott opened a nine-seat root beer stand in 1927.",
+            "Their son Bill went into the family business.",
+            "He spent more than six decades leading its growth into a global lodging company."
           ],
-          "source": "Roca Group",
-          "url": "https://rocagroup.com/about-us",
-          "era": "1917 onward"
+          "source": "Marriott corporate history",
+          "url": "https://www.marriott.com/en-gb/culture-and-values/marriott-family-history.mi",
+          "era": "1927 onward"
         }
       ]
     },
@@ -89,75 +95,75 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Dendera",
-          "title": "Excavation reveals traces of Coptic domestic life",
+          "label": "Krishna",
+          "title": "Khmer lintel of Krishna emerges in Thailand",
           "body": [
-            "Ain Shams University archaeologists found mudbrick rooms at Dendera in Egypt.",
-            "Surviving red and white plaster suggests how the interiors were decorated.",
-            "Storage vessels and pottery remains offer clues to local economic life."
+            "Archaeologists found a sandstone lintel at Ku Prasat Hin Sai.",
+            "It shows Krishna subduing the serpent Kaliya.",
+            "The carving is dated to the 11th-century Baphuon style."
           ],
-          "source": "HeritageDaily · 26 Dec",
-          "url": "https://www.heritagedaily.com/2026/12/ancient-residential-building-reveals-evidence-of-coptic-life-at-dendera/160489"
+          "source": "The History Blog · 27 Dec",
+          "url": "https://www.thehistoryblog.com/archives/date/2026/12/27"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Urartu",
-          "title": "Ancient Armenian ovens suggest a large bakery",
+          "label": "Mithras",
+          "title": "Roman inscription reveals a link to ancient Syria",
           "body": [
-            "Excavations at Argishtikhinili revealed three cylindrical ovens.",
-            "Charred wheat, barley, millet and lentils survived alongside grinding equipment.",
-            "The researchers suggest that production may have supplied a wider population."
+            "A marble fragment found near Belgrade in 2010 carries a Latin dedication to Mithras.",
+            "It refers to Valens and a unit from Emesa, now Homs in Syria.",
+            "The lettering suggests an early third-century date."
           ],
-          "source": "HeritageDaily · 26 Dec",
-          "url": "https://www.heritagedaily.com/2026/12/2700-year-old-bread-ovens-reveal-possible-urartian-bakery-in-armenia/160486"
+          "source": "Ancient Herald · 27 Dec",
+          "url": "https://ancientherald.com/2026/12/syrian-archer-unit-s-vow-to-mithras-found-on-roman-marble-near-belgrad/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Gunma tombs",
-          "title": "Volcanic deposits preserve four ancient Japanese tombs",
+          "label": "Jutland pots",
+          "title": "Museum study explores how prehistoric pottery attracts attention",
           "body": [
-            "A burial site in Gunma contains four unusually square, stone-built mounds.",
-            "Volcanic layers date the monuments to the sixth century.",
-            "Pottery left on the outside of two tombs survived in its original position."
+            "A December report describes research using eye tracking at Moesgaard Museum.",
+            "Participants viewed 28 pots from prehistoric Jutland.",
+            "The vessels span roughly 4800 BCE to the end of the pre-Roman Iron Age."
           ],
-          "source": "HeritageDaily · 25 Dec",
-          "url": "https://www.heritagedaily.com/2026/12/1500-year-old-tombs-buried-by-volcanic-eruption-uncovered-in-japan/160482"
+          "source": "Ancient Herald · 27 Dec",
+          "url": "https://ancientherald.com/2026/12/eye-tracking-test-in-denmark-shows-which-prehistoric-pots-hold-our-gaz/"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Art Gallery",
-          "title": "Madras turns Victoria Memorial Hall into an art gallery",
+          "label": "St Mary’s",
+          "title": "St Mary’s Church stands inside Fort St George",
           "body": [
-            "The Indo-Saracenic building was opened in 1909.",
-            "The army occupied it during the 1940s.",
-            "In November 1951 the building opened to the public as the National Art Gallery."
+            "Construction of the Anglican church began in 1679.",
+            "It was consecrated in October 1680.",
+            "Its curved roof and thick masonry are distinctive features of the colonial structure."
           ],
-          "source": "Government Museum Chennai conservation manual",
-          "url": "https://govtmuseumchennai.org/uploads/topics/16567469701292.pdf#page=172",
-          "era": "1909–1951",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/National-Art-Gallery-Egmore_Chennai_India.jpg/1280px-National-Art-Gallery-Egmore_Chennai_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "N. Vivekananthamoorthy / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:National-Art-Gallery-Egmore_Chennai_India.jpg",
-            "license": "CC BY-SA 4.0"
-          }
+          "source": "Incredible India",
+          "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/st-marys-church",
+          "era": "1679–1680"
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Nainsukh",
-          "title": "A quiet court portrait by the Guler master",
+          "label": "Manaku",
+          "title": "Manaku’s Ramayana folio depicts several moments together",
           "body": [
-            "The Metropolitan Museum attributes this drawing to Nainsukh.",
-            "It depicts his patron Raja Balwant Singh in profile, holding a sheathed sword.",
-            "Fine lines and restrained colour make the subject’s posture especially expressive."
+            "The painting comes from a Guler series dated around 1725.",
+            "The artist depicts Rama releasing two messengers in a continuous narrative.",
+            "The folio combines opaque watercolour, ink and gold."
           ],
-          "source": "Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/art/collection/search/825668?amp=&ft=India+%28Himachal+Pradesh%2C+Guler%29",
-          "era": "18th c."
+          "source": "Metropolitan Museum of Art catalogue",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf#page=157",
+          "era": "c. 1725",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg/1280px-Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Manaku / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg",
+            "license": "CC0"
+          }
         }
       ]
     }
