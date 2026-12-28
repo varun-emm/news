@@ -28,7 +28,7 @@ In ChatGPT → Codex → Settings → Environments, create or edit the environme
 ## Step 2: paste this as the daily task in Codex
 
 > Do today's daily NEWS build for this repo, exactly as AGENTS.md describes (Section 3), for today's date in
-> Asia/Kolkata. Change content files only: news.json, more.json, fun.json, hindi.json, stories.json,
+> Asia/Kolkata. Change content files only: news.json, more.json, fun.json, stories.json,
 > fashion-week.json, tenders.json, mba.json and archive/. Do not touch index.html, tools/ or anything else.
 > Run `python3 tools/check.py` and fix everything it reports before committing. Commit as "NEWS <date>".
 > Finish with the short report from AGENTS.md Step 5.

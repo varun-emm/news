@@ -1,0 +1,870 @@
+# Strip scripts. stage.py turns each one into six drawn panels.
+#
+#   ## id | title | card colour
+#   > caption hindi = caption english | place | props | people behind     (caption, props and people can be empty)
+#   who.mood: Hinglish = English          (add ! after the mood to shout; leave the text empty for a silent listener)
+#
+# Places: rooftop blackout office mall park theatre beach dusk night cafe metro gym tapri tapriwet rain airport books lift,
+#         or two at once for phone chats: office/park
+# Moods:  gaze smile soft grin laugh wink smirk cold oops
+# Two people talk per panel. The hero stands on the left.
+
+## aarav-05 | Lift Mein | #5b5488
+> | lift | |
+kiara.cold: Button daba doge? Seventh floor. = Press the button? Seventh floor.
+aarav.grin: Seventh? Mera bhi. Destiny hai! = Seventh? Mine too. It's destiny!
+> | lift | |
+kiara.smirk: Tumne third dabaya tha. Maine dekha. = You had pressed third. I saw.
+aarav.oops: Observant. Ab thoda darr lag raha hai. = Observant. Now I'm a little scared.
+> Dhadaam! = Thud! | lift | |
+kiara.oops!: Lift ruk gayi! = The lift has stopped!
+aarav.oops: Maine kuch nahi kiya. Promise. = I didn't do anything. Promise.
+> | lift | |
+aarav.gaze: Do minute mein khulegi. Joke sunogi? = It'll open in two minutes. Want a joke?
+kiara.cold: Nahi. Oxygen bacha ke rakho. = No. Save your oxygen.
+> | lift | |
+kiara.laugh: Tumhare curls button mein phas gaye! = Your curls are stuck in the button!
+aarav.oops: Yeh moment romantic hona tha! = This was meant to be romantic!
+> Seventh floor = Seventh floor | lift | |
+kiara.smile: Kal bhi seventh floor aaoge? = Coming to the seventh floor tomorrow too?
+aarav.wink: Roz. Par seedhiyon se. = Every day. But by the stairs.
+
+## aarav-06 | Third Coach | #c25a2e
+> Metro, 9 baje = Metro, 9 am | metro | |
+naina.cold: Yeh ladies seat hai. = This is a ladies' seat.
+aarav.oops: Main toh bas seat garam kar raha tha. = I was only warming it up.
+> | metro | |
+naina.smirk: Kitni der se? = For how long?
+aarav.gaze: Teen station se. Service charge nahi lunga. = Three stations. No service charge.
+> | metro | |
+aarav.smile: Tum kahan utrogi? = Where do you get off?
+naina.cold: Jahan tum nahi utroge. = Wherever you don't.
+> Agla station = Next station | metro | |
+aarav.oops: Arre, yeh toh mera station tha! = Oh no, that was my station!
+naina.laugh: Toh utre kyun nahi? = Then why didn't you get off?
+> | metro | |
+aarav.gaze: Hamari baat adhoori thi. = Our talk wasn't finished.
+naina.smirk: Baat shuru kab hui thi? = When did it even start?
+> Last stop = Last stop | metro | |
+naina.smile: Kal 8:40 wali metro. Third coach. = Tomorrow, the 8:40 metro. Third coach.
+aarav.grin: Pakka. Is baar khada rahunga. = Done. This time I'll stand.
+
+## aarav-07 | Leg Day | #2f7a74
+> | gym | |
+aarav.grin: Metro wali! Destiny phir se. = Metro girl! Destiny again.
+naina.cold: Destiny nahi. Same locality. = Not destiny. Same locality.
+> | gym | dumbbell |
+naina.smirk: Pehli baar gym aaye ho? = First time at a gym?
+aarav.gaze: Doosri. Pehli baar sirf selfie li thi. = Second. The first time I just took a selfie.
+> | gym | |
+naina.grin: Toh aaj leg day. Mere saath. = Then today is leg day. With me.
+aarav.wink: Main toh sirf charm train karta hoon. = I only train my charm.
+> 20 min baad = 20 min later | gym | |
+aarav.oops: Naina... mere pair kahan hain? = Naina... where are my legs?
+naina.laugh: Abhi toh warm-up hua hai! = That was only the warm-up!
+> | gym | dumbbell |
+aarav.cold: Sabko batana, main handsome tha. = Tell everyone I was handsome.
+naina.laugh: Bataungi. Dramatic bhi the. = I will. Dramatic too.
+> Agle din, metro = Next day, metro | metro | |
+aarav.oops: Aaj seat de do. Please. = Let me sit today. Please.
+naina.laugh: Lo. Ladies aur legends ke liye. = Here. For ladies and legends.
+
+## aarav-08 | Dinner Invite | #9c5a2a
+> | cafe | table cups |
+ira.cold: Yeh hai dinner invite? Chai? = This is the dinner invite? Chai?
+aarav.gaze: Beta version dinner. Full version baad mein. = Beta version dinner. Full version later.
+> | cafe | table cups |
+ira.smirk: Rating system yaad hai na? = You remember the rating system?
+aarav.grin: Do se shuru hua tha. Aaj kitna? = We started at two. What's today's?
+> | cafe | table cups |
+ira.gaze: Time pe aaye. Plus one. = You came on time. Plus one.
+aarav.smile: Shirt bhi khud dhoyi hai. Plus two? = I washed the shirt myself. Plus two?
+> | cafe | table bill |
+ira.smirk: Bill main dungi. Shirt ka udhaar. = I'll pay. I owe you for the shirt.
+aarav.oops: Arre! Meri hero wali line chali gayi. = Hey! There goes my hero moment.
+> | cafe | table |
+aarav.wink: Theek hai. Agla dinner mera. = Fine. The next dinner is on me.
+ira.cold: Kisne bola agla hoga? = Who said there'll be a next one?
+> Ghar jaate hue = On the way home | rooftop | |
+aarav.grin: Final rating? = Final rating?
+ira.smirk: 6.5. Overacting ke number kate. = 6.5. I cut marks for overacting.
+
+## aarav-09 | Galat Gate | #2d6d9c
+> Airport, 2 baje = Airport, 2 pm | airport | |
+aarav.grin: Zoya! Dekho, on-time departure! = Zoya! Look, on-time departure!
+zoya.smirk: Tumhari flight 6 baje hai. = Your flight is at 6.
+> | airport | |
+aarav.gaze: Pichhli baar late tha. Buffer rakha hai. = I was late last time. I kept a buffer.
+zoya.laugh: Chaar ghante ka buffer? = A four-hour buffer?
+> | airport | |
+aarav.wink: Tumhari flight mein window seat milegi? = Can I get a window seat on your flight?
+zoya.smirk: Milegi. Par tum meri flight mein nahi ho. = Sure. But you're not on my flight.
+> | airport | |
+aarav.oops: Kya? Tum Mumbai nahi ja rahi? = What? You're not going to Mumbai?
+zoya.laugh: Singapore. Tum galat gate pe ho. = Singapore. You're at the wrong gate.
+> 6 baje = 6 pm | airport | |
+zoya.oops!: Aarav! Utho! Last call hai! = Aarav! Wake up! It's the last call!
+aarav.oops: Main so gaya tha?! = I fell asleep?!
+> Raat ko = That night | airport/night | phones |
+aarav.grin: Flight pakad li. Thank you, crew! = Made the flight. Thank you, crew!
+zoya.smile: Next time alarm bhi main lagaungi. = Next time I'll set your alarm too.
+
+## aarav-10 | Do Blue Tick | #3f5f9e
+> | office | desk phone |
+aarav.oops: Tara ne message dekha. Reply nahi kiya! = Tara saw my message. No reply!
+bunty.cold: Kitni der hui? = How long has it been?
+> | office | desk phone |
+aarav.oops: Poore chaar minute! = Four whole minutes!
+bunty.laugh: Bhai, usne phone bhi nahi rakha hoga. = Bro, she hasn't even put the phone down.
+> | office | desk phone |
+aarav.gaze: Double text kar doon? = Should I double text?
+bunty.oops!: Nahi! Red flag ban jaoge! = No! You'll become a red flag!
+> | office | desk phone |
+aarav.grin: Bas ek chhota sa meme bheja. = I sent just one tiny meme.
+bunty.oops: Ek? Yahan toh nau hain! = One? There are nine here!
+> | office/park | phones |
+tara.laugh: Sorry! Phone Bruno ke paas tha. = Sorry! Bruno had my phone.
+aarav.oops: Matlab blue tick Bruno ne diya? = So Bruno gave me the blue ticks?
+> | office/park | phones |
+tara.smirk: Haan. Use tumhare memes pasand nahi aaye. = Yes. He didn't like your memes.
+aarav.laugh: Tough crowd. Shaam ko biscuit launga. = Tough crowd. I'll bring biscuits tonight.
+
+## aarav-11 | Serious Cover | #7a4a2c
+> | books | |
+meera.cold: Tum? Phir meri jagah pe? = You? In my spot again?
+aarav.grin: Meera! Is baar sirf khada hoon. = Meera! This time I'm only standing.
+> | books | |
+meera.smirk: Tum kitaabein padhte ho? = Do you read books?
+aarav.gaze: Haan. Cover toh zaroor padhta hoon. = Yes. I always read the cover.
+> | books | book |
+meera.gaze: Toh batao, kaunsi acchi hai? = Then tell me, which one is good?
+aarav.smile: Yeh! Iska cover bahut serious hai. = This one! Very serious cover.
+> | books | book |
+meera.laugh: Yeh pressure cooker ka manual hai! = That's a pressure cooker manual!
+aarav.oops: Tabhi story mein itni seeti thi. = No wonder the story had so many whistles.
+> | books | bookred |
+meera.smile: Yeh lo. Ek hafte mein test lungi. = Take this. I'll test you in a week.
+aarav.oops: Date ka bhi syllabus hota hai?! = Dates have a syllabus?!
+> Ek hafte baad = A week later | cafe | table cups |
+aarav.soft: Poori padhi. End mein roya bhi. = Read it all. I even cried at the end.
+meera.laugh: Woh comedy thi, Aarav. = It was a comedy, Aarav.
+
+## aarav-12 | Ek Chhata | #45587f
+> | rain | umbrellaR |
+aarav.oops: Baarish mein mere curls khatam! = The rain has finished my curls!
+riya.smirk: Weather app nahi dekhte? = Don't you check the weather app?
+> | rain | umbrellaR |
+aarav.gaze: Dekha tha. Tumhara mention nahi tha. = I did. It didn't mention you.
+riya.cold: Line geeli hai. Chalegi nahi. = That line is soggy. It won't work.
+> | rain | umbrella |
+riya.smile: Metro tak chhod deti hoon. Bas. = I'll drop you at the metro. That's all.
+aarav.grin: Metro door hai. Achhi khabar hai! = The metro is far. Great news!
+> Raaste mein = On the way | tapriwet | table cups |
+riya.smirk: Chai break. Tum pilaoge. = Chai break. You're paying.
+aarav.wink: Umbrella ka kiraya? Done. = Umbrella rent? Done.
+> | tapri | umbrellaR |
+aarav.smile: Baarish ruk gayi. Ab chhata kyun? = The rain stopped. Why the umbrella now?
+riya.gaze: Dhoop bhi toh lagti hai. = There's sun too, you know.
+> Metro station = Metro station | metro | umbrellaL |
+aarav.oops: Arre! Umbrella mere paas reh gaya! = Oh! I still have your umbrella!
+riya.smirk: Pata hai. Kal wapas lana. = I know. Bring it back tomorrow.
+
+## aarav-13 | Karaoke Hero | #7a3b8c
+> | rooftop | mic |
+kiara.smirk: Lift wale hero! Gaana gaoge? = Lift hero! Will you sing?
+aarav.gaze: Main gaata nahi. Feel karta hoon. = I don't sing. I feel.
+> | rooftop | mic |
+kiara.grin: Matlab darr gaye? = So you're scared?
+aarav.oops: Darr? Mujhe? Mic do! = Scared? Me? Give me the mic!
+> | rooftop | micL |
+aarav.laugh!: AAA! Oooo! Yeaaah! = AAA! Oooo! Yeaaah!
+kiara.oops: Yeh gaana hai ya fire alarm? = Is that a song or a fire alarm?
+> | rooftop | micL | neha.laugh
+bunty.oops: Bhai, neeche se padosi aa gaye! = Bro, the neighbours have come up!
+aarav.grin: Padosi nahi, Bunty. Fans. = Not neighbours, Bunty. Fans.
+> | rooftop | micL |
+kiara.laugh: Itna bura, itne confidence se? = So bad, with so much confidence?
+aarav.wink: Talent alag hai. Confidence free hai. = Talent is separate. Confidence is free.
+> | rooftop | |
+kiara.smile: Next time duet. Tumhari awaaz dhak lungi. = Duet next time. I'll cover your voice.
+aarav.grin: Duet? Matlab next time pakka! = Duet? So there is a next time!
+
+## aarav-14 | Paneer Wale | #a33a4e
+> Shaadi, 8 baje = Wedding, 8 pm | rooftop | |
+simran.cold: Ladke wale ho ya ladki wale? = Groom's side or bride's side?
+aarav.grin: Paneer wale. = Paneer's side.
+> | rooftop | |
+simran.oops: Matlab invited nahi ho?! = So you're not invited?!
+aarav.gaze: Invite tha. Bunty ke naam ka. = There was an invite. In Bunty's name.
+> | rooftop | |
+simran.smirk: Dulhan meri cousin hai. Security bulaun? = The bride is my cousin. Shall I call security?
+aarav.oops: Ruko! Maine lifafa bhi diya hai! = Wait! I even gave an envelope!
+> | rooftop | letter |
+simran.cold: Lifafe mein kya hai? = What's in the envelope?
+aarav.wink: Ikyaavan rupaye aur mera number. = Fifty-one rupees and my number.
+> | rooftop | |
+simran.laugh: Number kiske liye?! = Who is the number for?!
+aarav.gaze: Jo lifafa khole. Kismat ki baat hai. = Whoever opens it. It's up to fate.
+> Shaadi ke baad = After the wedding | rooftop | letter |
+simran.smirk: Lifafa maine khola. Unlucky me. = I opened the envelope. Unlucky me.
+aarav.laugh: Paneer bhi, kismat bhi! = Paneer and luck, both!
+
+## aarav-15 | Dog Sitter | #3b7d52
+> | park | dog |
+tara.smile: Do ghante Bruno sambhal loge? = Can you watch Bruno for two hours?
+aarav.grin: Main aur Bruno? Best friends! = Me and Bruno? Best friends!
+> 10 min baad = 10 min later | park | |
+uncle.cold: Beta, woh dog tumhara tha? = Son, was that dog yours?
+aarav.oops: Tha? Matlab... Bruno?! = Was? You mean... Bruno?!
+> | park | |
+uncle.gaze: Tumhara sandwich leke bhaaga hai. = He ran off with your sandwich.
+aarav.oops: Mera sandwich bhi gaya?! = My sandwich is gone too?!
+> | park/cafe | phones |
+tara.smile: Sab theek hai na? = Is everything okay?
+aarav.grin: Ekdum! Bruno... meditation kar raha hai. = Totally! Bruno is... meditating.
+> | park | dog |
+hijo.laugh: Yeh mere paas aaya. Hum dost ban gaye! = He came to me. We're friends now!
+aarav.soft: Hijo! Bhai, tune jaan bacha li. = Hijo! Bro, you saved my life.
+> | park | dog |
+tara.smirk: Bruno ke muh pe mayo kyun hai? = Why does Bruno have mayo on his face?
+aarav.gaze: Meditation mein snacks allowed hain. = Snacks are allowed in meditation.
+
+## aarav-16 | Front Camera | #b5583f
+> | beach | |
+naina.smile: Ek photo kheech doge? = Will you take a photo of me?
+aarav.grin: Zaroor. Main professional hoon. = Of course. I'm a professional.
+> | beach | phone |
+aarav.wink: Thoda chand ki taraf dekho. = Look a little towards the moon.
+naina.cold: Chand abhi nikla nahi hai. = The moon isn't out yet.
+> | dusk | phoneR |
+naina.oops: Yeh toh saari tumhari selfies hain! = These are all selfies of you!
+aarav.oops: Front camera on tha?! = The front camera was on?!
+> | dusk | phoneR |
+naina.laugh: Satrah photos. Har ek mein alag pose! = Seventeen photos. A new pose in each!
+aarav.grin: Professional bola tha na? = I said professional, didn't I?
+> | dusk | phoneR |
+aarav.oops: Delete kar do. Please. = Delete them. Please.
+naina.smirk: Ek rakh rahi hoon. Meme ke liye. = I'm keeping one. For a meme.
+> Raat ko = That night | cafe/night | phones |
+aarav.oops: Tumne sach mein mera meme bana diya?! = You really made me a meme?!
+naina.laugh: Do sau likes. Famous ho gaye! = Two hundred likes. You're famous!
+
+## aarav-17 | Gol Roti | #a86a2c
+> Cooking class = Cooking class | cafe | table |
+kiara.smirk: Tum yahan bhi? = You're here too?
+aarav.gaze: Gol roti banani hai. Life goal hai. = I want to make a round roti. Life goal.
+> | cafe | table roti |
+kiara.laugh: Yeh roti hai ya kisi desh ka map? = Is that a roti or a map of a country?
+aarav.oops: Geography ke extra marks milenge? = Do I get extra marks for geography?
+> | cafe | table roti |
+kiara.smile: Haath halka rakho. Pressure kam. = Light hands. Less pressure.
+aarav.wink: Pressure mein hi toh main chamakta hoon. = Pressure is where I shine.
+> | cafe | table burnt |
+kiara.oops: Kuch jal raha hai! = Something is burning!
+aarav.gaze: Haan. Hamari chemistry. = Yes. Our chemistry.
+> | cafe | table burnt |
+kiara.oops!: Nahi! Tumhari roti! = No! Your roti!
+aarav.oops: Fire brigade ka number kya hai?! = What's the fire brigade's number?!
+> | cafe | table roti |
+kiara.smirk: Gas band. Doosri roti khaane layak hai. = Gas off. The second roti is edible.
+aarav.laugh: Yeh review main frame karwaunga! = I'm getting that review framed!
+
+## aarav-18 | Wifi Ka Naam | #5a5a96
+> Sunday = Sunday | lift | |
+kiara.cold: Tumhare wifi ka naam 'Aarav Is Single' hai? = Your wifi is named 'Aarav Is Single'?
+aarav.oops: Woh... marketing hai. = That's... marketing.
+> | lift | |
+kiara.smirk: Poori building dekh rahi hai. = The whole building can see it.
+aarav.grin: Response kaisa hai? = How's the response?
+> | lift | |
+aunty.grin: Beta, meri bhanji bhi single hai! = Son, my niece is single too!
+aarav.oops: Aunty, main toh... seedhiyan loonga. = Aunty, I'll... take the stairs.
+> | lift | |
+kiara.laugh: Marketing kaam kar gayi! = The marketing worked!
+aarav.oops: Naam abhi badal raha hoon. = I'm changing the name right now.
+> Shaam = Evening | rooftop | phone |
+kiara.cold: Naya naam 'Kiara Ke Liye Free'? = The new name is 'Free For Kiara'?
+aarav.gaze: Targeted marketing. = Targeted marketing.
+> | rooftop | |
+aarav.wink: Password chai pe bataunga. = I'll tell you the password over chai.
+kiara.smirk: Main mobile data use karti hoon. = I use mobile data.
+
+## aarav-19 | Galat Table | #8a6a2a
+> | cafe | table cups |
+aarav.grin: Sorry, late hua. Photo se bhi pretty ho! = Sorry I'm late. You're prettier than your photo!
+kavya.cold: Kaunsi photo? = What photo?
+> | cafe | table |
+aarav.oops: App wali... tum Simran nahi ho? = From the app... you're not Simran?
+kavya.smirk: Main Kavya hoon. Lunch kar rahi hoon. = I'm Kavya. I'm having lunch.
+> | cafe | table | simran.cold
+kavya.gaze: Simran shayad woh hai. Jo ja rahi hai. = That may be Simran. The one leaving.
+aarav.oops: Usne mujhe yahan flirt karte dekh liya?! = She saw me flirting over here?!
+> | cafe | table fries |
+kavya.laugh: Fries khao. Sympathy wali. = Have some fries. Sympathy fries.
+aarav.cold: Extra ketchup. Dard zyada hai. = Extra ketchup. The pain is deep.
+> | cafe | table fries |
+aarav.wink: Tumhara lunch break kitna lamba hai? = How long is your lunch break?
+kavya.cold: Pehle Simran ko sorry bolo. = First, say sorry to Simran.
+> Do minute baad = Two min later | cafe | table phone |
+aarav.smile: Bhej diya. Genuine wala sorry. = Sent. A genuine sorry.
+kavya.smile: Good. Ab fries share ho sakti hain. = Good. Now we can share the fries.
+
+## aarav-20 | Clear Naa | #b0702f
+> | tapri | table cups |
+simran.cold: Toh tum ho. Galat table wale. = So it's you. The wrong table guy.
+aarav.oops: Sorry, Simran. Meri galti thi. = Sorry, Simran. It was my fault.
+> | tapri | table cups |
+simran.gaze: Koi explanation hai? = Any explanation?
+aarav.gaze: Hai. Par sorry usse lamba hona chahiye. = Yes. But the sorry should be longer.
+> | tapri | table cups |
+simran.smirk: Achha jawab. Practice kiya tha? = Good answer. Did you practise?
+aarav.oops: Auto mein. Driver ne feedback bhi diya. = In the auto. The driver gave feedback.
+> | tapri | table cups |
+aarav.smile: Toh... ek aur chance? = So... one more chance?
+simran.smile: Nahi, Aarav. Vibe nahi hai. = No, Aarav. There's no vibe.
+> | tapri | table cups |
+aarav.soft: Fair enough. Chai phir bhi meri taraf se. = Fair enough. The chai is still on me.
+simran.laugh: Yeh mera best rejection tha! = That was my best rejection ever!
+> Agle din = The next day | office | desk |
+bunty.oops: Usne naa bola aur tu khush hai? = She said no and you're happy?
+aarav.grin: Clear naa bhi achhi hoti hai, bhai. = A clear no is a good thing too, bro.
+
+## aarav-21 | Scooty Doctor | #c0503a
+> | tapri | |
+naina.cold: Meri scooty start nahi ho rahi. = My scooty won't start.
+aarav.grin: Side hato. Main dekhta hoon. = Step aside. I'll take a look.
+> | tapri | |
+naina.smirk: Tumhe aata hai? = Do you know how?
+aarav.gaze: Video dekhi thi. Aadhi. = I watched a video. Half of it.
+> | tapri | |
+aarav.oops: Serious hai. Engine ka dil toot gaya. = It's serious. The engine's heart is broken.
+naina.cold: Engine ka... dil? = The engine's... heart?
+> | tapri | |
+naina.smirk: Main mechanical engineer hoon, Aarav. = I'm a mechanical engineer, Aarav.
+aarav.oops: Yeh pehle batana tha na! = You should have said so earlier!
+> | tapri | |
+naina.laugh: Bas petrol khatam hai. = It's just out of petrol.
+aarav.grin: Matlab dil khaali tha. Main close tha! = So its heart was empty. I was close!
+> Petrol pump tak = To the petrol pump | tapri | |
+naina.grin: Chalo, dhakka tum lagao. = Come on, you push.
+aarav.oops: Phir se leg day?! = Leg day again?!
+
+## aarav-22 | Muse | #4f7d46
+> | park | bookboard |
+kavya.cold: Model hila toh sketch kharab. = If the model moves, the sketch is ruined.
+aarav.gaze: Masterpiece hilte nahi. = Masterpieces don't move.
+> 1 ghante baad = 1 hour later | park | bookboard |
+aarav.oops: Naak khujla rahi hai! = My nose is itching!
+kavya.cold: Bilkul mat hilna. = Do not move.
+> | park | bookboard |
+aarav.oops: Ek machhar mujhse flirt kar raha hai. = A mosquito is flirting with me.
+kavya.smirk: Use bhi naa bol do. = Tell him no too.
+> | park | bookboard |
+aarav.grin: Ho gaya? Dikhao, dikhao! = Done? Show me, show me!
+kavya.gaze: Pakka ready ho? = Are you sure you're ready?
+> | park | samosaboard |
+aarav.oops!: Yeh toh samosa hai! = That's a samosa!
+kavya.laugh: Mujhe bhookh lagi thi. = I was hungry.
+> Tapri = Chai stall | tapri | table samosa |
+aarav.cold: Samosa ke liye ek ghanta khada raha? = I stood for an hour for a samosa?
+kavya.smile: Muse ko free samosa milta hai. = The muse gets a free samosa.
+
+## aarav-23 | Power Cut | #34407a
+> Light gayi = Power cut | blackout | |
+kiara.cold: Poori building mein light nahi hai. = The whole building has no power.
+aarav.grin: Isliye main aaya hoon. Glow karne. = That's why I'm here. To glow.
+> | blackout | phone |
+kiara.smirk: Phir phone ki torch kyun? = Then why the phone torch?
+aarav.wink: Backup glow. = Backup glow.
+> | blackout | |
+kiara.soft: Sheher mein pehli baar taare dikhe. = First time I've seen stars in the city.
+aarav.smile: Woh chamakta wala mere naam ka hai. = That shiny one is named after me.
+> | blackout | |
+kiara.laugh: Woh plane hai, Aarav. = That's a plane, Aarav.
+aarav.oops: Oh. Zoya ki flight hogi. = Oh. Must be Zoya's flight.
+> | rooftop | |
+aarav.cold: Light aa gayi. Mood gaya. = The power is back. The mood is gone.
+kiara.smile: Do minute aur baith jaate hain. = Let's sit two more minutes.
+> | rooftop | | kiara.laugh
+uncle.cold!: Kaun hai chhat pe?! = Who's on the roof?!
+aarav.oops: Electrician, uncle! = The electrician, uncle!
+
+## aarav-24 | Front Row | #a83b4a
+> Comedy show = Comedy show | theatre | seats |
+meera.cold: Front row kyun liya? = Why did you book the front row?
+aarav.grin: Best view hai. Kya galat ho sakta hai? = Best view. What could go wrong?
+> | theatre | mic |
+sameer.grin: Curly bhai, kya kaam karte ho? = Curly brother, what do you do?
+aarav.gaze: Main charm karta hoon. = I do charm.
+> | theatre | seats |
+sameer.laugh: Madam, yeh sach hai? = Madam, is that true?
+meera.smirk: Abhi free trial chal raha hai. = I'm on the free trial.
+> | theatre | seats |
+aarav.oops: Meera! Tum kiski team mein ho? = Meera! Whose team are you on?
+meera.laugh: Jokes ki team mein. = The jokes' team.
+> | theatre | mic | aarav.oops
+sameer.grin: Madam, stage pe aa jao! = Madam, come up on stage!
+meera.smile: Curls ki ek kahani sunaun? = Shall I tell a story about curls?
+> Show ke baad = After the show | mall | |
+aarav.soft: Tum mujhse zyada funny ho. = You're funnier than me.
+meera.smirk: Pata hai. Poori audience ko bhi. = I know. So does the whole audience.
+
+## aarav-25 | Speed Dating | #8c3f7f
+> Cafe, 7 baje = Cafe, 7 pm | cafe | |
+neha.grin: Speed dating! Teen minute, paanch table. = Speed dating! Three minutes, five tables.
+aarav.gaze: Mujhe toh ek minute kaafi hai. = One minute is enough for me.
+> Table 1 = Table 1 | cafe | table cups |
+kavya.smirk: Phir galat table pe aaye? = At the wrong table again?
+aarav.oops: Kavya?! Tum yahan? = Kavya?! You're here?
+> Table 2 = Table 2 | cafe | table cups |
+ira.smirk: Rating abhi bhi 6.5 hai. = The rating is still 6.5.
+aarav.oops: Ira?! Yeh setup hai kya? = Ira?! Is this a setup?
+> Table 3 = Table 3 | cafe | table cups |
+naina.laugh: Pair theek hain ab? = Are your legs okay now?
+aarav.oops!: Bunty! Yeh kiska idea tha?! = Bunty! Whose idea was this?!
+> | cafe | table cake | neha.laugh
+bunty.laugh: Happy birthday, bhai! Surprise party hai! = Happy birthday, bro! It's a surprise party!
+aarav.oops: Sab... mere liye aaye hain? = Everyone... came for me?
+> | rooftop | | naina.laugh kiara.laugh
+ira.smile: Overacting nahi ki aaj. Seven. = No overacting today. Seven.
+aarav.soft: Seven! Best birthday ever. = Seven! Best birthday ever.
+
+## hijo-04 | Paanchvi Manzil | #5b6a94
+> | lift | |
+hijo.smile: Good morning, uncle! Kaunsa floor? = Good morning, uncle! Which floor?
+uncle.cold: Paanch. Roz wahi. = Five. Same every day.
+> | lift | |
+hijo.gaze: Paanch pe aisa kya khaas hai? = What's so special about five?
+uncle.gaze: Mera office. Tees saal se. = My office. For thirty years.
+> | lift | |
+hijo.oops: Tees saal! Sabse mazedaar din kaunsa tha? = Thirty years! What was the funniest day?
+uncle.smile: Jab boss isi lift mein phasa tha. = When the boss got stuck in this lift.
+> | lift | |
+uncle.laugh: Humne pehle chai pi. Phir bataya. = We finished our chai first. Then we told them.
+hijo.laugh: Uncle, aap toh legend ho! = Uncle, you're a legend!
+> Agle din = The next day | lift | |
+uncle.smile: Good morning, Hijo! Floor seven, na? = Good morning, Hijo! Floor seven, right?
+hijo.oops: Aapko yaad hai! = You remembered!
+> | office | desk cups |
+neha.oops: Uncle toh kisi se baat nahi karte the! = Uncle never used to talk to anyone!
+hijo.smile: Kisi ne poocha hi nahi tha. = Nobody had asked.
+
+## hijo-05 | Teen Baar Naam | #7d4a96
+> Party, 9 baje = Party, 9 pm | rooftop | |
+bunty.cold: Main naam turant bhool jaata hoon. = I forget names instantly.
+hijo.gaze: Trick hai. Naam teen baar bolo. = There's a trick. Say the name three times.
+> | rooftop | | bunty.oops
+kiara.smile: Hi, main Kiara hoon. = Hi, I'm Kiara.
+hijo.smile: Hi Kiara! Kiara, yeh Bunty hai. = Hi Kiara! Kiara, this is Bunty.
+> | rooftop | glass |
+bunty.grin: Kiara, juice? Kiara, snacks? Kiara, kursi? = Kiara, juice? Kiara, snacks? Kiara, a chair?
+kiara.oops: Teen se zyada ho gaya. = That's more than three.
+> | rooftop | |
+hijo.laugh: Naam yaad rakhna tha, ratna nahi! = Remember the name, don't recite it!
+bunty.oops: Main nervous ho gaya tha! = I got nervous!
+> | rooftop | |
+kiara.laugh: It's okay, Bunty. Bunty. Bunty. = It's okay, Bunty. Bunty. Bunty.
+bunty.laugh: Dekha? Trick kaam karti hai! = See? The trick works!
+> Party ke baad = After the party | tapri | table cups |
+bunty.smile: Kiara. Curly hair, seventh floor, darr heights se. = Kiara. Curly hair, seventh floor, scared of heights.
+hijo.grin: Bhai, ab tu sikhayega mujhe! = Bro, now you'll be teaching me!
+
+## hijo-06 | Paanch Akshar | #c0632f
+> Metro, 9 baje = Metro, 9 am | metro | |
+hijo.gaze: Sab phone mein ghuse hain. = Everyone's buried in their phones.
+sameer.cold: Metro hai, bhai. Party nahi. = It's a metro, bro. Not a party.
+> | metro | book |
+hijo.smile: Uncle, crossword mein kya phasa hai? = Uncle, where are you stuck in the crossword?
+uncle.gaze: Paanch akshar. 'Milke khaana.' = Five letters. 'Eating together.'
+> | metro | | uncle.oops
+naina.grin: DAWAT! = DAWAT! (a feast)
+hijo.oops: Wah! Expert mil gayi! = Wow! We found an expert!
+> | metro | book |
+uncle.laugh: Agla? 'Jo kabhi time pe na aaye.' = Next? 'One who's never on time.'
+naina.laugh: BUNTY! = BUNTY!
+> | metro | |
+sameer.oops: Mera station nikal gaya! = I missed my station!
+hijo.laugh: Crossword khatam karke hi utrenge! = We get off only when the crossword is done!
+> Agle hafte = Next week | metro | tiffin | naina.laugh
+uncle.grin: Aaj do crossword laya hoon! = I've brought two crosswords today!
+hijo.laugh: Aur main samose. Dawat pakki! = And I've got samosas. It's a feast!
+
+## hijo-07 | Khaali Bench | #4b8a55
+> | park | |
+hijo.smile: Aunty, yeh bench khaali hai? = Aunty, is this bench free?
+aunty.smile: Haan beta. Hamesha khaali rehti hai. = Yes, son. It's always empty.
+> | park | |
+hijo.gaze: Aap roz aati ho? = Do you come every day?
+aunty.gaze: Haan. Bachche Canada mein hain. = Yes. My children are in Canada.
+> | park | phoneR |
+hijo.smile: Video call karte ho? = Do you video call?
+aunty.cold: Phone kharab hai. Unhe awaaz nahi jaati. = The phone is broken. They can't hear me.
+> | park | phone |
+hijo.grin: Aunty... phone mute pe tha. = Aunty... it was on mute.
+aunty.oops: Chhe mahine se?! = For six months?!
+> | park | phoneR |
+aunty.laugh: Beta bola, 'Mummy! Finally!' = My son said, 'Mummy! Finally!'
+hijo.soft: Ab roz baat hogi. = Now you'll talk every day.
+> Agle Sunday = Next Sunday | park | tiffin | neha.laugh bunty.laugh
+aunty.grin: Halwa laayi hoon. Sab baitho! = I've brought halwa. Sit, everyone!
+hijo.laugh: Bench chhoti pad gayi, aunty! = The bench is too small now, aunty!
+
+## hijo-08 | Hippo Ki Coffee | #96602c
+> | cafe | table |
+kavya.smile: Naam? Cup pe likhna hai. = Name? It's for the cup.
+hijo.smile: Hijo. H-I-J-O. = Hijo. H-I-J-O.
+> | cafe | table cups |
+hijo.laugh: Yahan toh 'Hippo' likha hai! = It says 'Hippo' here!
+kavya.oops: Sorry! Machine ka shor tha. = Sorry! The machine was loud.
+> | cafe | table cups |
+hijo.grin: Koi baat nahi. Hippo ko coffee pasand hai. = No problem. Hippos like coffee.
+kavya.laugh: Kal sahi likhungi. = I'll get it right tomorrow.
+> Agle din = The next day | cafe | table cups |
+hijo.oops: Aaj 'Hello' likha hai? = Today it says 'Hello'?
+kavya.smirk: Improve ho raha hai na? = It's improving, isn't it?
+> | cafe | table cups |
+hijo.gaze: Ek cup pe tumhara naam bhi hona chahiye. = One cup should have your name too.
+kavya.smile: Kavya. Spelling dhyaan se. = Kavya. Careful with the spelling.
+> Teesra din = Day three | cafe | table cups |
+kavya.laugh: Yeh 'Coffee Queen' kisne likha? = Who wrote 'Coffee Queen'?
+hijo.wink: Sorry. Machine ka shor tha. = Sorry. The machine was loud.
+
+## hijo-09 | Out Ya Not Out | #4f8a3c
+> | park | bat | hijo.oops
+bunty.cold!: Out tha! = That was out!
+sameer.cold!: Not out tha! = That was not out!
+> | park | |
+hijo.gaze: Ruko. Ek ek karke. Pehle Bunty. = Wait. One at a time. Bunty first.
+bunty.cold: Ball bat ko lagi. Maine suna! = The ball hit the bat. I heard it!
+> | park | bat |
+hijo.gaze: Ab Sameer. = Now Sameer.
+sameer.cold: Ball meri ghadi ko lagi thi! = The ball hit my watch!
+> | park | |
+hijo.smile: Matlab awaaz aayi thi. Dono sach bol rahe ho. = So there was a sound. You're both telling the truth.
+bunty.oops: Haan... yeh toh hai. = Yeah... that's true.
+> | park | ball |
+sameer.soft: Chal, phir se daal. = Come on, bowl again.
+bunty.grin: Aaja. Is baar ghadi utaar de. = Ready. Take off your watch this time.
+> | park | | bunty.laugh sameer.laugh
+neha.oops: Do minute mein jhagda khatam? = The fight is over in two minutes?
+hijo.smile: Pehle suna. Phir bola. Bas. = I listened first. Then I spoke. That's it.
+
+## hijo-10 | Raat Ke Noodles | #3f4a8c
+> Raat 12 baje = Midnight | rooftop | | hijo.gaze
+bunty.cold: Bahut bhookh lagi hai. = I'm so hungry.
+neha.cold: Fridge mein sirf nimbu hai. = There's only a lemon in the fridge.
+> | rooftop | |
+hijo.grin: Main noodles laata hoon. Sab ek cheez laao! = I'll get noodles. Everyone bring one thing!
+neha.oops: Nimbu count hota hai? = Does a lemon count?
+> 10 min baad = 10 min later | rooftop | |
+hijo.laugh: Sameer, itni saari gobhi?! = Sameer, that much cauliflower?!
+sameer.grin: Poha expert ka plan B! = The poha expert's plan B!
+> | rooftop | |
+bunty.oops: Main... sirf chammach laya. = I only brought... spoons.
+hijo.laugh: Bhai, tu hi hero hai. Haath se khaate kya? = Bro, you're the hero. Would we eat with our hands?
+> | rooftop | |
+kiara.cold: Itna shor kyun hai? = Why is it so noisy?
+hijo.smile: Sorry! Shor kam, noodles zyada. Aaoge? = Sorry! Less noise, more noodles. Join us?
+> | rooftop | tiffin | bunty.laugh sameer.laugh
+kiara.laugh: Nimbu ne toh kamaal kar diya! = The lemon made it amazing!
+neha.grin: Bola tha na! Nimbu count hota hai! = I told you! Lemons count!
+
+## hijo-11 | Tareef Ka Formula | #3c7486
+> | office | desk cups |
+sameer.oops: Logon ki tareef kaise karte ho? = How do you compliment people?
+hijo.smile: Cheez ki nahi. Choice ki karo. = Not the thing. Praise the choice.
+> | office | desk cups |
+sameer.cold: Matlab? = Meaning?
+hijo.gaze: 'Bag achha hai' nahi. 'Tumne achha chuna.' = Not 'Nice bag'. Say 'You chose well.'
+> | office | desk |
+sameer.grin: Neha, tumne example bahut sahi chuna. = Neha, you picked a great example.
+neha.oops: Thank you! Kisi ne toh notice kiya! = Thank you! Finally someone noticed!
+> | office | desk |
+sameer.grin: Bunty, shirt tumne achhi chuni! = Bunty, you chose a nice shirt!
+bunty.laugh: Mummy ne chuni hai, bhai. = My mum chose it, bro.
+> | office | desk |
+sameer.oops: Ab kya karun? = Now what do I do?
+hijo.laugh: Simple. Mummy ko bolo! = Simple. Tell his mum!
+> Phone pe = On the phone | office/cafe | phones |
+sameer.grin: Aunty, shirt ki choice top class hai! = Aunty, great choice of shirt!
+aunty.laugh: Is ladke ko roz ghar bulao! = Invite this boy home every day!
+
+## hijo-12 | Umbrella Team | #4a5c8a
+> | rain | umbrellaL |
+hijo.smile: Umbrella bada hai. Koi aana chahe? = It's a big umbrella. Anyone want in?
+riya.oops: Main! Interview ke liye late hoon! = Me! I'm late for an interview!
+> | rain | umbrella | riya.smile
+uncle.smile: Beta, meri bhi jagah hai? = Son, is there room for me?
+hijo.grin: Uncle, hamesha! = Always, uncle!
+> | rain | umbrella | hijo.smile
+riya.oops: Mera resume bheeg raha hai! = My resume is getting wet!
+uncle.smile: Meri file cover le lo. = Take my file cover.
+> | rain | umbrella |
+hijo.gaze: Pehla sawaal kya hoga? = What will the first question be?
+riya.cold: 'Apne baare mein batao.' = 'Tell me about yourself.'
+> | rain | umbrella | hijo.smile
+uncle.grin: Toh batao! Chalte chalte practice. = So tell us! Practise as we walk.
+riya.smile: Main Riya. Kapdon se kahani banati hoon. = I'm Riya. I tell stories with clothes.
+> Shaam = Evening | tapriwet | table cups | uncle.laugh
+riya.laugh: Job mil gayi! Chai meri taraf se! = I got the job! Chai is on me!
+hijo.laugh: Umbrella Team, cheers! = Umbrella Team, cheers!
+
+## hijo-13 | Naa Kaise Bolun | #6a5a96
+> | office | desk |
+bunty.grin: Saturday ko shifting hai. Aa raha hai na? = I'm moving house on Saturday. You're coming, right?
+hijo.oops: Saturday? Umm... haan? = Saturday? Umm... yes?
+> | office | desk |
+neha.cold: Tumne teen logon ko haan bola hai! = You've said yes to three people!
+hijo.oops: Mujhse naa nahi bola jaata. = I can't say no.
+> | office | desk cups |
+neha.smile: Naa bolo. Par ek raasta bhi do. = Say no. But offer another way.
+hijo.gaze: Raasta? Matlab? = Another way? Meaning?
+> | office | desk |
+hijo.smile: Bunty, Saturday nahi. Sunday subah pakka. = Bunty, not Saturday. Sunday morning, for sure.
+bunty.laugh: Sunday? Aur bhi achha! = Sunday? Even better!
+> | office | desk cups |
+hijo.oops: Itna aasaan tha?! = It was that easy?!
+neha.smirk: Naa se dosti nahi tooti. = A no doesn't break a friendship.
+> Sunday = Sunday | lift | |
+bunty.grin: Bas ek sofa hai. Aur fridge. Aur palang. = Just a sofa. And a fridge. And a bed.
+hijo.oops: Aaj naa bolna chahiye tha! = I should have said no today!
+
+## hijo-14 | Snacks Corner | #8a3f6e
+> | rooftop | glass |
+hijo.smile: Tum bhi snacks ke paas chhup rahi ho? = Are you hiding near the snacks too?
+naina.oops: Itna obvious hai? = Is it that obvious?
+> | rooftop | |
+naina.cold: Main yahan kisi ko nahi jaanti. = I don't know anyone here.
+hijo.grin: Ab ek ko jaanti ho. Main Hijo. = Now you know one. I'm Hijo.
+> | rooftop | |
+hijo.wink: Challenge! Teen log, ek ajeeb sawaal. = A challenge! Three people, one odd question.
+naina.smirk: Aur jo haara? = And the loser?
+> | rooftop | | hijo.smile
+naina.smile: Hi! Tumhara sabse ajeeb talent kya hai? = Hi! What's your weirdest talent?
+sameer.grin: Main kaan hila sakta hoon! = I can wiggle my ears!
+> | rooftop | |
+naina.laugh: Paanch dost ban gaye. Main jeeti! = I made five friends. I win!
+hijo.laugh: Party ki nayi star! = The new star of the party!
+> | rooftop | glass |
+hijo.gaze: Ab snacks ke paas main akela hoon. = Now I'm alone near the snacks.
+naina.smile: Chalo. Ab main tumhe sabse milwati hoon. = Come. Now I'll introduce you to everyone.
+
+## hijo-15 | Delay Party | #2f789c
+> 4 ghante late = 4 hours late | airport | |
+zoya.cold: Sab passengers gussa hain. = All the passengers are angry.
+hijo.gaze: Gussa nahi. Bore hain. = Not angry. Bored.
+> | airport | |
+hijo.grin: Kaun khelega dumb charades? = Who wants to play charades?
+aunty.grin: Main champion hoon, beta! = I'm a champion, son!
+> | airport | | hijo.laugh
+uncle.oops: Do shabd? Film? Hawa? = Two words? A film? Wind?
+aunty.laugh: Nahi! Main toh washroom dhoond rahi hoon! = No! I'm looking for the washroom!
+> | airport | |
+zoya.laugh: Pehli baar delay mein hasi suni. = First time I've heard laughter in a delay.
+hijo.smile: Aap bhi khelo! Crew vs passengers. = You play too! Crew versus passengers.
+> | airport | | hijo.laugh
+zoya.grin: Boarding shuru ho gayi! = Boarding has started!
+aunty.cold: Arre! Meri baari aane wali thi! = Oh no! It was almost my turn!
+> Landing ke baad = After landing | airport | |
+zoya.smile: Har delay pe tumhe bulaun? = Shall I call you for every delay?
+hijo.wink: Bas boarding pass bhej dena. = Just send me a boarding pass.
+
+## hijo-16 | Sheesha | #35807a
+> | gym | |
+sameer.cold: Sab mujhe dekh rahe hain. = Everyone is looking at me.
+hijo.smile: Nahi. Sab sheeshe mein khud ko dekh rahe hain. = No. Everyone's looking at themselves in the mirror.
+> | gym | | naina.gaze
+hijo.gaze: Chalo, Naina se form poochte hain. = Come, let's ask Naina about form.
+sameer.oops: Woh? Woh toh trainer se bhi strong hai! = Her? She's stronger than the trainer!
+> | gym | dumbbell |
+sameer.oops: Hi... form sikhaogi? = Hi... will you teach me the form?
+naina.smile: Zaroor! Pehle kamar seedhi. = Sure! First, back straight.
+> | gym | dumbbell |
+sameer.laugh!: Das! Ho gaya! = Ten! I did it!
+naina.laugh: Kal gyarah. Perfect shuruaat! = Eleven tomorrow. Perfect start!
+> Ek mahine baad = A month later | gym | dumbbell |
+hijo.oops: Bhai, tu toh pehchaan mein nahi aata! = Bro, I hardly recognise you!
+sameer.grin: Main bhi sheeshe mein yahi bolta hoon. = That's what I tell the mirror too.
+> | gym | | hijo.soft
+uncle.cold: Beta, sab mujhe dekh rahe hain. = Son, everyone is looking at me.
+sameer.smile: Nahi uncle. Sab khud ko dekh rahe hain. = No, uncle. They're looking at themselves.
+
+## hijo-17 | Friday Mystery | #6e4a34
+> | books | bookred |
+hijo.smile: Hi! Kaunsi kitaab hai? = Hi! Which book is that?
+meera.cold: Shh. Khooni pakadne wala hai. = Shh. The killer is about to be caught.
+> | books | bookred |
+meera.gaze: Mujhe driver pe shak hai. = I suspect the driver.
+hijo.oops: Main bhi yahi padh raha hoon! = I'm reading the same one!
+> | books | bookred |
+meera.oops: Spoiler mat dena! = No spoilers!
+hijo.laugh: Muh pe zip. = My lips are zipped.
+> Page 90 = Page 90 | books | bookred |
+meera.oops: Driver toh bekasoor nikla! = The driver turned out innocent!
+hijo.grin: Muh pe zip thi, warna bata deta! = My lips were zipped, or I'd have told you!
+> | books | |
+hijo.smile: Har Friday, ek mystery? = One mystery every Friday?
+meera.smirk: Do log ka club? Chalega. = A club of two? That works.
+> Teen Friday baad = Three Fridays later | cafe | table cups | hijo.laugh meera.smirk
+neha.grin: Khooni Bunty hai! = The killer is Bunty!
+bunty.oops: Main toh sirf chai laya tha! = I only brought the chai!
+
+## hijo-18 | Kachra Race | #2f7f96
+> | beach | |
+hijo.oops: Beach pe itna kachra! = So much rubbish on the beach!
+neha.cold: Hum do log kya kar lenge? = What can the two of us do?
+> | beach | trash |
+hijo.grin: Race! Ek bag tum, ek bag main. = A race! One bag for you, one for me.
+neha.smirk: Haarne wala ice cream khilayega. = The loser buys ice cream.
+> | beach | trash |
+kiara.smile: Yeh kaunsa game hai? = What game is this?
+hijo.laugh: Kachra race! Team mein aa jao. = A rubbish race! Join the team.
+> | beach | trash |
+uncle.laugh: Mera bag sabse bada hai! = My bag is the biggest!
+hijo.oops: Uncle, aap curtain le aaye?! = Uncle, did you bring a curtain?!
+> 1 ghante baad = 1 hour later | dusk | trash |
+neha.oops: Bees log ho gaye! Ice cream kaun dega? = There are twenty of us! Who's buying ice cream?
+hijo.oops: Yeh maine nahi socha tha. = I hadn't thought of that.
+> | dusk | | uncle.laugh neha.laugh
+kiara.laugh: Beach saaf. Wallet bhi saaf! = The beach is clean. So is your wallet!
+hijo.laugh: Best Sunday ever! = Best Sunday ever!
+
+## hijo-19 | Plus One Day | #a8703a
+> | office | desk | neha.cold
+hijo.gaze: Neha aaj itni chup kyun hai? = Why is Neha so quiet today?
+bunty.oops: Bhai... kal uska birthday tha! = Bro... yesterday was her birthday!
+> | office | desk |
+hijo.oops: Main bhool gaya! = I forgot!
+bunty.gaze: Bol de phone kharab tha. = Just say your phone was broken.
+> | office | desk |
+hijo.cold: Neha, main bhool gaya. Meri galti. Sorry. = Neha, I forgot. My fault. I'm sorry.
+neha.cold: Koi bahana nahi? = No excuse?
+> | office | desk |
+hijo.smile: Nahi. Par ek plan hai. = No. But I have a plan.
+neha.smirk: Sun rahi hoon. = I'm listening.
+> Shaam = Evening | cafe | table cake | bunty.laugh
+neha.laugh: 'Happy Birthday Plus One Day'?! = 'Happy Birthday Plus One Day'?!
+hijo.grin: Limited edition cake hai. = It's a limited edition cake.
+> | cafe | table cups |
+neha.smile: Bahana banate toh gussa rehti. = If you'd made an excuse, I'd still be angry.
+hijo.soft: Isliye seedha sach bola. = That's why I just told the truth.
+
+## hijo-20 | Bulb Step | #a2456a
+> Shaadi, 9 baje = Wedding, 9 pm | rooftop | |
+hijo.smile: Tum dance nahi kar rahi? = You're not dancing?
+simran.cold: Mujhe sirf ek step aata hai. = I only know one step.
+> | rooftop | |
+hijo.grin: Mujhe bhi. Bulb ghumana. = Me too. Turning a light bulb.
+simran.oops: Mera bhi wahi hai! = That's mine too!
+> | rooftop | |
+hijo.laugh: Ek haath se bulb ghumao! = Turn the bulb with one hand!
+simran.laugh: Doosre se dog ko sehlao! = Pat the dog with the other!
+> | rooftop | | hijo.oops
+aunty.grin: Side! Ab main sikhati hoon! = Move! Now I'll teach you!
+simran.laugh: Aunty toh pro nikli! = Aunty turned out to be a pro!
+> | rooftop | | aunty.laugh bunty.laugh
+simran.grin: Poora floor bulb ghuma raha hai! = The whole floor is turning bulbs!
+hijo.oops: Bijli ka bill kaun dega? = Who's paying the electricity bill?
+> | rooftop | |
+simran.smile: Agli shaadi tak ek naya step? = One new step before the next wedding?
+hijo.wink: Do step. Ambitious hain hum. = Two steps. We're ambitious.
+
+## hijo-21 | Bas Sunna | #a5673c
+> | tapri | table cups | kavya.cold
+bunty.grin: Kavya udaas hai. Joke sunata hoon! = Kavya is sad. I'll tell a joke!
+hijo.gaze: Ruk. Pehle poochte hain. = Wait. Let's ask first.
+> | tapri | table cups |
+hijo.smile: Solution chahiye, ya bas sunna hai? = Do you want a solution, or just an ear?
+kavya.oops: Bas... koi sun le. = Just... someone to listen.
+> | tapri | table cups |
+kavya.cold: Aaj cafe mein sab galat gaya. = Everything went wrong at the cafe today.
+hijo.gaze: Hmm. Phir kya hua? = Hmm. Then what happened?
+> | tapri | table cups | hijo.oops
+kavya.oops: Cheeni ki jagah namak daal diya! = I put salt instead of sugar!
+bunty.oops: Pure din?! = All day?!
+> | tapri | table cups |
+kavya.laugh: Aur ek uncle ne do cup piye! = And one uncle drank two cups!
+hijo.laugh: Woh tumhara sachcha fan hai! = He's your true fan!
+> | tapri | table cups | bunty.smile
+kavya.smile: Ab halka lag raha hai. Thanks. = I feel lighter now. Thanks.
+hijo.soft: Humne toh bas suna. = We only listened.
+
+## hijo-22 | Bruno Ka Birthday | #4a8f62
+> | park | dog |
+tara.grin: Aaj Bruno ka birthday hai! = It's Bruno's birthday today!
+hijo.oops: Aur guest list kahan hai? = And where's the guest list?
+> | park | dog |
+tara.oops: Dog ki guest list? = A guest list for a dog?
+hijo.grin: Dost ke bina party kaisi! = What's a party without friends!
+> | park | |
+aarav.grin: Bruno ke liye sandwich. Bina mayo! = A sandwich for Bruno. No mayo!
+hijo.laugh: Tu seekh gaya, bhai! = You've learnt, bro!
+> | park | dog |
+aunty.grin: Maine uske liye sweater buna hai! = I've knitted him a sweater!
+hijo.laugh: Bruno ab fashion icon hai! = Bruno is a fashion icon now!
+> | park | |
+tara.oops: Cake kahan gaya?! = Where did the cake go?!
+hijo.oops: Bruno bhi gayab hai... = Bruno is missing too...
+> | park | dog | aarav.laugh aunty.laugh
+tara.laugh: Birthday boy sab kha gaya! = The birthday boy ate it all!
+hijo.laugh: Uski party, uske rules! = His party, his rules!
+
+## hijo-23 | Naye Sheher Mein | #bd5f3a
+> | metro | |
+simran.oops: Yeh metro MG Road jaati hai? = Does this metro go to MG Road?
+hijo.smile: Haan! Sheher mein nayi ho? = Yes! Are you new in the city?
+> | metro | |
+simran.cold: Do din hue. Kisi ko nahi jaanti. = It's been two days. I know nobody.
+hijo.gaze: Best dosa kahan milta hai, pata hai? = Do you know where to get the best dosa?
+> | metro | |
+simran.oops: Nahi... = No...
+hijo.oops!: Yeh toh emergency hai! = This is an emergency!
+> | cafe | table cups |
+simran.laugh: Yeh dosa life-changing hai! = This dosa is life-changing!
+hijo.grin: Step one complete. Step two: gang! = Step one done. Step two: the gang!
+> | cafe | table cups | hijo.smile
+neha.smile: Sunday ko park cricket. Aaogi? = Park cricket on Sunday. Will you come?
+simran.smirk: Main fast bowler hoon. = I'm a fast bowler.
+> Sunday = Sunday | park | bat | hijo.laugh neha.laugh
+bunty.oops!: Itna fast kaun daalta hai?! = Who bowls that fast?!
+simran.laugh: Bataya tha na! = I did tell you!
+
+## hijo-24 | Beach Ya Park | #37719a
+> | office | desk phone |
+hijo.oops: Group mein do sau message. Plan zero. = Two hundred messages in the group. Zero plans.
+neha.smirk: Har weekend yahi hota hai. = It's the same every weekend.
+> | office | desk |
+hijo.gaze: Sab poochte hain, 'Kahan jaayein?' = Everyone asks, 'Where should we go?'
+neha.cold: Toh kya poochein? = What should we ask?
+> | office | desk phone |
+hijo.grin: Sirf do option. Beach ya park? = Only two options. Beach or park?
+neha.grin: Vote karo! Das minute hain! = Vote! You have ten minutes!
+> | office/metro | phones |
+sameer.grin: Beach! = Beach!
+kiara.laugh: Beach! Main snacks laungi! = Beach! I'll bring snacks!
+> | office | desk |
+neha.oops: Paanch log haan bol chuke hain! = Five people have already said yes!
+hijo.laugh: History ban gayi! = We've made history!
+> Sunday = Sunday | beach | ball | sameer.laugh kiara.laugh
+neha.cold: Sab aa gaye. Bunty kahan hai? = Everyone's here. Where's Bunty?
+hijo.laugh: Park mein. Message abhi padha. = In the park. He just read the message.
+
+## hijo-25 | Aaj Hijo Chup Hai | #4b4f8f
+> | office | desk |
+neha.oops: Hijo? Aaj itne chup? = Hijo? So quiet today?
+hijo.cold: Thoda low hoon. Ghar jaunga. = Feeling a bit low. I'll go home.
+> Shaam = Evening | rooftop | |
+hijo.cold: Aaj baat karne ka mann nahi hai. = I don't feel like talking today.
+aarav.smile: Toh mat kar. Main bas baith jaata hoon. = Then don't. I'll just sit here.
+> | rooftop | cupsL |
+aarav.gaze: Chai? = Chai?
+hijo.smile: Haan. Chal sakti hai. = Yeah. That would work.
+> | rooftop | tiffin |
+sameer.smile: Suna tum chup ho. Poha laya hoon. = Heard you were quiet. I brought poha.
+hijo.oops: Sameer? Tumhe kisne bataya? = Sameer? Who told you?
+> | rooftop | |
+uncle.smile: Lift mein khabar jaldi failti hai. = News travels fast in a lift.
+hijo.laugh: Uncle! Aap bhi?! = Uncle! You too?!
+> | rooftop | | sameer.laugh aunty.laugh
+neha.smile: Tum sabke liye aate ho. Aaj hum aaye. = You show up for everyone. Today we came.
+hijo.soft: Ab low nahi hoon. = I'm not low any more.

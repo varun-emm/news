@@ -11,7 +11,7 @@ def load(p):
     except Exception as e: err(f"{p}: not valid JSON ({e})"); return None
 
 # 1. Content-only guard: only these paths may change (unless Varun asked for an app change).
-ALLOWED = re.compile(r"^(news|more|fun|hindi|stories|fashion-week|tenders|mba)\.json$|^archive/[^/]+\.json$")
+ALLOWED = re.compile(r"^(news|more|fun|stories|fashion-week|tenders|mba)\.json$|^archive/[^/]+\.json$")
 changed = subprocess.run(["git", "diff", "--name-only", "origin/main"], capture_output=True, text=True).stdout.split()
 changed += subprocess.run(["git", "ls-files", "--others", "--exclude-standard"], capture_output=True, text=True).stdout.split()
 if os.environ.get("APP_CHANGE_APPROVED") != "1":
@@ -64,24 +64,15 @@ if fun:
         if sum(1 for x in wk["items"] if x["day"] == day and x.get("category") == "footwear") > 1: err("more than 1 footwear item today")
     except Exception: pass
 
-# 4. hindi.json
-h = load("hindi.json")
-if h:
-    if h.get("date") != day: err(f"hindi.json date is {h.get('date')}, expected {day}")
-    his = []
-    for lvl in ("basic", "acha", "bahut"):
-        items = h.get("levels", {}).get(lvl, [])
-        if len(items) != 24: err(f"hindi.json {lvl} has {len(items)} items (need 24)")
-        for x in items:
-            if not x.get("hi") or not x.get("en"): err(f"hindi.json {lvl}: empty hi/en")
-            if re.search("[\u0900-\u097f]", x.get("hi", "") + x.get("en", "")): err(f"hindi.json {lvl}: Devanagari found")
-            his.append(x.get("hi", "").strip().lower())
-    if len(his) != len(set(his)): err("hindi.json has duplicate phrases")
-    old = set()
-    for f in sorted(glob.glob("archive/*-hindi.json"))[-7:]:
-        for lv in json.load(open(f)).get("levels", {}).values(): old |= {x["hi"].strip().lower() for x in lv}
-    rep = [x for x in his if x in old]
-    if rep: err(f"hindi.json repeats {len(rep)} phrases from the last 7 days, e.g. {rep[0]!r}")
+# 4. comics (made only when Varun asks; this just makes sure none is broken)
+cm = load("comics.json")
+if cm:
+    cids = [x.get("id") for x in cm.get("strips", [])]
+    if len(cids) != len(set(cids)): err("comics.json: repeated ids")
+    for x in cm.get("strips", []):
+        if x.get("char") not in ("aarav", "hijo") or not x.get("title") or not x.get("color"): err(f"comics.json {x.get('id')}: needs char, title and color")
+        p = load(f"comics/{x.get('id')}.json")
+        if p and len(p.get("panels", [])) != 6: err(f"comics/{x.get('id')}.json needs 6 panels")
 
 # 5. stories.json
 st = load("stories.json")

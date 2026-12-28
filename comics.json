@@ -1,0 +1,304 @@
+{
+ "strips": [
+  {
+   "id": "aarav-01",
+   "char": "aarav",
+   "title": "Beta Version",
+   "color": "#8c3f7f"
+  },
+  {
+   "id": "hijo-01",
+   "char": "hijo",
+   "title": "Naya Banda",
+   "color": "#4a5fa8"
+  },
+  {
+   "id": "aarav-02",
+   "char": "aarav",
+   "title": "Flight Mode",
+   "color": "#b4492f"
+  },
+  {
+   "id": "hijo-02",
+   "char": "hijo",
+   "title": "Teen Se Chhe",
+   "color": "#2f7a4b"
+  },
+  {
+   "id": "aarav-03",
+   "char": "aarav",
+   "title": "Dog Mom",
+   "color": "#1f6f5c"
+  },
+  {
+   "id": "hijo-03",
+   "char": "hijo",
+   "title": "Didi ka Gift",
+   "color": "#8e4a9e"
+  },
+  {
+   "id": "aarav-04",
+   "char": "aarav",
+   "title": "Galat Seat",
+   "color": "#a8323e"
+  },
+  {
+   "id": "hijo-04",
+   "char": "hijo",
+   "title": "Paanchvi Manzil",
+   "color": "#5b6a94"
+  },
+  {
+   "id": "aarav-05",
+   "char": "aarav",
+   "title": "Lift Mein",
+   "color": "#5b5488"
+  },
+  {
+   "id": "hijo-05",
+   "char": "hijo",
+   "title": "Teen Baar Naam",
+   "color": "#7d4a96"
+  },
+  {
+   "id": "aarav-06",
+   "char": "aarav",
+   "title": "Third Coach",
+   "color": "#c25a2e"
+  },
+  {
+   "id": "hijo-06",
+   "char": "hijo",
+   "title": "Paanch Akshar",
+   "color": "#c0632f"
+  },
+  {
+   "id": "aarav-07",
+   "char": "aarav",
+   "title": "Leg Day",
+   "color": "#2f7a74"
+  },
+  {
+   "id": "hijo-07",
+   "char": "hijo",
+   "title": "Khaali Bench",
+   "color": "#4b8a55"
+  },
+  {
+   "id": "aarav-08",
+   "char": "aarav",
+   "title": "Dinner Invite",
+   "color": "#9c5a2a"
+  },
+  {
+   "id": "hijo-08",
+   "char": "hijo",
+   "title": "Hippo Ki Coffee",
+   "color": "#96602c"
+  },
+  {
+   "id": "aarav-09",
+   "char": "aarav",
+   "title": "Galat Gate",
+   "color": "#2d6d9c"
+  },
+  {
+   "id": "hijo-09",
+   "char": "hijo",
+   "title": "Out Ya Not Out",
+   "color": "#4f8a3c"
+  },
+  {
+   "id": "aarav-10",
+   "char": "aarav",
+   "title": "Do Blue Tick",
+   "color": "#3f5f9e"
+  },
+  {
+   "id": "hijo-10",
+   "char": "hijo",
+   "title": "Raat Ke Noodles",
+   "color": "#3f4a8c"
+  },
+  {
+   "id": "aarav-11",
+   "char": "aarav",
+   "title": "Serious Cover",
+   "color": "#7a4a2c"
+  },
+  {
+   "id": "hijo-11",
+   "char": "hijo",
+   "title": "Tareef Ka Formula",
+   "color": "#3c7486"
+  },
+  {
+   "id": "aarav-12",
+   "char": "aarav",
+   "title": "Ek Chhata",
+   "color": "#45587f"
+  },
+  {
+   "id": "hijo-12",
+   "char": "hijo",
+   "title": "Umbrella Team",
+   "color": "#4a5c8a"
+  },
+  {
+   "id": "aarav-13",
+   "char": "aarav",
+   "title": "Karaoke Hero",
+   "color": "#7a3b8c"
+  },
+  {
+   "id": "hijo-13",
+   "char": "hijo",
+   "title": "Naa Kaise Bolun",
+   "color": "#6a5a96"
+  },
+  {
+   "id": "aarav-14",
+   "char": "aarav",
+   "title": "Paneer Wale",
+   "color": "#a33a4e"
+  },
+  {
+   "id": "hijo-14",
+   "char": "hijo",
+   "title": "Snacks Corner",
+   "color": "#8a3f6e"
+  },
+  {
+   "id": "aarav-15",
+   "char": "aarav",
+   "title": "Dog Sitter",
+   "color": "#3b7d52"
+  },
+  {
+   "id": "hijo-15",
+   "char": "hijo",
+   "title": "Delay Party",
+   "color": "#2f789c"
+  },
+  {
+   "id": "aarav-16",
+   "char": "aarav",
+   "title": "Front Camera",
+   "color": "#b5583f"
+  },
+  {
+   "id": "hijo-16",
+   "char": "hijo",
+   "title": "Sheesha",
+   "color": "#35807a"
+  },
+  {
+   "id": "aarav-17",
+   "char": "aarav",
+   "title": "Gol Roti",
+   "color": "#a86a2c"
+  },
+  {
+   "id": "hijo-17",
+   "char": "hijo",
+   "title": "Friday Mystery",
+   "color": "#6e4a34"
+  },
+  {
+   "id": "aarav-18",
+   "char": "aarav",
+   "title": "Wifi Ka Naam",
+   "color": "#5a5a96"
+  },
+  {
+   "id": "hijo-18",
+   "char": "hijo",
+   "title": "Kachra Race",
+   "color": "#2f7f96"
+  },
+  {
+   "id": "aarav-19",
+   "char": "aarav",
+   "title": "Galat Table",
+   "color": "#8a6a2a"
+  },
+  {
+   "id": "hijo-19",
+   "char": "hijo",
+   "title": "Plus One Day",
+   "color": "#a8703a"
+  },
+  {
+   "id": "aarav-20",
+   "char": "aarav",
+   "title": "Clear Naa",
+   "color": "#b0702f"
+  },
+  {
+   "id": "hijo-20",
+   "char": "hijo",
+   "title": "Bulb Step",
+   "color": "#a2456a"
+  },
+  {
+   "id": "aarav-21",
+   "char": "aarav",
+   "title": "Scooty Doctor",
+   "color": "#c0503a"
+  },
+  {
+   "id": "hijo-21",
+   "char": "hijo",
+   "title": "Bas Sunna",
+   "color": "#a5673c"
+  },
+  {
+   "id": "aarav-22",
+   "char": "aarav",
+   "title": "Muse",
+   "color": "#4f7d46"
+  },
+  {
+   "id": "hijo-22",
+   "char": "hijo",
+   "title": "Bruno Ka Birthday",
+   "color": "#4a8f62"
+  },
+  {
+   "id": "aarav-23",
+   "char": "aarav",
+   "title": "Power Cut",
+   "color": "#34407a"
+  },
+  {
+   "id": "hijo-23",
+   "char": "hijo",
+   "title": "Naye Sheher Mein",
+   "color": "#bd5f3a"
+  },
+  {
+   "id": "aarav-24",
+   "char": "aarav",
+   "title": "Front Row",
+   "color": "#a83b4a"
+  },
+  {
+   "id": "hijo-24",
+   "char": "hijo",
+   "title": "Beach Ya Park",
+   "color": "#37719a"
+  },
+  {
+   "id": "aarav-25",
+   "char": "aarav",
+   "title": "Speed Dating",
+   "color": "#8c3f7f"
+  },
+  {
+   "id": "hijo-25",
+   "char": "hijo",
+   "title": "Aaj Hijo Chup Hai",
+   "color": "#4b4f8f"
+  }
+ ]
+}

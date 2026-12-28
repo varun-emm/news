@@ -14,12 +14,13 @@ You update **content files only**. You never change the app's design or function
 explicitly asks for that specific change in his own message.
 
 **You MAY change (content):**
-- `news.json`, `more.json`, `fun.json`, `hindi.json`, `stories.json`, `fashion-week.json`, `tenders.json`, `mba.json`
+- `news.json`, `more.json`, `fun.json`, `stories.json`, `fashion-week.json`, `tenders.json`, `mba.json`
 - files inside `archive/` (moving yesterday's files there, and `archive/index.json`)
 
 **You must NOT change without Varun's explicit OK:**
 - `index.html` (the whole app: layout, styles, scripts, tabs, behaviour)
 - anything in `tools/`
+- `comics.json` and `comics/` (new strips are made only when Varun asks for them)
 - `manifest.webmanifest`, icons, images, `Readme.md`, this `AGENTS.md`, anything in `docs/`
 - repo settings, workflows, branch names
 
@@ -48,11 +49,14 @@ Other standing rules:
 - `news.json`: today's main stories (sections: Hospitals, Money Desk, World, India, AI, F1)
 - `more.json`: extra stories
 - `fun.json`: good news plus today's fashion items (the app slots them between news cards)
-- `hindi.json`: "Aaj ki Hindi" phrase cards (3 phrases a card, one card after every 5 stories)
+- `comics.json` and `comics/<id>.json`: the 💬 Comics (Aarav and Hijo). They are NOT part of the daily build: the app
+  picks one Aarav and one Hijo strip a day by itself. Strips are written in `tools/comics/strips.py`, using the characters
+  and places in `tools/comics/kit.py`; `python3 tools/comics/strips.py` rebuilds the files. See `docs/COMICS.md`.
+  Comics replaced the daily Hindi phrases on 27 Dec 2026, so there is no `hindi.json` any more.
 - `stories.json`: the Insta-style story circles at the top (10 circles: 5 Dynasties + 5 History & Art)
 - `tenders.json`: medical furniture tenders (the 🛏️ Tenders tab, with pages between hospital stories)
-- `archive/index.json` lists past days; a past day loads `archive/<date>.json`, `archive/<date>-fun.json`,
-  `archive/<date>-hindi.json` and `archive/<date>-stories.json`
+- `archive/index.json` lists past days; a past day loads `archive/<date>.json`, `archive/<date>-fun.json`
+  and `archive/<date>-stories.json`
 
 Look at the existing files to match the exact formats. The current files are always the best example.
 
@@ -111,16 +115,6 @@ Don't repeat yesterday's headlines in any section.
 **more.json**: up to 20 extra verified stories, none overlapping with news.json: about 6 world, 5 India, 5 money/VC/tech and 3 more AI, most important first. No hospital stories. Fewer is fine.
 
 **fun.json**: 3–4 GOOD NEWS items (real, last ~72h). Optionally 1 RECORD RELEASE, only for a landmark AI model or product launched in the last ~3 days (usually none). Fashion is added afterwards from the weekly pool (see below).
-
-**hindi.json**: `{"date","generatedAt","levels":{"basic":[...],"acha":[...],"bahut":[...]}}` with exactly 24 NEW items per level.
-- Each item is `{"hi","en"}`: casual spoken Hindi written ONLY in English letters (never Devanagari), with a natural English translation.
-- Levels:
-  - **basic**: very short, simple present-tense lines.
-  - **acha**: everyday sentences with past/future tense and common slang.
-  - **bahut**: fast, natural Hindi with idioms and longer sentences.
-- Topics: food, work, traffic, weekend plans, family, friends, cricket, movies, weather, shopping and feelings. Bengaluru-life touches are welcome.
-- Group phrases in threes that fit together (e.g. a question then its reply).
-- No phrase may repeat from the last 7 days of `archive/*-hindi.json`.
 
 **stories.json**: the 10 story circles. Match the current file's shape: circle `dynasty` (title "Dynasties", 👑, color `#7a5a12`, accent `#f5c451`), then circle `history` (title "History & Art", 🏛️, color `#5b2333`, accent `#ff9e7a`).
 - **Count and order:** exactly 5 slides per circle. Put about 3 `"kind":"latest"` slides first (real news from the last ~14 days), then about 2 `"kind":"past"` slides, each with an `"era"` like "1639" or "9th–13th c.". On quiet days use more past slides.
@@ -201,7 +195,7 @@ Don't repeat yesterday's headlines in any section.
 ### Step 5: archive, validate, publish
 1. Archive the previous edition under ITS date (skip any that already exist):
    `git mv news.json archive/<its date>.json` (no "-news" suffix), `git mv fun.json archive/<its date>-fun.json`,
-   `git mv hindi.json archive/<its date>-hindi.json`, `git mv stories.json archive/<its date>-stories.json`
+   `git mv stories.json archive/<its date>-stories.json`
    (and `mba.json` → `archive/<its date>-mba.json` once the MBA deck exists). Add that date to the front of
    `archive/index.json` `"days"` (no duplicates). `tenders.json` is never archived.
 2. Write the new files, run `tools/fashionday.py <today>` then `tools/frame.py fun.json`.
