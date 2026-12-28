@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T03:43:37+05:30",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T03:49:34+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,76 +12,69 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Agarwal",
-          "title": "Agarwal proposes share gift to family trust",
+          "label": "Kirloskar",
+          "title": "Kirloskar Industries opposes managing director extension",
           "body": [
-            "Suryalakshmi Cotton Mills disclosed a proposed gift of 11,33,794 shares.",
-            "The transfer represents 6.03% of company equity.",
-            "The family trust would rise to 15% ownership if completed."
+            "Kirloskar Industries owns 23.91% of Kirloskar Brothers.",
+            "It plans to oppose an additional five-year term for Sanjay Kirloskar.",
+            "The shareholder raised concerns about governance and the absence of a clear succession plan."
           ],
-          "source": "Kalkine · 24 Dec",
-          "url": "https://kalkinemedia.com/in/news/announcements/suryalakshmi-cotton-mills-nsesuryalaxmi-promoter-transfers-603-shares-to-family-trust-via-gift"
+          "source": "Moneycontrol · 28 Dec",
+          "url": "https://www.moneycontrol.com/news/business/kirloskar-family-feud-largest-shareholder-opposes-sanjay-kirloskar-s-reappointment-as-md-14112542.html"
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Kanani",
-          "title": "Neogen promoter shifts shares into family trust",
+          "label": "Makker",
+          "title": "CFF promoter receives family share gift",
           "body": [
-            "Managing director Harin Kanani gifted 26,38,250 shares on December 22.",
-            "The shares represent 8.78% of Neogen Chemicals equity.",
-            "The family trust is part of the promoter group."
+            "Gautam Makker received 2.78 million CFF Fluid Control shares from his parents.",
+            "The shares represent 13.26% of the company.",
+            "The December 23 transfer increased his stake to 34.03%."
           ],
-          "source": "MarketsMojo · 24 Dec",
-          "url": "https://www.marketsmojo.com/first-bell/category/company-update/page/7"
+          "source": "BazaarWatch · 24 Dec",
+          "url": "https://www.bazaarwatch.com/announcement/401655/cff-fluid-control-ltd-the-exchange-has-received-the-disclosure-under-regulation-29-2-of-sebi-substan"
         },
         {
           "id": "d3",
-          "kind": "past",
-          "label": "Swire",
-          "title": "Swire sustains control through a family holding company",
+          "kind": "latest",
+          "label": "Daga",
+          "title": "Stockbroker promoter proposes gift within family",
           "body": [
-            "John Swire & Sons describes itself as a sixth-generation family business.",
-            "The UK-based holding company operates across multiple industries.",
-            "Its roughly 64% stake in listed Swire Pacific holds much of its Asian business."
+            "Laxmi Narayan Daga proposed a gift of 2,500 shares in DB International Stock Brokers.",
+            "The intended recipient is fellow promoter Shiv Narayan Daga, an immediate relative.",
+            "The transfer is planned on or after December 28 without payment."
           ],
-          "source": "Swire corporate site",
-          "url": "https://www.swire.com/our-group",
-          "era": "1810s onward"
+          "source": "MarketsMojo · Dec",
+          "url": "https://www.marketsmojo.com/first-bell/announcements/page/112"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Kongo Gumi",
-          "title": "Japanese temple builders preserve centuries of inherited craft",
+          "label": "C&A",
+          "title": "Six generations sustain the C&A clothing enterprise",
           "body": [
-            "Kongo Gumi traces its history to a temple carpenter appointed in 578.",
-            "The firm joined Takamatsu Construction Group in 2005, according to the group.",
-            "Generations of Kongo family heads took part in the ceremonial duties at Shiten-no-ji."
+            "Brothers Clemens and August Brenninkmeijer established C&A in 1841.",
+            "The company pioneered access to affordable ready-made clothing.",
+            "Ownership has remained in the family for six generations."
           ],
-          "source": "Takamatsu Construction Group",
-          "url": "https://www.takamatsu-cg.co.jp/eng/about/esg/social/culture/post-3.html",
-          "era": "578 onward",
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kongo_Gumi_workers_in_early_20th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "credit": "撮影者　不明　http://www.kongogumi.co.jp/enkaku.html / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Kongo_Gumi_workers_in_early_20th_century.jpg",
-            "license": "Public domain"
-          }
+          "source": "C&A corporate history",
+          "url": "https://www.c-and-a.com/eu/en/corporate/company/about-ca/history",
+          "era": "1841 onward"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Marriott",
-          "title": "Marriott grew from a family-run root beer stand",
+          "label": "Heineken",
+          "title": "Heineken separates family holding from brewery operations",
           "body": [
-            "J. Willard and Alice Marriott opened a nine-seat root beer stand in 1927.",
-            "Their son Bill went into the family business.",
-            "He spent more than six decades leading its growth into a global lodging company."
+            "The Heineken family owns 88.98% of L’Arche Green.",
+            "That entity owns 53.171% of Heineken Holding.",
+            "Heineken Holding in turn owns 50.005% of the operating company."
           ],
-          "source": "Marriott corporate history",
-          "url": "https://www.marriott.com/en-gb/culture-and-values/marriott-family-history.mi",
-          "era": "1927 onward"
+          "source": "Heineken Holding annual report 2025",
+          "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025.pdf#page=110",
+          "era": "2025"
         }
       ]
     },
@@ -95,75 +88,69 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Krishna",
-          "title": "Khmer lintel of Krishna emerges in Thailand",
+          "label": "Roman ring",
+          "title": "Clasped hands adorn an ancient Roman ring",
           "body": [
-            "Archaeologists found a sandstone lintel at Ku Prasat Hin Sai.",
-            "It shows Krishna subduing the serpent Kaliya.",
-            "The carving is dated to the 11th-century Baphuon style."
+            "Archaeologists found a ring at the Temple of Heracles in Bulgaria.",
+            "It is approximately 1,700 years old, with silver and a gold plate depicting clasped hands.",
+            "The researchers suggest it could have symbolised fidelity or devotion."
           ],
-          "source": "The History Blog · 27 Dec",
-          "url": "https://www.thehistoryblog.com/archives/date/2026/12/27"
+          "source": "Arkeonews · 22 Dec",
+          "url": "https://arkeonews.net/1700-year-old-roman-ring-found-at-the-temple-of-heracles-may-symbolize-love-and-devotion/"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Mithras",
-          "title": "Roman inscription reveals a link to ancient Syria",
+          "label": "Alhambra",
+          "title": "Excavation reveals possible Nasrid royal residence",
           "body": [
-            "A marble fragment found near Belgrade in 2010 carries a Latin dedication to Mithras.",
-            "It refers to Valens and a unit from Emesa, now Homs in Syria.",
-            "The lettering suggests an early third-century date."
+            "Archaeologists found remains of a building close to Granada’s Alhambra.",
+            "The roughly 41-by-12-metre structure includes brick floors and traces of a garden courtyard.",
+            "The remains may have formed part of a royal country estate."
           ],
-          "source": "Ancient Herald · 27 Dec",
-          "url": "https://ancientherald.com/2026/12/syrian-archer-unit-s-vow-to-mithras-found-on-roman-marble-near-belgrad/"
+          "source": "EFE · 27 Dec",
+          "url": "https://efe.com/andalucia/2026-12-27/hallan-un-posible-palacio-nazari-durante-unas-excavaciones-en-la-alhambra-de-granada/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Jutland pots",
-          "title": "Museum study explores how prehistoric pottery attracts attention",
+          "label": "Paracas",
+          "title": "Ancient textiles offer clues to female leadership",
           "body": [
-            "A December report describes research using eye tracking at Moesgaard Museum.",
-            "Participants viewed 28 pots from prehistoric Jutland.",
-            "The vessels span roughly 4800 BCE to the end of the pre-Roman Iron Age."
+            "A study revisits a burial discovered in 1927 on Peru’s southern coast.",
+            "The grave contained textiles with mythical sharks and other ceremonial objects.",
+            "Researchers suggest the woman may have held an important ritual role."
           ],
-          "source": "Ancient Herald · 27 Dec",
-          "url": "https://ancientherald.com/2026/12/eye-tracking-test-in-denmark-shows-which-prehistoric-pots-hold-our-gaz/"
+          "source": "Arkeonews · 28 Dec",
+          "url": "https://arkeonews.net/perus-2000-year-old-lady-of-the-sharks-may-have-been-a-warrior-priestess/"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "St Mary’s",
-          "title": "St Mary’s Church stands inside Fort St George",
+          "label": "Chepauk",
+          "title": "Chepauk Palace became a landmark of old Madras",
           "body": [
-            "Construction of the Anglican church began in 1679.",
-            "It was consecrated in October 1680.",
-            "Its curved roof and thick masonry are distinctive features of the colonial structure."
+            "The palace was completed in 1768 for the Nawab of Arcot.",
+            "Paul Benfield was responsible for its construction.",
+            "After 1855 it housed government offices, and a minaret was added later."
           ],
-          "source": "Incredible India",
-          "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/st-marys-church",
-          "era": "1679–1680"
+          "source": "Government Museum Chennai",
+          "url": "https://govtmuseumchennai.org/uploads/topics/16567468816113.pdf#page=74",
+          "era": "1768"
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Manaku",
-          "title": "Manaku’s Ramayana folio depicts several moments together",
+          "label": "Mughal bird",
+          "title": "Mughal artists recorded remarkable birds with care",
           "body": [
-            "The painting comes from a Guler series dated around 1725.",
-            "The artist depicts Rama releasing two messengers in a continuous narrative.",
-            "The folio combines opaque watercolour, ink and gold."
+            "A circa 1620 painting in Cleveland depicts a single rooster.",
+            "The work uses gum tempera, ink and gold on paper.",
+            "Jahangir encouraged artists to depict unusual birds and animals with lifelike detail."
           ],
-          "source": "Metropolitan Museum of Art catalogue",
-          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf#page=157",
-          "era": "c. 1725",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg/1280px-Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Manaku / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg",
-            "license": "CC0"
-          }
+          "source": "Cleveland Museum of Art",
+          "url": "https://www.clevelandart.org/art/1944.501",
+          "era": "c. 1620"
         }
       ]
     }

@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T03:43:37+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "Agarwal",
+          "title": "Agarwal proposes share gift to family trust",
+          "body": [
+            "Suryalakshmi Cotton Mills disclosed a proposed gift of 11,33,794 shares.",
+            "The transfer represents 6.03% of company equity.",
+            "The family trust would rise to 15% ownership if completed."
+          ],
+          "source": "Kalkine · 24 Dec",
+          "url": "https://kalkinemedia.com/in/news/announcements/suryalakshmi-cotton-mills-nsesuryalaxmi-promoter-transfers-603-shares-to-family-trust-via-gift"
+        },
+        {
+          "id": "d2",
+          "kind": "latest",
+          "label": "Kanani",
+          "title": "Neogen promoter shifts shares into family trust",
+          "body": [
+            "Managing director Harin Kanani gifted 26,38,250 shares on December 22.",
+            "The shares represent 8.78% of Neogen Chemicals equity.",
+            "The family trust is part of the promoter group."
+          ],
+          "source": "MarketsMojo · 24 Dec",
+          "url": "https://www.marketsmojo.com/first-bell/category/company-update/page/7"
+        },
+        {
+          "id": "d3",
+          "kind": "past",
+          "label": "Swire",
+          "title": "Swire sustains control through a family holding company",
+          "body": [
+            "John Swire & Sons describes itself as a sixth-generation family business.",
+            "The UK-based holding company operates across multiple industries.",
+            "Its roughly 64% stake in listed Swire Pacific holds much of its Asian business."
+          ],
+          "source": "Swire corporate site",
+          "url": "https://www.swire.com/our-group",
+          "era": "1810s onward"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "Kongo Gumi",
+          "title": "Japanese temple builders preserve centuries of inherited craft",
+          "body": [
+            "Kongo Gumi traces its history to a temple carpenter appointed in 578.",
+            "The firm joined Takamatsu Construction Group in 2005, according to the group.",
+            "Generations of Kongo family heads took part in the ceremonial duties at Shiten-no-ji."
+          ],
+          "source": "Takamatsu Construction Group",
+          "url": "https://www.takamatsu-cg.co.jp/eng/about/esg/social/culture/post-3.html",
+          "era": "578 onward",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kongo_Gumi_workers_in_early_20th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "credit": "撮影者　不明　http://www.kongogumi.co.jp/enkaku.html / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Kongo_Gumi_workers_in_early_20th_century.jpg",
+            "license": "Public domain"
+          }
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "Marriott",
+          "title": "Marriott grew from a family-run root beer stand",
+          "body": [
+            "J. Willard and Alice Marriott opened a nine-seat root beer stand in 1927.",
+            "Their son Bill went into the family business.",
+            "He spent more than six decades leading its growth into a global lodging company."
+          ],
+          "source": "Marriott corporate history",
+          "url": "https://www.marriott.com/en-gb/culture-and-values/marriott-family-history.mi",
+          "era": "1927 onward"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "Krishna",
+          "title": "Khmer lintel of Krishna emerges in Thailand",
+          "body": [
+            "Archaeologists found a sandstone lintel at Ku Prasat Hin Sai.",
+            "It shows Krishna subduing the serpent Kaliya.",
+            "The carving is dated to the 11th-century Baphuon style."
+          ],
+          "source": "The History Blog · 27 Dec",
+          "url": "https://www.thehistoryblog.com/archives/date/2026/12/27"
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Mithras",
+          "title": "Roman inscription reveals a link to ancient Syria",
+          "body": [
+            "A marble fragment found near Belgrade in 2010 carries a Latin dedication to Mithras.",
+            "It refers to Valens and a unit from Emesa, now Homs in Syria.",
+            "The lettering suggests an early third-century date."
+          ],
+          "source": "Ancient Herald · 27 Dec",
+          "url": "https://ancientherald.com/2026/12/syrian-archer-unit-s-vow-to-mithras-found-on-roman-marble-near-belgrad/"
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Jutland pots",
+          "title": "Museum study explores how prehistoric pottery attracts attention",
+          "body": [
+            "A December report describes research using eye tracking at Moesgaard Museum.",
+            "Participants viewed 28 pots from prehistoric Jutland.",
+            "The vessels span roughly 4800 BCE to the end of the pre-Roman Iron Age."
+          ],
+          "source": "Ancient Herald · 27 Dec",
+          "url": "https://ancientherald.com/2026/12/eye-tracking-test-in-denmark-shows-which-prehistoric-pots-hold-our-gaz/"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "St Mary’s",
+          "title": "St Mary’s Church stands inside Fort St George",
+          "body": [
+            "Construction of the Anglican church began in 1679.",
+            "It was consecrated in October 1680.",
+            "Its curved roof and thick masonry are distinctive features of the colonial structure."
+          ],
+          "source": "Incredible India",
+          "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/st-marys-church",
+          "era": "1679–1680"
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Manaku",
+          "title": "Manaku’s Ramayana folio depicts several moments together",
+          "body": [
+            "The painting comes from a Guler series dated around 1725.",
+            "The artist depicts Rama releasing two messengers in a continuous narrative.",
+            "The folio combines opaque watercolour, ink and gold."
+          ],
+          "source": "Metropolitan Museum of Art catalogue",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf#page=157",
+          "era": "c. 1725",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg/1280px-Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Manaku / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Rama_Releases_the_Demon_Spies_Shuka_and_Sarana-_Folio_from_a_Ramayana_%27Siege_of_Lanka%27_Series_MET_DP278165.jpg",
+            "license": "CC0"
+          }
+        }
+      ]
+    }
+  ]
+}

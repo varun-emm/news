@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T03:43:37+05:30",
+ "items": [
+  {
+   "id": "2026-12-28-fw1",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "🎨",
+   "color": "#264857",
+   "headline": "A collector chronicles rare Rolling Stones shirts",
+   "caption": "Vintage concert merchandise becomes a personal archive.",
+   "body": [
+    "GQ profiles photographer Max Bittle's collection of Rolling Stones merchandise.",
+    "It includes a Warhol-designed piece and a jersey from Bill Wyman's collection.",
+    "Style lesson: Wear a vintage graphic tee under a simple overshirt or tailored jacket."
+   ],
+   "url": "https://www.gq.com/story/rolling-stones-vintage-tees-max-bittle-collection-tour",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b296ef6837de927fc90704a/16:9/w_1280,c_limit/rolling%20stones.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/rolling-stones-vintage-tees-max-bittle-collection-tour",
+    "preview": true,
+    "bg": "#c8c8c7"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-28-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#42394e",
+   "headline": "Henry Cavill's year of Longines watches",
+   "caption": "The actor's watch choices reveal a consistent interest.",
+   "body": [
+    "British GQ looks back at the Longines pieces worn by Henry Cavill this year.",
+    "The feature follows his watch choices across different appearances.",
+    "Style lesson: A vintage-inspired watch looks natural with a simple shirt and tailored coat."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/henry-cavill-watches-of-2026",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b23d1996444f9d20ffacc8a/16:9/w_1280,c_limit/052-Cavill-watches.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/henry-cavill-watches-of-2026",
+    "preview": true,
+    "bg": "#fcfcfc"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-28-fw3",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🌲",
+   "color": "#51422f",
+   "headline": "Cinnamon scent has year-round possibilities",
+   "caption": "Spice can suit woody or sweet fragrance profiles.",
+   "body": [
+    "Esquire explores cinnamon as a fragrance note for men.",
+    "Its feature considers versions that range from sweet to spicy and woody.",
+    "Style lesson: Use a restrained spicy scent with simple evening wear."
+   ],
+   "url": "https://www.esquire.com/style/grooming/a74746567/best-cinnamon-colognes/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/86cda758-f3e8-465c-a7c8-40ce2fc71567.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74746567/best-cinnamon-colognes/",
+    "preview": true,
+    "bg": "#e6ddd3"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-28-fw4",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "👔",
+   "color": "#30534b",
+   "headline": "Alpaca sweaters offer another winter layer",
+   "caption": "Soft wool alternatives bring texture to cold-weather dressing.",
+   "body": [
+    "Esquire examines alpaca-wool sweaters as an alternative to familiar wool garments.",
+    "The selection includes knitwear inspired by winter and ski style.",
+    "Style lesson: Wear a textured knit over a thin base layer and straight trousers."
+   ],
+   "url": "https://www.esquire.com/style/mens-fashion/a74744499/best-alpaca-sweaters/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/50010160-4d83-4e46-ac7e-31224906ac8f.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74744499/best-alpaca-sweaters/",
+    "preview": true,
+    "bg": "#e8e6e5"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-28-fw5",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "✨",
+   "color": "#553a44",
+   "headline": "Rihanna and Rocky rethink office-party style",
+   "caption": "Two interpretations of formal festive dressing meet.",
+   "body": [
+    "Vogue reports on Rihanna and A$AP Rocky's corporate holiday party outfits.",
+    "She chose archival Mugler and he wore new Chanel pieces.",
+    "Style lesson: Mix one classic office garment with a more distinctive evening accessory."
+   ],
+   "url": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b2a8f217816ad4da5f8ce78/16:9/w_1280,c_limit/BGUS_3765745_002.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
+    "preview": true,
+    "bg": "#181a18"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-28-fw6",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🎨",
+   "color": "#394c60",
+   "headline": "Fashion highlights craftsmanship in the AI era",
+   "caption": "The visible work behind luxury design becomes a marketing theme.",
+   "body": [
+    "Dazed examines the fashion industry's interest in showing traditional craft.",
+    "The article discusses campaigns from fashion houses including Loewe, Chanel and Prada.",
+    "Style lesson: Value visible workmanship, construction and repairability when choosing clothes."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/187-0-1620-1080/azure/dazed-prod/1460/1/1461971.png",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai",
+    "preview": true,
+    "bg": "#d7d7cb"
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-28-fw7",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "👔",
+   "color": "#454331",
+   "headline": "A Savile Row tailoring family studies American taste",
+   "caption": "A father-daughter team adapts traditional tailoring to regional preferences.",
+   "body": [
+    "WWD profiles Richard and Molly Anderson's work with American customers.",
+    "Their team tailors colourful checks and tweeds for some clients and more subdued tones for others.",
+    "Style lesson: Use lighter checks or richer textures to make a simple tailored outfit distinctive."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Molly-Richard-Anderson-Resized.jpg?crop=0px%2C415px%2C7728px%2C4324px&resize=1000%2C563",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
+    "preview": true,
+    "bg": "#9b9cb6"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-28-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎓",
+   "color": "#245c49",
+   "headline": "Wisconsin expands tuition support",
+   "caption": "More Wisconsin students can afford university.",
+   "body": [
+    "UW–Madison is extending its tuition promise to eligible Wisconsin families earning no more than $100,000 a year.",
+    "Since 2018, the programme has already helped 8,462 students with tuition and fees."
+   ],
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "linkLabel": "Good News Network",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/University-of-Wisconsin-Madison-campus-by-Taylor-Wolfram-and-UW–Madison-cropped.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-28-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🤝",
+   "color": "#345672",
+   "headline": "Minnesota couple helps stranded motorists",
+   "caption": "A detour turned into an unexpected rescue.",
+   "body": [
+    "Gabby and Andrew Ryski spotted two people stranded on a car that had fallen through lake ice.",
+    "The couple helped both motorists safely reach shore."
+   ],
+   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+   "linkLabel": "Good News Network",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/stranded-atop-car-in-lake-by-Gabby-Ryski.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-28-f3",
+   "type": "good",
+   "source": "BBC / AOL",
+   "emoji": "🐾",
+   "color": "#725036",
+   "headline": "Rescued animals enjoy brighter holidays",
+   "caption": "A Cornish seal is recovering well after eye surgery.",
+   "body": [
+    "Jarvis the seal is regaining confidence after an operation at the Cornish Seal Sanctuary.",
+    "In Devon, many cats rescued from one property have also found new homes."
+   ],
+   "url": "https://www.aol.com/articles/animal-rescue-stars-doing-072039000.html",
+   "linkLabel": "BBC / AOL",
+   "image": {
+    "url": "https://hermes.media.static.aol.com/media/2026/12/27/f9382636-dd16-35fa-9234-e7e4c0d3cc04/4bd0c8fa-c923-4abb-b2c0-fc7b98f88a06.jpg",
+    "credit": "BBC / AOL",
+    "creditUrl": "https://www.aol.com/articles/animal-rescue-stars-doing-072039000.html",
+    "preview": true
+   },
+   "embed": false
+  }
+ ]
+}
