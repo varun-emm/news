@@ -565,7 +565,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   const SECTIONS = [["all","All"],["health","Hospitals"],["tenders","🛏️ Tenders"],["money","Money Desk"],["world","World"],["india","India"],["ai","AI"],["f1","F1"],["comics","💬 Comics"],["saved","🔖 Saved"]];
   const LABEL = {world:"World", india:"India", money:"Money Desk", women:"Women", health:"Hospitals", hft:"HFT", ai:"AI", f1:"F1"};
   const SEC_ICON = {world:"🌍", india:"🇮🇳", money:"💰", women:"♀️", health:"🏥", hft:"⚡", ai:"🤖", f1:"🏎️"};
-  const VERSION = '4.19'; // bump on every change to this page, so it's easy to tell which copy you have
+  const VERSION = '4.20'; // bump on every change to this page, so it's easy to tell which copy you have
   // deck order: Hospitals first, then Money Desk, then everything else
   const SEC_RANK = {health:0, money:1, world:2, india:3, ai:4, women:4.5, hft:5, f1:6};
   const motionOK = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1087,12 +1087,13 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
   stage.addEventListener('pointerdown', e => {
     if(e.button > 0 || !list.length) return;
     stopGlide();
-    dragP = {id: e.pointerId, y0: e.clientY, x0: e.clientX, top0: stage.scrollTop, start: idx, t0: performance.now(), moved: false};
+    dragP = {id: e.pointerId, y0: e.clientY, yLast: e.clientY, x0: e.clientX, top0: stage.scrollTop, start: idx, t0: performance.now(), moved: false};
     dragged = false;
   });
   stage.addEventListener('pointermove', e => {
     if(!dragP || e.pointerId !== dragP.id) return;
     const dy = e.clientY - dragP.y0;
+    dragP.yLast = e.clientY;
     if(!dragP.moved && Math.abs(dy) > 8 && Math.abs(dy) > Math.abs(e.clientX - dragP.x0)){ dragP.moved = true; try{ stage.setPointerCapture(dragP.id); }catch(_){} }
     if(dragP.moved){
       const lo = topOf(Math.max(0, dragP.start - 1)), hi = topOf(Math.min(list.length, dragP.start + 1));
@@ -1104,7 +1105,9 @@ nav{display:flex;flex-wrap:wrap;gap:8px}
     const d = dragP; dragP = null;
     if(!d.moved) return; // a tap: the click handler takes it
     dragged = true; setTimeout(() => dragged = false, 0);
-    const dy = e ? e.clientY - d.y0 : 0, v = dy / Math.max(1, performance.now() - d.t0);
+    // a cancelled touch (the browser took over, e.g. the comic strip's sideways scroll) can report clientY 0,
+    // which read as a long upward swipe; use the last place the finger was seen instead
+    const y = e && e.type !== 'pointercancel' ? e.clientY : d.yLast, dy = y - d.y0, v = dy / Math.max(1, performance.now() - d.t0);
     const dir = dy < -60 || (v < -.35 && dy < -20) ? 1 : dy > 60 || (v > .35 && dy > 20) ? -1 : 0;
     glideTo(d.start + dir);
   };
