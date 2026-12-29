@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T03:49:34+05:30",
+  "stories": [
+    {
+      "id": "2026-12-29-h1",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Tamil Nadu",
+      "emoji": "🏥",
+      "stat": "1,000–1,300",
+      "statLabel": "proposed beds",
+      "headline": "IIT Madras plans major campus teaching hospital",
+      "body": [
+        "IIT Madras plans to set up a teaching hospital on its campus with up to 1,300 beds.",
+        "Its governing bodies have given in-principle approval for a medical school and an MBBS course targeted for 2027.",
+        "The course still needs approval from the National Medical Commission."
+      ],
+      "joke": "",
+      "vc": "A large teaching hospital offers a potential market for clinical furniture and medical technology.",
+      "url": "https://medicaldialogues.in/news/education/iit-madras-plans-to-launch-mbbs-course-in-2027-set-up-teaching-hospital-on-campus-186135",
+      "linkLabel": "Medical Dialogues",
+      "color": "#174b52",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-29-h2",
+      "section": "health",
+      "source": "News Karnataka",
+      "kicker": "North India",
+      "emoji": "🏥",
+      "stat": "2,980",
+      "statLabel": "planned additional beds",
+      "headline": "Park Medi World targets major North India expansion",
+      "body": [
+        "Park Medi World plans to grow its network from 3,610 to 6,590 beds by FY29.",
+        "It targets 1,940 beds across five cities in Uttar Pradesh and Uttarakhand.",
+        "The chain has already acquired hospitals in Agra and Rudrapur with 690 beds combined."
+      ],
+      "joke": "",
+      "vc": "The rollout could create procurement opportunities as capacity is added across smaller cities.",
+      "url": "https://newskarnataka.com/health/park-medi-world-plans-2980-bed-expansion-across-north-india/28122026/",
+      "linkLabel": "News Karnataka",
+      "color": "#245440",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-29-h3",
+      "section": "health",
+      "source": "R Madhya Pradesh",
+      "kicker": "Chitrakoot",
+      "emoji": "🏥",
+      "stat": "24 hours",
+      "statLabel": "emergency coverage",
+      "headline": "Chitrakoot hospital launches emergency service and theatre",
+      "body": [
+        "Arogya Dham in Chitrakoot has added round-the-clock emergency care and a modern operating theatre.",
+        "Deputy Chief Minister Rajendra Shukla inaugurated the facilities.",
+        "The medical centre is run by the Deendayal Research Institute."
+      ],
+      "joke": "",
+      "vc": "The new facilities broaden access to emergency and surgical treatment in the region.",
+      "url": "https://rmadhyapradesh.com/en/news/356-deputy-cm-inaugurates-24-hour-emergency-service-at-chitrakoot-arogya-dham",
+      "linkLabel": "R Madhya Pradesh",
+      "color": "#4a3930",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-29-m1",
+      "section": "money",
+      "source": "Associated Press",
+      "kicker": "US markets",
+      "emoji": "📉",
+      "stat": "-0.2%",
+      "statLabel": "S&P 500 on Monday",
+      "headline": "Wall Street gives back part of recent gains",
+      "body": [
+        "US stock markets closed lower on Monday amid weakness in technology and travel shares.",
+        "The Nasdaq fell 0.4%, while the Dow declined 0.1%.",
+        "The S&P 500 still stood 8.4% higher for the year."
+      ],
+      "joke": "",
+      "vc": "The closing figures show how risk sentiment can shift even during the holiday trading period.",
+      "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+      "linkLabel": "Associated Press",
+      "color": "#233b57",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-29-m2",
+      "section": "money",
+      "source": "Dealroom",
+      "kicker": "Gaming VC",
+      "emoji": "🎮",
+      "stat": "$75M",
+      "statLabel": "Series B funding",
+      "headline": "Cypher Games raises biggest Turkish round of 2026",
+      "body": [
+        "Istanbul mobile game developer Cypher Games raised $75 million in a Series B round.",
+        "The Raine Group and MIT Investment Company led the investment.",
+        "The company plans to expand its team and game portfolio."
+      ],
+      "joke": "",
+      "vc": "The round illustrates continued appetite for successful mobile gaming studios.",
+      "url": "https://dealroom.co/news/185076-cypher-games-raises-75m-series-b-t-rkiye-s-biggest-2026-round/",
+      "linkLabel": "Dealroom",
+      "color": "#553044",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-29-m3",
+      "section": "money",
+      "source": "Entrackr",
+      "kicker": "Consumer brands",
+      "emoji": "🧳",
+      "stat": "₹29.06 cr",
+      "statLabel": "new equity funding",
+      "headline": "Uppercase raises fresh capital for travel gear",
+      "body": [
+        "Mumbai luggage brand Uppercase raised ₹29.06 crore in its ongoing Series B.",
+        "Backers include Equentis, India Accelerator and existing investor Accel India.",
+        "Entrackr estimates the post-investment valuation at roughly ₹575 crore."
+      ],
+      "joke": "",
+      "vc": "Brand-led consumer businesses can attract follow-on funding despite substantial operating costs.",
+      "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+      "linkLabel": "Entrackr",
+      "color": "#403e63",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-29-m4",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Consumer VC",
+      "emoji": "🧼",
+      "stat": "$2.4M",
+      "statLabel": "seed investment",
+      "headline": "KleeNest raises seed capital for homecare products",
+      "body": [
+        "Gurugram home and fabric care startup KleeNest has raised $2.4 million in seed funding.",
+        "Sharrp Ventures led the round.",
+        "The brand intends to expand its portfolio of household care products."
+      ],
+      "joke": "",
+      "vc": "The raise highlights investors seeking growth in everyday consumer categories.",
+      "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+      "linkLabel": "Inc42",
+      "color": "#32534e",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-29-m5",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Startup strategy",
+      "emoji": "💡",
+      "stat": "5",
+      "statLabel": "founder lessons",
+      "headline": "How AI startups can compete with model makers",
+      "body": [
+        "TechCrunch reports five lessons for founders facing expansion by major AI laboratories.",
+        "Executives at Webflow and Airbyte and an investor from Radical Ventures shared their views at Disrupt.",
+        "They argued that good execution and a distinct product can coexist with competition from large model firms."
+      ],
+      "joke": "",
+      "vc": "Distribution, customer ownership and product differentiation matter when upstream suppliers become rivals.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "linkLabel": "TechCrunch",
+      "color": "#51394b",
+      "font": "editorial"
+    },
+    {
+      "id": "2026-12-29-w1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Latin America",
+      "emoji": "🌎",
+      "stat": "28 Dec",
+      "statLabel": "date of international reactions",
+      "headline": "US action against Cuba prompts international condemnation",
+      "body": [
+        "Governments including Brazil and China condemned the US military action against Cuba.",
+        "They raised concerns over sovereignty and international law.",
+        "Diplomatic appeals have emphasised de-escalation and a negotiated solution."
+      ],
+      "joke": "",
+      "vc": "Tensions threaten regional stability and trade, while Cuba faces an ongoing humanitarian crisis.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+      "linkLabel": "Al Jazeera",
+      "color": "#48343d",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-29-w2",
+      "section": "world",
+      "source": "Associated Press",
+      "kicker": "East Asia",
+      "emoji": "🌏",
+      "stat": "3",
+      "statLabel": "main legislative measures",
+      "headline": "New US chip export controls alarm Asian suppliers",
+      "body": [
+        "A US legislative package on advanced chip exports is set to take effect on January 1.",
+        "It includes chip tracking and tighter control of technology sales and services to China.",
+        "Suppliers in Japan and South Korea may also be affected."
+      ],
+      "joke": "",
+      "vc": "Semiconductor businesses face wider compliance requirements across international supply chains.",
+      "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+      "linkLabel": "Associated Press",
+      "color": "#263e50",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-29-w3",
+      "section": "world",
+      "source": "Reuters via ThePrint",
+      "kicker": "Europe",
+      "emoji": "🌍",
+      "stat": "2027",
+      "statLabel": "proposed aid period",
+      "headline": "Italy prepares to extend Ukraine aid authority",
+      "body": [
+        "Italy is preparing a decree to allow assistance to Ukraine to continue through 2027, Reuters reports.",
+        "A coalition party leader said economic and civilian support could come first.",
+        "The existing authorisation expires at the end of December."
+      ],
+      "joke": "",
+      "vc": "An extension provides a framework for continued support without separate parliamentary votes for each package.",
+      "url": "https://theprint.in/world/italy-set-to-approve-ukraine-aid-decree-may-hold-off-military-supplies/3138231/",
+      "linkLabel": "Reuters via ThePrint",
+      "color": "#50513a",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-29-i1",
+      "section": "india",
+      "source": "Press Information Bureau",
+      "kicker": "Economy",
+      "emoji": "🏭",
+      "stat": "2.8%",
+      "statLabel": "November output growth",
+      "headline": "India’s industrial output growth slows in November",
+      "body": [
+        "India registered 2.8% year-on-year growth in industrial output in November.",
+        "Factory production grew 2.8%, while mining output fell 4.7%.",
+        "The government attributed part of the slowdown to fewer working days during the festive period."
+      ],
+      "joke": "",
+      "vc": "The data is a useful near-term signal for industrial demand and manufacturing volumes.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355902&lang=1&reg=3",
+      "linkLabel": "Press Information Bureau",
+      "color": "#3a4a35",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-29-i2",
+      "section": "india",
+      "source": "Entrackr",
+      "kicker": "Bengaluru fintech",
+      "emoji": "📱",
+      "stat": "₹73 cr",
+      "statLabel": "FY26 profit",
+      "headline": "Olyv nearly triples profit as revenue rises",
+      "body": [
+        "Bengaluru digital lending platform Olyv reported ₹73 crore profit in FY26, up from ₹26 crore.",
+        "Operating revenue increased 37% to ₹472 crore.",
+        "The business connects borrowers with lenders through an online marketplace."
+      ],
+      "joke": "",
+      "vc": "Profit growth demonstrates the potential of improving unit economics in digital lending.",
+      "url": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+      "linkLabel": "Entrackr",
+      "color": "#284960",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-29-i3",
+      "section": "india",
+      "source": "Press Information Bureau",
+      "kicker": "Policy",
+      "emoji": "🏷️",
+      "stat": "1999",
+      "statLabel": "original GI law",
+      "headline": "India proposes stronger geographic origin protections",
+      "body": [
+        "The government introduced a bill in the Rajya Sabha to amend its geographical indication law.",
+        "It proposes simplified procedures and wider rights for genuine producers.",
+        "The reforms also aim to improve protection of Indian products in overseas markets."
+      ],
+      "joke": "",
+      "vc": "Regional producers could gain stronger tools to defend the value of their distinctive products.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356088&lang=2&reg=48",
+      "linkLabel": "Press Information Bureau",
+      "color": "#5a4031",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-29-a1",
+      "section": "ai",
+      "source": "Tom’s Hardware",
+      "kicker": "Chips and compute",
+      "emoji": "🔬",
+      "stat": "55 nm",
+      "statLabel": "chip design process",
+      "headline": "MiniMax uses AI to design an accelerator",
+      "body": [
+        "MiniMax says its M4 model designed a neural-network accelerator using Chinese chip-design software.",
+        "The team claims an energy-efficiency advantage over an Nvidia workstation GPU in its tests.",
+        "The design has run on programmable hardware, not yet as a fabricated chip."
+      ],
+      "joke": "",
+      "vc": "The work suggests AI-assisted chip design may lower engineering barriers, but silicon results remain unproven.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "linkLabel": "Tom’s Hardware",
+      "color": "#263b63",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-29-a2",
+      "section": "ai",
+      "source": "arXiv",
+      "kicker": "Research preprint",
+      "emoji": "🧠",
+      "stat": "64–72×",
+      "statLabel": "reported cache compression",
+      "headline": "Research compresses long-context AI memory cache",
+      "body": [
+        "A research preprint proposes sharing cached attention information across model layers to reduce memory use.",
+        "The authors report compression of 64 to 72 times for cached keys and values.",
+        "Such savings could let one GPU handle more long sequences simultaneously."
+      ],
+      "joke": "",
+      "vc": "Lower memory demand could improve inference economics if the method holds up in broader testing.",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "linkLabel": "arXiv",
+      "color": "#3c3261",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-29-a3",
+      "section": "ai",
+      "source": "Dexmal",
+      "kicker": "Robotics release",
+      "emoji": "🤖",
+      "stat": "5B",
+      "statLabel": "model parameters",
+      "headline": "Dexmal releases reasoning and manipulation robot model",
+      "body": [
+        "Dexmal released the DM1-Flash robot model on December 28.",
+        "The developers say it combines reasoning and dexterous movement in one model with visual feedback.",
+        "It supports both explicit reasoning and faster action generation."
+      ],
+      "joke": "",
+      "vc": "Unified robot policies could reduce integration burdens for robotics developers.",
+      "url": "https://github.com/dexmal/opendm",
+      "linkLabel": "Dexmal",
+      "color": "#23565b",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-29-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "Driver market",
+      "emoji": "🏎️",
+      "stat": "4",
+      "statLabel": "world championships",
+      "headline": "Verstappen reveals he seriously considered leaving F1",
+      "body": [
+        "Max Verstappen told Autosport he seriously considered leaving Formula 1 during the 2026 season.",
+        "The four-time champion had been unhappy with the new technical rules.",
+        "He ultimately agreed to extend his contract with Red Bull."
+      ],
+      "joke": "",
+      "vc": "Keeping a marquee driver strengthens team continuity and commercial appeal.",
+      "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/",
+      "linkLabel": "Autosport",
+      "color": "#623631",
+      "font": "impact",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg/1280px-2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Liauzh / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg",
+        "license": "CC BY 4.0"
+      }
+    }
+  ]
+}

@@ -1,69 +1,90 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:49:34+05:30",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:52:18+05:30",
   "stories": [
     {
-      "id": "2026-12-29-x1",
+      "id": "2026-12-30-x1",
+      "section": "india",
+      "source": "Entrackr",
+      "kicker": "Edtech",
+      "emoji": "📚",
+      "stat": "65.85%",
+      "statLabel": "planned stake",
+      "headline": "PhysicsWallah plans majority acquisition of SmartSchool Education",
+      "body": [
+        "PhysicsWallah plans to acquire a 65.85% stake in SmartSchool Education.",
+        "The first tranche covers a 25.85% stake for up to ₹43.72 crore.",
+        "The transaction aims to expand its education business."
+      ],
+      "joke": "",
+      "vc": "A staged acquisition can limit upfront integration risk.",
+      "url": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296",
+      "linkLabel": "Entrackr",
+      "color": "#364e68",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-30-x2",
       "section": "money",
       "source": "Inc42",
-      "kicker": "Consumer platforms",
-      "emoji": "🛵",
-      "stat": "₹500 cr",
-      "statLabel": "Christmas order value",
-      "headline": "Eternal crosses ₹500 crore in Christmas orders",
+      "kicker": "Autonomous vehicles",
+      "emoji": "🚘",
+      "stat": "5",
+      "statLabel": "years of operation",
+      "headline": "Autonomous driving startup Minus Zero winds down",
       "body": [
-        "Eternal said its combined net order value exceeded ₹500 crore on Christmas.",
-        "About one crore customers placed orders across Blinkit, Zomato and District.",
-        "It was the seventh day the company reached that order-value threshold."
+        "Chiratae-backed autonomous vehicle startup Minus Zero is winding down after five years.",
+        "Its founder cited the difficulty of securing enough capital and developing demand early.",
+        "The closure highlights the challenges of commercialising autonomous driving systems."
       ],
       "joke": "",
-      "vc": "High holiday order volume underscores the benefits of operating multiple consumer platforms.",
-      "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+      "vc": "Deep-tech ventures need both patient capital and a viable early customer base.",
+      "url": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
       "linkLabel": "Inc42",
-      "color": "#35514c",
-      "font": "finance"
+      "color": "#563d49",
+      "font": "news"
     },
     {
-      "id": "2026-12-29-x2",
+      "id": "2026-12-30-x3",
       "section": "india",
       "source": "Inc42",
-      "kicker": "Financial regulation",
-      "emoji": "⚖️",
-      "stat": "8",
-      "statLabel": "licences revoked",
-      "headline": "RBI cancels eight non-bank lender licences",
+      "kicker": "Mobility policy",
+      "emoji": "🛵",
+      "stat": "31 Jan",
+      "statLabel": "permit deadline",
+      "headline": "Maharashtra sets new bike-taxi permit deadline",
       "body": [
-        "The finance minister reported that the RBI revoked eight non-bank lender licences amid digital lending concerns.",
-        "The RBI Sachet portal received 8,936 complaints against digital lending apps through November this fiscal year.",
-        "The figures highlight ongoing regulatory scrutiny of the sector."
+        "Maharashtra gave bike-taxi operators until January 31, 2027 to obtain permits.",
+        "The state also set February 1, 2028 as the deadline for fully electric fleets.",
+        "The decision affects operators including Uber and Rapido."
       ],
       "joke": "",
-      "vc": "Lending platforms need careful compliance and transparent consumer practices.",
-      "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+      "vc": "Permits and electrification requirements will shape operating costs.",
+      "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
       "linkLabel": "Inc42",
-      "color": "#4a3a58",
-      "font": "serious"
+      "color": "#405d42",
+      "font": "news"
     },
     {
-      "id": "2026-12-29-x3",
-      "section": "india",
-      "source": "Express Healthcare",
-      "kicker": "Health policy",
-      "emoji": "🩺",
-      "stat": "68",
-      "statLabel": "covered rare diseases",
-      "headline": "India extends rare disease policy to five conditions",
+      "id": "2026-12-30-x4",
+      "section": "ai",
+      "source": "Inc42",
+      "kicker": "India AI infrastructure",
+      "emoji": "🖥️",
+      "stat": "₹218.6 cr",
+      "statLabel": "Nvidia investment",
+      "headline": "L&T targets gigawatt-scale AI computing facility",
       "body": [
-        "India has added five conditions to its national rare disease policy.",
-        "Eligible patients can access up to ₹50 lakh in assistance under the policy’s rules.",
-        "Treatment is available through 16 designated centres of excellence."
+        "L&T is developing plans for a gigawatt-scale AI facility with Nvidia backing.",
+        "Nvidia is investing ₹218.6 crore for a 14.04% stake in LTN Compute.",
+        "A specific site and delivery timeline have not been announced."
       ],
       "joke": "",
-      "vc": "Extended coverage may broaden access to specialist treatment.",
-      "url": "https://www.expresshealthcare.in/news/national-policy-for-rare-diseases-expanded-to-cover-68-diseases/456378/",
-      "linkLabel": "Express Healthcare",
-      "color": "#26505b",
-      "font": "news"
+      "vc": "The venture could add domestic compute capacity if the planned facility is realised.",
+      "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+      "linkLabel": "Inc42",
+      "color": "#473d6d",
+      "font": "tech"
     }
   ]
 }

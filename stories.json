@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:49:34+05:30",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:52:18+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,69 +12,71 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Kirloskar",
-          "title": "Kirloskar Industries opposes managing director extension",
+          "label": "Del Monte",
+          "title": "Del Monte appoints longtime executive as CEO",
           "body": [
-            "Kirloskar Industries owns 23.91% of Kirloskar Brothers.",
-            "It plans to oppose an additional five-year term for Sanjay Kirloskar.",
-            "The shareholder raised concerns about governance and the absence of a clear succession plan."
+            "Mohammad Abu-Ghazaleh will step down as CEO after three decades.",
+            "Mohammed Abbas, a two-decade company veteran, takes over on January 4, 2027.",
+            "Abu-Ghazaleh will remain on the board through June."
           ],
-          "source": "Moneycontrol · 28 Dec",
-          "url": "https://www.moneycontrol.com/news/business/kirloskar-family-feud-largest-shareholder-opposes-sanjay-kirloskar-s-reappointment-as-md-14112542.html"
+          "source": "Fresh Del Monte · 18 Dec",
+          "url": "https://freshdelmonte.com/news/del-monte-corporation-names-mohammed-abbas-chief-executive-officer/"
         },
         {
           "id": "d2",
-          "kind": "latest",
-          "label": "Makker",
-          "title": "CFF promoter receives family share gift",
+          "kind": "past",
+          "label": "Kings Infra",
+          "title": "Kings Infra discloses proposed family share gift",
           "body": [
-            "Gautam Makker received 2.78 million CFF Fluid Control shares from his parents.",
-            "The shares represent 13.26% of the company.",
-            "The December 23 transfer increased his stake to 34.03%."
+            "Annamma Baby John proposed gifting 283,925 shares to her grandson Baby John Shaji.",
+            "The proposed transfer is without payment.",
+            "It would increase his holding from 5.88% to 7.04%."
           ],
-          "source": "BazaarWatch · 24 Dec",
-          "url": "https://www.bazaarwatch.com/announcement/401655/cff-fluid-control-ltd-the-exchange-has-received-the-disclosure-under-regulation-29-2-of-sebi-substan"
+          "source": "Tulsian AI · 15 Dec",
+          "url": "https://news.tulsian.ai/news/sector-market/kings-infra-promoters-inter-se-1-16-share-gift.html",
+          "era": "2026"
         },
         {
           "id": "d3",
-          "kind": "latest",
-          "label": "Daga",
-          "title": "Stockbroker promoter proposes gift within family",
+          "kind": "past",
+          "label": "Chelten",
+          "title": "Fourth generation takes charge at Chelten House",
           "body": [
-            "Laxmi Narayan Daga proposed a gift of 2,500 shares in DB International Stock Brokers.",
-            "The intended recipient is fellow promoter Shiv Narayan Daga, an immediate relative.",
-            "The transfer is planned on or after December 28 without payment."
+            "Jason Dabrow succeeds his father Steve as chief executive.",
+            "Steve remains chairman of the family food company.",
+            "Jason began on the plant floor around 20 years earlier and had served as president and COO since 2020."
           ],
-          "source": "MarketsMojo · Dec",
-          "url": "https://www.marketsmojo.com/first-bell/announcements/page/112"
+          "source": "Family Business Magazine",
+          "url": "https://www.familybusinessmagazine.com/succession/business-leadership/roll-call/roll-call-nov-dec-2026/",
+          "era": "2026"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "C&A",
-          "title": "Six generations sustain the C&A clothing enterprise",
+          "label": "Sennheiser",
+          "title": "The family behind Sennheiser marks eighty years",
           "body": [
-            "Brothers Clemens and August Brenninkmeijer established C&A in 1841.",
-            "The company pioneered access to affordable ready-made clothing.",
-            "Ownership has remained in the family for six generations."
+            "Fritz Sennheiser founded the audio company in 1945.",
+            "Daniel and Andreas Sennheiser serve as co-CEOs in its eightieth anniversary year.",
+            "The audio business remains family-owned."
           ],
-          "source": "C&A corporate history",
-          "url": "https://www.c-and-a.com/eu/en/corporate/company/about-ca/history",
-          "era": "1841 onward"
+          "source": "Sennheiser newsroom",
+          "url": "https://newsroom.sennheiser.com/80-years-of-sennheiser",
+          "era": "1945–2025"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Heineken",
-          "title": "Heineken separates family holding from brewery operations",
+          "label": "Merck",
+          "title": "How Merck preserves family control across generations",
           "body": [
-            "The Heineken family owns 88.98% of L’Arche Green.",
-            "That entity owns 53.171% of Heineken Holding.",
-            "Heineken Holding in turn owns 50.005% of the operating company."
+            "Merck traces its roots to 1668.",
+            "The founding family is now in its thirteenth generation.",
+            "E. Merck KG controls 70.274% of the company, with the remaining 29.726% held by public shareholders."
           ],
-          "source": "Heineken Holding annual report 2025",
-          "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025.pdf#page=110",
-          "era": "2025"
+          "source": "Merck annual report 2025",
+          "url": "https://reports.emdgroup.com/en/annualreport/2025/management-report/fundamental-information-about-the-group.html",
+          "era": "1668–2025"
         }
       ]
     },
@@ -88,69 +90,75 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Roman ring",
-          "title": "Clasped hands adorn an ancient Roman ring",
+          "label": "Tenea",
+          "title": "An unusual two-entrance temple discovered in Greece",
           "body": [
-            "Archaeologists found a ring at the Temple of Heracles in Bulgaria.",
-            "It is approximately 1,700 years old, with silver and a gold plate depicting clasped hands.",
-            "The researchers suggest it could have symbolised fidelity or devotion."
+            "The Greek Ministry of Culture announced a temple discovery at ancient Tenea on December 28.",
+            "The Archaic-period building measures 16.85 by 9.5 metres and has two separate entrances.",
+            "Researchers suggest the design may relate to ancient religious practices."
           ],
-          "source": "Arkeonews · 22 Dec",
-          "url": "https://arkeonews.net/1700-year-old-roman-ring-found-at-the-temple-of-heracles-may-symbolize-love-and-devotion/"
+          "source": "Arkeonews · 28 Dec",
+          "url": "https://arkeonews.net/rare-archaic-temple-with-two-entrances-linked-to-underworld-cults-and-divination-discovered/"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Alhambra",
-          "title": "Excavation reveals possible Nasrid royal residence",
+          "label": "Asuka",
+          "title": "Tang bronze mirror discovered in Japanese burial",
           "body": [
-            "Archaeologists found remains of a building close to Granada’s Alhambra.",
-            "The roughly 41-by-12-metre structure includes brick floors and traces of a garden courtyard.",
-            "The remains may have formed part of a royal country estate."
+            "Archaeologists in Asuka found a bronze mirror with a dragon among clouds.",
+            "The mirror is believed to have been made in eighth-century China.",
+            "It was buried with a silver hairpin in an early Heian-period tomb."
           ],
-          "source": "EFE · 27 Dec",
-          "url": "https://efe.com/andalucia/2026-12-27/hallan-un-posible-palacio-nazari-durante-unas-excavaciones-en-la-alhambra-de-granada/"
+          "source": "Arkeonews · 22 Dec",
+          "url": "https://arkeonews.net/rare-tang-dynasty-cloud-dragon-mirror-unearthed-in-an-ancient-japanese-tomb/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Paracas",
-          "title": "Ancient textiles offer clues to female leadership",
+          "label": "Bad Schönb.",
+          "title": "Roman archaeological site discovered alongside Celtic settlement",
           "body": [
-            "A study revisits a burial discovered in 1927 on Peru’s southern coast.",
-            "The grave contained textiles with mythical sharks and other ceremonial objects.",
-            "Researchers suggest the woman may have held an important ritual role."
+            "Archaeologists identified traces of a Roman camp at Bad Schönborn in Germany.",
+            "Coins and brooches point to the first century CE.",
+            "Nearby remains include evidence of earlier Celtic buildings."
           ],
-          "source": "Arkeonews · 28 Dec",
-          "url": "https://arkeonews.net/perus-2000-year-old-lady-of-the-sharks-may-have-been-a-warrior-priestess/"
+          "source": "Arkeonews · Dec",
+          "url": "https://arkeonews.net/2000-year-old-roman-military-camp-discovered-beside-a-celtic-settlement/"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Chepauk",
-          "title": "Chepauk Palace became a landmark of old Madras",
+          "label": "Madras",
+          "title": "The Madras Literary Society and its historic library",
           "body": [
-            "The palace was completed in 1768 for the Nawab of Arcot.",
-            "Paul Benfield was responsible for its construction.",
-            "After 1855 it housed government offices, and a minaret was added later."
+            "The Madras Literary Society dates to 1812.",
+            "Its current library building dates to 1906 and combines Indo-Saracenic and Rajasthani design elements.",
+            "Its historic collection contains around 50,000 books."
           ],
-          "source": "Government Museum Chennai",
-          "url": "https://govtmuseumchennai.org/uploads/topics/16567468816113.pdf#page=74",
-          "era": "1768"
+          "source": "Madras Musings",
+          "url": "https://madrasmusings.com/vol-34-no-19/the-madras-literary-society/",
+          "era": "1812–1906",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Madras_literary_society.jpg/1280px-Madras_literary_society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "TNSEdhanasekarandietpdk / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_literary_society.jpg",
+            "license": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Mughal bird",
-          "title": "Mughal artists recorded remarkable birds with care",
+          "label": "Chola bronze",
+          "title": "A Chola bronze of Shiva and Parvati",
           "body": [
-            "A circa 1620 painting in Cleveland depicts a single rooster.",
-            "The work uses gum tempera, ink and gold on paper.",
-            "Jahangir encouraged artists to depict unusual birds and animals with lifelike detail."
+            "The bronze sculpture dates to around 1020–1040 and comes from Viracholapuram, Tamil Nadu.",
+            "The figures have a graceful, naturalistic stance.",
+            "Posts on the pedestal once supported a decorative halo."
           ],
           "source": "Cleveland Museum of Art",
-          "url": "https://www.clevelandart.org/art/1944.501",
-          "era": "c. 1620"
+          "url": "https://www.clevelandart.org/art/1961.94",
+          "era": "1020–1040"
         }
       ]
     }

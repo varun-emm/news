@@ -1,238 +1,238 @@
 {
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T03:49:34+05:30",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T03:50:35+05:30",
  "items": [
   {
-   "id": "2026-12-29-fw1",
+   "id": "2026-12-30-fw1",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "✨",
+   "color": "#264857",
+   "headline": "Elordi and Jenner coordinate Aspen outerwear",
+   "caption": "Matching technical jackets create a low-key winter look.",
+   "body": [
+    "GQ looks at Jacob Elordi and Kendall Jenner's Arc’teryx outfits in Aspen.",
+    "Both wore practical technical gear on their ski getaway.",
+    "Style lesson: Coordinate outerwear by colour palette rather than buying identical outfits."
+   ],
+   "url": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b256ad7ae2dd236ec247bf1/16:9/w_1280,c_limit/BGUS_3762511_001.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+    "preview": true,
+    "bg": "#e5ebf2"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw2",
    "type": "fashion",
    "source": "GQ UK",
    "emoji": "⌚",
-   "color": "#264857",
-   "headline": "The Rolex Oyster turns 100",
-   "caption": "A waterproof case remains a foundational watch design.",
+   "color": "#42394e",
+   "headline": "Dwayne Johnson wears German watchmaking",
+   "caption": "A less obvious luxury watch brand gets celebrity attention.",
    "body": [
-    "British GQ marks a century of the Rolex Oyster case.",
-    "The feature considers the importance of its protective construction and influence on later models.",
-    "Style lesson: Choose a versatile watch with the durability you actually need."
+    "British GQ discusses Dwayne Johnson's choice of a Glashütte Original watch.",
+    "The story highlights a German alternative to familiar Swiss names.",
+    "Style lesson: Try a watch from a less familiar maker if its design genuinely suits your wrist."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/best-rolex-oyster-watches-20-12-2026",
+   "url": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b21408a8e004d9cde08f27d/16:9/w_1280,c_limit/022-Rolex-HP.jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b255c43215a7af9a9316d6e/16:9/w_1280,c_limit/062-The-Rock-Watches.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/best-rolex-oyster-watches-20-12-2026",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
     "preview": true,
-    "bg": "#f9f9fa"
+    "bg": "#b4b4b4"
    },
    "embed": false
   },
   {
-   "id": "2026-12-29-fw2",
+   "id": "2026-12-30-fw3",
    "type": "fashion",
    "source": "Esquire",
-   "emoji": "👟",
-   "color": "#42394e",
-   "headline": "Church’s keeps traditional shoemaking in Northampton",
-   "caption": "A factory visit reveals the work behind premium shoes.",
+   "emoji": "🌲",
+   "color": "#51422f",
+   "headline": "Chestnut scents bring warmth to winter",
+   "caption": "Nutty fragrance notes offer another seasonal option.",
    "body": [
-    "Esquire visited Church's Northampton factory to examine traditional shoemaking.",
-    "The article looks at the workmanship behind its Crown and Royal collections.",
-    "Style lesson: Choose shoes with a shape and construction you can wear for years."
+    "Esquire considers six men's fragrances with chestnut notes.",
+    "The article uses the warmth of roasted chestnuts as inspiration for cold-weather scent.",
+    "Style lesson: Keep fragrance subtle when wearing heavier winter layers."
    ],
-   "url": "https://www.esquire.com/style/mens-fashion/a74762746/churchs-northampton-factory-visit-tour/",
+   "url": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/f58b357d-e347-465f-9d47-1e8f019dd1e4.jpg?crop=1xw:0.75xh;0xw,0.198xh&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/fdecb925-e8f8-4f23-a45f-7289083d866b.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74762746/churchs-northampton-factory-visit-tour/",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
     "preview": true,
-    "bg": "#050301"
+    "bg": "#faf6f1"
    },
    "embed": false
   },
   {
-   "id": "2026-12-29-fw3",
-   "type": "fashion",
-   "source": "Esquire UK",
-   "emoji": "⌚",
-   "color": "#51422f",
-   "headline": "Smaller watches make a strong comeback",
-   "caption": "Esquire makes a case for restrained watch proportions.",
-   "body": [
-    "Esquire UK revisits compact wristwatches and traces the popularity of smaller cases.",
-    "Its feature notes that men's watches commonly measured around 34 millimetres across for much of the twentieth century.",
-    "Style lesson: Try the case on your wrist instead of relying only on diameter."
-   ],
-   "url": "https://www.esquire.com/uk/watches/a74753694/small-watches-2026/",
-   "linkLabel": "Esquire UK",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/92d02197-ef59-4bd5-9997-e2276f929f3a.jpg?crop=1.00xw:0.502xh;0,0.156xh&resize=1200:*",
-    "credit": "Esquire UK",
-    "creditUrl": "https://www.esquire.com/uk/watches/a74753694/small-watches-2026/",
-    "preview": true,
-    "bg": "#38231b"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-29-fw4",
-   "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🧵",
-   "color": "#30534b",
-   "headline": "ERL opens an independent Venice Beach shop",
-   "caption": "Eli Russell Linnetz begins a new chapter for his label.",
-   "body": [
-    "Vogue reports the opening of ERL's first shop in Venice Beach.",
-    "The designer recently parted with the Dover Street Market incubator after six years.",
-    "Style lesson: Explore independent labels for a personal twist on classic casual clothing."
-   ],
-   "url": "https://www.vogue.com/article/erls-eli-russell-linnetz-begins-his-independent-era-at-his-first-ever-shop-in-venice-beach",
-   "linkLabel": "Vogue",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b293fd9fb4e5b4936056833/16:9/w_1280,c_limit/VOGUE%20ERL%20STELLA%203.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/erls-eli-russell-linnetz-begins-his-independent-era-at-his-first-ever-shop-in-venice-beach",
-    "preview": true,
-    "bg": "#b8b7ba"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-29-fw5",
-   "type": "fashion",
-   "source": "Dazed",
-   "emoji": "🧵",
-   "color": "#553a44",
-   "headline": "Aaron Esh reshapes AllSaints’ creative direction",
-   "caption": "A designer brings his interest in worn-in clothes to a familiar label.",
-   "body": [
-    "Dazed interviews Aaron Esh about his role as AllSaints’ chief creative officer.",
-    "His own label had already explored the style of British youth culture.",
-    "Style lesson: Balance lived-in textures with intentional, clean silhouettes."
-   ],
-   "url": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview",
-   "linkLabel": "Dazed",
-   "image": {
-    "url": "https://images-prod.dazeddigital.com/905/0-344-905-603/azure/dazed-prod/1460/1/1461892.jpg",
-    "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview",
-    "preview": true,
-    "bg": "#120c09"
-   },
-   "embed": true
-  },
-  {
-   "id": "2026-12-29-fw6",
+   "id": "2026-12-30-fw4",
    "type": "fashion",
    "source": "WWD",
    "emoji": "🧵",
-   "color": "#394c60",
-   "headline": "Sunspel plans to expand in the United States",
-   "caption": "The British heritage brand looks beyond its home market.",
+   "color": "#30534b",
+   "headline": "Robert Barakett expands beyond familiar basics",
+   "caption": "A longtime menswear designer plans new product categories.",
    "body": [
-    "WWD reports on Sunspel's plans to grow in the United States.",
-    "Its chief executive expects America to become its largest market.",
-    "Style lesson: Build a wardrobe around well-made plain shirts and knits that are easy to combine."
+    "WWD profiles Montreal-based designer Robert Barakett and his plans for 2027.",
+    "The brand is expanding into sleepwear, tailored clothing and womenswear.",
+    "Style lesson: Let the fabric and cut of a simple garment supply the detail."
    ],
-   "url": "https://wwd.com/menswear-news/mens-retail-business/sunspel-u-s-growth-raul-verdicchi-1239504834/",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
    "linkLabel": "WWD",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/Sunspel-Williamsburg-exterior.jpg?w=1000&h=563&crop=1",
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Robert-Barakett-sweater.jpg?w=1000&h=563&crop=1",
     "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-retail-business/sunspel-u-s-growth-raul-verdicchi-1239504834/",
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
     "preview": true,
-    "bg": "#b7a898"
+    "bg": "#696366"
    },
    "embed": false
   },
   {
-   "id": "2026-12-29-fw7",
+   "id": "2026-12-30-fw5",
    "type": "fashion",
    "source": "Vogue India",
-   "emoji": "🎨",
-   "color": "#454331",
-   "headline": "Kalamkari takes new forms in Indian wardrobes",
-   "caption": "An older painted-textile tradition inspires contemporary outfits.",
+   "emoji": "✨",
+   "color": "#553a44",
+   "headline": "Aditi Rao Hydari combines silk and tailoring",
+   "caption": "A sharp blazer gives traditional occasion wear new structure.",
    "body": [
-    "Vogue India explores six looks featuring Kalamkari textiles.",
-    "The article describes a tradition with surviving examples from the fifteenth and sixteenth centuries.",
-    "Style lesson: Pair a printed statement piece with neutral fabric so the artwork stands out."
+    "Vogue India highlights Aditi Rao Hydari's lime-green ensemble by RajiRamniq.",
+    "She paired a tissue silk sharara with a structured blazer.",
+    "Style lesson: Use a tailored jacket to balance flowing traditional fabrics."
    ],
-   "url": "https://www.vogue.in/content/how-to-style-kalamkari-according-to-isha-ambani-aditi-rao-hydari-and-more",
+   "url": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
    "linkLabel": "Vogue India",
    "image": {
-    "url": "https://assets.vogue.in/photos/6b29219b1cc95b6411d37261/16:9/w_1280,c_limit/SnapInsta.to_843103543_18449385493124513_7075629672252708383_n.jpg",
+    "url": "https://assets.vogue.in/photos/6b280639bc27a931afa59b2c/16:9/w_1280,c_limit/955725338_1210793931337678_1631679921648438848_n.png",
     "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/how-to-style-kalamkari-according-to-isha-ambani-aditi-rao-hydari-and-more",
+    "creditUrl": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
     "preview": true,
-    "bg": "#857963"
+    "bg": "#873818"
    },
    "embed": false
   },
   {
-   "id": "2026-12-29-f1",
+   "id": "2026-12-30-fw6",
+   "type": "fashion",
+   "source": "Harper’s BAZAAR",
+   "emoji": "🎨",
+   "color": "#394c60",
+   "headline": "Minimalism and maximalism coexist in fashion",
+   "caption": "Different tastes shaped the year's most visible clothing.",
+   "body": [
+    "Harper’s BAZAAR examines the contrast between quiet luxury and more expressive fashion.",
+    "Its article describes Chanel's layered prints as one example of renewed maximalism.",
+    "Style lesson: Try a plain foundation with a single expressive garment or accessory."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
+   "linkLabel": "Harper’s BAZAAR",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/cbd1abc5-8ff2-4d53-b7b1-a098ba1f840e.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
+    "credit": "Harper’s BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
+    "preview": true,
+    "bg": "#baa893"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw7",
+   "type": "fashion",
+   "source": "Robb Report",
+   "emoji": "👔",
+   "color": "#454331",
+   "headline": "Reversible coats make outerwear more versatile",
+   "caption": "Two looks from one garment can streamline a wardrobe.",
+   "body": [
+    "Robb Report explores reversible men's coats and jackets for the cooler months.",
+    "Its editorial shows how luxury outerwear can offer more than one visual treatment.",
+    "Style lesson: Choose reversible layers in colours that match the clothes you already own."
+   ],
+   "url": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
+   "linkLabel": "Robb Report",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_Fashion_5.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
+    "preview": true,
+    "bg": "#949498"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🌿",
-   "headline": "London explores uncovering its buried rivers",
-   "caption": "Lost rivers could become wildlife havens and natural flood defences.",
+   "emoji": "👶",
+   "headline": "Low-cost incubators reach hospitals in 37 countries",
+   "caption": "An affordable design brings newborn care to more hospitals.",
    "body": [
-    "London’s clean waterways plan identifies ten areas to investigate for restoring buried streams.",
-    "A previous project at Firs Farm created wetlands that can store up to 30,000 cubic metres of floodwater."
+    "Medical Open World has delivered 305 IncuNest units across 37 countries.",
+    "The design uses about €350 in materials and roughly 130 watts of power."
    ],
-   "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
    "linkLabel": "Good News Network",
-   "color": "#285f47",
+   "color": "#325a48",
    "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+    "creditUrl": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
     "preview": true
    }
   },
   {
-   "id": "2026-12-29-f2",
+   "id": "2026-12-30-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🎓",
-   "headline": "At 99, a veteran earns his bachelor’s degree",
-   "caption": "Ed Cerni becomes his university’s oldest graduate.",
+   "emoji": "🏅",
+   "headline": "Philippine coast guards receive international bravery honours",
+   "caption": "Two rescuers receive recognition from the International Maritime Organization.",
    "body": [
-    "Ed Cerni, 99, became the University of Central Florida’s oldest graduate.",
-    "His granddaughter helped him finish the final two courses after a lifetime of work and earlier studies."
+    "The International Maritime Organization honoured two Philippine Coast Guard personnel for their rescue work.",
+    "The award recognises exceptional courage in protecting people at sea."
    ],
-   "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
    "linkLabel": "Good News Network",
-   "color": "#534d26",
+   "color": "#35455f",
    "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+    "creditUrl": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
     "preview": true
    }
   },
   {
-   "id": "2026-12-29-f3",
+   "id": "2026-12-30-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "💧",
-   "headline": "Los Angeles captures billions of gallons of rainwater",
-   "caption": "The captured water could supply over 40,000 households for a year.",
+   "emoji": "🤝",
+   "headline": "American volunteering reaches a new recorded high",
+   "caption": "Millions of people contributed time to their communities.",
    "body": [
-    "Los Angeles officials collected 3.3 billion gallons of stormwater during recent heavy rain.",
-    "Local infrastructure helped store runoff rather than letting it flow out to sea."
+    "A new report counted 83.8 million Americans formally volunteering in 2025.",
+    "Formal volunteers contributed approximately 5.5 billion hours, while informal assistance reached 143.7 million people."
    ],
-   "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
    "linkLabel": "Good News Network",
-   "color": "#24486e",
+   "color": "#684b35",
    "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Los-Angeles-River-in-Glendale-PUBLIC-DOMAIN.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+    "creditUrl": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
     "preview": true
    }
   }

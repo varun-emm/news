@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T03:49:34+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "Kirloskar",
+          "title": "Kirloskar Industries opposes managing director extension",
+          "body": [
+            "Kirloskar Industries owns 23.91% of Kirloskar Brothers.",
+            "It plans to oppose an additional five-year term for Sanjay Kirloskar.",
+            "The shareholder raised concerns about governance and the absence of a clear succession plan."
+          ],
+          "source": "Moneycontrol · 28 Dec",
+          "url": "https://www.moneycontrol.com/news/business/kirloskar-family-feud-largest-shareholder-opposes-sanjay-kirloskar-s-reappointment-as-md-14112542.html"
+        },
+        {
+          "id": "d2",
+          "kind": "latest",
+          "label": "Makker",
+          "title": "CFF promoter receives family share gift",
+          "body": [
+            "Gautam Makker received 2.78 million CFF Fluid Control shares from his parents.",
+            "The shares represent 13.26% of the company.",
+            "The December 23 transfer increased his stake to 34.03%."
+          ],
+          "source": "BazaarWatch · 24 Dec",
+          "url": "https://www.bazaarwatch.com/announcement/401655/cff-fluid-control-ltd-the-exchange-has-received-the-disclosure-under-regulation-29-2-of-sebi-substan"
+        },
+        {
+          "id": "d3",
+          "kind": "latest",
+          "label": "Daga",
+          "title": "Stockbroker promoter proposes gift within family",
+          "body": [
+            "Laxmi Narayan Daga proposed a gift of 2,500 shares in DB International Stock Brokers.",
+            "The intended recipient is fellow promoter Shiv Narayan Daga, an immediate relative.",
+            "The transfer is planned on or after December 28 without payment."
+          ],
+          "source": "MarketsMojo · Dec",
+          "url": "https://www.marketsmojo.com/first-bell/announcements/page/112"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "C&A",
+          "title": "Six generations sustain the C&A clothing enterprise",
+          "body": [
+            "Brothers Clemens and August Brenninkmeijer established C&A in 1841.",
+            "The company pioneered access to affordable ready-made clothing.",
+            "Ownership has remained in the family for six generations."
+          ],
+          "source": "C&A corporate history",
+          "url": "https://www.c-and-a.com/eu/en/corporate/company/about-ca/history",
+          "era": "1841 onward"
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "Heineken",
+          "title": "Heineken separates family holding from brewery operations",
+          "body": [
+            "The Heineken family owns 88.98% of L’Arche Green.",
+            "That entity owns 53.171% of Heineken Holding.",
+            "Heineken Holding in turn owns 50.005% of the operating company."
+          ],
+          "source": "Heineken Holding annual report 2025",
+          "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025.pdf#page=110",
+          "era": "2025"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "Roman ring",
+          "title": "Clasped hands adorn an ancient Roman ring",
+          "body": [
+            "Archaeologists found a ring at the Temple of Heracles in Bulgaria.",
+            "It is approximately 1,700 years old, with silver and a gold plate depicting clasped hands.",
+            "The researchers suggest it could have symbolised fidelity or devotion."
+          ],
+          "source": "Arkeonews · 22 Dec",
+          "url": "https://arkeonews.net/1700-year-old-roman-ring-found-at-the-temple-of-heracles-may-symbolize-love-and-devotion/"
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Alhambra",
+          "title": "Excavation reveals possible Nasrid royal residence",
+          "body": [
+            "Archaeologists found remains of a building close to Granada’s Alhambra.",
+            "The roughly 41-by-12-metre structure includes brick floors and traces of a garden courtyard.",
+            "The remains may have formed part of a royal country estate."
+          ],
+          "source": "EFE · 27 Dec",
+          "url": "https://efe.com/andalucia/2026-12-27/hallan-un-posible-palacio-nazari-durante-unas-excavaciones-en-la-alhambra-de-granada/"
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Paracas",
+          "title": "Ancient textiles offer clues to female leadership",
+          "body": [
+            "A study revisits a burial discovered in 1927 on Peru’s southern coast.",
+            "The grave contained textiles with mythical sharks and other ceremonial objects.",
+            "Researchers suggest the woman may have held an important ritual role."
+          ],
+          "source": "Arkeonews · 28 Dec",
+          "url": "https://arkeonews.net/perus-2000-year-old-lady-of-the-sharks-may-have-been-a-warrior-priestess/"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "Chepauk",
+          "title": "Chepauk Palace became a landmark of old Madras",
+          "body": [
+            "The palace was completed in 1768 for the Nawab of Arcot.",
+            "Paul Benfield was responsible for its construction.",
+            "After 1855 it housed government offices, and a minaret was added later."
+          ],
+          "source": "Government Museum Chennai",
+          "url": "https://govtmuseumchennai.org/uploads/topics/16567468816113.pdf#page=74",
+          "era": "1768"
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Mughal bird",
+          "title": "Mughal artists recorded remarkable birds with care",
+          "body": [
+            "A circa 1620 painting in Cleveland depicts a single rooster.",
+            "The work uses gum tempera, ink and gold on paper.",
+            "Jahangir encouraged artists to depict unusual birds and animals with lifelike detail."
+          ],
+          "source": "Cleveland Museum of Art",
+          "url": "https://www.clevelandart.org/art/1944.501",
+          "era": "c. 1620"
+        }
+      ]
+    }
+  ]
+}
