@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T03:50:35+05:30",
+ "items": [
+  {
+   "id": "2026-12-30-fw1",
+   "type": "fashion",
+   "source": "GQ",
+   "emoji": "✨",
+   "color": "#264857",
+   "headline": "Elordi and Jenner coordinate Aspen outerwear",
+   "caption": "Matching technical jackets create a low-key winter look.",
+   "body": [
+    "GQ looks at Jacob Elordi and Kendall Jenner's Arc’teryx outfits in Aspen.",
+    "Both wore practical technical gear on their ski getaway.",
+    "Style lesson: Coordinate outerwear by colour palette rather than buying identical outfits."
+   ],
+   "url": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+   "linkLabel": "GQ",
+   "image": {
+    "url": "https://media.gq.com/photos/6b256ad7ae2dd236ec247bf1/16:9/w_1280,c_limit/BGUS_3762511_001.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+    "preview": true,
+    "bg": "#e5ebf2"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#42394e",
+   "headline": "Dwayne Johnson wears German watchmaking",
+   "caption": "A less obvious luxury watch brand gets celebrity attention.",
+   "body": [
+    "British GQ discusses Dwayne Johnson's choice of a Glashütte Original watch.",
+    "The story highlights a German alternative to familiar Swiss names.",
+    "Style lesson: Try a watch from a less familiar maker if its design genuinely suits your wrist."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b255c43215a7af9a9316d6e/16:9/w_1280,c_limit/062-The-Rock-Watches.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
+    "preview": true,
+    "bg": "#b4b4b4"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw3",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🌲",
+   "color": "#51422f",
+   "headline": "Chestnut scents bring warmth to winter",
+   "caption": "Nutty fragrance notes offer another seasonal option.",
+   "body": [
+    "Esquire considers six men's fragrances with chestnut notes.",
+    "The article uses the warmth of roasted chestnuts as inspiration for cold-weather scent.",
+    "Style lesson: Keep fragrance subtle when wearing heavier winter layers."
+   ],
+   "url": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/fdecb925-e8f8-4f23-a45f-7289083d866b.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
+    "preview": true,
+    "bg": "#faf6f1"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw4",
+   "type": "fashion",
+   "source": "WWD",
+   "emoji": "🧵",
+   "color": "#30534b",
+   "headline": "Robert Barakett expands beyond familiar basics",
+   "caption": "A longtime menswear designer plans new product categories.",
+   "body": [
+    "WWD profiles Montreal-based designer Robert Barakett and his plans for 2027.",
+    "The brand is expanding into sleepwear, tailored clothing and womenswear.",
+    "Style lesson: Let the fabric and cut of a simple garment supply the detail."
+   ],
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
+   "linkLabel": "WWD",
+   "image": {
+    "url": "https://wwd.com/wp-content/uploads/2026/12/Robert-Barakett-sweater.jpg?w=1000&h=563&crop=1",
+    "credit": "WWD",
+    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
+    "preview": true,
+    "bg": "#696366"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw5",
+   "type": "fashion",
+   "source": "Vogue India",
+   "emoji": "✨",
+   "color": "#553a44",
+   "headline": "Aditi Rao Hydari combines silk and tailoring",
+   "caption": "A sharp blazer gives traditional occasion wear new structure.",
+   "body": [
+    "Vogue India highlights Aditi Rao Hydari's lime-green ensemble by RajiRamniq.",
+    "She paired a tissue silk sharara with a structured blazer.",
+    "Style lesson: Use a tailored jacket to balance flowing traditional fabrics."
+   ],
+   "url": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
+   "linkLabel": "Vogue India",
+   "image": {
+    "url": "https://assets.vogue.in/photos/6b280639bc27a931afa59b2c/16:9/w_1280,c_limit/955725338_1210793931337678_1631679921648438848_n.png",
+    "credit": "Vogue India",
+    "creditUrl": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
+    "preview": true,
+    "bg": "#873818"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw6",
+   "type": "fashion",
+   "source": "Harper’s BAZAAR",
+   "emoji": "🎨",
+   "color": "#394c60",
+   "headline": "Minimalism and maximalism coexist in fashion",
+   "caption": "Different tastes shaped the year's most visible clothing.",
+   "body": [
+    "Harper’s BAZAAR examines the contrast between quiet luxury and more expressive fashion.",
+    "Its article describes Chanel's layered prints as one example of renewed maximalism.",
+    "Style lesson: Try a plain foundation with a single expressive garment or accessory."
+   ],
+   "url": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
+   "linkLabel": "Harper’s BAZAAR",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/cbd1abc5-8ff2-4d53-b7b1-a098ba1f840e.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
+    "credit": "Harper’s BAZAAR",
+    "creditUrl": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
+    "preview": true,
+    "bg": "#baa893"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-fw7",
+   "type": "fashion",
+   "source": "Robb Report",
+   "emoji": "👔",
+   "color": "#454331",
+   "headline": "Reversible coats make outerwear more versatile",
+   "caption": "Two looks from one garment can streamline a wardrobe.",
+   "body": [
+    "Robb Report explores reversible men's coats and jackets for the cooler months.",
+    "Its editorial shows how luxury outerwear can offer more than one visual treatment.",
+    "Style lesson: Choose reversible layers in colours that match the clothes you already own."
+   ],
+   "url": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
+   "linkLabel": "Robb Report",
+   "image": {
+    "url": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_Fashion_5.jpg?w=681&h=383&crop=1",
+    "credit": "Robb Report",
+    "creditUrl": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
+    "preview": true,
+    "bg": "#949498"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-30-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "👶",
+   "headline": "Low-cost incubators reach hospitals in 37 countries",
+   "caption": "An affordable design brings newborn care to more hospitals.",
+   "body": [
+    "Medical Open World has delivered 305 IncuNest units across 37 countries.",
+    "The design uses about €350 in materials and roughly 130 watts of power."
+   ],
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "linkLabel": "Good News Network",
+   "color": "#325a48",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+    "preview": true
+   }
+  },
+  {
+   "id": "2026-12-30-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏅",
+   "headline": "Philippine coast guards receive international bravery honours",
+   "caption": "Two rescuers receive recognition from the International Maritime Organization.",
+   "body": [
+    "The International Maritime Organization honoured two Philippine Coast Guard personnel for their rescue work.",
+    "The award recognises exceptional courage in protecting people at sea."
+   ],
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "linkLabel": "Good News Network",
+   "color": "#35455f",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+    "preview": true
+   }
+  },
+  {
+   "id": "2026-12-30-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🤝",
+   "headline": "American volunteering reaches a new recorded high",
+   "caption": "Millions of people contributed time to their communities.",
+   "body": [
+    "A new report counted 83.8 million Americans formally volunteering in 2025.",
+    "Formal volunteers contributed approximately 5.5 billion hours, while informal assistance reached 143.7 million people."
+   ],
+   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "linkLabel": "Good News Network",
+   "color": "#684b35",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+    "preview": true
+   }
+  }
+ ]
+}

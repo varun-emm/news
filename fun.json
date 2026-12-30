@@ -1,238 +1,260 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T03:50:35+05:30",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T03:46:52+05:30",
  "items": [
   {
-   "id": "2026-12-30-fw1",
+   "id": "2026-12-31-fw1",
    "type": "fashion",
-   "source": "GQ",
-   "emoji": "✨",
+   "source": "GQ UK",
+   "emoji": "👟",
    "color": "#264857",
-   "headline": "Elordi and Jenner coordinate Aspen outerwear",
-   "caption": "Matching technical jackets create a low-key winter look.",
+   "headline": "Liverpool FC gets a distinctive Samba",
+   "caption": "A slim football-inspired trainer gains club-themed details.",
    "body": [
-    "GQ looks at Jacob Elordi and Kendall Jenner's Arc’teryx outfits in Aspen.",
-    "Both wore practical technical gear on their ski getaway.",
-    "Style lesson: Coordinate outerwear by colour palette rather than buying identical outfits."
+    "British GQ reports on the Adidas Samba LT Golden Leaf design linked to Liverpool FC.",
+    "The version combines the shoe's familiar low profile with new detailing.",
+    "Style lesson: Wear slim trainers with relaxed trousers that break cleanly at the ankle."
    ],
-   "url": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
-   "linkLabel": "GQ",
+   "url": "https://www.gq-magazine.co.uk/article/adidas-samba-liverpool-fc-18-12-26",
+   "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq.com/photos/6b256ad7ae2dd236ec247bf1/16:9/w_1280,c_limit/BGUS_3762511_001.jpg",
-    "credit": "GQ",
-    "creditUrl": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+    "url": "https://media.gq-magazine.co.uk/photos/6b254c99ab00d8a71bc8b759/16:9/w_1280,c_limit/060-Liverpool-Samba.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/adidas-samba-liverpool-fc-18-12-26",
     "preview": true,
-    "bg": "#e5ebf2"
+    "bg": "#8c8c8c"
    },
    "embed": false
   },
   {
-   "id": "2026-12-30-fw2",
+   "id": "2026-12-31-fw2",
    "type": "fashion",
    "source": "GQ UK",
    "emoji": "⌚",
    "color": "#42394e",
-   "headline": "Dwayne Johnson wears German watchmaking",
-   "caption": "A less obvious luxury watch brand gets celebrity attention.",
+   "headline": "Erling Haaland’s interest in intricate watches",
+   "caption": "A football star's off-pitch style includes serious horology.",
    "body": [
-    "British GQ discusses Dwayne Johnson's choice of a Glashütte Original watch.",
-    "The story highlights a German alternative to familiar Swiss names.",
-    "Style lesson: Try a watch from a less familiar maker if its design genuinely suits your wrist."
+    "British GQ highlights Erling Haaland's Breitling tourbillon watch.",
+    "The feature describes how his interest in watches is evident in his off-pitch clothing.",
+    "Style lesson: Let an intricate watch stand out against a simple sleeve."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
+   "url": "https://www.gq-magazine.co.uk/article/erling-haaland-breitling-tourbillon-16-12-2026",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b255c43215a7af9a9316d6e/16:9/w_1280,c_limit/062-The-Rock-Watches.jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b227c1898486ff3e7667c99/16:9/w_1280,c_limit/053-Haaland-watch.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/erling-haaland-breitling-tourbillon-16-12-2026",
     "preview": true,
-    "bg": "#b4b4b4"
+    "bg": "#fefefe"
    },
    "embed": false
   },
   {
-   "id": "2026-12-30-fw3",
+   "id": "2026-12-31-fw3",
    "type": "fashion",
    "source": "Esquire",
-   "emoji": "🌲",
+   "emoji": "🧣",
    "color": "#51422f",
-   "headline": "Chestnut scents bring warmth to winter",
-   "caption": "Nutty fragrance notes offer another seasonal option.",
+   "headline": "Touch-screen gloves balance warmth and convenience",
+   "caption": "A practical accessory for winter commutes.",
    "body": [
-    "Esquire considers six men's fragrances with chestnut notes.",
-    "The article uses the warmth of roasted chestnuts as inspiration for cold-weather scent.",
-    "Style lesson: Keep fragrance subtle when wearing heavier winter layers."
+    "Esquire tests gloves intended to work with touch screens.",
+    "The feature considers functionality together with appearance during cold weather.",
+    "Style lesson: Pick gloves in the same colour family as your coat and scarf."
    ],
-   "url": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
+   "url": "https://www.esquire.com/style/mens-fashion/a74415956/best-touchscreen-gloves/",
    "linkLabel": "Esquire",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/fdecb925-e8f8-4f23-a45f-7289083d866b.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/5dc33d95-a10e-4202-9d46-24eb69a849da.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
     "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74415956/best-touchscreen-gloves/",
     "preview": true,
-    "bg": "#faf6f1"
+    "bg": "#ededeb"
    },
    "embed": false
   },
   {
-   "id": "2026-12-30-fw4",
+   "id": "2026-12-31-fw4",
    "type": "fashion",
-   "source": "WWD",
-   "emoji": "🧵",
+   "source": "Esquire",
+   "emoji": "⌚",
    "color": "#30534b",
-   "headline": "Robert Barakett expands beyond familiar basics",
-   "caption": "A longtime menswear designer plans new product categories.",
+   "headline": "Gallet collaborates on a Ford Bronco watch",
+   "caption": "A revived Swiss watchmaker takes automotive inspiration.",
    "body": [
-    "WWD profiles Montreal-based designer Robert Barakett and his plans for 2027.",
-    "The brand is expanding into sleepwear, tailored clothing and womenswear.",
-    "Style lesson: Let the fabric and cut of a simple garment supply the detail."
+    "Esquire reports that Gallet has partnered with Ford on a Bronco-themed watch.",
+    "The watchmaker, known for chronographs, was relaunched earlier in 2026.",
+    "Style lesson: Choose an automotive-inspired watch for its design rather than a logo alone."
    ],
-   "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
-   "linkLabel": "WWD",
+   "url": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
+   "linkLabel": "Esquire",
    "image": {
-    "url": "https://wwd.com/wp-content/uploads/2026/12/Robert-Barakett-sweater.jpg?w=1000&h=563&crop=1",
-    "credit": "WWD",
-    "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/ad3b86f1-6b86-4fe3-a6c5-dacc502544fb.jpeg?crop=0.389xw:0.258xh;0.316xw,0.380xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
     "preview": true,
-    "bg": "#696366"
+    "bg": "#564a35"
    },
    "embed": false
   },
   {
-   "id": "2026-12-30-fw5",
+   "id": "2026-12-31-fw5",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🧣",
+   "color": "#553a44",
+   "headline": "Yaku Stapleton stages a festive pop-up",
+   "caption": "An independent London designer offers imaginative party headwear.",
+   "body": [
+    "Dazed reports that Yaku Stapleton planned a festive pop-up in London.",
+    "The story places his party hats alongside the week's wider fashion news.",
+    "Style lesson: An unusual hat works best with a quiet single-colour outfit."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/0-285-2398-1598/azure/dazed-prod/1460/1/1461887.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
+    "preview": true,
+    "bg": "#d5c5b6"
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-31-fw6",
+   "type": "fashion",
+   "source": "The Rake",
+   "emoji": "👔",
+   "color": "#394c60",
+   "headline": "The Rake presents festive menswear inspiration",
+   "caption": "Celebratory dressing can remain polished without feeling stiff.",
+   "body": [
+    "The Rake's Issue 109 feature explores how to dress for holiday festivities.",
+    "It encourages maintaining a considered appearance during the season's indulgences.",
+    "Style lesson: Try comfortable tailoring and a textured knit instead of a restrictive party uniform."
+   ],
+   "url": "https://therake.com/default/stories/god-dress-ye-merry-gentlemen-issue-109-s-fashion-feature",
+   "linkLabel": "The Rake",
+   "image": {
+    "url": "https://therake.com/media/blog/2026_11_18_TheRake_MainFashion_Coya32401_S_1.jpg",
+    "credit": "The Rake",
+    "creditUrl": "https://therake.com/default/stories/god-dress-ye-merry-gentlemen-issue-109-s-fashion-feature",
+    "preview": true,
+    "bg": "#021318"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-fw7",
    "type": "fashion",
    "source": "Vogue India",
    "emoji": "✨",
-   "color": "#553a44",
-   "headline": "Aditi Rao Hydari combines silk and tailoring",
-   "caption": "A sharp blazer gives traditional occasion wear new structure.",
+   "color": "#454331",
+   "headline": "Radhika Ambani revisits her standout outfits",
+   "caption": "Indian craft meets contemporary occasion wear.",
    "body": [
-    "Vogue India highlights Aditi Rao Hydari's lime-green ensemble by RajiRamniq.",
-    "She paired a tissue silk sharara with a structured blazer.",
-    "Style lesson: Use a tailored jacket to balance flowing traditional fabrics."
+    "Vogue India reviews Radhika Ambani's notable looks from 2026.",
+    "They include a Kanchipuram lehenga and custom designer ensembles grounded in Indian aesthetics.",
+    "Style lesson: Mix traditional textiles with modern proportions for an individual occasion look."
    ],
-   "url": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
+   "url": "https://www.vogue.in/content/radhika-ambanis-best-looks-of-2026-from-a-manish-malhotra-lehenga-to-a-custom-givenchy-sari-gown",
    "linkLabel": "Vogue India",
    "image": {
-    "url": "https://assets.vogue.in/photos/6b280639bc27a931afa59b2c/16:9/w_1280,c_limit/955725338_1210793931337678_1631679921648438848_n.png",
+    "url": "https://assets.vogue.in/photos/6b250373507c6e66b9525967/16:9/w_1280,c_limit/955007249_1958954955261945_6737782412131028675_n.png",
     "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
+    "creditUrl": "https://www.vogue.in/content/radhika-ambanis-best-looks-of-2026-from-a-manish-malhotra-lehenga-to-a-custom-givenchy-sari-gown",
     "preview": true,
-    "bg": "#873818"
+    "bg": "#fdfdfc"
    },
    "embed": false
   },
   {
-   "id": "2026-12-30-fw6",
-   "type": "fashion",
-   "source": "Harper’s BAZAAR",
-   "emoji": "🎨",
-   "color": "#394c60",
-   "headline": "Minimalism and maximalism coexist in fashion",
-   "caption": "Different tastes shaped the year's most visible clothing.",
-   "body": [
-    "Harper’s BAZAAR examines the contrast between quiet luxury and more expressive fashion.",
-    "Its article describes Chanel's layered prints as one example of renewed maximalism.",
-    "Style lesson: Try a plain foundation with a single expressive garment or accessory."
-   ],
-   "url": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
-   "linkLabel": "Harper’s BAZAAR",
-   "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/cbd1abc5-8ff2-4d53-b7b1-a098ba1f840e.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
-    "credit": "Harper’s BAZAAR",
-    "creditUrl": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
-    "preview": true,
-    "bg": "#baa893"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-30-fw7",
-   "type": "fashion",
-   "source": "Robb Report",
-   "emoji": "👔",
-   "color": "#454331",
-   "headline": "Reversible coats make outerwear more versatile",
-   "caption": "Two looks from one garment can streamline a wardrobe.",
-   "body": [
-    "Robb Report explores reversible men's coats and jackets for the cooler months.",
-    "Its editorial shows how luxury outerwear can offer more than one visual treatment.",
-    "Style lesson: Choose reversible layers in colours that match the clothes you already own."
-   ],
-   "url": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
-   "linkLabel": "Robb Report",
-   "image": {
-    "url": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_Fashion_5.jpg?w=681&h=383&crop=1",
-    "credit": "Robb Report",
-    "creditUrl": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
-    "preview": true,
-    "bg": "#949498"
-   },
-   "embed": false
-  },
-  {
-   "id": "2026-12-30-f1",
+   "id": "2026-12-31-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "👶",
-   "headline": "Low-cost incubators reach hospitals in 37 countries",
-   "caption": "An affordable design brings newborn care to more hospitals.",
+   "emoji": "🌳",
+   "headline": "Brazil records historic drop in forest clearing",
+   "caption": "Deforestation fell in both the Amazon and Cerrado.",
    "body": [
-    "Medical Open World has delivered 305 IncuNest units across 37 countries.",
-    "The design uses about €350 in materials and roughly 130 watts of power."
+    "Brazil’s Amazon deforestation fell 42% from the preceding twelve-month period.",
+    "Clearing in the Cerrado fell 24%, also reaching a record low according to the country’s space research institute."
    ],
-   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
    "linkLabel": "Good News Network",
-   "color": "#325a48",
+   "color": "#315f45",
    "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+    "creditUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
     "preview": true
    }
   },
   {
-   "id": "2026-12-30-f2",
+   "id": "2026-12-31-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏅",
-   "headline": "Philippine coast guards receive international bravery honours",
-   "caption": "Two rescuers receive recognition from the International Maritime Organization.",
+   "emoji": "🐈",
+   "headline": "Arabian caracals return to Saudi wildlife reserve",
+   "caption": "Two wild cats are the first predators reintroduced by ReWild Arabia.",
    "body": [
-    "The International Maritime Organization honoured two Philippine Coast Guard personnel for their rescue work.",
-    "The award recognises exceptional courage in protecting people at sea."
+    "A male and female Arabian caracal have been released into a royal reserve in Saudi Arabia.",
+    "The species had not been recorded in the country’s northwest since the 1990s."
    ],
-   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
    "linkLabel": "Good News Network",
-   "color": "#35455f",
+   "color": "#675037",
    "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+    "creditUrl": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
     "preview": true
    }
   },
   {
-   "id": "2026-12-30-f3",
+   "id": "2026-12-31-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🤝",
-   "headline": "American volunteering reaches a new recorded high",
-   "caption": "Millions of people contributed time to their communities.",
+   "emoji": "🎄",
+   "headline": "Missouri Christmas display marks ten years of food donations",
+   "caption": "A quirky holiday tradition has collected over five tons of groceries.",
    "body": [
-    "A new report counted 83.8 million Americans formally volunteering in 2025.",
-    "Formal volunteers contributed approximately 5.5 billion hours, while informal assistance reached 143.7 million people."
+    "A Missouri family turned an abandoned portable toilet into an illuminated Christmas attraction in 2017.",
+    "The display grew into a food drive that has collected more than five tons of groceries for local families."
    ],
-   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
    "linkLabel": "Good News Network",
-   "color": "#684b35",
+   "color": "#394e69",
    "embed": true,
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+    "creditUrl": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+    "preview": true
+   }
+  },
+  {
+   "id": "2026-12-31-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "⚾",
+   "headline": "Baseball player turns hits into rehabilitation donations",
+   "caption": "Jung Hoo Lee contributes about $18,600 to a Seoul foundation.",
+   "body": [
+    "San Francisco Giants outfielder Jung Hoo Lee pledged a donation for every regular-season hit.",
+    "After 149 hits and an additional gift, he gave about $18,600 to the Purme Foundation for children’s rehabilitation."
+   ],
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "linkLabel": "Good News Network",
+   "color": "#683d50",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
     "preview": true
    }
   }

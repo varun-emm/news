@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:52:18+05:30",
+  "stories": [
+    {
+      "id": "2026-12-30-h1",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Tamil Nadu",
+      "emoji": "🏥",
+      "stat": "₹5.30 cr",
+      "statLabel": "ward investment",
+      "headline": "Tamil Nadu plans five dedicated tuberculosis wards",
+      "body": [
+        "Tamil Nadu will establish dedicated tuberculosis wards in five government hospitals.",
+        "The facilities are planned in Erode, Kanniyakumari, Tiruvarur, Dharmapuri and Cuddalore.",
+        "The ₹5.30 crore project aims to improve inpatient treatment and infection control."
+      ],
+      "joke": "",
+      "vc": "New dedicated wards create demand for isolation-ready clinical furniture and infection-control infrastructure.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/tamil-nadu-to-set-up-dedicated-tb-wards-in-five-government-hospitals-186226",
+      "linkLabel": "Medical Dialogues",
+      "color": "#204b50",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-30-h2",
+      "section": "health",
+      "source": "The Tribune",
+      "kicker": "Chandigarh",
+      "emoji": "🏥",
+      "stat": "2,000",
+      "statLabel": "planned beds",
+      "headline": "Chandigarh advances new medical university and hospital plans",
+      "body": [
+        "Chandigarh is advancing plans for a 2,000-bed hospital and medical university.",
+        "The first phase envisages 500 beds on a 23-acre site.",
+        "The detailed project report is nearing completion, according to the year-end review."
+      ],
+      "joke": "",
+      "vc": "The first phase could create substantial procurement opportunities if approved and funded.",
+      "url": "https://www.tribuneindia.com/news/chandigarh/chandigarh-strengthens-position-as-north-indias-healthcare-medical-education-hub/amp/",
+      "linkLabel": "The Tribune",
+      "color": "#344c6d",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-30-h3",
+      "section": "health",
+      "source": "Baby Memorial Hospitals",
+      "kicker": "Kerala",
+      "emoji": "🏥",
+      "stat": "2",
+      "statLabel": "specialist units",
+      "headline": "BMH Vadakara announces paediatric ICU and chemotherapy units",
+      "body": [
+        "Baby Memorial Hospitals announced a December 29 inauguration for two specialist facilities at Vadakara.",
+        "The paediatric ICU is designed for critically ill children needing continuous monitoring.",
+        "The NAVA day-care chemotherapy unit will allow eligible patients to receive treatment without an overnight stay."
+      ],
+      "joke": "",
+      "vc": "Dedicated critical-care and day-care units require distinct clinical furniture and workflow planning.",
+      "url": "https://www.babymemorialhospitals.com/events-and-updates/launch-of-picu-and-nava-day-care-chemotherapy-unit-at-bmh-vadakara",
+      "linkLabel": "Baby Memorial Hospitals",
+      "color": "#3d5350",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-30-h4",
+      "section": "health",
+      "source": "Mid-day",
+      "kicker": "Mumbai",
+      "emoji": "🏥",
+      "stat": "639",
+      "statLabel": "accommodation capacity",
+      "headline": "Mumbai opens cancer patient accommodation in Parel",
+      "body": [
+        "Mumbai inaugurated a 15-storey accommodation building for cancer patients travelling for treatment at Tata Memorial Hospital.",
+        "The building offers more than 200 rooms and capacity for 639 people.",
+        "It is a joint Tata Memorial Centre and municipal corporation project."
+      ],
+      "joke": "",
+      "vc": "Patient accommodation expands support infrastructure, though it is not an addition of clinical beds.",
+      "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-opens-new-15-storey-accommodation-building-for-cancer-patients-with-over-200-rooms-capacity-for-639-people-23665914",
+      "linkLabel": "Mid-day",
+      "color": "#5e3541",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-30-m1",
+      "section": "money",
+      "source": "Associated Press",
+      "kicker": "Asian markets",
+      "emoji": "📉",
+      "stat": "40%+",
+      "statLabel": "Kospi decline from peak",
+      "headline": "Asian chip-heavy markets face an AI reset",
+      "body": [
+        "Asia’s chip-heavy stock markets have fallen sharply from their peaks.",
+        "South Korea’s Kospi is more than 40% below its June high, while Taiwan’s Taiex has fallen over 20% from October.",
+        "A heavy dependence on semiconductor shares has amplified the market swings."
+      ],
+      "joke": "",
+      "vc": "Index concentration makes the AI investment cycle a major portfolio risk.",
+      "url": "https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463",
+      "linkLabel": "Associated Press",
+      "color": "#442f57",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-m2",
+      "section": "money",
+      "source": "Entrackr",
+      "kicker": "IPO",
+      "emoji": "💰",
+      "stat": "4.82 cr",
+      "statLabel": "shares offered",
+      "headline": "FarEye files for a secondary-only IPO",
+      "body": [
+        "Logistics software company FarEye filed its draft IPO papers.",
+        "The offer covers up to 4.82 crore existing shares, including holdings of Microsoft, DHL and other investors.",
+        "The company will not raise fresh capital through the proposed offering."
+      ],
+      "joke": "",
+      "vc": "The IPO would provide an exit route for existing investors rather than capital for expansion.",
+      "url": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467",
+      "linkLabel": "Entrackr",
+      "color": "#345b43",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-m3",
+      "section": "money",
+      "source": "TechCrunch / StrictlyVC",
+      "kicker": "Venture capital",
+      "emoji": "🚀",
+      "stat": "$275m",
+      "statLabel": "fifth fund",
+      "headline": "Future Ventures raises fifth fund after SpaceX gains",
+      "body": [
+        "Future Ventures raised an oversubscribed fifth fund of $275 million.",
+        "The firm’s earlier investment in SpaceX has generated major gains for its backers.",
+        "Its strategy continues to favour concentrated, long-term bets."
+      ],
+      "joke": "",
+      "vc": "Exceptional returns can attract new commitments, but concentrated funds still depend on a few successes.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "linkLabel": "TechCrunch / StrictlyVC",
+      "color": "#5e3d27",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-m4",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Energy economics",
+      "emoji": "⚡",
+      "stat": "75 MW",
+      "statLabel": "Oklo design capacity",
+      "headline": "Nuclear startups rethink the size of their reactors",
+      "body": [
+        "Nuclear startups are increasing proposed reactor sizes to serve power-intensive customers.",
+        "Oklo’s concept has grown from 1.5 megawatts to as much as 75 megawatts.",
+        "Data centres are part of the demand shift, though projected construction costs remain unproven."
+      ],
+      "joke": "",
+      "vc": "A bigger unit can improve economics if costs and regulatory risks are controlled.",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "linkLabel": "TechCrunch",
+      "color": "#54512a",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-m5",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Insurance",
+      "emoji": "🛡️",
+      "stat": "₹320.05 cr",
+      "statLabel": "September investment per partner",
+      "headline": "Jio Allianz wins general insurance registration",
+      "body": [
+        "Jio Allianz received registration from India’s insurance regulator to enter general insurance.",
+        "The venture is equally owned by Jio Financial Services and Allianz.",
+        "Both partners had invested ₹320.05 crore each in September."
+      ],
+      "joke": "",
+      "vc": "Distribution scale could help the new insurer reach customers quickly.",
+      "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+      "linkLabel": "Inc42",
+      "color": "#284a69",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-w1",
+      "section": "world",
+      "source": "Associated Press",
+      "kicker": "Europe",
+      "emoji": "🕊️",
+      "stat": "1,400",
+      "statLabel": "planned prisoner exchanges",
+      "headline": "Russia and Ukraine agree planned prisoner exchange",
+      "body": [
+        "Russia and Ukraine plan to exchange prisoners over two days.",
+        "The agreement covers 700 people from each side.",
+        "The planned exchange offers families a chance to welcome loved ones home."
+      ],
+      "joke": "",
+      "vc": "Humanitarian agreements can provide limited cooperation even when wider negotiations remain difficult.",
+      "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173",
+      "linkLabel": "Associated Press",
+      "color": "#38434b",
+      "font": "serious"
+    },
+    {
+      "id": "2026-12-30-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "South America",
+      "emoji": "🌎",
+      "stat": "$500k",
+      "statLabel": "new investment threshold",
+      "headline": "Argentina raises investment citizenship price",
+      "body": [
+        "Argentina increased the investment threshold for its citizenship-by-investment route from $350,000 to $500,000.",
+        "Applicants must also meet legal residency requirements.",
+        "An alternative involves investing $1 million in non-interest-bearing seven-year bonds."
+      ],
+      "joke": "",
+      "vc": "Higher thresholds change the appeal of the programme for mobile investors.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship",
+      "linkLabel": "Al Jazeera",
+      "color": "#446247",
+      "font": "news"
+    },
+    {
+      "id": "2026-12-30-w3",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "North Africa",
+      "emoji": "🌍",
+      "stat": "89%",
+      "statLabel": "opposition in 2025 survey",
+      "headline": "Morocco faces opposition to renewed diplomatic ties with Israel",
+      "body": [
+        "Public opposition to Morocco’s diplomatic ties with Israel continues after the December 14 appointment of its first ambassador.",
+        "The appointment comes amid widespread opposition to normalisation.",
+        "The 2025 Arab Opinion Index found 89% of Moroccans opposed the relationship."
+      ],
+      "joke": "",
+      "vc": "Public opinion can complicate diplomatic and commercial ties.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
+      "linkLabel": "Al Jazeera",
+      "color": "#694138",
+      "font": "serious",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Panoramic_view_of_Rabat_from_Kasbah_of_the_Udayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Mounir Neddi / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rabat_from_Kasbah_of_the_Udayas.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-30-i1",
+      "section": "india",
+      "source": "The Week / PTI",
+      "kicker": "Markets",
+      "emoji": "📊",
+      "stat": "25,274.85",
+      "statLabel": "Nifty closing level",
+      "headline": "Indian stocks fall as crude oil prices rise",
+      "body": [
+        "The Nifty fell 0.46% to close at 25,274.85 on Tuesday.",
+        "The Sensex lost 337.10 points to finish at 82,181.98.",
+        "Rising crude oil prices weighed on sentiment."
+      ],
+      "joke": "",
+      "vc": "Higher oil prices can pressure import costs and corporate margins.",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/29/markets-fall-amid-rising-crude-oil-prices-sensex-declines-337-points-nifty-ends-below-25-3000.html",
+      "linkLabel": "The Week / PTI",
+      "color": "#274b3d",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-i2",
+      "section": "india",
+      "source": "Entrackr",
+      "kicker": "Home interiors",
+      "emoji": "🛋️",
+      "stat": "₹1,339 cr",
+      "statLabel": "FY26 revenue",
+      "headline": "Livspace targets profitability after revenue decline",
+      "body": [
+        "Livspace reported FY26 revenue of ₹1,339 crore, down 8.3% from FY25.",
+        "Revenue from continuing businesses grew 3%, while adjusted EBITDA loss reached ₹205 crore.",
+        "The company expects corporate-level EBITDA to turn positive in the final quarter of FY27."
+      ],
+      "joke": "",
+      "vc": "Restructuring can simplify operations, but sustained profitability remains the test.",
+      "url": "https://entrackr.com/news/livspace-posts-rs-1339-cr-revenue-in-fy26-targets-ebitda-breakeven-in-q4-fy27-12959010",
+      "linkLabel": "Entrackr",
+      "color": "#673c52",
+      "font": "finance"
+    },
+    {
+      "id": "2026-12-30-i3",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Telangana",
+      "emoji": "🔋",
+      "stat": "2027",
+      "statLabel": "waiver extended through",
+      "headline": "Telangana extends electric vehicle tax waiver",
+      "body": [
+        "Telangana has extended its electric vehicle road-tax and registration-fee exemption through December 31, 2027.",
+        "The extension preserves the existing waiver for another year.",
+        "The measure reduces the upfront cost of eligible electric vehicles."
+      ],
+      "joke": "",
+      "vc": "Lower upfront costs could support the adoption of electric mobility.",
+      "url": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/",
+      "linkLabel": "Inc42",
+      "color": "#396255",
+      "font": "news",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Olectra_-_BYD_Electric_Bus_Hyderabad_4.jpg/1280px-Olectra_-_BYD_Electric_Bus_Hyderabad_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "LoveofZ / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Olectra_-_BYD_Electric_Bus_Hyderabad_4.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "2026-12-30-a1",
+      "section": "ai",
+      "source": "TechNode",
+      "kicker": "AI hardware",
+      "emoji": "🖥️",
+      "stat": "100,000",
+      "statLabel": "GPUs in proposed architecture",
+      "headline": "Moore Threads unveils new AI processors",
+      "body": [
+        "China’s Moore Threads introduced the MTT S6000 training chip and T1000 inference processor.",
+        "It also unveiled an architecture designed for a cluster of 100,000 GPUs.",
+        "The announced scale is a design target, not evidence of an operating cluster."
+      ],
+      "joke": "",
+      "vc": "Domestic accelerators could diversify China’s AI hardware supply if performance and production scale are demonstrated.",
+      "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+      "linkLabel": "TechNode",
+      "color": "#303b64",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-30-a2",
+      "section": "ai",
+      "source": "ELiA Robotics",
+      "kicker": "Robotics",
+      "emoji": "🤖",
+      "stat": "93.4%",
+      "statLabel": "reported simulation success",
+      "headline": "Unitree releases pen-spinning robot hand training code",
+      "body": [
+        "Unitree open-sourced training code for its 22-joint Dex5-S robotic hand to spin pens.",
+        "It reports 93.4% success in simulation and 86.3% when disturbed.",
+        "Code to deploy the system on the real robotic hand has not yet been released."
+      ],
+      "joke": "",
+      "vc": "Open training tools could speed the development of dexterous industrial robots.",
+      "url": "https://eliarobotics.com/news/unitree-open-sources-pen-spinning-for-its-dex5-s-robot-hand/",
+      "linkLabel": "ELiA Robotics",
+      "color": "#374c76",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-30-a3",
+      "section": "ai",
+      "source": "Tom’s Hardware",
+      "kicker": "AI privacy",
+      "emoji": "🔊",
+      "stat": "11/20",
+      "statLabel": "unrevealed words decoded",
+      "headline": "AI experiment interprets handwriting from recorded sound",
+      "body": [
+        "A reported GPT-6.3 Astra experiment inferred handwritten words from an audio recording.",
+        "The model decoded 11 of 20 previously unrevealed words in the reported test.",
+        "The result comes from a small experiment and lacks independent replication."
+      ],
+      "joke": "",
+      "vc": "The experiment raises questions about privacy risks when seemingly harmless signals can reveal information.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+      "linkLabel": "Tom’s Hardware",
+      "color": "#574368",
+      "font": "tech"
+    },
+    {
+      "id": "2026-12-30-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "Red Bull Racing",
+      "emoji": "🏎️",
+      "stat": "2",
+      "statLabel": "senior technical leaders retained",
+      "headline": "Red Bull secures two key Formula One engineers",
+      "body": [
+        "Red Bull extended the contracts of technical director Pierre Waché and powertrains technical director Ben Hodgkinson.",
+        "Both are expected to remain with the team into the next decade.",
+        "The precise contract durations were not disclosed."
+      ],
+      "joke": "",
+      "vc": "Keeping technical leaders supports continuity in the team’s long-term development programme.",
+      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/",
+      "linkLabel": "Autosport",
+      "color": "#632a36",
+      "font": "impact"
+    }
+  ]
+}

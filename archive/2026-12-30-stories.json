@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:52:18+05:30",
+  "circles": [
+    {
+      "id": "dynasty",
+      "title": "Dynasties",
+      "emoji": "👑",
+      "color": "#7a5a12",
+      "accent": "#f5c451",
+      "slides": [
+        {
+          "id": "d1",
+          "kind": "latest",
+          "label": "Del Monte",
+          "title": "Del Monte appoints longtime executive as CEO",
+          "body": [
+            "Mohammad Abu-Ghazaleh will step down as CEO after three decades.",
+            "Mohammed Abbas, a two-decade company veteran, takes over on January 4, 2027.",
+            "Abu-Ghazaleh will remain on the board through June."
+          ],
+          "source": "Fresh Del Monte · 18 Dec",
+          "url": "https://freshdelmonte.com/news/del-monte-corporation-names-mohammed-abbas-chief-executive-officer/"
+        },
+        {
+          "id": "d2",
+          "kind": "past",
+          "label": "Kings Infra",
+          "title": "Kings Infra discloses proposed family share gift",
+          "body": [
+            "Annamma Baby John proposed gifting 283,925 shares to her grandson Baby John Shaji.",
+            "The proposed transfer is without payment.",
+            "It would increase his holding from 5.88% to 7.04%."
+          ],
+          "source": "Tulsian AI · 15 Dec",
+          "url": "https://news.tulsian.ai/news/sector-market/kings-infra-promoters-inter-se-1-16-share-gift.html",
+          "era": "2026"
+        },
+        {
+          "id": "d3",
+          "kind": "past",
+          "label": "Chelten",
+          "title": "Fourth generation takes charge at Chelten House",
+          "body": [
+            "Jason Dabrow succeeds his father Steve as chief executive.",
+            "Steve remains chairman of the family food company.",
+            "Jason began on the plant floor around 20 years earlier and had served as president and COO since 2020."
+          ],
+          "source": "Family Business Magazine",
+          "url": "https://www.familybusinessmagazine.com/succession/business-leadership/roll-call/roll-call-nov-dec-2026/",
+          "era": "2026"
+        },
+        {
+          "id": "d4",
+          "kind": "past",
+          "label": "Sennheiser",
+          "title": "The family behind Sennheiser marks eighty years",
+          "body": [
+            "Fritz Sennheiser founded the audio company in 1945.",
+            "Daniel and Andreas Sennheiser serve as co-CEOs in its eightieth anniversary year.",
+            "The audio business remains family-owned."
+          ],
+          "source": "Sennheiser newsroom",
+          "url": "https://newsroom.sennheiser.com/80-years-of-sennheiser",
+          "era": "1945–2025"
+        },
+        {
+          "id": "d5",
+          "kind": "past",
+          "label": "Merck",
+          "title": "How Merck preserves family control across generations",
+          "body": [
+            "Merck traces its roots to 1668.",
+            "The founding family is now in its thirteenth generation.",
+            "E. Merck KG controls 70.274% of the company, with the remaining 29.726% held by public shareholders."
+          ],
+          "source": "Merck annual report 2025",
+          "url": "https://reports.emdgroup.com/en/annualreport/2025/management-report/fundamental-information-about-the-group.html",
+          "era": "1668–2025"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & Art",
+      "emoji": "🏛️",
+      "color": "#5b2333",
+      "accent": "#ff9e7a",
+      "slides": [
+        {
+          "id": "h1",
+          "kind": "latest",
+          "label": "Tenea",
+          "title": "An unusual two-entrance temple discovered in Greece",
+          "body": [
+            "The Greek Ministry of Culture announced a temple discovery at ancient Tenea on December 28.",
+            "The Archaic-period building measures 16.85 by 9.5 metres and has two separate entrances.",
+            "Researchers suggest the design may relate to ancient religious practices."
+          ],
+          "source": "Arkeonews · 28 Dec",
+          "url": "https://arkeonews.net/rare-archaic-temple-with-two-entrances-linked-to-underworld-cults-and-divination-discovered/"
+        },
+        {
+          "id": "h2",
+          "kind": "latest",
+          "label": "Asuka",
+          "title": "Tang bronze mirror discovered in Japanese burial",
+          "body": [
+            "Archaeologists in Asuka found a bronze mirror with a dragon among clouds.",
+            "The mirror is believed to have been made in eighth-century China.",
+            "It was buried with a silver hairpin in an early Heian-period tomb."
+          ],
+          "source": "Arkeonews · 22 Dec",
+          "url": "https://arkeonews.net/rare-tang-dynasty-cloud-dragon-mirror-unearthed-in-an-ancient-japanese-tomb/"
+        },
+        {
+          "id": "h3",
+          "kind": "latest",
+          "label": "Bad Schönb.",
+          "title": "Roman archaeological site discovered alongside Celtic settlement",
+          "body": [
+            "Archaeologists identified traces of a Roman camp at Bad Schönborn in Germany.",
+            "Coins and brooches point to the first century CE.",
+            "Nearby remains include evidence of earlier Celtic buildings."
+          ],
+          "source": "Arkeonews · Dec",
+          "url": "https://arkeonews.net/2000-year-old-roman-military-camp-discovered-beside-a-celtic-settlement/"
+        },
+        {
+          "id": "h4",
+          "kind": "past",
+          "label": "Madras",
+          "title": "The Madras Literary Society and its historic library",
+          "body": [
+            "The Madras Literary Society dates to 1812.",
+            "Its current library building dates to 1906 and combines Indo-Saracenic and Rajasthani design elements.",
+            "Its historic collection contains around 50,000 books."
+          ],
+          "source": "Madras Musings",
+          "url": "https://madrasmusings.com/vol-34-no-19/the-madras-literary-society/",
+          "era": "1812–1906",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Madras_literary_society.jpg/1280px-Madras_literary_society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "TNSEdhanasekarandietpdk / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_literary_society.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "h5",
+          "kind": "past",
+          "label": "Chola bronze",
+          "title": "A Chola bronze of Shiva and Parvati",
+          "body": [
+            "The bronze sculpture dates to around 1020–1040 and comes from Viracholapuram, Tamil Nadu.",
+            "The figures have a graceful, naturalistic stance.",
+            "Posts on the pedestal once supported a decorative halo."
+          ],
+          "source": "Cleveland Museum of Art",
+          "url": "https://www.clevelandart.org/art/1961.94",
+          "era": "1020–1040"
+        }
+      ]
+    }
+  ]
+}

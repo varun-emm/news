@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T03:52:18+05:30",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T03:49:45+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,71 +12,69 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Del Monte",
-          "title": "Del Monte appoints longtime executive as CEO",
+          "label": "GEE",
+          "title": "GEE promoter gifts a stake to her brother",
           "body": [
-            "Mohammad Abu-Ghazaleh will step down as CEO after three decades.",
-            "Mohammed Abbas, a two-decade company veteran, takes over on January 4, 2027.",
-            "Abu-Ghazaleh will remain on the board through June."
+            "Payal Agarwal transferred 5,197,693 GEE shares to her brother Navinn Seksaria without payment.",
+            "The transfer represents 10% of the company’s capital.",
+            "Seksaria was added to the promoter group, according to the December 30 disclosure."
           ],
-          "source": "Fresh Del Monte · 18 Dec",
-          "url": "https://freshdelmonte.com/news/del-monte-corporation-names-mohammed-abbas-chief-executive-officer/"
+          "source": "Screener · 30 Dec",
+          "url": "https://www.screener.in/company/504028/"
         },
         {
           "id": "d2",
-          "kind": "past",
-          "label": "Kings Infra",
-          "title": "Kings Infra discloses proposed family share gift",
+          "kind": "latest",
+          "label": "Amanta",
+          "title": "Amanta Healthcare discloses intra-promoter share gift",
           "body": [
-            "Annamma Baby John proposed gifting 283,925 shares to her grandson Baby John Shaji.",
-            "The proposed transfer is without payment.",
-            "It would increase his holding from 5.88% to 7.04%."
+            "Vishal Ashokkumar Patel transferred 538,400 shares to Jayshreeben Rohitkumar Patel on December 28.",
+            "The transfer was an off-market gift.",
+            "Her stake increased from approximately 2.57% to 3.96%."
           ],
-          "source": "Tulsian AI · 15 Dec",
-          "url": "https://news.tulsian.ai/news/sector-market/kings-infra-promoters-inter-se-1-16-share-gift.html",
-          "era": "2026"
+          "source": "StockSigma · 30 Dec",
+          "url": "https://stocksigma.ai/company/AMANTA/announcements/amanta-healthcare-discloses-promoter-inter-se-equity-transfer-by-gift-9047c020-e8cf-494f-a31f-3fe7792b77d0"
         },
         {
           "id": "d3",
-          "kind": "past",
-          "label": "Chelten",
-          "title": "Fourth generation takes charge at Chelten House",
+          "kind": "latest",
+          "label": "Oberoi",
+          "title": "Oberoi succession dispute highlights competing wills",
           "body": [
-            "Jason Dabrow succeeds his father Steve as chief executive.",
-            "Steve remains chairman of the family food company.",
-            "Jason began on the plant floor around 20 years earlier and had served as president and COO since 2020."
+            "Hotelier PRS Oberoi died in 2023 leaving competing claims concerning his holdings.",
+            "His daughter Anastasia relies on a 2021 will, while other family members rely on a 1992 will.",
+            "A separate arbitration petition is listed before the Supreme Court in January 2027."
           ],
-          "source": "Family Business Magazine",
-          "url": "https://www.familybusinessmagazine.com/succession/business-leadership/roll-call/roll-call-nov-dec-2026/",
-          "era": "2026"
+          "source": "Bar & Bench · 30 Dec",
+          "url": "https://www.barandbench.com/news/from-tvs-to-kalyani-the-women-at-the-centre-of-indias-biggest-family-business-disputes-in-2026"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Sennheiser",
-          "title": "The family behind Sennheiser marks eighty years",
+          "label": "Ford",
+          "title": "Ford family retains voting influence through share classes",
           "body": [
-            "Fritz Sennheiser founded the audio company in 1945.",
-            "Daniel and Andreas Sennheiser serve as co-CEOs in its eightieth anniversary year.",
-            "The audio business remains family-owned."
+            "Ford became publicly traded in 1956 with two classes of voting shares.",
+            "Common stock represents 60% of voting power and Class B stock represents 40%.",
+            "The family’s Class B holdings preserve significant influence on shareholder decisions."
           ],
-          "source": "Sennheiser newsroom",
-          "url": "https://newsroom.sennheiser.com/80-years-of-sennheiser",
-          "era": "1945–2025"
+          "source": "Ford 2026 proxy statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+          "era": "1956–2026"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Merck",
-          "title": "How Merck preserves family control across generations",
+          "label": "Bacardi",
+          "title": "Bacardi sustains family ownership across seven generations",
           "body": [
-            "Merck traces its roots to 1668.",
-            "The founding family is now in its thirteenth generation.",
-            "E. Merck KG controls 70.274% of the company, with the remaining 29.726% held by public shareholders."
+            "Bacardi describes itself as a seventh-generation family-owned company.",
+            "The privately held international spirits group has its global headquarters in Bermuda.",
+            "Its portfolio has expanded to more than 200 brands and labels."
           ],
-          "source": "Merck annual report 2025",
-          "url": "https://reports.emdgroup.com/en/annualreport/2025/management-report/fundamental-information-about-the-group.html",
-          "era": "1668–2025"
+          "source": "Bacardi Limited",
+          "url": "https://www.bacardilimited.com/our-company/about-us/",
+          "era": "1862–2026"
         }
       ]
     },
@@ -90,75 +88,69 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Tenea",
-          "title": "An unusual two-entrance temple discovered in Greece",
+          "label": "Korean art",
+          "title": "Recovered Korean Buddhist painting proposed for treasure designation",
           "body": [
-            "The Greek Ministry of Culture announced a temple discovery at ancient Tenea on December 28.",
-            "The Archaic-period building measures 16.85 by 9.5 metres and has two separate entrances.",
-            "Researchers suggest the design may relate to ancient religious practices."
+            "South Korea’s Heritage Administration announced plans to designate eight cultural items as treasures.",
+            "Among them are Buddhist works from Bogyeongsa Temple in Pohang.",
+            "The paintings were recovered more than 20 years after being stolen."
           ],
-          "source": "Arkeonews · 28 Dec",
-          "url": "https://arkeonews.net/rare-archaic-temple-with-two-entrances-linked-to-underworld-cults-and-divination-discovered/"
+          "source": "SBS · 30 Dec",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916190"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Asuka",
-          "title": "Tang bronze mirror discovered in Japanese burial",
+          "label": "Roman coins",
+          "title": "Two ancient coin hoards found in Romania",
           "body": [
-            "Archaeologists in Asuka found a bronze mirror with a dragon among clouds.",
-            "The mirror is believed to have been made in eighth-century China.",
-            "It was buried with a silver hairpin in an early Heian-period tomb."
+            "A metal detectorist in Alba County found two silver hoards close to one another.",
+            "They contain more than 260 Roman coins as well as earlier coin types and silver ornaments.",
+            "The deposits appear to have been buried centuries apart."
           ],
-          "source": "Arkeonews · 22 Dec",
-          "url": "https://arkeonews.net/rare-tang-dynasty-cloud-dragon-mirror-unearthed-in-an-ancient-japanese-tomb/"
+          "source": "Arkeonews · 30 Dec",
+          "url": "https://arkeonews.net/metal-detectorist-hits-the-jackpot-twice-finding-two-hoards-with-over-260-roman-coins/"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Bad Schönb.",
-          "title": "Roman archaeological site discovered alongside Celtic settlement",
+          "label": "Alexandria",
+          "title": "Alexandria excavation reveals ancient tombs and funerary art",
           "body": [
-            "Archaeologists identified traces of a Roman camp at Bad Schönborn in Germany.",
-            "Coins and brooches point to the first century CE.",
-            "Nearby remains include evidence of earlier Celtic buildings."
+            "An Egyptian archaeological team uncovered Ptolemaic and Roman tombs in Alexandria’s western necropolis.",
+            "The finds include carved stone coffins, burial chambers and vessels.",
+            "The objects illustrate a mix of Egyptian and Greek traditions."
           ],
-          "source": "Arkeonews · Dec",
-          "url": "https://arkeonews.net/2000-year-old-roman-military-camp-discovered-beside-a-celtic-settlement/"
+          "source": "HeritageDaily · 29 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/ptolemaic-and-roman-tombs-containing-rare-funerary-artefacts-unearthed-in-alexandria/160527"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Madras",
-          "title": "The Madras Literary Society and its historic library",
+          "label": "Victoria",
+          "title": "Victoria Public Hall became a civic meeting place",
           "body": [
-            "The Madras Literary Society dates to 1812.",
-            "Its current library building dates to 1906 and combines Indo-Saracenic and Rajasthani design elements.",
-            "Its historic collection contains around 50,000 books."
+            "Victoria Public Hall in Madras was completed in 1887 for Queen Victoria’s jubilee.",
+            "The building was supported by the former Maharajah of Vizianagram.",
+            "A 1939 city history describes its use for lectures, public meetings and theatrical performances."
           ],
-          "source": "Madras Musings",
-          "url": "https://madrasmusings.com/vol-34-no-19/the-madras-literary-society/",
-          "era": "1812–1906",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Madras_literary_society.jpg/1280px-Madras_literary_society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "TNSEdhanasekarandietpdk / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madras_literary_society.jpg",
-            "license": "CC BY-SA 4.0"
-          }
+          "source": "History of the City of Madras (1939)",
+          "url": "https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0038362/TVA_BOK_0038362_History_of_City_Madras_1939.pdf#page=50",
+          "era": "1887"
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Chola bronze",
-          "title": "A Chola bronze of Shiva and Parvati",
+          "label": "Ravi Varma",
+          "title": "Raja Ravi Varma brings oil painting to Indian portraiture",
           "body": [
-            "The bronze sculpture dates to around 1020–1040 and comes from Viracholapuram, Tamil Nadu.",
-            "The figures have a graceful, naturalistic stance.",
-            "Posts on the pedestal once supported a decorative halo."
+            "Portrait of a Lady is an oil painting in the National Gallery of Modern Art’s collection.",
+            "Raja Ravi Varma combined Indian subjects with European academic naturalism.",
+            "The artist also established a printing press to distribute affordable reproductions."
           ],
-          "source": "Cleveland Museum of Art",
-          "url": "https://www.clevelandart.org/art/1961.94",
-          "era": "1020–1040"
+          "source": "Museums of India / NGMA",
+          "url": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-01670-4134",
+          "era": "1848–1906"
         }
       ]
     }
