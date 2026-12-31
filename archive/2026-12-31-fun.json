@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T03:46:52+05:30",
+ "items": [
+  {
+   "id": "2026-12-31-fw1",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "👟",
+   "color": "#264857",
+   "headline": "Liverpool FC gets a distinctive Samba",
+   "caption": "A slim football-inspired trainer gains club-themed details.",
+   "body": [
+    "British GQ reports on the Adidas Samba LT Golden Leaf design linked to Liverpool FC.",
+    "The version combines the shoe's familiar low profile with new detailing.",
+    "Style lesson: Wear slim trainers with relaxed trousers that break cleanly at the ankle."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/adidas-samba-liverpool-fc-18-12-26",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b254c99ab00d8a71bc8b759/16:9/w_1280,c_limit/060-Liverpool-Samba.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/adidas-samba-liverpool-fc-18-12-26",
+    "preview": true,
+    "bg": "#8c8c8c"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-fw2",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "⌚",
+   "color": "#42394e",
+   "headline": "Erling Haaland’s interest in intricate watches",
+   "caption": "A football star's off-pitch style includes serious horology.",
+   "body": [
+    "British GQ highlights Erling Haaland's Breitling tourbillon watch.",
+    "The feature describes how his interest in watches is evident in his off-pitch clothing.",
+    "Style lesson: Let an intricate watch stand out against a simple sleeve."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/erling-haaland-breitling-tourbillon-16-12-2026",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b227c1898486ff3e7667c99/16:9/w_1280,c_limit/053-Haaland-watch.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/erling-haaland-breitling-tourbillon-16-12-2026",
+    "preview": true,
+    "bg": "#fefefe"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-fw3",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🧣",
+   "color": "#51422f",
+   "headline": "Touch-screen gloves balance warmth and convenience",
+   "caption": "A practical accessory for winter commutes.",
+   "body": [
+    "Esquire tests gloves intended to work with touch screens.",
+    "The feature considers functionality together with appearance during cold weather.",
+    "Style lesson: Pick gloves in the same colour family as your coat and scarf."
+   ],
+   "url": "https://www.esquire.com/style/mens-fashion/a74415956/best-touchscreen-gloves/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/5dc33d95-a10e-4202-9d46-24eb69a849da.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74415956/best-touchscreen-gloves/",
+    "preview": true,
+    "bg": "#ededeb"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-fw4",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "⌚",
+   "color": "#30534b",
+   "headline": "Gallet collaborates on a Ford Bronco watch",
+   "caption": "A revived Swiss watchmaker takes automotive inspiration.",
+   "body": [
+    "Esquire reports that Gallet has partnered with Ford on a Bronco-themed watch.",
+    "The watchmaker, known for chronographs, was relaunched earlier in 2026.",
+    "Style lesson: Choose an automotive-inspired watch for its design rather than a logo alone."
+   ],
+   "url": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/ad3b86f1-6b86-4fe3-a6c5-dacc502544fb.jpeg?crop=0.389xw:0.258xh;0.316xw,0.380xh&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
+    "preview": true,
+    "bg": "#564a35"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-fw5",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🧣",
+   "color": "#553a44",
+   "headline": "Yaku Stapleton stages a festive pop-up",
+   "caption": "An independent London designer offers imaginative party headwear.",
+   "body": [
+    "Dazed reports that Yaku Stapleton planned a festive pop-up in London.",
+    "The story places his party hats alongside the week's wider fashion news.",
+    "Style lesson: An unusual hat works best with a quiet single-colour outfit."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/0-285-2398-1598/azure/dazed-prod/1460/1/1461887.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
+    "preview": true,
+    "bg": "#d5c5b6"
+   },
+   "embed": true
+  },
+  {
+   "id": "2026-12-31-fw6",
+   "type": "fashion",
+   "source": "The Rake",
+   "emoji": "👔",
+   "color": "#394c60",
+   "headline": "The Rake presents festive menswear inspiration",
+   "caption": "Celebratory dressing can remain polished without feeling stiff.",
+   "body": [
+    "The Rake's Issue 109 feature explores how to dress for holiday festivities.",
+    "It encourages maintaining a considered appearance during the season's indulgences.",
+    "Style lesson: Try comfortable tailoring and a textured knit instead of a restrictive party uniform."
+   ],
+   "url": "https://therake.com/default/stories/god-dress-ye-merry-gentlemen-issue-109-s-fashion-feature",
+   "linkLabel": "The Rake",
+   "image": {
+    "url": "https://therake.com/media/blog/2026_11_18_TheRake_MainFashion_Coya32401_S_1.jpg",
+    "credit": "The Rake",
+    "creditUrl": "https://therake.com/default/stories/god-dress-ye-merry-gentlemen-issue-109-s-fashion-feature",
+    "preview": true,
+    "bg": "#021318"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-fw7",
+   "type": "fashion",
+   "source": "Vogue India",
+   "emoji": "✨",
+   "color": "#454331",
+   "headline": "Radhika Ambani revisits her standout outfits",
+   "caption": "Indian craft meets contemporary occasion wear.",
+   "body": [
+    "Vogue India reviews Radhika Ambani's notable looks from 2026.",
+    "They include a Kanchipuram lehenga and custom designer ensembles grounded in Indian aesthetics.",
+    "Style lesson: Mix traditional textiles with modern proportions for an individual occasion look."
+   ],
+   "url": "https://www.vogue.in/content/radhika-ambanis-best-looks-of-2026-from-a-manish-malhotra-lehenga-to-a-custom-givenchy-sari-gown",
+   "linkLabel": "Vogue India",
+   "image": {
+    "url": "https://assets.vogue.in/photos/6b250373507c6e66b9525967/16:9/w_1280,c_limit/955007249_1958954955261945_6737782412131028675_n.png",
+    "credit": "Vogue India",
+    "creditUrl": "https://www.vogue.in/content/radhika-ambanis-best-looks-of-2026-from-a-manish-malhotra-lehenga-to-a-custom-givenchy-sari-gown",
+    "preview": true,
+    "bg": "#fdfdfc"
+   },
+   "embed": false
+  },
+  {
+   "id": "2026-12-31-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🌳",
+   "headline": "Brazil records historic drop in forest clearing",
+   "caption": "Deforestation fell in both the Amazon and Cerrado.",
+   "body": [
+    "Brazil’s Amazon deforestation fell 42% from the preceding twelve-month period.",
+    "Clearing in the Cerrado fell 24%, also reaching a record low according to the country’s space research institute."
+   ],
+   "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "linkLabel": "Good News Network",
+   "color": "#315f45",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+    "preview": true
+   }
+  },
+  {
+   "id": "2026-12-31-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🐈",
+   "headline": "Arabian caracals return to Saudi wildlife reserve",
+   "caption": "Two wild cats are the first predators reintroduced by ReWild Arabia.",
+   "body": [
+    "A male and female Arabian caracal have been released into a royal reserve in Saudi Arabia.",
+    "The species had not been recorded in the country’s northwest since the 1990s."
+   ],
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "linkLabel": "Good News Network",
+   "color": "#675037",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+    "preview": true
+   }
+  },
+  {
+   "id": "2026-12-31-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🎄",
+   "headline": "Missouri Christmas display marks ten years of food donations",
+   "caption": "A quirky holiday tradition has collected over five tons of groceries.",
+   "body": [
+    "A Missouri family turned an abandoned portable toilet into an illuminated Christmas attraction in 2017.",
+    "The display grew into a food drive that has collected more than five tons of groceries for local families."
+   ],
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "linkLabel": "Good News Network",
+   "color": "#394e69",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+    "preview": true
+   }
+  },
+  {
+   "id": "2026-12-31-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "⚾",
+   "headline": "Baseball player turns hits into rehabilitation donations",
+   "caption": "Jung Hoo Lee contributes about $18,600 to a Seoul foundation.",
+   "body": [
+    "San Francisco Giants outfielder Jung Hoo Lee pledged a donation for every regular-season hit.",
+    "After 149 hits and an additional gift, he gave about $18,600 to the Purme Foundation for children’s rehabilitation."
+   ],
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "linkLabel": "Good News Network",
+   "color": "#683d50",
+   "embed": true,
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+    "preview": true
+   }
+  }
+ ]
+}

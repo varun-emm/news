@@ -1,1230 +1,1230 @@
 {
-  "weekStart": "2026-12-25",
-  "weekEnd": "2026-12-31",
-  "generatedAt": "2026-12-25T03:41:16+05:30",
+  "weekStart": "2027-01-01",
+  "weekEnd": "2027-01-07",
+  "generatedAt": "2027-01-01T03:41:28+05:30",
   "items": [
     {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw1",
-      "type": "fashion",
-      "category": "footwear",
-      "source": "GQ",
-      "emoji": "👟",
-      "color": "#264857",
-      "headline": "Chalamet gets bespoke Adidas Dune boots",
-      "caption": "A Sand Walker silhouette made with the actor and his stylist.",
-      "body": [
-        "Adidas developed a special Sand Walker boot with input from Timothée Chalamet and Taylor McNeill.",
-        "The exclusive design follows his long-running relationship with the sportswear label.",
-        "Style lesson: Pair dramatic boots with plain trousers and a clean upper layer."
-      ],
-      "url": "https://www.gq.com/story/adidas-sand-walker-boot-timothee-chalamet-12-24-2026",
-      "linkLabel": "GQ",
-      "published": "2026-12-24",
-      "image": {
-        "url": "https://media.gq.com/photos/6b2d32b62a57b4ff29880e1c/16:9/w_1280,c_limit/GettyImages-2309422692.jpg",
-        "credit": "GQ",
-        "creditUrl": "https://www.gq.com/story/adidas-sand-walker-boot-timothee-chalamet-12-24-2026",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw2",
-      "type": "fashion",
-      "category": "brand",
-      "source": "GQ UK",
-      "emoji": "🧵",
-      "color": "#42394e",
-      "headline": "Twelve smaller fashion brands worth knowing",
-      "caption": "Stylish insiders share their discoveries from the year.",
-      "body": [
-        "British GQ asked fashion insiders about smaller labels that impressed them in 2026.",
-        "Their recommendations span different approaches to menswear, from tailoring to streetwear.",
-        "Style lesson: Look beyond big logos and judge unfamiliar labels by fabric and fit."
-      ],
-      "url": "https://www.gq-magazine.co.uk/article/brands-stylish-people-discovered-2026-17-12-26",
-      "linkLabel": "GQ UK",
-      "published": "2026-12-24",
-      "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b23d2f619e3e02f4805bbe2/16:9/w_1280,c_limit/Best-Brandsjpg.jpg",
-        "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/brands-stylish-people-discovered-2026-17-12-26",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw3",
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw1",
       "type": "fashion",
       "category": "grooming",
       "source": "Esquire",
-      "emoji": "🌲",
-      "color": "#51422f",
-      "headline": "Woodland fragrance notes for every season",
-      "caption": "Pine and fir can offer freshness beyond Christmas.",
+      "emoji": "🧴",
+      "color": "#244358",
+      "headline": "Eight December fragrances close the year",
+      "caption": "Eight December fragrances close the year",
       "body": [
-        "Esquire explores men's fragrances with pine and fir notes.",
-        "Its selection treats evergreen scents as something to wear throughout the year, not just at Christmas.",
-        "Style lesson: Try a green woody scent with simple outdoor-inspired clothing."
+        "Esquire reviewed eight new colognes released in December.",
+        "The editors approached fragrance as a fresh start for the new year.",
+        "Style lesson: Sample on skin before buying a full bottle."
       ],
-      "url": "https://www.esquire.com/style/grooming/a74773869/best-pine-and-fir-colognes/",
+      "url": "https://www.esquire.com/style/grooming/a74812357/new-fragrances-to-buy-december-2026/",
       "linkLabel": "Esquire",
-      "published": "2026-12-24",
+      "published": "2026-12-31",
       "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/183d429f-fdbf-4986-b6bb-d7ef3b2f6626.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+        "url": "https://hips.hearstapps.com/hmg-prod/images/7aaade29-7389-4639-bdf9-42f60eca7612.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
         "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/grooming/a74773869/best-pine-and-fir-colognes/",
+        "creditUrl": "https://www.esquire.com/style/grooming/a74812357/new-fragrances-to-buy-december-2026/",
         "preview": true
       }
     },
     {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw4",
-      "type": "fashion",
-      "category": "celebrity",
-      "source": "Vogue",
-      "emoji": "✨",
-      "color": "#30534b",
-      "headline": "Vogue readers reveal favourite celebrity style icons",
-      "caption": "Performers and actors shaped readers' fashion interests this year.",
-      "body": [
-        "Vogue looks back at ten celebrities whose outfits drew particular attention from its audience.",
-        "The selection includes singers and actors as well as magazine cover stars.",
-        "Style lesson: Use celebrity outfits for one idea rather than copying them head to toe."
-      ],
-      "url": "https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026",
-      "linkLabel": "Vogue",
-      "published": "2026-12-24",
-      "image": {
-        "url": "https://assets.vogue.com/photos/6b24451697821f6c36d6d4b5/16:9/w_1280,c_limit/Stylish_Celebs.jpg",
-        "credit": "Vogue",
-        "creditUrl": "https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw5",
-      "type": "fashion",
-      "category": "culture",
-      "source": "Vogue India",
-      "emoji": "🎨",
-      "color": "#553a44",
-      "headline": "Marodi embroidery returns with fresh Indian designs",
-      "caption": "Designers reinterpret a centuries-old cord embroidery technique.",
-      "body": [
-        "Vogue India explores marodi, a technique involving heavy thread or cord placed on fabric.",
-        "The craft originated centuries ago in Gujarat and Rajasthan and is inspiring new designs.",
-        "Style lesson: Let textured embroidery be the focus of an otherwise simple occasion outfit."
-      ],
-      "url": "https://www.vogue.in/content/how-indian-designers-are-giving-centuries-old-marodi-embroidery-a-new-twist",
-      "linkLabel": "Vogue India",
-      "published": "2026-12-24",
-      "image": {
-        "url": "https://assets.vogue.in/photos/6b2cc2e01ab46c687a302fe2/16:9/w_1280,c_limit/Janhvi%20Kapoor%20in%20Rimle%20Harpreet%20lehenga.jpg",
-        "credit": "Vogue India",
-        "creditUrl": "https://www.vogue.in/content/how-indian-designers-are-giving-centuries-old-marodi-embroidery-a-new-twist",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw6",
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw2",
       "type": "fashion",
       "category": "clothing",
-      "source": "Harper’s BAZAAR",
-      "emoji": "👔",
-      "color": "#394c60",
-      "headline": "Runway ideas for New Year’s Eve dressing",
-      "caption": "Fashion shows offer alternatives to standard party clichés.",
+      "source": "Hypebeast",
+      "emoji": "🧥",
+      "color": "#5d3547",
+      "headline": "Human Made celebrates the Year of the Sheep",
+      "caption": "Human Made celebrates the Year of the Sheep",
       "body": [
-        "Harper’s BAZAAR gathers seven runway-inspired ideas for dressing on New Year's Eve.",
-        "The article looks beyond predictable combinations of sequins and metallic fabrics.",
-        "Style lesson: Use a single striking garment and keep the remaining pieces understated."
+        "Human Made plans a six-piece collection for January 2.",
+        "A wool stadium jacket and handmade figurine feature sheep motifs.",
+        "Style lesson: Pair a graphic varsity jacket with plain denim."
       ],
-      "url": "https://www.harpersbazaar.com/fashion/a74782605/nye-2026-outfit-ideas-runway/",
-      "linkLabel": "Harper’s BAZAAR",
-      "published": "2026-12-24",
+      "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+      "linkLabel": "Hypebeast",
+      "published": "2026-12-31",
       "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/6f21f598-b8a0-403f-92af-7ce71810d8c6.gif?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
-        "credit": "Harper’s BAZAAR",
-        "creditUrl": "https://www.harpersbazaar.com/fashion/a74782605/nye-2026-outfit-ideas-runway/",
+        "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "credit": "Hypebeast",
+        "creditUrl": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
         "preview": true
       }
     },
     {
-      "day": "2026-12-25",
-      "id": "2026-12-25-fw7",
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw3",
+      "type": "fashion",
+      "category": "culture",
+      "source": "Vogue",
+      "emoji": "🧵",
+      "color": "#79522d",
+      "headline": "Getting dressed up can be a ritual",
+      "caption": "Getting dressed up can be a ritual",
+      "body": [
+        "Vogue makes the case for dressing formally even without a party.",
+        "The writer treats New Year dressing as a personal ceremony.",
+        "Style lesson: Wear a crisp shirt and polished shoes for a small celebration."
+      ],
+      "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
+      "linkLabel": "Vogue",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://assets.vogue.com/photos/6b27feb2a9f3411ee932e6f3/16:9/w_1280,c_limit/DR-171226-100_677_F4_EXT_cmyk-production_digital.jpg",
+        "credit": "Vogue",
+        "creditUrl": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw4",
+      "type": "fashion",
+      "category": "celebrity",
+      "source": "Vogue India",
+      "emoji": "✨",
+      "color": "#3e5361",
+      "headline": "Indian stars redefined the red carpet",
+      "caption": "Indian stars redefined the red carpet",
+      "body": [
+        "Vogue India looks back at 24 celebrity outfits.",
+        "The selection features Isha Ambani and Priyanka Chopra in distinctive designer creations.",
+        "Style lesson: Let a strong silhouette be the centre of your formal look."
+      ],
+      "url": "https://www.vogue.in/content/from-isha-ambani-in-matieres-fecales-to-priyanka-chopra-in-amit-aggarwal-24-looks-by-indian-celebrities-that-owned-the-red-carpet-in-2026",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://assets.vogue.in/photos/6b1f8e93df28aa87cb902770/16:9/w_1280,c_limit/954687144_18662396359018748_3252373001451008524_n.jpg",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/from-isha-ambani-in-matieres-fecales-to-priyanka-chopra-in-amit-aggarwal-24-looks-by-indian-celebrities-that-owned-the-red-carpet-in-2026",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw5",
+      "type": "fashion",
+      "category": "culture",
+      "source": "Dazed",
+      "emoji": "🧵",
+      "color": "#573760",
+      "headline": "Nightlife fashion embraces individuality",
+      "caption": "Nightlife fashion embraces individuality",
+      "body": [
+        "Dazed revisits club style around the world in 2026.",
+        "Its photography covers looks from Shanghai to New York.",
+        "Style lesson: Use one bold texture or colour when dressing for a night out."
+      ],
+      "url": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026",
+      "linkLabel": "Dazed",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://images-prod.dazeddigital.com/1200/135-0-1620-1080/azure/dazed-prod/1460/1/1461992.jpg",
+        "credit": "Dazed",
+        "creditUrl": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw6",
+      "type": "fashion",
+      "category": "accessory",
+      "source": "Hypebeast",
+      "emoji": "🕶️",
+      "color": "#355a48",
+      "headline": "Jacques Marie Mage channels cinema in eyewear",
+      "caption": "Jacques Marie Mage channels cinema in eyewear",
+      "body": [
+        "The Moloko Velocet sunglasses draw from A Clockwork Orange.",
+        "Their acetate shape references the film’s visual design.",
+        "Style lesson: Keep other accessories simple when wearing bold frames."
+      ],
+      "url": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
+      "linkLabel": "Hypebeast",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2FtwSTANLEY-KUBRICK-BY-jacques-marie-mage-A-CLOCKWORK-ORANGE-Sunglasses-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "credit": "Hypebeast",
+        "creditUrl": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "id": "2027-01-01-fw7",
+      "type": "fashion",
+      "category": "celebrity",
+      "source": "GQ UK",
+      "emoji": "✨",
+      "color": "#75413b",
+      "headline": "John Malkovich makes quiet style memorable",
+      "caption": "John Malkovich makes quiet style memorable",
+      "body": [
+        "GQ UK singled out Malkovich for his outfits this year.",
+        "The actor wore new-season Dior during his occasional public appearances.",
+        "Style lesson: Try an unusual jacket with understated trousers."
+      ],
+      "url": "https://www.gq-magazine.co.uk/article/how-john-malkovich-ended-up-2026s-best-dressed-man",
+      "linkLabel": "GQ UK",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://media.gq-magazine.co.uk/photos/6b251aeda7ca2c02c95a8537/16:9/w_1280,c_limit/058-Jon-Malcovich.jpg",
+        "credit": "GQ UK",
+        "creditUrl": "https://www.gq-magazine.co.uk/article/how-john-malkovich-ended-up-2026s-best-dressed-man",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw1",
+      "type": "fashion",
+      "category": "watch",
+      "source": "GQ",
+      "emoji": "⌚",
+      "color": "#244358",
+      "headline": "GQ names its watch collector of 2026",
+      "caption": "GQ names its watch collector of 2026",
+      "body": [
+        "A panel of 45 watch enthusiasts voted on collectors and timepieces.",
+        "The winner has backed independent makers and begun designing watches.",
+        "Style lesson: Explore independent watchmakers alongside familiar luxury names."
+      ],
+      "url": "https://www.gq.com/story/gq-watch-collector-of-the-year-2026",
+      "linkLabel": "GQ",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://media.gq.com/photos/6b367824e9f9a57ce68ccd10/16:9/w_1280,c_limit/3A030DC0-3E04-410D-9B3F-6FB093BBD380.jpg",
+        "credit": "GQ",
+        "creditUrl": "https://www.gq.com/story/gq-watch-collector-of-the-year-2026",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw2",
       "type": "fashion",
       "category": "watch",
       "source": "Hodinkee",
       "emoji": "⌚",
-      "color": "#454331",
-      "headline": "Hodinkee editors choose their standout watches of 2026",
-      "caption": "A watch-enthusiast perspective on a busy year.",
+      "color": "#5d3547",
+      "headline": "Collectors share their most-worn watches",
+      "caption": "Collectors share their most-worn watches",
       "body": [
-        "Hodinkee's editors recall personal favourites from 2026.",
-        "Among the watches discussed are models from Doxa and the Porsche Design Chronograph 1 Utility.",
-        "Style lesson: Choose a watch whose proportions and purpose fit your own daily routine."
+        "Hodinkee returns to its annual watch-wearing tradition.",
+        "Contributors around the world discuss the pieces they wore most.",
+        "Style lesson: Pick watches for everyday comfort rather than display alone."
       ],
-      "url": "https://www.hodinkee.com/articles/our-favorite-watches-of-2026",
+      "url": "https://www.hodinkee.com/articles/the-watch-i-wore-most-in-2026-by-members-of-the-hodinkee-family",
       "linkLabel": "Hodinkee",
-      "published": "2026-12-24",
+      "published": "2026-12-31",
       "image": {
-        "url": "https://hodinkee.imgix.net/uploads/articles/a933b909-d5e9-4bf5-80a0-f7ad6f1d6c5a/fave-2026.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+        "url": "https://hodinkee.imgix.net/uploads/articles/fb3e65ef-92f1-49e5-87b9-91449c6dc33d/Watch-I-Wore-Most-2026-Thumbnail_16x9-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
         "credit": "Hodinkee",
-        "creditUrl": "https://www.hodinkee.com/articles/our-favorite-watches-of-2026",
+        "creditUrl": "https://www.hodinkee.com/articles/the-watch-i-wore-most-in-2026-by-members-of-the-hodinkee-family",
         "preview": true
       }
     },
     {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw1",
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw3",
+      "type": "fashion",
+      "category": "celebrity",
+      "source": "Vogue India",
+      "emoji": "✨",
+      "color": "#79522d",
+      "headline": "Madhuri Dixit experiments with monochrome saris",
+      "caption": "Madhuri Dixit experiments with monochrome saris",
+      "body": [
+        "Vogue India highlights the actor’s sequin and threadwork sari.",
+        "Her 2026 wardrobe explored denim, Benarasi and bandhani variations.",
+        "Style lesson: For ethnic menswear, try tonal embroidery on a plain fabric."
+      ],
+      "url": "https://www.vogue.in/content/madhuri-dixit-nenes-monochromatic-saree-look-is-all-about-intricate-thread-and-sequin-work",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://assets.vogue.in/photos/6b3540f896b93fe300bfeb71/16:9/w_1280,c_limit/Madhuri%20Dixit%20Nene%20in%20MM.png",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/madhuri-dixit-nenes-monochromatic-saree-look-is-all-about-intricate-thread-and-sequin-work",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw4",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Esquire",
+      "emoji": "🧥",
+      "color": "#3e5361",
+      "headline": "Rain jackets can be both practical and polished",
+      "caption": "Rain jackets can be both practical and polished",
+      "body": [
+        "Esquire examines eight rain jackets for wet weather.",
+        "The guide treats functionality as part of good styling.",
+        "Style lesson: Choose a shell roomy enough to layer over knitwear."
+      ],
+      "url": "https://www.esquire.com/style/mens-fashion/a74811339/best-raincoats-men/",
+      "linkLabel": "Esquire",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/6cad2485-1b92-4dbe-bda9-523144fb5dad.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+        "credit": "Esquire",
+        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74811339/best-raincoats-men/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw5",
+      "type": "fashion",
+      "category": "culture",
+      "source": "Dazed",
+      "emoji": "🧵",
+      "color": "#573760",
+      "headline": "Dazed celebrates a year of fashion editorials",
+      "caption": "Dazed celebrates a year of fashion editorials",
+      "body": [
+        "The magazine looks back at four issues and 27 covers.",
+        "Its shoots feature musicians, actors, models and athletes.",
+        "Style lesson: Borrow one styling idea rather than copying an entire editorial outfit."
+      ],
+      "url": "https://www.dazeddigital.com/fashion/article/71575/1/a-look-back-on-2026-in-dazed-fashion-editorials-olivia-rodrigo-fakemink",
+      "linkLabel": "Dazed",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://images-prod.dazeddigital.com/1035/0-71-1035-690/azure/dazed-prod/1440/5/1445959.jpg",
+        "credit": "Dazed",
+        "creditUrl": "https://www.dazeddigital.com/fashion/article/71575/1/a-look-back-on-2026-in-dazed-fashion-editorials-olivia-rodrigo-fakemink",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw6",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "GQ UK",
+      "emoji": "🧥",
+      "color": "#355a48",
+      "headline": "An Irish knit wins a style writer over",
+      "caption": "An Irish knit wins a style writer over",
+      "body": [
+        "A GQ UK writer chose an Irish-spun sweater as a favourite purchase.",
+        "Fit and the story behind the garment mattered as much as warmth.",
+        "Style lesson: Look for natural fibres and a neat shoulder fit."
+      ],
+      "url": "https://www.gq-magazine.co.uk/article/best-knit-of-2026-toast-23-12-26",
+      "linkLabel": "GQ UK",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://media.gq-magazine.co.uk/photos/6b2b9c3bc3120deab4374e55/16:9/w_1280,c_limit/knitwear.jpg",
+        "credit": "GQ UK",
+        "creditUrl": "https://www.gq-magazine.co.uk/article/best-knit-of-2026-toast-23-12-26",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-02",
+      "id": "2027-01-02-fw7",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Hypebeast",
+      "emoji": "🧥",
+      "color": "#75413b",
+      "headline": "Four streetwear names revive a vintage hoodie",
+      "caption": "Four streetwear names revive a vintage hoodie",
+      "body": [
+        "Futura, Stüssy, Maharishi and Carhartt revisit a 2006 collaboration.",
+        "The black zip hoodie returns for a special Tokyo release.",
+        "Style lesson: Wear a graphic hoodie with straight dark trousers."
+      ],
+      "url": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+      "linkLabel": "Hypebeast",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Ffutura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "credit": "Hypebeast",
+        "creditUrl": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw1",
       "type": "fashion",
       "category": "watch",
-      "source": "GQ UK",
+      "source": "Hodinkee",
       "emoji": "⌚",
-      "color": "#264857",
-      "headline": "The Beckhams’ year in watches",
-      "caption": "Four members of the family show different collecting tastes.",
+      "color": "#244358",
+      "headline": "Vacheron Constantin attracts renewed attention",
+      "caption": "Vacheron Constantin attracts renewed attention",
       "body": [
-        "British GQ compares the watches worn by David, Romeo, Cruz and Brooklyn Beckham over the year.",
-        "The feature ranks standout examples from their personal styles.",
-        "Style lesson: Use a watch to punctuate an outfit rather than matching every accessory."
+        "Hodinkee examines why collectors discussed Vacheron Constantin in 2026.",
+        "The essay traces interest from celebrities and enthusiasts alike.",
+        "Style lesson: Consider discreet dress watches as well as sports models."
       ],
-      "url": "https://www.gq-magazine.co.uk/article/beckham-boys-watches-ranked-2026-28-12",
-      "linkLabel": "GQ UK",
-      "published": "2026-12-24",
+      "url": "https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
+      "linkLabel": "Hodinkee",
+      "published": "2026-12-30",
       "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b2950dc3384abff55754f42/16:9/w_1280,c_limit/070-Beckhams-Watches-.jpg",
-        "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/beckham-boys-watches-ranked-2026-28-12",
+        "url": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+        "credit": "Hodinkee",
+        "creditUrl": "https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
         "preview": true
       }
     },
     {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw2",
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw2",
       "type": "fashion",
-      "category": "clothing",
-      "source": "GQ",
-      "emoji": "👔",
-      "color": "#42394e",
-      "headline": "Robert Eggers chooses utilitarian clothes on set",
-      "caption": "The director discusses his long-standing practical uniform.",
+      "category": "celebrity",
+      "source": "Vogue India",
+      "emoji": "✨",
+      "color": "#5d3547",
+      "headline": "Janhvi Kapoor mixes archives and Indian craft",
+      "caption": "Janhvi Kapoor mixes archives and Indian craft",
       "body": [
-        "Robert Eggers explains his preference for functional outerwear in GQ's wardrobe interview.",
-        "He talks about rain jackets and Carhartt trousers that have been part of his style for years.",
-        "Style lesson: Combine a weatherproof jacket with hardworking trousers and simple layers."
+        "Vogue India selected eleven outfits from the actor’s year.",
+        "The styles combine traditional textiles with international archival designs.",
+        "Style lesson: Mix a heritage textile with a clean contemporary silhouette."
       ],
-      "url": "https://www.gq.com/story/real-life-wardrobe-robert-eggers",
-      "linkLabel": "GQ",
-      "published": "2026-12-23",
+      "url": "https://www.vogue.in/content/from-miu-miu-to-manish-malhotra-here-are-janhvi-kapoors-11-best-fashion-moments-of-2026",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-30",
       "image": {
-        "url": "https://media.gq.com/photos/6b2aaa4e7352ecd41b16de5f/16:9/w_1280,c_limit/GQ%20RLW-RE.jpg",
-        "credit": "GQ",
-        "creditUrl": "https://www.gq.com/story/real-life-wardrobe-robert-eggers",
+        "url": "https://assets.vogue.in/photos/6b34fb76cfc599243ad935c7/16:9/w_1280,c_limit/Jahnvi%20Kapoor%20in%20Rhycni.png",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/from-miu-miu-to-manish-malhotra-here-are-janhvi-kapoors-11-best-fashion-moments-of-2026",
         "preview": true
       }
     },
     {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw3",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "Esquire",
-      "emoji": "👔",
-      "color": "#51422f",
-      "headline": "Pleated trousers return as a wardrobe staple",
-      "caption": "Extra room at the waist can change the shape of an outfit.",
-      "body": [
-        "Esquire looks at pleated trousers as a versatile menswear style.",
-        "The feature highlights how the shape can transform an everyday outfit.",
-        "Style lesson: Pair a tailored pleated trouser with a simple tucked-in shirt."
-      ],
-      "url": "https://www.esquire.com/style/a74313644/best-pleated-trousers/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-23",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/8659b2d3-4c45-49d2-8172-fa83234f2927.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/a74313644/best-pleated-trousers/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw4",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "Esquire",
-      "emoji": "👔",
-      "color": "#30534b",
-      "headline": "The rugby shirt makes an everyday uniform",
-      "caption": "A sporting classic offers colour and texture without fuss.",
-      "body": [
-        "An Esquire writer makes the case for Ralph Lauren's rugby shirt.",
-        "The article considers the enduring appeal of this classic sportswear staple.",
-        "Style lesson: Wear a striped rugby shirt with straight jeans or plain chinos."
-      ],
-      "url": "https://www.esquire.com/style/mens-fashion/a74773087/ralph-lauren-rugby/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-23",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/47c9e94e-1b70-4a72-b20b-c822d22a6a8e.jpg?crop=1xw:0.5xh;0xw,0.143xh&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74773087/ralph-lauren-rugby/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw5",
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw3",
       "type": "fashion",
       "category": "celebrity",
       "source": "Vogue",
       "emoji": "✨",
-      "color": "#553a44",
-      "headline": "A$AP Rocky brings Chanel to Christmas dressing",
-      "caption": "Festive colours get a distinctive designer interpretation.",
+      "color": "#79522d",
+      "headline": "Vogue picks its memorable celebrity outfits",
+      "caption": "Vogue picks its memorable celebrity outfits",
       "body": [
-        "Vogue highlights A$AP Rocky's Christmas-inspired styling with Chanel pieces.",
-        "His outfit featured striped details and a scarf with the house's contrasting logo.",
-        "Style lesson: Choose one festive stripe or textured accessory instead of competing patterns."
+        "Editors selected their favourite celebrity looks from 2026.",
+        "Both red carpet fashion and informal street style made the selection.",
+        "Style lesson: Take inspiration from proportions and colour rather than labels."
       ],
-      "url": "https://www.vogue.com/article/asap-rocky-chanel-ifies-christmas-dressing-2026-12-23",
+      "url": "https://www.vogue.com/article/vogue-editors-favorite-celebrity-style-moments-of-2026",
       "linkLabel": "Vogue",
-      "published": "2026-12-23",
+      "published": "2026-12-30",
       "image": {
-        "url": "https://assets.vogue.com/photos/6b2b823fb9100fa5afd06838/16:9/w_1280,c_limit/BGUS_3766024_001.jpg",
+        "url": "https://assets.vogue.com/photos/6b22c8b27f107b1f27c8dfa9/16:9/w_1280,c_limit/Joan%20(2).jpg",
         "credit": "Vogue",
-        "creditUrl": "https://www.vogue.com/article/asap-rocky-chanel-ifies-christmas-dressing-2026-12-23",
+        "creditUrl": "https://www.vogue.com/article/vogue-editors-favorite-celebrity-style-moments-of-2026",
         "preview": true
       }
     },
     {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw6",
-      "type": "fashion",
-      "category": "culture",
-      "source": "Dazed",
-      "emoji": "🎨",
-      "color": "#394c60",
-      "headline": "Sofia Castellon’s knitwear enters the spotlight",
-      "caption": "A young designer discusses a high-profile stage outfit.",
-      "body": [
-        "Dazed interviews Central Saint Martins graduate Sofia Castellon about designing for Charli xcx's Saturday Night Live appearance.",
-        "The conversation also covers her work in knitwear at Alaïa.",
-        "Style lesson: Treat textured knitwear as a statement and balance it with quiet tailoring."
-      ],
-      "url": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise",
-      "linkLabel": "Dazed",
-      "published": "2026-12-23",
-      "image": {
-        "url": "https://images-prod.dazeddigital.com/1080/0-158-1080-720/azure/dazed-prod/1460/2/1462088.jpg",
-        "credit": "Dazed",
-        "creditUrl": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-26",
-      "id": "2026-12-26-fw7",
-      "type": "fashion",
-      "category": "culture",
-      "source": "Harper’s BAZAAR",
-      "emoji": "🎨",
-      "color": "#454331",
-      "headline": "Fashion's defining moments of 2026",
-      "caption": "A year of contrasting styles and cultural conversation.",
-      "body": [
-        "Harper’s BAZAAR looks back at nineteen fashion moments from 2026.",
-        "The feature discusses the contrasts between nostalgic, futuristic, restrained and exuberant styles.",
-        "Style lesson: Pick trends that suit your existing wardrobe rather than chasing every shift."
-      ],
-      "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/",
-      "linkLabel": "Harper’s BAZAAR",
-      "published": "2026-12-23",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/024c6a64-bcf7-4f77-93c0-aa0412a62cde.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
-        "credit": "Harper’s BAZAAR",
-        "creditUrl": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw1",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "GQ",
-      "emoji": "👔",
-      "color": "#264857",
-      "headline": "GQ editors revisit their favourite outfits",
-      "caption": "A year of personal wardrobes, not just runway looks.",
-      "body": [
-        "Sixteen GQ editors chose outfits from their own photographs in 2026.",
-        "The feature covers clothes worn for occasions and everyday routines.",
-        "Style lesson: Save photos of your favourite combinations to build a reliable personal uniform."
-      ],
-      "url": "https://www.gq.com/story/gq-staff-share-their-best-outfits-of-2026",
-      "linkLabel": "GQ",
-      "published": "2026-12-23",
-      "image": {
-        "url": "https://media.gq.com/photos/6b259eb7fea018cccb5ef45e/16:9/w_1280,c_limit/best%20fits%202026%20copy.jpg",
-        "credit": "GQ",
-        "creditUrl": "https://www.gq.com/story/gq-staff-share-their-best-outfits-of-2026",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw2",
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw4",
       "type": "fashion",
       "category": "watch",
       "source": "GQ UK",
       "emoji": "⌚",
-      "color": "#42394e",
-      "headline": "Omega watches reflect a year of cultural moments",
-      "caption": "The brand's 2026 models go beyond space exploration.",
+      "color": "#3e5361",
+      "headline": "Earthy dial colours make a watch statement",
+      "caption": "Earthy dial colours make a watch statement",
       "body": [
-        "British GQ reviews eight Omega watches that stood out during 2026.",
-        "Its writers examine the Swiss brand's relevance across sport and popular culture.",
-        "Style lesson: Pair a restrained sports watch with a knit and tailored trousers."
+        "GQ UK forecasts more brown watch designs in 2027.",
+        "Its examples range from tiger’s eye to chocolate shades.",
+        "Style lesson: Try a brown dial with navy tailoring or neutral knits."
       ],
-      "url": "https://www.gq-magazine.co.uk/article/best-omega-watches-of-the-year-2026-21-12",
+      "url": "https://www.gq-magazine.co.uk/article/brown-watches-trend-30-12-26",
       "linkLabel": "GQ UK",
-      "published": "2026-12-23",
+      "published": "2026-12-30",
       "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b28ff11d1a09e703fb9118a/16:9/w_1280,c_limit/055-Best-Omega-Watches.gif",
+        "url": "https://media.gq-magazine.co.uk/photos/6b2130fa8e004d9cde08eff3/16:9/w_1280,c_limit/046-Brown-watches.jpg",
         "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/best-omega-watches-of-the-year-2026-21-12",
+        "creditUrl": "https://www.gq-magazine.co.uk/article/brown-watches-trend-30-12-26",
         "preview": true
       }
     },
     {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw3",
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw5",
       "type": "fashion",
-      "category": "footwear",
-      "source": "WWD",
-      "emoji": "👟",
-      "color": "#51422f",
-      "headline": "Nike’s retro Air Bakin gets a vivid colourway",
-      "caption": "Purple and orange revive an old basketball silhouette.",
+      "category": "clothing",
+      "source": "Hypebeast",
+      "emoji": "🧥",
+      "color": "#573760",
+      "headline": "Old Kith fabrics become unique flight jackets",
+      "caption": "Old Kith fabrics become unique flight jackets",
       "body": [
-        "WWD reports that Nike plans a new Air Bakin colour combination for 2027.",
-        "The shoe revisits a basketball style from the 1990s in purple, orange and black.",
-        "Style lesson: Keep the rest of an outfit neutral when wearing bold retro trainers."
+        "Kith Japan enlisted OLDPARK to rework unused fabric.",
+        "The resulting jackets are individual pieces for Tokyo and Osaka.",
+        "Style lesson: A single patchwork jacket works best with plain basics."
       ],
-      "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/",
-      "linkLabel": "WWD",
-      "published": "2026-12-23",
+      "url": "https://hypebeast.com/2026/12/kith-oldpark-patchwork-flight-jacket-japan-release-info",
+      "linkLabel": "Hypebeast",
+      "published": "2026-12-30",
       "image": {
-        "url": "https://wwd.com/wp-content/uploads/2026/12/nike-air-bakin-electro-purple.jpg?w=1000&h=563&crop=1",
-        "credit": "WWD",
-        "creditUrl": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/",
+        "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fx-oldpark-kith-for-oldpark-2027-TW.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "credit": "Hypebeast",
+        "creditUrl": "https://hypebeast.com/2026/12/kith-oldpark-patchwork-flight-jacket-japan-release-info",
         "preview": true
       }
     },
     {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw4",
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw6",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Esquire",
+      "emoji": "🧥",
+      "color": "#355a48",
+      "headline": "Thom Sweeney makes tailoring a slower luxury",
+      "caption": "Thom Sweeney makes tailoring a slower luxury",
+      "body": [
+        "Esquire examines bespoke tailoring at the British brand.",
+        "The feature contrasts made-to-order craftsmanship with rapid fashion delivery.",
+        "Style lesson: Spend time checking jacket balance and trouser fit."
+      ],
+      "url": "https://www.esquire.com/style/mens-fashion/a74573428/thom-sweeney-bespoke-tailoring/",
+      "linkLabel": "Esquire",
+      "published": "2026-12-29",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/91477FBF-AD3C-4912-AD66E22030448E9E.jpg?crop=1xw:0.398xh;0xw,0.07xh&resize=1200:*",
+        "credit": "Esquire",
+        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74573428/thom-sweeney-bespoke-tailoring/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "id": "2027-01-03-fw7",
+      "type": "fashion",
+      "category": "grooming",
+      "source": "The Cut",
+      "emoji": "🧴",
+      "color": "#75413b",
+      "headline": "Korean fragrance gets a closer look",
+      "caption": "Korean fragrance gets a closer look",
+      "body": [
+        "The Cut explores fragrance houses from South Korea.",
+        "Its writer argues that Korean beauty extends beyond skin care.",
+        "Style lesson: Try a sample set before choosing a signature scent."
+      ],
+      "url": "https://www.thecut.com/article/best-korean-fragrance-brands.html",
+      "linkLabel": "The Cut",
+      "published": "2026-12-29",
+      "image": {
+        "url": "https://pyxis.nymag.com/v1/imgs/d25/73d/ec7a85a7275953779bdb5cb9b977cc90d1-k-beauty-lede.1x.rsocial.w1200.jpg",
+        "credit": "The Cut",
+        "creditUrl": "https://www.thecut.com/article/best-korean-fragrance-brands.html",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw1",
+      "type": "fashion",
+      "category": "culture",
+      "source": "Harper’s Bazaar",
+      "emoji": "🧵",
+      "color": "#244358",
+      "headline": "Fashion editors rethink their wardrobes for 2027",
+      "caption": "Fashion editors rethink their wardrobes for 2027",
+      "body": [
+        "Harper’s Bazaar asked editors about their dressing resolutions.",
+        "The feature encourages reflection on personal style.",
+        "Style lesson: Review what you actually wear before adding new clothes."
+      ],
+      "url": "https://www.harpersbazaar.com/fashion/a74782417/2027-editor-personal-style-resolutions/",
+      "linkLabel": "Harper’s Bazaar",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/8941adee-39d6-41bb-919d-dd6d55e1c73e.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
+        "credit": "Harper’s Bazaar",
+        "creditUrl": "https://www.harpersbazaar.com/fashion/a74782417/2027-editor-personal-style-resolutions/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw2",
+      "type": "fashion",
+      "category": "brand",
+      "source": "Hypebeast",
+      "emoji": "🏷️",
+      "color": "#5d3547",
+      "headline": "Billionaire Boys Club rethinks its retail footprint",
+      "caption": "Billionaire Boys Club rethinks its retail footprint",
+      "body": [
+        "The streetwear label is closing flagships in New York and Miami.",
+        "It has hinted at new store plans for 2027.",
+        "Style lesson: Focus on signature pieces rather than chasing every collection."
+      ],
+      "url": "https://hypebeast.com/2026/12/billionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-stores",
+      "linkLabel": "Hypebeast",
+      "published": "2026-12-30",
+      "image": {
+        "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fbillionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "credit": "Hypebeast",
+        "creditUrl": "https://hypebeast.com/2026/12/billionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-stores",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw3",
+      "type": "fashion",
+      "category": "watch",
+      "source": "Esquire",
+      "emoji": "⌚",
+      "color": "#79522d",
+      "headline": "Rolex marks a century of the Oyster case",
+      "caption": "Rolex marks a century of the Oyster case",
+      "body": [
+        "Esquire examines Rolex’s Oyster milestone.",
+        "The name was one of several coined by founder Hans Wilsdorf.",
+        "Style lesson: A clean everyday watch can complement both casual and formal outfits."
+      ],
+      "url": "https://www.esquire.com/style/mens-accessories/a74573446/rolex-oyster-perpetual-100-watch/",
+      "linkLabel": "Esquire",
+      "published": "2026-12-29",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/076F3FEF-FD88-42A9-87E7A8A3EC2C9885_v1.jpg?crop=1xw:0.367xh;0xw,0.313xh&resize=1200:*",
+        "credit": "Esquire",
+        "creditUrl": "https://www.esquire.com/style/mens-accessories/a74573446/rolex-oyster-perpetual-100-watch/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw4",
       "type": "fashion",
       "category": "culture",
       "source": "Vogue",
-      "emoji": "🎨",
-      "color": "#30534b",
-      "headline": "Vintage fashion revisits the archive",
-      "caption": "Stylists and dealers reflect on demand for older designer pieces.",
+      "emoji": "🧵",
+      "color": "#3e5361",
+      "headline": "Vintage fashion searches shift toward archival finds",
+      "caption": "Vintage fashion searches shift toward archival finds",
       "body": [
-        "Vogue interviews people working in vintage fashion about the year's enthusiasm for archives.",
-        "The feature discusses the attractions and pitfalls of collecting older fashion.",
-        "Style lesson: Shop for quality and condition rather than assuming every archival piece is valuable."
+        "Seven Vogue editors name pieces they hope to find second-hand.",
+        "Their choices include Céline, Prada and Junya Watanabe.",
+        "Style lesson: Search for well-made older garments with distinctive construction."
       ],
-      "url": "https://www.vogue.com/article/a-year-in-vintage-2026",
+      "url": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
       "linkLabel": "Vogue",
-      "published": "2026-12-23",
+      "published": "2026-12-29",
       "image": {
-        "url": "https://assets.vogue.com/photos/6b23f55feccccfc051b0e4b3/16:9/w_1280,c_limit/GettyImages-2305734807.jpg",
+        "url": "https://assets.vogue.com/photos/6b240571a3d3ed12ba1bf4eb/16:9/w_1280,c_limit/GettyImages-104429140.jpg",
         "credit": "Vogue",
-        "creditUrl": "https://www.vogue.com/article/a-year-in-vintage-2026",
+        "creditUrl": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
         "preview": true
       }
     },
     {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw5",
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw5",
       "type": "fashion",
       "category": "celebrity",
-      "source": "Vogue",
+      "source": "Vogue India",
       "emoji": "✨",
-      "color": "#553a44",
-      "headline": "Clint Eastwood’s enduring relationship with denim",
-      "caption": "A career-long wardrobe staple becomes a study in simplicity.",
+      "color": "#573760",
+      "headline": "Ananya Panday contrasts soft fabric and leather",
+      "caption": "Ananya Panday contrasts soft fabric and leather",
       "body": [
-        "Vogue traces Clint Eastwood's use of denim throughout his screen career.",
-        "The fabric appeared in his Western films and later screen wardrobe.",
-        "Style lesson: Combine a simple denim piece with muted colours and unfussy accessories."
+        "The actor wore a pale green Cult Gaia dress for Christmas.",
+        "She paired its romantic finish with a leather jacket.",
+        "Style lesson: Combine a soft knit with a structured leather jacket."
       ],
-      "url": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
-      "linkLabel": "Vogue",
-      "published": "2026-12-23",
+      "url": "https://www.vogue.in/content/ananya-panday-makes-a-case-for-the-mini-dress-and-leather-jacket-combination",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-29",
       "image": {
-        "url": "https://assets.vogue.com/photos/6b2c7762d431780b7ec4c7be/16:9/w_1280,c_limit/GettyImages-524192136%20(2).jpg",
-        "credit": "Vogue",
-        "creditUrl": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
+        "url": "https://assets.vogue.in/photos/6b336bdf6035a71ac909d208/16:9/w_1280,c_limit/962320374_2466599610542109_356662373967410310_n.png",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/ananya-panday-makes-a-case-for-the-mini-dress-and-leather-jacket-combination",
         "preview": true
       }
     },
     {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw6",
-      "type": "fashion",
-      "category": "culture",
-      "source": "Dazed",
-      "emoji": "🎨",
-      "color": "#394c60",
-      "headline": "Dazed revisits its most-read fashion stories",
-      "caption": "Readers gravitated to cultural and clothing stories in 2026.",
-      "body": [
-        "Dazed revisits ten fashion stories that drew its readers during the year.",
-        "The selection ranges across fashion, celebrities and subcultures.",
-        "Style lesson: Take inspiration from fashion's wider cultural context, not just its labels."
-      ],
-      "url": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya",
-      "linkLabel": "Dazed",
-      "published": "2026-12-24",
-      "image": {
-        "url": "https://images-prod.dazeddigital.com/1200/0-675-1688-1125/azure/dazed-prod/1450/1/1451240.jpg",
-        "credit": "Dazed",
-        "creditUrl": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-27",
-      "id": "2026-12-27-fw7",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "Harper’s BAZAAR",
-      "emoji": "👔",
-      "color": "#454331",
-      "headline": "The pieces that shaped fashion in 2026",
-      "caption": "A year of notable jackets, denim and accessories.",
-      "body": [
-        "Harper’s BAZAAR reviews 22 pieces that captured fashion interest in 2026.",
-        "Its coverage spans denim, outerwear, footwear and bags.",
-        "Style lesson: Try one updated silhouette with proven basics instead of buying a whole new wardrobe."
-      ],
-      "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/",
-      "linkLabel": "Harper’s BAZAAR",
-      "published": "2026-12-23",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/940cbc47-294e-4f5e-b896-ecbff5009749.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
-        "credit": "Harper’s BAZAAR",
-        "creditUrl": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw1",
-      "type": "fashion",
-      "category": "culture",
-      "source": "GQ",
-      "emoji": "🎨",
-      "color": "#264857",
-      "headline": "A collector chronicles rare Rolling Stones shirts",
-      "caption": "Vintage concert merchandise becomes a personal archive.",
-      "body": [
-        "GQ profiles photographer Max Bittle's collection of Rolling Stones merchandise.",
-        "It includes a Warhol-designed piece and a jersey from Bill Wyman's collection.",
-        "Style lesson: Wear a vintage graphic tee under a simple overshirt or tailored jacket."
-      ],
-      "url": "https://www.gq.com/story/rolling-stones-vintage-tees-max-bittle-collection-tour",
-      "linkLabel": "GQ",
-      "published": "2026-12-22",
-      "image": {
-        "url": "https://media.gq.com/photos/6b296ef6837de927fc90704a/16:9/w_1280,c_limit/rolling%20stones.jpg",
-        "credit": "GQ",
-        "creditUrl": "https://www.gq.com/story/rolling-stones-vintage-tees-max-bittle-collection-tour",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw2",
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw6",
       "type": "fashion",
       "category": "watch",
       "source": "GQ UK",
       "emoji": "⌚",
-      "color": "#42394e",
-      "headline": "Henry Cavill's year of Longines watches",
-      "caption": "The actor's watch choices reveal a consistent interest.",
+      "color": "#355a48",
+      "headline": "Patek Philippe Aquanaut nears its thirtieth year",
+      "caption": "Patek Philippe Aquanaut nears its thirtieth year",
       "body": [
-        "British GQ looks back at the Longines pieces worn by Henry Cavill this year.",
-        "The feature follows his watch choices across different appearances.",
-        "Style lesson: A vintage-inspired watch looks natural with a simple shirt and tailored coat."
+        "GQ UK looks ahead to the sports watch’s 30th anniversary in 2027.",
+        "It contrasts the Aquanaut with the better-known Nautilus.",
+        "Style lesson: A rubber strap can look smart with casual tailoring."
       ],
-      "url": "https://www.gq-magazine.co.uk/article/henry-cavill-watches-of-2026",
+      "url": "https://www.gq-magazine.co.uk/article/patek-philippe-aquanaut-30th-anniversary-29-12-26",
       "linkLabel": "GQ UK",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b23d1996444f9d20ffacc8a/16:9/w_1280,c_limit/052-Cavill-watches.jpg",
+        "url": "https://media.gq-magazine.co.uk/photos/6b182735d3d4309087a6cd9a/16:9/w_1280,c_limit/027-Patek-Phillippe.jpg",
         "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/henry-cavill-watches-of-2026",
+        "creditUrl": "https://www.gq-magazine.co.uk/article/patek-philippe-aquanaut-30th-anniversary-29-12-26",
         "preview": true
       }
     },
     {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw3",
+      "day": "2027-01-04",
+      "id": "2027-01-04-fw7",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "FashionBeans",
+      "emoji": "🧥",
+      "color": "#75413b",
+      "headline": "A better jeans fit starts with the rise",
+      "caption": "A better jeans fit starts with the rise",
+      "body": [
+        "FashionBeans discusses denim fit and proportions.",
+        "The guide explains why rise is harder to alter than leg length.",
+        "Style lesson: Try several rises and retain the original hem when tailoring."
+      ],
+      "url": "https://www.fashionbeans.com/article/perfect-jeans-for-your-body-type/",
+      "linkLabel": "FashionBeans",
+      "published": "2026-12-26",
+      "image": {
+        "url": "https://www.fashionbeans.com/wp-content/uploads/2018/05/perfectjeans-top-5.jpg",
+        "credit": "FashionBeans",
+        "creditUrl": "https://www.fashionbeans.com/article/perfect-jeans-for-your-body-type/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw1",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Harper’s Bazaar",
+      "emoji": "🧥",
+      "color": "#244358",
+      "headline": "Evening jackets offer a versatile party look",
+      "caption": "Evening jackets offer a versatile party look",
+      "body": [
+        "Harper’s Bazaar highlights embellished jackets for eveningwear.",
+        "The feature pairs rich fabrics with both formal pieces and denim.",
+        "Style lesson: Try a velvet jacket over a simple shirt and dark jeans."
+      ],
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74763138/evening-jacket-trend/",
+      "linkLabel": "Harper’s Bazaar",
+      "published": "2026-12-31",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/d607c676-cf37-4500-b99d-32c76d45ea03.jpg?crop=1xw:0.5xh;center,top&resize=1200:*",
+        "credit": "Harper’s Bazaar",
+        "creditUrl": "https://www.harpersbazaar.com/fashion/trends/a74763138/evening-jacket-trend/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw2",
+      "type": "fashion",
+      "category": "celebrity",
+      "source": "Vogue India",
+      "emoji": "✨",
+      "color": "#5d3547",
+      "headline": "Indian celebrities turn embellishment into clothing",
+      "caption": "Indian celebrities turn embellishment into clothing",
+      "body": [
+        "Vogue India reviews outfits with jewellery-like decoration.",
+        "The trend places embellishment directly on garments.",
+        "Style lesson: Choose subtle beading on a bandhgala or evening jacket."
+      ],
+      "url": "https://www.vogue.in/content/from-alia-bhatt-to-khushi-kapoor-celebrities-who-made-embellished-outfits-a-trend-in-2026",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-29",
+      "image": {
+        "url": "https://assets.vogue.in/photos/6b333964911aecabe843cd4f/16:9/w_1280,c_limit/Khushi%20Kapoor%20in%20Itrh%202.jpg",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/from-alia-bhatt-to-khushi-kapoor-celebrities-who-made-embellished-outfits-a-trend-in-2026",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw3",
+      "type": "fashion",
+      "category": "watch",
+      "source": "Esquire",
+      "emoji": "⌚",
+      "color": "#79522d",
+      "headline": "Watch lovers name their favourite 2026 pieces",
+      "caption": "Watch lovers name their favourite 2026 pieces",
+      "body": [
+        "Esquire asked collectors and famous faces about their most memorable watches.",
+        "Lewis Hamilton and Lenny Kravitz appear in the feature.",
+        "Style lesson: Choose a watch you enjoy wearing, not just one with prestige."
+      ],
+      "url": "https://www.esquire.com/style/mens-accessories/a74804304/best-watches-of-2026-collectors/",
+      "linkLabel": "Esquire",
+      "published": "2026-12-28",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/a2a16eb6-aade-42fe-9621-2fed2ce33870.jpg?crop=1xw:0.9953703703703703xh;center,top&resize=1200:*",
+        "credit": "Esquire",
+        "creditUrl": "https://www.esquire.com/style/mens-accessories/a74804304/best-watches-of-2026-collectors/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw4",
+      "type": "fashion",
+      "category": "watch",
+      "source": "Hodinkee",
+      "emoji": "⌚",
+      "color": "#3e5361",
+      "headline": "Inside Casio’s G-Shock design heritage",
+      "caption": "Inside Casio’s G-Shock design heritage",
+      "body": [
+        "Hodinkee visits Casio’s Tokyo research lab.",
+        "The dispatch meets inventor Kikuo Ibe and explores the brand’s museum.",
+        "Style lesson: A robust digital watch suits relaxed or active clothing."
+      ],
+      "url": "https://www.hodinkee.com/articles/a-day-in-tokyo-with-g-shock-and-its-inventor",
+      "linkLabel": "Hodinkee",
+      "published": "2026-12-28",
+      "image": {
+        "url": "https://hodinkee.imgix.net/uploads/articles/48b68cb5-a07d-40e0-8203-30b4a5c7b1a2/CasioTokyoDayHeader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+        "credit": "Hodinkee",
+        "creditUrl": "https://www.hodinkee.com/articles/a-day-in-tokyo-with-g-shock-and-its-inventor",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw5",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Harper’s Bazaar",
+      "emoji": "🧥",
+      "color": "#573760",
+      "headline": "Leopard print offers a break from black coats",
+      "caption": "Leopard print offers a break from black coats",
+      "body": [
+        "Harper’s Bazaar describes the return of patterned outerwear.",
+        "Its suggestions include neutral outfits and contrasting colours.",
+        "Style lesson: Keep the rest of the outfit restrained when wearing a bold print."
+      ],
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74714438/how-to-style-leopard-coats/",
+      "linkLabel": "Harper’s Bazaar",
+      "published": "2026-12-28",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/f9b50d5d-9dfe-4617-afdf-bf59a30f10bf.jpg?crop=1xw:0.889xh;0xw,0.051xh&resize=1200:*",
+        "credit": "Harper’s Bazaar",
+        "creditUrl": "https://www.harpersbazaar.com/fashion/trends/a74714438/how-to-style-leopard-coats/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw6",
+      "type": "fashion",
+      "category": "culture",
+      "source": "GQ UK",
+      "emoji": "🧵",
+      "color": "#355a48",
+      "headline": "Women designers influence modern menswear",
+      "caption": "Women designers influence modern menswear",
+      "body": [
+        "GQ UK examines women taking prominent creative roles in fashion.",
+        "The writer expects their perspectives to shape menswear in 2027.",
+        "Style lesson: Look across collections for new cuts and colour combinations."
+      ],
+      "url": "https://www.gq-magazine.co.uk/article/female-designers-hot-wash-28-12-26",
+      "linkLabel": "GQ UK",
+      "published": "2026-12-28",
+      "image": {
+        "url": "https://media.gq-magazine.co.uk/photos/6b2bcc10c3120deab4374f9a/16:9/w_1280,c_limit/Main%20Story%20Header.png",
+        "credit": "GQ UK",
+        "creditUrl": "https://www.gq-magazine.co.uk/article/female-designers-hot-wash-28-12-26",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "id": "2027-01-05-fw7",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "FashionBeans",
+      "emoji": "🧥",
+      "color": "#75413b",
+      "headline": "The menswear classics that outlast trends",
+      "caption": "The menswear classics that outlast trends",
+      "body": [
+        "FashionBeans revisits designs such as the Harrington and trench coat.",
+        "Their practical origins helped them remain versatile.",
+        "Style lesson: Build around a Harrington jacket or well-cut trench."
+      ],
+      "url": "https://www.fashionbeans.com/article/iconic-menswear-pieces/",
+      "linkLabel": "FashionBeans",
+      "published": "2026-12-27",
+      "image": {
+        "url": "https://www.fashionbeans.com/wp-content/uploads/2017/08/iconicpieces6.jpg",
+        "credit": "FashionBeans",
+        "creditUrl": "https://www.fashionbeans.com/article/iconic-menswear-pieces/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw1",
+      "type": "fashion",
+      "category": "watch",
+      "source": "Hodinkee",
+      "emoji": "⌚",
+      "color": "#244358",
+      "headline": "Blancpain explores the inclined carrousel",
+      "caption": "Blancpain explores the inclined carrousel",
+      "body": [
+        "Hodinkee reports on a collector gathering in New York.",
+        "The event traced the complication from 2008 to its inclined version.",
+        "Style lesson: Reserve intricate watches for uncluttered outfits."
+      ],
+      "url": "https://www.hodinkee.com/articles/blancpain-new-york-gatherings-incline",
+      "linkLabel": "Hodinkee",
+      "published": "2026-12-29",
+      "image": {
+        "url": "https://hodinkee.imgix.net/uploads/articles/38c2d4e9-8032-4b6e-820a-a4752dfbd723/Site-article-hero-image_template-Hodinkee-4.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+        "credit": "Hodinkee",
+        "creditUrl": "https://www.hodinkee.com/articles/blancpain-new-york-gatherings-incline",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw2",
       "type": "fashion",
       "category": "grooming",
       "source": "Esquire",
-      "emoji": "🌲",
-      "color": "#51422f",
-      "headline": "Cinnamon scent has year-round possibilities",
-      "caption": "Spice can suit woody or sweet fragrance profiles.",
+      "emoji": "🧴",
+      "color": "#5d3547",
+      "headline": "Esquire rounds up its favourite colognes",
+      "caption": "Esquire rounds up its favourite colognes",
       "body": [
-        "Esquire explores cinnamon as a fragrance note for men.",
-        "Its feature considers versions that range from sweet to spicy and woody.",
-        "Style lesson: Use a restrained spicy scent with simple evening wear."
+        "The magazine reflects on fragrances its editors tried during 2026.",
+        "It highlights recent releases in a growing fragrance market.",
+        "Style lesson: Choose a scent appropriate for where you will wear it."
       ],
-      "url": "https://www.esquire.com/style/grooming/a74746567/best-cinnamon-colognes/",
+      "url": "https://www.esquire.com/style/grooming/a74803491/best-new-colognes-of-2026/",
       "linkLabel": "Esquire",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/86cda758-f3e8-465c-a7c8-40ce2fc71567.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+        "url": "https://hips.hearstapps.com/hmg-prod/images/83f6ef6f-f4c4-4d40-a8be-fadceaa1cf02.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
         "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/grooming/a74746567/best-cinnamon-colognes/",
+        "creditUrl": "https://www.esquire.com/style/grooming/a74803491/best-new-colognes-of-2026/",
         "preview": true
       }
     },
     {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw4",
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw3",
+      "type": "fashion",
+      "category": "brand",
+      "source": "Vogue India",
+      "emoji": "🏷️",
+      "color": "#79522d",
+      "headline": "Indian fashion labels explore craft and materials",
+      "caption": "Indian fashion labels explore craft and materials",
+      "body": [
+        "Vogue India profiles 26 labels from its Open House event.",
+        "Designers reconsider handloom traditions and contemporary forms.",
+        "Style lesson: Look for local textile craft in everyday garments."
+      ],
+      "url": "https://www.vogue.in/content/vogue-open-house-meet-the-26-homegrown-fashion-labels-that-made-up-the-class-of-2026",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-28",
+      "image": {
+        "url": "https://assets.vogue.in/photos/6b2523b98358dee2c0dbb9b9/16:9/w_1280,c_limit/ezgif.com-speed.gif",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/vogue-open-house-meet-the-26-homegrown-fashion-labels-that-made-up-the-class-of-2026",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw4",
       "type": "fashion",
       "category": "clothing",
-      "source": "Esquire",
-      "emoji": "👔",
-      "color": "#30534b",
-      "headline": "Alpaca sweaters offer another winter layer",
-      "caption": "Soft wool alternatives bring texture to cold-weather dressing.",
+      "source": "Vogue India",
+      "emoji": "🧥",
+      "color": "#3e5361",
+      "headline": "Denim gets more adventurous for 2027",
+      "caption": "Denim gets more adventurous for 2027",
       "body": [
-        "Esquire examines alpaca-wool sweaters as an alternative to familiar wool garments.",
-        "The selection includes knitwear inspired by winter and ski style.",
-        "Style lesson: Wear a textured knit over a thin base layer and straight trousers."
+        "Vogue India highlights patchwork and deconstructed jeans.",
+        "The spring collections point towards more individual styling.",
+        "Style lesson: Wear statement denim with a simple top."
       ],
-      "url": "https://www.esquire.com/style/mens-fashion/a74744499/best-alpaca-sweaters/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-21",
+      "url": "https://www.vogue.in/content/from-patchwork-to-deconstructed-styles-2027-is-the-year-to-get-braver-with-denim",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-26",
       "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/50010160-4d83-4e46-ac7e-31224906ac8f.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74744499/best-alpaca-sweaters/",
+        "url": "https://assets.vogue.in/photos/6b1fd1e298e04bbefd800f81/16:9/w_1280,c_limit/Dolce%20Gabbana%20clp%20S27%20244.jpg",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/from-patchwork-to-deconstructed-styles-2027-is-the-year-to-get-braver-with-denim",
         "preview": true
       }
     },
     {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw5",
-      "type": "fashion",
-      "category": "celebrity",
-      "source": "Vogue",
-      "emoji": "✨",
-      "color": "#553a44",
-      "headline": "Rihanna and Rocky rethink office-party style",
-      "caption": "Two interpretations of formal festive dressing meet.",
-      "body": [
-        "Vogue reports on Rihanna and A$AP Rocky's corporate holiday party outfits.",
-        "She chose archival Mugler and he wore new Chanel pieces.",
-        "Style lesson: Mix one classic office garment with a more distinctive evening accessory."
-      ],
-      "url": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
-      "linkLabel": "Vogue",
-      "published": "2026-12-22",
-      "image": {
-        "url": "https://assets.vogue.com/photos/6b2a8f217816ad4da5f8ce78/16:9/w_1280,c_limit/BGUS_3765745_002.jpg",
-        "credit": "Vogue",
-        "creditUrl": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw6",
-      "type": "fashion",
-      "category": "culture",
-      "source": "Dazed",
-      "emoji": "🎨",
-      "color": "#394c60",
-      "headline": "Fashion highlights craftsmanship in the AI era",
-      "caption": "The visible work behind luxury design becomes a marketing theme.",
-      "body": [
-        "Dazed examines the fashion industry's interest in showing traditional craft.",
-        "The article discusses campaigns from fashion houses including Loewe, Chanel and Prada.",
-        "Style lesson: Value visible workmanship, construction and repairability when choosing clothes."
-      ],
-      "url": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai",
-      "linkLabel": "Dazed",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://images-prod.dazeddigital.com/1200/187-0-1620-1080/azure/dazed-prod/1460/1/1461971.png",
-        "credit": "Dazed",
-        "creditUrl": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-28",
-      "id": "2026-12-28-fw7",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "WWD",
-      "emoji": "👔",
-      "color": "#454331",
-      "headline": "A Savile Row tailoring family studies American taste",
-      "caption": "A father-daughter team adapts traditional tailoring to regional preferences.",
-      "body": [
-        "WWD profiles Richard and Molly Anderson's work with American customers.",
-        "Their team tailors colourful checks and tweeds for some clients and more subdued tones for others.",
-        "Style lesson: Use lighter checks or richer textures to make a simple tailored outfit distinctive."
-      ],
-      "url": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
-      "linkLabel": "WWD",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://wwd.com/wp-content/uploads/2026/12/Molly-Richard-Anderson-Resized.jpg?crop=0px%2C415px%2C7728px%2C4324px&resize=1000%2C563",
-        "credit": "WWD",
-        "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw1",
-      "type": "fashion",
-      "category": "watch",
-      "source": "GQ UK",
-      "emoji": "⌚",
-      "color": "#264857",
-      "headline": "The Rolex Oyster turns 100",
-      "caption": "A waterproof case remains a foundational watch design.",
-      "body": [
-        "British GQ marks a century of the Rolex Oyster case.",
-        "The feature considers the importance of its protective construction and influence on later models.",
-        "Style lesson: Choose a versatile watch with the durability you actually need."
-      ],
-      "url": "https://www.gq-magazine.co.uk/article/best-rolex-oyster-watches-20-12-2026",
-      "linkLabel": "GQ UK",
-      "published": "2026-12-20",
-      "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b21408a8e004d9cde08f27d/16:9/w_1280,c_limit/022-Rolex-HP.jpg",
-        "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/best-rolex-oyster-watches-20-12-2026",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw2",
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw5",
       "type": "fashion",
       "category": "footwear",
-      "source": "Esquire",
-      "emoji": "👟",
-      "color": "#42394e",
-      "headline": "Church’s keeps traditional shoemaking in Northampton",
-      "caption": "A factory visit reveals the work behind premium shoes.",
-      "body": [
-        "Esquire visited Church's Northampton factory to examine traditional shoemaking.",
-        "The article looks at the workmanship behind its Crown and Royal collections.",
-        "Style lesson: Choose shoes with a shape and construction you can wear for years."
-      ],
-      "url": "https://www.esquire.com/style/mens-fashion/a74762746/churchs-northampton-factory-visit-tour/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/f58b357d-e347-465f-9d47-1e8f019dd1e4.jpg?crop=1xw:0.75xh;0xw,0.198xh&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74762746/churchs-northampton-factory-visit-tour/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw3",
-      "type": "fashion",
-      "category": "watch",
-      "source": "Esquire UK",
-      "emoji": "⌚",
-      "color": "#51422f",
-      "headline": "Smaller watches make a strong comeback",
-      "caption": "Esquire makes a case for restrained watch proportions.",
-      "body": [
-        "Esquire UK revisits compact wristwatches and traces the popularity of smaller cases.",
-        "Its feature notes that men's watches commonly measured around 34 millimetres across for much of the twentieth century.",
-        "Style lesson: Try the case on your wrist instead of relying only on diameter."
-      ],
-      "url": "https://www.esquire.com/uk/watches/a74753694/small-watches-2026/",
-      "linkLabel": "Esquire UK",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/92d02197-ef59-4bd5-9997-e2276f929f3a.jpg?crop=1.00xw:0.502xh;0,0.156xh&resize=1200:*",
-        "credit": "Esquire UK",
-        "creditUrl": "https://www.esquire.com/uk/watches/a74753694/small-watches-2026/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw4",
-      "type": "fashion",
-      "category": "brand",
-      "source": "Vogue",
-      "emoji": "🧵",
-      "color": "#30534b",
-      "headline": "ERL opens an independent Venice Beach shop",
-      "caption": "Eli Russell Linnetz begins a new chapter for his label.",
-      "body": [
-        "Vogue reports the opening of ERL's first shop in Venice Beach.",
-        "The designer recently parted with the Dover Street Market incubator after six years.",
-        "Style lesson: Explore independent labels for a personal twist on classic casual clothing."
-      ],
-      "url": "https://www.vogue.com/article/erls-eli-russell-linnetz-begins-his-independent-era-at-his-first-ever-shop-in-venice-beach",
-      "linkLabel": "Vogue",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://assets.vogue.com/photos/6b293fd9fb4e5b4936056833/16:9/w_1280,c_limit/VOGUE%20ERL%20STELLA%203.jpg",
-        "credit": "Vogue",
-        "creditUrl": "https://www.vogue.com/article/erls-eli-russell-linnetz-begins-his-independent-era-at-his-first-ever-shop-in-venice-beach",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw5",
-      "type": "fashion",
-      "category": "brand",
-      "source": "Dazed",
-      "emoji": "🧵",
-      "color": "#553a44",
-      "headline": "Aaron Esh reshapes AllSaints’ creative direction",
-      "caption": "A designer brings his interest in worn-in clothes to a familiar label.",
-      "body": [
-        "Dazed interviews Aaron Esh about his role as AllSaints’ chief creative officer.",
-        "His own label had already explored the style of British youth culture.",
-        "Style lesson: Balance lived-in textures with intentional, clean silhouettes."
-      ],
-      "url": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview",
-      "linkLabel": "Dazed",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://images-prod.dazeddigital.com/905/0-344-905-603/azure/dazed-prod/1460/1/1461892.jpg",
-        "credit": "Dazed",
-        "creditUrl": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw6",
-      "type": "fashion",
-      "category": "brand",
-      "source": "WWD",
-      "emoji": "🧵",
-      "color": "#394c60",
-      "headline": "Sunspel plans to expand in the United States",
-      "caption": "The British heritage brand looks beyond its home market.",
-      "body": [
-        "WWD reports on Sunspel's plans to grow in the United States.",
-        "Its chief executive expects America to become its largest market.",
-        "Style lesson: Build a wardrobe around well-made plain shirts and knits that are easy to combine."
-      ],
-      "url": "https://wwd.com/menswear-news/mens-retail-business/sunspel-u-s-growth-raul-verdicchi-1239504834/",
-      "linkLabel": "WWD",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://wwd.com/wp-content/uploads/2026/12/Sunspel-Williamsburg-exterior.jpg?w=1000&h=563&crop=1",
-        "credit": "WWD",
-        "creditUrl": "https://wwd.com/menswear-news/mens-retail-business/sunspel-u-s-growth-raul-verdicchi-1239504834/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-29",
-      "id": "2026-12-29-fw7",
-      "type": "fashion",
-      "category": "culture",
-      "source": "Vogue India",
-      "emoji": "🎨",
-      "color": "#454331",
-      "headline": "Kalamkari takes new forms in Indian wardrobes",
-      "caption": "An older painted-textile tradition inspires contemporary outfits.",
-      "body": [
-        "Vogue India explores six looks featuring Kalamkari textiles.",
-        "The article describes a tradition with surviving examples from the fifteenth and sixteenth centuries.",
-        "Style lesson: Pair a printed statement piece with neutral fabric so the artwork stands out."
-      ],
-      "url": "https://www.vogue.in/content/how-to-style-kalamkari-according-to-isha-ambani-aditi-rao-hydari-and-more",
-      "linkLabel": "Vogue India",
-      "published": "2026-12-21",
-      "image": {
-        "url": "https://assets.vogue.in/photos/6b29219b1cc95b6411d37261/16:9/w_1280,c_limit/SnapInsta.to_843103543_18449385493124513_7075629672252708383_n.jpg",
-        "credit": "Vogue India",
-        "creditUrl": "https://www.vogue.in/content/how-to-style-kalamkari-according-to-isha-ambani-aditi-rao-hydari-and-more",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw1",
-      "type": "fashion",
-      "category": "celebrity",
       "source": "GQ",
-      "emoji": "✨",
-      "color": "#264857",
-      "headline": "Elordi and Jenner coordinate Aspen outerwear",
-      "caption": "Matching technical jackets create a low-key winter look.",
+      "emoji": "👟",
+      "color": "#573760",
+      "headline": "Shai Gilgeous-Alexander debuts a Nike sneaker",
+      "caption": "Shai Gilgeous-Alexander debuts a Nike sneaker",
       "body": [
-        "GQ looks at Jacob Elordi and Kendall Jenner's Arc’teryx outfits in Aspen.",
-        "Both wore practical technical gear on their ski getaway.",
-        "Style lesson: Coordinate outerwear by colour palette rather than buying identical outfits."
+        "The NBA player’s first Nike signature shoe follows his move from Converse.",
+        "Its shape draws on work boots and football cleats.",
+        "Style lesson: Balance a chunky sneaker with straight jeans."
       ],
-      "url": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+      "url": "https://www.gq.com/story/nike-shai-002-debut-12-25-2026",
       "linkLabel": "GQ",
-      "published": "2026-12-18",
+      "published": "2026-12-26",
       "image": {
-        "url": "https://media.gq.com/photos/6b256ad7ae2dd236ec247bf1/16:9/w_1280,c_limit/BGUS_3762511_001.jpg",
+        "url": "https://media.gq.com/photos/6b2ef2974114c032661fcdc8/16:9/w_1280,c_limit/nike-shai-002-4.jpg",
         "credit": "GQ",
-        "creditUrl": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
+        "creditUrl": "https://www.gq.com/story/nike-shai-002-debut-12-25-2026",
         "preview": true
       }
     },
     {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw2",
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw6",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Harper’s Bazaar",
+      "emoji": "🧥",
+      "color": "#355a48",
+      "headline": "A puffer can look polished in winter",
+      "caption": "A puffer can look polished in winter",
+      "body": [
+        "Harper’s Bazaar offers styling ideas for insulated coats.",
+        "The article treats warmth and shape as compatible priorities.",
+        "Style lesson: Match a bulky puffer with clean, slim or straight trousers."
+      ],
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74633287/how-to-style-puffer-jackets/",
+      "linkLabel": "Harper’s Bazaar",
+      "published": "2026-12-24",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/hbz-puffer-styling-lead-6920c52140f73.png?crop=1xw:0.8888888888888888xh;center,top&resize=1200:*",
+        "credit": "Harper’s Bazaar",
+        "creditUrl": "https://www.harpersbazaar.com/fashion/trends/a74633287/how-to-style-puffer-jackets/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "id": "2027-01-06-fw7",
+      "type": "fashion",
+      "category": "celebrity",
+      "source": "Vogue",
+      "emoji": "✨",
+      "color": "#75413b",
+      "headline": "Red carpet style finds room for smart casual",
+      "caption": "Red carpet style finds room for smart casual",
+      "body": [
+        "Vogue reviews five red carpet directions from 2026.",
+        "Its report includes minimalist references and relaxed formal dressing.",
+        "Style lesson: Wear a soft-shouldered blazer with a fine-gauge knit."
+      ],
+      "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026",
+      "linkLabel": "Vogue",
+      "published": "2026-12-24",
+      "image": {
+        "url": "https://assets.vogue.com/photos/6b119e06f9979db0517cdccb/16:9/w_1280,c_limit/AN-vogue-171126.gif",
+        "credit": "Vogue",
+        "creditUrl": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw1",
       "type": "fashion",
       "category": "watch",
       "source": "GQ UK",
       "emoji": "⌚",
-      "color": "#42394e",
-      "headline": "Dwayne Johnson wears German watchmaking",
-      "caption": "A less obvious luxury watch brand gets celebrity attention.",
+      "color": "#244358",
+      "headline": "Brad Pitt brings watch enthusiasm to film",
+      "caption": "Brad Pitt brings watch enthusiasm to film",
       "body": [
-        "British GQ discusses Dwayne Johnson's choice of a Glashütte Original watch.",
-        "The story highlights a German alternative to familiar Swiss names.",
-        "Style lesson: Try a watch from a less familiar maker if its design genuinely suits your wrist."
+        "GQ UK discusses the actor’s watch choices in The Further Mis-Adventures of Cliff Booth.",
+        "The feature highlights his interest in rare timepieces.",
+        "Style lesson: Try a small classic watch with period-inspired casualwear."
       ],
-      "url": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
+      "url": "https://www.gq-magazine.co.uk/article/cliff-booth-brad-pitt-watches-27-12-26",
       "linkLabel": "GQ UK",
-      "published": "2026-12-19",
+      "published": "2026-12-27",
       "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b255c43215a7af9a9316d6e/16:9/w_1280,c_limit/062-The-Rock-Watches.jpg",
+        "url": "https://media.gq-magazine.co.uk/photos/6b2a99fe7e178a43c35135ee/16:9/w_1280,c_limit/071-Cliff-Booth-WatchesHP.jpg",
         "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/dwayne-johnson-glashutte-original-19-12-2026",
+        "creditUrl": "https://www.gq-magazine.co.uk/article/cliff-booth-brad-pitt-watches-27-12-26",
         "preview": true
       }
     },
     {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw3",
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw2",
       "type": "fashion",
-      "category": "grooming",
-      "source": "Esquire",
-      "emoji": "🌲",
-      "color": "#51422f",
-      "headline": "Chestnut scents bring warmth to winter",
-      "caption": "Nutty fragrance notes offer another seasonal option.",
+      "category": "clothing",
+      "source": "Vogue India",
+      "emoji": "🧥",
+      "color": "#5d3547",
+      "headline": "Layer knitwear for a fresh silhouette",
+      "caption": "Layer knitwear for a fresh silhouette",
       "body": [
-        "Esquire considers six men's fragrances with chestnut notes.",
-        "The article uses the warmth of roasted chestnuts as inspiration for cold-weather scent.",
-        "Style lesson: Keep fragrance subtle when wearing heavier winter layers."
+        "Vogue India explores five styling ideas for knitwear.",
+        "The article plays with layers and proportions.",
+        "Style lesson: Layer a sweater over a contrasting button-down shirt."
       ],
-      "url": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-18",
+      "url": "https://www.vogue.in/content/5-knitwear-styling-ideas-to-give-your-wardrobe-a-fresh-perspective-in-2027",
+      "linkLabel": "Vogue India",
+      "published": "2026-12-25",
       "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/fdecb925-e8f8-4f23-a45f-7289083d866b.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/grooming/a74735424/best-chestnut-colognes/",
+        "url": "https://assets.vogue.in/photos/6b2281d45319427bf359ed5c/16:9/w_1280,c_limit/No%20heart%20of%20stone%20here%E2%80%A6%20just%20one%20filled%20with%20love%E2%80%A6%20enroute%20#Tudum%20#Sa%CC%83oPaulo%20%E2%99%A5%EF%B8%8F%E2%99%A5%EF%B8%8F%E2%99%A5%EF%B8%8F.jpg",
+        "credit": "Vogue India",
+        "creditUrl": "https://www.vogue.in/content/5-knitwear-styling-ideas-to-give-your-wardrobe-a-fresh-perspective-in-2027",
         "preview": true
       }
     },
     {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw4",
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw3",
+      "type": "fashion",
+      "category": "watch",
+      "source": "FashionBeans",
+      "emoji": "⌚",
+      "color": "#79522d",
+      "headline": "A first watch need not be complicated",
+      "caption": "A first watch need not be complicated",
+      "body": [
+        "FashionBeans compares entry-level watches across styles.",
+        "Its picks consider quartz, digital and mechanical options.",
+        "Style lesson: Start with a reliable watch that fits your wrist."
+      ],
+      "url": "https://www.fashionbeans.com/article/best-starter-watches/",
+      "linkLabel": "FashionBeans",
+      "published": "2026-12-25",
+      "image": {
+        "url": "https://www.fashionbeans.com/wp-content/uploads/2023/10/voidwatches_manholdingawaterwithorangeslice.jpg",
+        "credit": "FashionBeans",
+        "creditUrl": "https://www.fashionbeans.com/article/best-starter-watches/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw4",
+      "type": "fashion",
+      "category": "clothing",
+      "source": "Esquire",
+      "emoji": "🧥",
+      "color": "#3e5361",
+      "headline": "Jackets stood out in Esquire reader favourites",
+      "caption": "Jackets stood out in Esquire reader favourites",
+      "body": [
+        "Esquire reviews twenty fashion staples readers bought during 2026.",
+        "Outerwear featured prominently in the annual selection.",
+        "Style lesson: Prioritise a versatile jacket that works across several outfits."
+      ],
+      "url": "https://www.esquire.com/style/mens-fashion/a74696792/most-popular-fashion-buys-2026/",
+      "linkLabel": "Esquire",
+      "published": "2026-12-23",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/fc5af05c-b109-4e18-89b4-88f77f94aee7.png?crop=1xw:1.0xh;center,top&resize=1200:*",
+        "credit": "Esquire",
+        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74696792/most-popular-fashion-buys-2026/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw5",
+      "type": "fashion",
+      "category": "celebrity",
+      "source": "Harper’s Bazaar",
+      "emoji": "✨",
+      "color": "#573760",
+      "headline": "Louisa Jacobson discusses her fashion identity",
+      "caption": "Louisa Jacobson discusses her fashion identity",
+      "body": [
+        "Harper’s Bazaar interviews the actor about her personal wardrobe.",
+        "She discusses an affinity for leather and the relationship between style and identity.",
+        "Style lesson: Choose leather pieces that feel authentic to your own style."
+      ],
+      "url": "https://www.harpersbazaar.com/fashion/designers/a74762841/louisa-jacobson-the-good-buy/",
+      "linkLabel": "Harper’s Bazaar",
+      "published": "2026-12-23",
+      "image": {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/799989d6-19cd-4f87-9490-521870ec6349.jpg?crop=1xw:0.889xh;0xw,0.023xh&resize=1200:*",
+        "credit": "Harper’s Bazaar",
+        "creditUrl": "https://www.harpersbazaar.com/fashion/designers/a74762841/louisa-jacobson-the-good-buy/",
+        "preview": true
+      }
+    },
+    {
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw6",
       "type": "fashion",
       "category": "brand",
-      "source": "WWD",
-      "emoji": "🧵",
-      "color": "#30534b",
-      "headline": "Robert Barakett expands beyond familiar basics",
-      "caption": "A longtime menswear designer plans new product categories.",
+      "source": "Dazed",
+      "emoji": "🏷️",
+      "color": "#355a48",
+      "headline": "Matières Fécales stages an unusual holiday campaign",
+      "caption": "Matières Fécales stages an unusual holiday campaign",
       "body": [
-        "WWD profiles Montreal-based designer Robert Barakett and his plans for 2027.",
-        "The brand is expanding into sleepwear, tailored clothing and womenswear.",
-        "Style lesson: Let the fabric and cut of a simple garment supply the detail."
+        "Dazed examines the Parisian label’s unconventional seasonal imagery.",
+        "The piece discusses the brand’s emergence on the red carpet in 2026.",
+        "Style lesson: Use an unexpected detail to personalise a simple outfit."
       ],
-      "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
-      "linkLabel": "WWD",
-      "published": "2026-12-21",
+      "url": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent",
+      "linkLabel": "Dazed",
+      "published": "2026-12-23",
       "image": {
-        "url": "https://wwd.com/wp-content/uploads/2026/12/Robert-Barakett-sweater.jpg?w=1000&h=563&crop=1",
-        "credit": "WWD",
-        "creditUrl": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
+        "url": "https://images-prod.dazeddigital.com/1200/0-43-2999-1999/azure/dazed-prod/1460/2/1462030.jpg",
+        "credit": "Dazed",
+        "creditUrl": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent",
         "preview": true
       }
     },
     {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw5",
-      "type": "fashion",
-      "category": "celebrity",
-      "source": "Vogue India",
-      "emoji": "✨",
-      "color": "#553a44",
-      "headline": "Aditi Rao Hydari combines silk and tailoring",
-      "caption": "A sharp blazer gives traditional occasion wear new structure.",
-      "body": [
-        "Vogue India highlights Aditi Rao Hydari's lime-green ensemble by RajiRamniq.",
-        "She paired a tissue silk sharara with a structured blazer.",
-        "Style lesson: Use a tailored jacket to balance flowing traditional fabrics."
-      ],
-      "url": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
-      "linkLabel": "Vogue India",
-      "published": "2026-12-20",
-      "image": {
-        "url": "https://assets.vogue.in/photos/6b280639bc27a931afa59b2c/16:9/w_1280,c_limit/955725338_1210793931337678_1631679921648438848_n.png",
-        "credit": "Vogue India",
-        "creditUrl": "https://www.vogue.in/content/aditi-rao-hydari-elevated-her-lime-green-tissue-silk-sharara-with-a-sharp-blazer",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw6",
+      "day": "2027-01-07",
+      "id": "2027-01-07-fw7",
       "type": "fashion",
       "category": "culture",
-      "source": "Harper’s BAZAAR",
-      "emoji": "🎨",
-      "color": "#394c60",
-      "headline": "Minimalism and maximalism coexist in fashion",
-      "caption": "Different tastes shaped the year's most visible clothing.",
+      "source": "Vogue",
+      "emoji": "🧵",
+      "color": "#75413b",
+      "headline": "Street style captures more than runway trends",
+      "caption": "Street style captures more than runway trends",
       "body": [
-        "Harper’s BAZAAR examines the contrast between quiet luxury and more expressive fashion.",
-        "Its article describes Chanel's layered prints as one example of renewed maximalism.",
-        "Style lesson: Try a plain foundation with a single expressive garment or accessory."
+        "Vogue editors selected their favourite street style photographs.",
+        "The picks include Emma Corrin and Alessandro Michele.",
+        "Style lesson: Experiment with an unconventional colour pairing."
       ],
-      "url": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
-      "linkLabel": "Harper’s BAZAAR",
-      "published": "2026-12-18",
+      "url": "https://www.vogue.com/article/vogue-editors-pick-their-favorite-street-style-photo-of-2026",
+      "linkLabel": "Vogue",
+      "published": "2026-12-23",
       "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/cbd1abc5-8ff2-4d53-b7b1-a098ba1f840e.jpg?crop=1xw:0.889046941679xh;center,top&resize=1200:*",
-        "credit": "Harper’s BAZAAR",
-        "creditUrl": "https://www.harpersbazaar.com/fashion/a74723654/2026-minimalism-maximalism-debate-personal-style/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-30",
-      "id": "2026-12-30-fw7",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "Robb Report",
-      "emoji": "👔",
-      "color": "#454331",
-      "headline": "Reversible coats make outerwear more versatile",
-      "caption": "Two looks from one garment can streamline a wardrobe.",
-      "body": [
-        "Robb Report explores reversible men's coats and jackets for the cooler months.",
-        "Its editorial shows how luxury outerwear can offer more than one visual treatment.",
-        "Style lesson: Choose reversible layers in colours that match the clothes you already own."
-      ],
-      "url": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
-      "linkLabel": "Robb Report",
-      "published": "2026-12-19",
-      "image": {
-        "url": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_Fashion_5.jpg?w=681&h=383&crop=1",
-        "credit": "Robb Report",
-        "creditUrl": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw1",
-      "type": "fashion",
-      "category": "footwear",
-      "source": "GQ UK",
-      "emoji": "👟",
-      "color": "#264857",
-      "headline": "Liverpool FC gets a distinctive Samba",
-      "caption": "A slim football-inspired trainer gains club-themed details.",
-      "body": [
-        "British GQ reports on the Adidas Samba LT Golden Leaf design linked to Liverpool FC.",
-        "The version combines the shoe's familiar low profile with new detailing.",
-        "Style lesson: Wear slim trainers with relaxed trousers that break cleanly at the ankle."
-      ],
-      "url": "https://www.gq-magazine.co.uk/article/adidas-samba-liverpool-fc-18-12-26",
-      "linkLabel": "GQ UK",
-      "published": "2026-12-18",
-      "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b254c99ab00d8a71bc8b759/16:9/w_1280,c_limit/060-Liverpool-Samba.jpg",
-        "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/adidas-samba-liverpool-fc-18-12-26",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw2",
-      "type": "fashion",
-      "category": "watch",
-      "source": "GQ UK",
-      "emoji": "⌚",
-      "color": "#42394e",
-      "headline": "Erling Haaland’s interest in intricate watches",
-      "caption": "A football star's off-pitch style includes serious horology.",
-      "body": [
-        "British GQ highlights Erling Haaland's Breitling tourbillon watch.",
-        "The feature describes how his interest in watches is evident in his off-pitch clothing.",
-        "Style lesson: Let an intricate watch stand out against a simple sleeve."
-      ],
-      "url": "https://www.gq-magazine.co.uk/article/erling-haaland-breitling-tourbillon-16-12-2026",
-      "linkLabel": "GQ UK",
-      "published": "2026-12-16",
-      "image": {
-        "url": "https://media.gq-magazine.co.uk/photos/6b227c1898486ff3e7667c99/16:9/w_1280,c_limit/053-Haaland-watch.jpg",
-        "credit": "GQ UK",
-        "creditUrl": "https://www.gq-magazine.co.uk/article/erling-haaland-breitling-tourbillon-16-12-2026",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw3",
-      "type": "fashion",
-      "category": "accessory",
-      "source": "Esquire",
-      "emoji": "🧣",
-      "color": "#51422f",
-      "headline": "Touch-screen gloves balance warmth and convenience",
-      "caption": "A practical accessory for winter commutes.",
-      "body": [
-        "Esquire tests gloves intended to work with touch screens.",
-        "The feature considers functionality together with appearance during cold weather.",
-        "Style lesson: Pick gloves in the same colour family as your coat and scarf."
-      ],
-      "url": "https://www.esquire.com/style/mens-fashion/a74415956/best-touchscreen-gloves/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-17",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/5dc33d95-a10e-4202-9d46-24eb69a849da.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/mens-fashion/a74415956/best-touchscreen-gloves/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw4",
-      "type": "fashion",
-      "category": "watch",
-      "source": "Esquire",
-      "emoji": "⌚",
-      "color": "#30534b",
-      "headline": "Gallet collaborates on a Ford Bronco watch",
-      "caption": "A revived Swiss watchmaker takes automotive inspiration.",
-      "body": [
-        "Esquire reports that Gallet has partnered with Ford on a Bronco-themed watch.",
-        "The watchmaker, known for chronographs, was relaunched earlier in 2026.",
-        "Style lesson: Choose an automotive-inspired watch for its design rather than a logo alone."
-      ],
-      "url": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
-      "linkLabel": "Esquire",
-      "published": "2026-12-15",
-      "image": {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/ad3b86f1-6b86-4fe3-a6c5-dacc502544fb.jpeg?crop=0.389xw:0.258xh;0.316xw,0.380xh&resize=1200:*",
-        "credit": "Esquire",
-        "creditUrl": "https://www.esquire.com/style/mens-accessories/a74709358/gallet-multichron-pilot-ford-bronco-watch/",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw5",
-      "type": "fashion",
-      "category": "accessory",
-      "source": "Dazed",
-      "emoji": "🧣",
-      "color": "#553a44",
-      "headline": "Yaku Stapleton stages a festive pop-up",
-      "caption": "An independent London designer offers imaginative party headwear.",
-      "body": [
-        "Dazed reports that Yaku Stapleton planned a festive pop-up in London.",
-        "The story places his party hats alongside the week's wider fashion news.",
-        "Style lesson: An unusual hat works best with a quiet single-colour outfit."
-      ],
-      "url": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
-      "linkLabel": "Dazed",
-      "published": "2026-12-18",
-      "image": {
-        "url": "https://images-prod.dazeddigital.com/1200/0-285-2398-1598/azure/dazed-prod/1460/1/1461887.jpg",
-        "credit": "Dazed",
-        "creditUrl": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw6",
-      "type": "fashion",
-      "category": "clothing",
-      "source": "The Rake",
-      "emoji": "👔",
-      "color": "#394c60",
-      "headline": "The Rake presents festive menswear inspiration",
-      "caption": "Celebratory dressing can remain polished without feeling stiff.",
-      "body": [
-        "The Rake's Issue 109 feature explores how to dress for holiday festivities.",
-        "It encourages maintaining a considered appearance during the season's indulgences.",
-        "Style lesson: Try comfortable tailoring and a textured knit instead of a restrictive party uniform."
-      ],
-      "url": "https://therake.com/default/stories/god-dress-ye-merry-gentlemen-issue-109-s-fashion-feature",
-      "linkLabel": "The Rake",
-      "published": "2026-12-18",
-      "image": {
-        "url": "https://therake.com/media/blog/2026_11_18_TheRake_MainFashion_Coya32401_S_1.jpg",
-        "credit": "The Rake",
-        "creditUrl": "https://therake.com/default/stories/god-dress-ye-merry-gentlemen-issue-109-s-fashion-feature",
-        "preview": true
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "id": "2026-12-31-fw7",
-      "type": "fashion",
-      "category": "celebrity",
-      "source": "Vogue India",
-      "emoji": "✨",
-      "color": "#454331",
-      "headline": "Radhika Ambani revisits her standout outfits",
-      "caption": "Indian craft meets contemporary occasion wear.",
-      "body": [
-        "Vogue India reviews Radhika Ambani's notable looks from 2026.",
-        "They include a Kanchipuram lehenga and custom designer ensembles grounded in Indian aesthetics.",
-        "Style lesson: Mix traditional textiles with modern proportions for an individual occasion look."
-      ],
-      "url": "https://www.vogue.in/content/radhika-ambanis-best-looks-of-2026-from-a-manish-malhotra-lehenga-to-a-custom-givenchy-sari-gown",
-      "linkLabel": "Vogue India",
-      "published": "2026-12-18",
-      "image": {
-        "url": "https://assets.vogue.in/photos/6b250373507c6e66b9525967/16:9/w_1280,c_limit/955007249_1958954955261945_6737782412131028675_n.png",
-        "credit": "Vogue India",
-        "creditUrl": "https://www.vogue.in/content/radhika-ambanis-best-looks-of-2026-from-a-manish-malhotra-lehenga-to-a-custom-givenchy-sari-gown",
+        "url": "https://assets.vogue.com/photos/6ac68f04d86b448a55e58b5b/16:9/w_1280,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_11.jpg",
+        "credit": "Vogue",
+        "creditUrl": "https://www.vogue.com/article/vogue-editors-pick-their-favorite-street-style-photo-of-2026",
         "preview": true
       }
     }

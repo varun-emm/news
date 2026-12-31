@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T03:49:45+05:30",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:44:53+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,69 +12,69 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "GEE",
-          "title": "GEE promoter gifts a stake to her brother",
+          "label": "Hermès",
+          "title": "Hermès heir settles dispute with LVMH",
           "body": [
-            "Payal Agarwal transferred 5,197,693 GEE shares to her brother Navinn Seksaria without payment.",
-            "The transfer represents 10% of the company’s capital.",
-            "Seksaria was added to the promoter group, according to the December 30 disclosure."
+            "Nicolas Puech, a fifth-generation Hermès heir, reached a mediated agreement with LVMH.",
+            "He had alleged his wealth manager disposed of shares without permission.",
+            "The terms are undisclosed and a separate criminal investigation continues."
           ],
-          "source": "Screener · 30 Dec",
-          "url": "https://www.screener.in/company/504028/"
+          "source": "Hypebeast · 31 Dec",
+          "url": "https://hypebeast.com/2026/12/lvmh-hermes-heir-nicolas-puech-missing-shares-settlement"
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Amanta",
-          "title": "Amanta Healthcare discloses intra-promoter share gift",
+          "label": "Suryalakshmi",
+          "title": "Agarwal family trust receives a larger stake",
           "body": [
-            "Vishal Ashokkumar Patel transferred 538,400 shares to Jayshreeben Rohitkumar Patel on December 28.",
-            "The transfer was an off-market gift.",
-            "Her stake increased from approximately 2.57% to 3.96%."
+            "L.N. Agarwal gifted 1,133,794 Suryalakshmi Cotton Mills shares to a family trust.",
+            "The transfer took place on December 30 and represented 6.03% of equity.",
+            "Combined promoter-group ownership remained 60.93%."
           ],
-          "source": "StockSigma · 30 Dec",
-          "url": "https://stocksigma.ai/company/AMANTA/announcements/amanta-healthcare-discloses-promoter-inter-se-equity-transfer-by-gift-9047c020-e8cf-494f-a31f-3fe7792b77d0"
+          "source": "StockSigma · 31 Dec",
+          "url": "https://stocksigma.ai/company/SURYALAXMI/announcements/suryalakshmi-cotton-mills-discloses-promoter-inter-se-share-transfer-2941dff4-1afd-4417-a18d-429870b10312"
         },
         {
           "id": "d3",
           "kind": "latest",
-          "label": "Oberoi",
-          "title": "Oberoi succession dispute highlights competing wills",
+          "label": "Hendy",
+          "title": "Hendy Group returns to full family ownership",
           "body": [
-            "Hotelier PRS Oberoi died in 2023 leaving competing claims concerning his holdings.",
-            "His daughter Anastasia relies on a 2021 will, while other family members rely on a 1992 will.",
-            "A separate arbitration petition is listed before the Supreme Court in January 2027."
+            "Chief executive Paul Hendy completed a buyout of the remaining shares on December 30.",
+            "He became sole owner of the UK automotive retailer after a transaction backed by funding partners.",
+            "The financial terms were not disclosed, and the funding partners will not have board seats."
           ],
-          "source": "Bar & Bench · 30 Dec",
-          "url": "https://www.barandbench.com/news/from-tvs-to-kalyani-the-women-at-the-centre-of-indias-biggest-family-business-disputes-in-2026"
+          "source": "Dealroom · 30 Dec",
+          "url": "https://dealroom.co/news/185832-hendy-chief-buys-out-1b-dealer-group-returning-it-to-family-hands/"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Ford",
-          "title": "Ford family retains voting influence through share classes",
+          "label": "Zegna",
+          "title": "Zegna builds a family enterprise around Italian textiles",
           "body": [
-            "Ford became publicly traded in 1956 with two classes of voting shares.",
-            "Common stock represents 60% of voting power and Class B stock represents 40%.",
-            "The family’s Class B holdings preserve significant influence on shareholder decisions."
+            "Ermenegildo Zegna established his mill in Trivero.",
+            "The company built its business around fine natural fibres and Italian weaving.",
+            "Its third generation established Oasi Zegna in 1993 to conserve the local environment."
           ],
-          "source": "Ford 2026 proxy statement",
-          "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
-          "era": "1956–2026"
+          "source": "Zegna Group",
+          "url": "https://www.zegnagroup.com/en/overview/history/",
+          "era": "20th c."
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Bacardi",
-          "title": "Bacardi sustains family ownership across seven generations",
+          "label": "Smucker",
+          "title": "Smucker family leadership spans more than a century",
           "body": [
-            "Bacardi describes itself as a seventh-generation family-owned company.",
-            "The privately held international spirits group has its global headquarters in Bermuda.",
-            "Its portfolio has expanded to more than 200 brands and labels."
+            "The J.M. Smucker Company traces its development to the Smucker family.",
+            "The company reports more than 129 years of family leadership.",
+            "It has expanded into packaged food and pet products across North America."
           ],
-          "source": "Bacardi Limited",
-          "url": "https://www.bacardilimited.com/our-company/about-us/",
-          "era": "1862–2026"
+          "source": "J.M. Smucker Co.",
+          "url": "https://www.jmsmucker.com/about",
+          "era": "1897–present"
         }
       ]
     },
@@ -88,69 +88,81 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Korean art",
-          "title": "Recovered Korean Buddhist painting proposed for treasure designation",
+          "label": "Syria mosaic",
+          "title": "Byzantine mosaic emerges amid clearing in Syria",
           "body": [
-            "South Korea’s Heritage Administration announced plans to designate eight cultural items as treasures.",
-            "Among them are Buddhist works from Bogyeongsa Temple in Pohang.",
-            "The paintings were recovered more than 20 years after being stolen."
+            "A floor with elaborate geometric patterns was found in Al-Ghassaniyah.",
+            "The mosaic emerged while debris was being removed from a collapsed structure.",
+            "It may have formed part of a Byzantine church."
           ],
-          "source": "SBS · 30 Dec",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916190"
+          "source": "The History Blog · 31 Dec",
+          "url": "https://www.thehistoryblog.com/archives/77696"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Roman coins",
-          "title": "Two ancient coin hoards found in Romania",
+          "label": "Stone tools",
+          "title": "Beaver teeth may have decorated prehistoric jewellery",
           "body": [
-            "A metal detectorist in Alba County found two silver hoards close to one another.",
-            "They contain more than 260 Roman coins as well as earlier coin types and silver ornaments.",
-            "The deposits appear to have been buried centuries apart."
+            "Researchers examined decorated bone and antler objects from Zamostye 2 in Russia.",
+            "Experimental carving and microscopic study suggest beaver teeth could reproduce the marks.",
+            "The evidence sheds light on Stone Age craft techniques."
           ],
-          "source": "Arkeonews · 30 Dec",
-          "url": "https://arkeonews.net/metal-detectorist-hits-the-jackpot-twice-finding-two-hoards-with-over-260-roman-coins/"
+          "source": "HeritageDaily · 30 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/stone-age-craftspeople-used-beaver-teeth-to-decorate-jewellery-8000-years-ago/160538"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Alexandria",
-          "title": "Alexandria excavation reveals ancient tombs and funerary art",
+          "label": "Roman pots",
+          "title": "Yorkshire excavation to examine Roman pottery production",
           "body": [
-            "An Egyptian archaeological team uncovered Ptolemaic and Roman tombs in Alexandria’s western necropolis.",
-            "The finds include carved stone coffins, burial chambers and vessels.",
-            "The objects illustrate a mix of Egyptian and Greek traditions."
+            "An international team plans to excavate near Welburn, North Yorkshire.",
+            "The site is linked to the Crambeck pottery industry of Roman Britain.",
+            "The excavation is scheduled for March and April 2027."
           ],
-          "source": "HeritageDaily · 29 Dec",
-          "url": "https://www.heritagedaily.com/2026/12/ptolemaic-and-roman-tombs-containing-rare-funerary-artefacts-unearthed-in-alexandria/160527"
+          "source": "HeritageDaily · 30 Dec",
+          "url": "https://www.heritagedaily.com/2026/12/archaeologists-to-investigate-newly-identified-roman-pottery-production-site-in-north-yorkshire/160532"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "Victoria",
-          "title": "Victoria Public Hall became a civic meeting place",
+          "label": "High Court",
+          "title": "The Indo-Saracenic Madras High Court building",
           "body": [
-            "Victoria Public Hall in Madras was completed in 1887 for Queen Victoria’s jubilee.",
-            "The building was supported by the former Maharajah of Vizianagram.",
-            "A 1939 city history describes its use for lectures, public meetings and theatrical performances."
+            "The historic court building was completed in 1892.",
+            "Its design is an example of Indo-Saracenic architecture.",
+            "It houses judicial institutions in the historic commercial heart of Chennai."
           ],
-          "source": "History of the City of Madras (1939)",
-          "url": "https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0038362/TVA_BOK_0038362_History_of_City_Madras_1939.pdf#page=50",
-          "era": "1887"
+          "source": "Madras High Court annual report",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/07/annualreport2015-16.pdf#page=233",
+          "era": "1892",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chennai_High_Court.jpg/1280px-Chennai_High_Court.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Yoga Balaji / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_High_Court.jpg",
+            "license": "CC BY 3.0"
+          }
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Ravi Varma",
-          "title": "Raja Ravi Varma brings oil painting to Indian portraiture",
+          "label": "Deccan art",
+          "title": "Deccan courts bring artistic traditions together",
           "body": [
-            "Portrait of a Lady is an oil painting in the National Gallery of Modern Art’s collection.",
-            "Raja Ravi Varma combined Indian subjects with European academic naturalism.",
-            "The artist also established a printing press to distribute affordable reproductions."
+            "The Deccan sultanates supported painters and craftspeople in the sixteenth and seventeenth centuries.",
+            "Artists drew on Indian, Persian and other cultural influences.",
+            "Their legacy includes poetic painting, metalwork and fine textiles."
           ],
-          "source": "Museums of India / NGMA",
-          "url": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-01670-4134",
-          "era": "1848–1906"
+          "source": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans",
+          "era": "1500–1700",
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hunting_party_deccan.jpg/1280px-Hunting_party_deccan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "credit": "Unknown authorUnknown author / Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Hunting_party_deccan.jpg",
+            "license": "CC BY-SA 4.0"
+          }
         }
       ]
     }
