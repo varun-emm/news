@@ -1,259 +1,259 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T03:44:53+05:30",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T03:45:09+05:30",
  "items": [
   {
-   "id": "2027-01-01-fw1",
+   "id": "2027-01-02-fw1",
    "type": "fashion",
-   "source": "Esquire",
-   "emoji": "🧴",
+   "source": "GQ",
+   "emoji": "⌚",
    "color": "#244358",
-   "headline": "Eight December fragrances close the year",
-   "caption": "Eight December fragrances close the year",
+   "headline": "GQ names its watch collector of 2026",
+   "caption": "GQ names its watch collector of 2026",
    "body": [
-    "Esquire reviewed eight new colognes released in December.",
-    "The editors approached fragrance as a fresh start for the new year.",
-    "Style lesson: Sample on skin before buying a full bottle."
+    "A panel of 45 watch enthusiasts voted on collectors and timepieces.",
+    "The winner has backed independent makers and begun designing watches.",
+    "Style lesson: Explore independent watchmakers alongside familiar luxury names."
    ],
-   "url": "https://www.esquire.com/style/grooming/a74812357/new-fragrances-to-buy-december-2026/",
-   "linkLabel": "Esquire",
+   "url": "https://www.gq.com/story/gq-watch-collector-of-the-year-2026",
+   "linkLabel": "GQ",
    "image": {
-    "url": "https://hips.hearstapps.com/hmg-prod/images/7aaade29-7389-4639-bdf9-42f60eca7612.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-    "credit": "Esquire",
-    "creditUrl": "https://www.esquire.com/style/grooming/a74812357/new-fragrances-to-buy-december-2026/",
+    "url": "https://media.gq.com/photos/6b367824e9f9a57ce68ccd10/16:9/w_1280,c_limit/3A030DC0-3E04-410D-9B3F-6FB093BBD380.jpg",
+    "credit": "GQ",
+    "creditUrl": "https://www.gq.com/story/gq-watch-collector-of-the-year-2026",
     "preview": true,
-    "bg": "#462b24"
+    "bg": "#060705"
    },
    "embed": false
   },
   {
-   "id": "2027-01-01-fw2",
+   "id": "2027-01-02-fw2",
    "type": "fashion",
-   "source": "Hypebeast",
-   "emoji": "🧥",
+   "source": "Hodinkee",
+   "emoji": "⌚",
    "color": "#5d3547",
-   "headline": "Human Made celebrates the Year of the Sheep",
-   "caption": "Human Made celebrates the Year of the Sheep",
+   "headline": "Collectors share their most-worn watches",
+   "caption": "Collectors share their most-worn watches",
    "body": [
-    "Human Made plans a six-piece collection for January 2.",
-    "A wool stadium jacket and handmade figurine feature sheep motifs.",
-    "Style lesson: Pair a graphic varsity jacket with plain denim."
+    "Hodinkee returns to its annual watch-wearing tradition.",
+    "Contributors around the world discuss the pieces they wore most.",
+    "Style lesson: Pick watches for everyday comfort rather than display alone."
    ],
-   "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
-   "linkLabel": "Hypebeast",
+   "url": "https://www.hodinkee.com/articles/the-watch-i-wore-most-in-2026-by-members-of-the-hodinkee-family",
+   "linkLabel": "Hodinkee",
    "image": {
-    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-    "credit": "Hypebeast",
-    "creditUrl": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+    "url": "https://hodinkee.imgix.net/uploads/articles/fb3e65ef-92f1-49e5-87b9-91449c6dc33d/Watch-I-Wore-Most-2026-Thumbnail_16x9-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "credit": "Hodinkee",
+    "creditUrl": "https://www.hodinkee.com/articles/the-watch-i-wore-most-in-2026-by-members-of-the-hodinkee-family",
     "preview": true,
-    "bg": "#c8d2d4"
+    "bg": "#060507"
    },
    "embed": false
   },
   {
-   "id": "2027-01-01-fw3",
-   "type": "fashion",
-   "source": "Vogue",
-   "emoji": "🧵",
-   "color": "#79522d",
-   "headline": "Getting dressed up can be a ritual",
-   "caption": "Getting dressed up can be a ritual",
-   "body": [
-    "Vogue makes the case for dressing formally even without a party.",
-    "The writer treats New Year dressing as a personal ceremony.",
-    "Style lesson: Wear a crisp shirt and polished shoes for a small celebration."
-   ],
-   "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
-   "linkLabel": "Vogue",
-   "image": {
-    "url": "https://assets.vogue.com/photos/6b27feb2a9f3411ee932e6f3/16:9/w_1280,c_limit/DR-171226-100_677_F4_EXT_cmyk-production_digital.jpg",
-    "credit": "Vogue",
-    "creditUrl": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
-    "preview": true,
-    "bg": "#27392a"
-   },
-   "embed": false
-  },
-  {
-   "id": "2027-01-01-fw4",
+   "id": "2027-01-02-fw3",
    "type": "fashion",
    "source": "Vogue India",
    "emoji": "✨",
-   "color": "#3e5361",
-   "headline": "Indian stars redefined the red carpet",
-   "caption": "Indian stars redefined the red carpet",
+   "color": "#79522d",
+   "headline": "Madhuri Dixit experiments with monochrome saris",
+   "caption": "Madhuri Dixit experiments with monochrome saris",
    "body": [
-    "Vogue India looks back at 24 celebrity outfits.",
-    "The selection features Isha Ambani and Priyanka Chopra in distinctive designer creations.",
-    "Style lesson: Let a strong silhouette be the centre of your formal look."
+    "Vogue India highlights the actor’s sequin and threadwork sari.",
+    "Her 2026 wardrobe explored denim, Benarasi and bandhani variations.",
+    "Style lesson: For ethnic menswear, try tonal embroidery on a plain fabric."
    ],
-   "url": "https://www.vogue.in/content/from-isha-ambani-in-matieres-fecales-to-priyanka-chopra-in-amit-aggarwal-24-looks-by-indian-celebrities-that-owned-the-red-carpet-in-2026",
+   "url": "https://www.vogue.in/content/madhuri-dixit-nenes-monochromatic-saree-look-is-all-about-intricate-thread-and-sequin-work",
    "linkLabel": "Vogue India",
    "image": {
-    "url": "https://assets.vogue.in/photos/6b1f8e93df28aa87cb902770/16:9/w_1280,c_limit/954687144_18662396359018748_3252373001451008524_n.jpg",
+    "url": "https://assets.vogue.in/photos/6b3540f896b93fe300bfeb71/16:9/w_1280,c_limit/Madhuri%20Dixit%20Nene%20in%20MM.png",
     "credit": "Vogue India",
-    "creditUrl": "https://www.vogue.in/content/from-isha-ambani-in-matieres-fecales-to-priyanka-chopra-in-amit-aggarwal-24-looks-by-indian-celebrities-that-owned-the-red-carpet-in-2026",
+    "creditUrl": "https://www.vogue.in/content/madhuri-dixit-nenes-monochromatic-saree-look-is-all-about-intricate-thread-and-sequin-work",
     "preview": true,
-    "bg": "#c8c7c7"
+    "bg": "#f8e9f5"
    },
    "embed": false
   },
   {
-   "id": "2027-01-01-fw5",
+   "id": "2027-01-02-fw4",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🧥",
+   "color": "#3e5361",
+   "headline": "Rain jackets can be both practical and polished",
+   "caption": "Rain jackets can be both practical and polished",
+   "body": [
+    "Esquire examines eight rain jackets for wet weather.",
+    "The guide treats functionality as part of good styling.",
+    "Style lesson: Choose a shell roomy enough to layer over knitwear."
+   ],
+   "url": "https://www.esquire.com/style/mens-fashion/a74811339/best-raincoats-men/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/6cad2485-1b92-4dbe-bda9-523144fb5dad.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/mens-fashion/a74811339/best-raincoats-men/",
+    "preview": true,
+    "bg": "#f2f2f2"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-02-fw5",
    "type": "fashion",
    "source": "Dazed",
    "emoji": "🧵",
    "color": "#573760",
-   "headline": "Nightlife fashion embraces individuality",
-   "caption": "Nightlife fashion embraces individuality",
+   "headline": "Dazed celebrates a year of fashion editorials",
+   "caption": "Dazed celebrates a year of fashion editorials",
    "body": [
-    "Dazed revisits club style around the world in 2026.",
-    "Its photography covers looks from Shanghai to New York.",
-    "Style lesson: Use one bold texture or colour when dressing for a night out."
+    "The magazine looks back at four issues and 27 covers.",
+    "Its shoots feature musicians, actors, models and athletes.",
+    "Style lesson: Borrow one styling idea rather than copying an entire editorial outfit."
    ],
-   "url": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026",
+   "url": "https://www.dazeddigital.com/fashion/article/71575/1/a-look-back-on-2026-in-dazed-fashion-editorials-olivia-rodrigo-fakemink",
    "linkLabel": "Dazed",
    "image": {
-    "url": "https://images-prod.dazeddigital.com/1200/135-0-1620-1080/azure/dazed-prod/1460/1/1461992.jpg",
+    "url": "https://images-prod.dazeddigital.com/1035/0-71-1035-690/azure/dazed-prod/1440/5/1445959.jpg",
     "credit": "Dazed",
-    "creditUrl": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71575/1/a-look-back-on-2026-in-dazed-fashion-editorials-olivia-rodrigo-fakemink",
     "preview": true,
-    "bg": "#040402"
+    "bg": "#ca9857"
    },
    "embed": true
   },
   {
-   "id": "2027-01-01-fw6",
-   "type": "fashion",
-   "source": "Hypebeast",
-   "emoji": "🕶️",
-   "color": "#355a48",
-   "headline": "Jacques Marie Mage channels cinema in eyewear",
-   "caption": "Jacques Marie Mage channels cinema in eyewear",
-   "body": [
-    "The Moloko Velocet sunglasses draw from A Clockwork Orange.",
-    "Their acetate shape references the film’s visual design.",
-    "Style lesson: Keep other accessories simple when wearing bold frames."
-   ],
-   "url": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
-   "linkLabel": "Hypebeast",
-   "image": {
-    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2FtwSTANLEY-KUBRICK-BY-jacques-marie-mage-A-CLOCKWORK-ORANGE-Sunglasses-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-    "credit": "Hypebeast",
-    "creditUrl": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
-    "preview": true,
-    "bg": "#ffffff"
-   },
-   "embed": false
-  },
-  {
-   "id": "2027-01-01-fw7",
+   "id": "2027-01-02-fw6",
    "type": "fashion",
    "source": "GQ UK",
-   "emoji": "✨",
-   "color": "#75413b",
-   "headline": "John Malkovich makes quiet style memorable",
-   "caption": "John Malkovich makes quiet style memorable",
+   "emoji": "🧥",
+   "color": "#355a48",
+   "headline": "An Irish knit wins a style writer over",
+   "caption": "An Irish knit wins a style writer over",
    "body": [
-    "GQ UK singled out Malkovich for his outfits this year.",
-    "The actor wore new-season Dior during his occasional public appearances.",
-    "Style lesson: Try an unusual jacket with understated trousers."
+    "A GQ UK writer chose an Irish-spun sweater as a favourite purchase.",
+    "Fit and the story behind the garment mattered as much as warmth.",
+    "Style lesson: Look for natural fibres and a neat shoulder fit."
    ],
-   "url": "https://www.gq-magazine.co.uk/article/how-john-malkovich-ended-up-2026s-best-dressed-man",
+   "url": "https://www.gq-magazine.co.uk/article/best-knit-of-2026-toast-23-12-26",
    "linkLabel": "GQ UK",
    "image": {
-    "url": "https://media.gq-magazine.co.uk/photos/6b251aeda7ca2c02c95a8537/16:9/w_1280,c_limit/058-Jon-Malcovich.jpg",
+    "url": "https://media.gq-magazine.co.uk/photos/6b2b9c3bc3120deab4374e55/16:9/w_1280,c_limit/knitwear.jpg",
     "credit": "GQ UK",
-    "creditUrl": "https://www.gq-magazine.co.uk/article/how-john-malkovich-ended-up-2026s-best-dressed-man",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/best-knit-of-2026-toast-23-12-26",
     "preview": true,
-    "bg": "#babab8"
+    "bg": "#e82335"
    },
    "embed": false
   },
   {
-   "id": "2027-01-01-f1",
+   "id": "2027-01-02-fw7",
+   "type": "fashion",
+   "source": "Hypebeast",
+   "emoji": "🧥",
+   "color": "#75413b",
+   "headline": "Four streetwear names revive a vintage hoodie",
+   "caption": "Four streetwear names revive a vintage hoodie",
+   "body": [
+    "Futura, Stüssy, Maharishi and Carhartt revisit a 2006 collaboration.",
+    "The black zip hoodie returns for a special Tokyo release.",
+    "Style lesson: Wear a graphic hoodie with straight dark trousers."
+   ],
+   "url": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+   "linkLabel": "Hypebeast",
+   "image": {
+    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Ffutura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+    "credit": "Hypebeast",
+    "creditUrl": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+    "preview": true,
+    "bg": "#fefefe"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-02-f1",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🌼",
-   "headline": "Private landowners help conserve South Africa’s floral kingdom",
-   "caption": "Private landowners help conserve South Africa’s floral kingdom",
+   "emoji": "🐈",
+   "headline": "English wildcats welcome a new generation",
+   "caption": "Wildcats breed in Somerset after a conservation project released 36 animals.",
    "body": [
-    "Landowners volunteered their properties to create protected areas in the Western Cape during 2026.",
-    "CapeNature’s biodiversity programme helps protect a region with thousands of unique plant species."
+    "Trail cameras recorded kittens in the Forest of Selwood.",
+    "Conservationists are monitoring genetic diversity and the cats’ spread."
    ],
-   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
    "linkLabel": "Good News Network",
-   "color": "#355e4b",
+   "color": "#31584a",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/A-European-wildcat-kitten-in-Rodnei-Romania-credit-Lucian-via-Unsplash.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+    "creditUrl": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2027-01-01-f2",
+   "id": "2027-01-02-f2",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🌳",
-   "headline": "Tree rings reveal greater carbon absorption",
-   "caption": "Tree rings reveal greater carbon absorption",
+   "emoji": "🤝",
+   "headline": "Evanescence fans raise over $500,000 for charity",
+   "caption": "Concert tickets helped fund medicine, emergency care and meals.",
    "body": [
-    "A study of tree rings from 144 species indicates trees now take in about 25% more carbon dioxide than a century ago.",
-    "This reinforces the importance of preserving forests, while not eliminating the need to reduce emissions."
+    "The band partnered with nonprofit PLUS1 during its 2026 tour.",
+    "Four charities benefited from contributions from ticket sales."
    ],
-   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
    "linkLabel": "Good News Network",
-   "color": "#38574b",
+   "color": "#55394f",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Evanescence-credit-Andreas-Lawen-CC-BY-SA-4.0.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+    "creditUrl": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2027-01-01-f3",
+   "id": "2027-01-02-f3",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🐕",
-   "headline": "Missing hiking dog reunites with owner",
-   "caption": "Missing hiking dog reunites with owner",
+   "emoji": "🎹",
+   "headline": "Teen helps revive a 136-year-old church organ",
+   "caption": "A student and an organ specialist restore a silent Tennessee instrument.",
    "body": [
-    "A dog named Tucker went missing while hiking in the Adirondacks.",
-    "After weeks of sightings, volunteers helped bring him safely home."
+    "Dominic Botea learned to play and studied organ repairs.",
+    "A local specialist helped him fix the instrument, which returned to Sunday services."
    ],
-   "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
    "linkLabel": "Good News Network",
-   "color": "#65475a",
+   "color": "#514a35",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+    "creditUrl": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
     "preview": true
    },
    "embed": true
   },
   {
-   "id": "2027-01-01-f4",
+   "id": "2027-01-02-f4",
    "type": "good",
    "source": "Good News Network",
-   "emoji": "🏃",
-   "headline": "Runner approaches 365th charity half marathon",
-   "caption": "Runner approaches 365th charity half marathon",
+   "emoji": "⛵",
+   "headline": "Tiny school sailboat crosses the Atlantic",
+   "caption": "A student-built boat arrives in Cornwall after 197 days.",
    "body": [
-    "Mark Allison set out to run a half marathon every day in 2026.",
-    "He raised about $10,300 for a Northumberland hospice in memory of his family."
+    "North Carolina middle-school students built the miniature craft.",
+    "A family found it on the beach and contacted its school."
    ],
-   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
    "linkLabel": "Good News Network",
-   "color": "#3f486c",
+   "color": "#20485a",
    "image": {
-    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg",
     "credit": "Good News Network",
-    "creditUrl": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+    "creditUrl": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
     "preview": true
    },
    "embed": true

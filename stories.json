@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T03:44:53+05:30",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:48:04+05:30",
   "circles": [
     {
       "id": "dynasty",
@@ -12,69 +12,69 @@
         {
           "id": "d1",
           "kind": "latest",
-          "label": "Hermès",
-          "title": "Hermès heir settles dispute with LVMH",
+          "label": "Tirupati",
+          "title": "Tirupati Foam discloses family share transfer",
           "body": [
-            "Nicolas Puech, a fifth-generation Hermès heir, reached a mediated agreement with LVMH.",
-            "He had alleged his wealth manager disposed of shares without permission.",
-            "The terms are undisclosed and a separate criminal investigation continues."
+            "Promoter-group members transferred 185,045 shares within the family.",
+            "The disclosed stake represents approximately 4.2% of the company.",
+            "The transfer is an example of equity moving between family members."
           ],
-          "source": "Hypebeast · 31 Dec",
-          "url": "https://hypebeast.com/2026/12/lvmh-hermes-heir-nicolas-puech-missing-shares-settlement"
+          "source": "StockSigma · 1 Jan",
+          "url": "https://stocksigma.ai/company/TIRUFOAM/announcements/tirupati-foam-discloses-4-20-promoter-group-inter-se-share-transfer-66d63c12-45d8-4a3e-a385-0b6264498dd9"
         },
         {
           "id": "d2",
           "kind": "latest",
-          "label": "Suryalakshmi",
-          "title": "Agarwal family trust receives a larger stake",
+          "label": "Ajanta Soya",
+          "title": "Ajanta Soya family trust increases its stake",
           "body": [
-            "L.N. Agarwal gifted 1,133,794 Suryalakshmi Cotton Mills shares to a family trust.",
-            "The transfer took place on December 30 and represented 6.03% of equity.",
-            "Combined promoter-group ownership remained 60.93%."
+            "The CKG Family Trust acquired 120,096 Ajanta Soya shares.",
+            "The trust’s reported shareholding increased from 38.45% to 38.60%.",
+            "The disclosure illustrates how a family trust can consolidate equity."
           ],
-          "source": "StockSigma · 31 Dec",
-          "url": "https://stocksigma.ai/company/SURYALAXMI/announcements/suryalakshmi-cotton-mills-discloses-promoter-inter-se-share-transfer-2941dff4-1afd-4417-a18d-429870b10312"
+          "source": "MarketsMojo · 31 Dec",
+          "url": "https://www.marketsmojo.com/first-bell/announcements/page/22"
         },
         {
           "id": "d3",
           "kind": "latest",
-          "label": "Hendy",
-          "title": "Hendy Group returns to full family ownership",
+          "label": "Buckley",
+          "title": "Restaurant founder passes leadership to his son",
           "body": [
-            "Chief executive Paul Hendy completed a buyout of the remaining shares on December 30.",
-            "He became sole owner of the UK automotive retailer after a transaction backed by funding partners.",
-            "The financial terms were not disclosed, and the funding partners will not have board seats."
+            "New Hampshire hospitality entrepreneur Michael Buckley is handing leadership to his son.",
+            "The family group has a workforce of more than 800.",
+            "The transition follows five decades in the hospitality industry."
           ],
-          "source": "Dealroom · 30 Dec",
-          "url": "https://dealroom.co/news/185832-hendy-chief-buys-out-1b-dealer-group-returning-it-to-family-hands/"
+          "source": "Nashua Ink Link · 31 Dec",
+          "url": "https://nashua.inklink.news/food-is-love-after-50-years-in-hospitality-michael-buckley-passes-the-torch-to-his-son/"
         },
         {
           "id": "d4",
           "kind": "past",
-          "label": "Zegna",
-          "title": "Zegna builds a family enterprise around Italian textiles",
+          "label": "Kohler",
+          "title": "Kohler passes leadership to a fourth generation",
           "body": [
-            "Ermenegildo Zegna established his mill in Trivero.",
-            "The company built its business around fine natural fibres and Italian weaving.",
-            "Its third generation established Oasi Zegna in 1993 to conserve the local environment."
+            "David Kohler became president and CEO in 2015.",
+            "He worked in manufacturing before progressing through sales and executive roles.",
+            "He became chair as well as CEO in 2022."
           ],
-          "source": "Zegna Group",
-          "url": "https://www.zegnagroup.com/en/overview/history/",
-          "era": "20th c."
+          "source": "Kohler Company",
+          "url": "https://www.kohlercompany.com/who-we-are/leadership-team/david-kohler/",
+          "era": "2015–22"
         },
         {
           "id": "d5",
           "kind": "past",
-          "label": "Smucker",
-          "title": "Smucker family leadership spans more than a century",
+          "label": "Swarovski",
+          "title": "Swarovski turns inherited craft into a crystal business",
           "body": [
-            "The J.M. Smucker Company traces its development to the Smucker family.",
-            "The company reports more than 129 years of family leadership.",
-            "It has expanded into packaged food and pet products across North America."
+            "Daniel Swarovski learned glass cutting in his father’s small factory.",
+            "He studied in Paris and Vienna before establishing the Austrian business in 1895.",
+            "Precision crystal cutting became the company’s defining craft."
           ],
-          "source": "J.M. Smucker Co.",
-          "url": "https://www.jmsmucker.com/about",
-          "era": "1897–present"
+          "source": "Swarovski",
+          "url": "https://www.swarovski.com/en-US/s-the-history-of-swarovski",
+          "era": "1895"
         }
       ]
     },
@@ -88,81 +88,69 @@
         {
           "id": "h1",
           "kind": "latest",
-          "label": "Syria mosaic",
-          "title": "Byzantine mosaic emerges amid clearing in Syria",
+          "label": "Tokyo art",
+          "title": "Tokyo museum opens display of Indian miniature paintings",
           "body": [
-            "A floor with elaborate geometric patterns was found in Al-Ghassaniyah.",
-            "The mosaic emerged while debris was being removed from a collapsed structure.",
-            "It may have formed part of a Byzantine church."
+            "The Tokyo National Museum lists an Indian miniature painting display from January 1.",
+            "Subjects include stories, portraits and scenes of love.",
+            "The exhibition includes work from Kishangarh."
           ],
-          "source": "The History Blog · 31 Dec",
-          "url": "https://www.thehistoryblog.com/archives/77696"
+          "source": "Tokyo National Museum · 1 Jan",
+          "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&date=2027-01-01&hid=13&lang=en"
         },
         {
           "id": "h2",
           "kind": "latest",
-          "label": "Stone tools",
-          "title": "Beaver teeth may have decorated prehistoric jewellery",
+          "label": "Vietnam",
+          "title": "Seventeenth-century bronze artifact recovered in Vietnam",
           "body": [
-            "Researchers examined decorated bone and antler objects from Zamostye 2 in Russia.",
-            "Experimental carving and microscopic study suggest beaver teeth could reproduce the marks.",
-            "The evidence sheds light on Stone Age craft techniques."
+            "A fisherman found a bronze artifact in Tam Giang Lagoon.",
+            "Its floral decorations and Latin inscriptions provide clues to its maker.",
+            "The Hue Imperial Antiquities Museum received it for conservation and study."
           ],
-          "source": "HeritageDaily · 30 Dec",
-          "url": "https://www.heritagedaily.com/2026/12/stone-age-craftspeople-used-beaver-teeth-to-decorate-jewellery-8000-years-ago/160538"
+          "source": "The History Blog · 1 Jan",
+          "url": "https://www.thehistoryblog.com/archives/77701"
         },
         {
           "id": "h3",
           "kind": "latest",
-          "label": "Roman pots",
-          "title": "Yorkshire excavation to examine Roman pottery production",
+          "label": "Penn Museum",
+          "title": "Philadelphia museum opens reimagined Egyptian galleries",
           "body": [
-            "An international team plans to excavate near Welburn, North Yorkshire.",
-            "The site is linked to the Crambeck pottery industry of Roman Britain.",
-            "The excavation is scheduled for March and April 2027."
+            "Penn Museum has opened its redesigned Egyptian galleries.",
+            "The display brings together more than 1,000 artifacts from 4,000 years.",
+            "The galleries explore daily life, beliefs and preparations for the afterlife."
           ],
-          "source": "HeritageDaily · 30 Dec",
-          "url": "https://www.heritagedaily.com/2026/12/archaeologists-to-investigate-newly-identified-roman-pottery-production-site-in-north-yorkshire/160532"
+          "source": "ArtDaily · 1 Jan",
+          "url": "https://artdaily.com/?int_new=196815&int_sec=2"
         },
         {
           "id": "h4",
           "kind": "past",
-          "label": "High Court",
-          "title": "The Indo-Saracenic Madras High Court building",
+          "label": "Ripon Hall",
+          "title": "Ripon Building became Madras’s municipal headquarters",
           "body": [
-            "The historic court building was completed in 1892.",
-            "Its design is an example of Indo-Saracenic architecture.",
-            "It houses judicial institutions in the historic commercial heart of Chennai."
+            "Madras Corporation moved into the Ripon Building in 1913.",
+            "The civic landmark combines Ionic, Gothic and Corinthian influences.",
+            "Its name honours Lord Ripon, associated with local self-government."
           ],
-          "source": "Madras High Court annual report",
-          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/07/annualreport2015-16.pdf#page=233",
-          "era": "1892",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chennai_High_Court.jpg/1280px-Chennai_High_Court.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Yoga Balaji / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Chennai_High_Court.jpg",
-            "license": "CC BY 3.0"
-          }
+          "source": "INFLIBNET · Urban Landscape Design",
+          "url": "https://ebooks.inflibnet.ac.in/arcp01/chapter/530/",
+          "era": "1913"
         },
         {
           "id": "h5",
           "kind": "past",
-          "label": "Deccan art",
-          "title": "Deccan courts bring artistic traditions together",
+          "label": "Bidri art",
+          "title": "Bidar metalworkers contrasted dark zinc and shining brass",
           "body": [
-            "The Deccan sultanates supported painters and craftspeople in the sixteenth and seventeenth centuries.",
-            "Artists drew on Indian, Persian and other cultural influences.",
-            "Their legacy includes poetic painting, metalwork and fine textiles."
+            "A late-seventeenth-century vessel base in the Met features irises and flowers.",
+            "It was made in Bidar using engraved zinc alloy and brass inlay.",
+            "The darkened surface highlights the floral metalwork."
           ],
-          "source": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans",
-          "era": "1500–1700",
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hunting_party_deccan.jpg/1280px-Hunting_party_deccan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "credit": "Unknown authorUnknown author / Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Hunting_party_deccan.jpg",
-            "license": "CC BY-SA 4.0"
-          }
+          "source": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/453243?searchField=All",
+          "era": "Late 17th c."
         }
       ]
     }

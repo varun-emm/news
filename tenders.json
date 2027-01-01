@@ -1,6 +1,166 @@
 {
   "tenders": [
     {
+      "id": "t122469501",
+      "tid": "122469501",
+      "state": "Jharkhand",
+      "org": "Mecon Limited",
+      "title": "Bids Are invited for Hospital Ward And Icu Furniture Medical Equipment",
+      "name": "MECON Ispat Hospital ICU and ward furniture",
+      "items": [
+        "Fully motorized ICU beds",
+        "Semi-motorized ICU beds",
+        "Bedside lockers",
+        "Saline stands",
+        "Stainless-steel saline stands",
+        "Instrument trolleys",
+        "Crash carts",
+        "Wheelchairs",
+        "Folding wheelchairs"
+      ],
+      "work": "Bids Are invited for Fully Motorized Icu Bed , Semi Motorized Icu Bed , Deluxe Bed Side Locker , Saline Stand With Rust Proof Castors With 2 Hooks , Fully Ss Saline Stand With Rust Proof Castors With 2 Hooks , Instrument Trolley Big Size , Crash Cart With Cather Holder , Wheelchair , Wheelchair Foldable , Ulv Fogger Machine , Multi Para Monitor",
+      "value": "",
+      "published": "2026-12-30",
+      "closes": "2027-01-09",
+      "address": "834002,Ispat Hospital, MECON Limited, Shyamali Colony, Doranda, Ranchi-834002, Jharkhand",
+      "url": "https://www.biddetail.com/latest-tenders/122469501$619dd354-43ff-4db0-9558-5b5130d4d647",
+      "source": "Bid Detail",
+      "found": "2027-01-02",
+      "desc": "Ranchi Ispat Hospital seeks three fully motorized ICU beds, four semi-motorized ICU beds and other ward furniture; the mixed bid also includes monitors and foggers.",
+      "estimate": {
+        "low": 700000,
+        "high": 2000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Tenderkart GeM GEM/2026/B/8456496 lists 3 full and 4 semi-motorized beds; Maharashtra published rates of ₹1.35 lakh for a full ICU bed and ₹56,900 for a motorized Fowler bed suggest about ₹6.3 lakh before accessories and equipment. https://gr.maharashtra.gov.in/gr/202607131102412713/en"
+      },
+      "checked": true
+    },
+    {
+      "id": "t122474382",
+      "tid": "122474382",
+      "state": "Karnataka",
+      "org": "Department Of Health And Family Welfare",
+      "title": "Tender for Supply of Fowler Beds with Mattress to Community Health Centers of Kyasanoor Forest Disease affected areas of the Uttara Kannada district For 2026-27",
+      "name": "Uttara Kannada CHC Fowler beds with mattresses",
+      "items": [
+        "Fowler beds",
+        "Mattresses"
+      ],
+      "work": "Supply Of Fowler Beds With Mattress To Community Health Centers Of Kyasanoor Forest Disease Affected Areas Of The Uttara Kannada District For 2026-27 - Fowler Beds With Mattress (Kar)",
+      "value": "INR 40,000",
+      "published": "2026-12-30",
+      "closes": "2027-01-14",
+      "address": "DHO Offfice",
+      "url": "https://www.biddetail.com/latest-tenders/122474382$79706fc5-e8cb-4f96-93da-61b747460196",
+      "source": "Bid Detail",
+      "found": "2027-01-02",
+      "desc": "District health authorities seek Fowler beds with mattresses for community health centres in Kyasanur Forest Disease-affected areas.",
+      "valueSource": "https://www.tendersontime.com/india/details/supply-of-fowler-beds-with-mattress-to-community-health-centers-of-kyasanoor-forest-disease-affected-938c2d5/",
+      "checked": true
+    },
+    {
+      "id": "t122482125",
+      "tid": "122482125",
+      "state": "Uttar Pradesh",
+      "org": "Medical Education Department",
+      "title": "Bids Are invited for Icu Bed (V2) (Q2) ( Pac Only ) - Main Equipment With 5 Years Warranty , Consumables Accessories , Reusable Accessories , Cmc 1St (6Th Year) , Cmc 2Nd (7Th Year) , Cmc 3Rd (8Th Year) , Cmc 4Th (9Th Year) , Cmc 5Th (10Th Year)",
+      "name": "KGMU Lucknow ICU beds with warranty",
+      "items": [
+        "ICU beds",
+        "Consumable accessories",
+        "Reusable accessories",
+        "Five-year warranty",
+        "Years 6–10 comprehensive maintenance"
+      ],
+      "work": "Bids Are invited for Icu Bed (V2) (Q2) ( Pac Only ) - Main Equipment With 5 Years Warranty , Consumables Accessories , Reusable Accessories , Cmc 1St (6Th Year) , Cmc 2Nd (7Th Year) , Cmc 3Rd (8Th Year) , Cmc 4Th (9Th Year) , Cmc 5Th (10Th Year)",
+      "value": "INR 5,400,000",
+      "published": "2026-12-31",
+      "closes": "2027-01-15",
+      "address": "226003,King George Medical University, Shahmina Road, Chowk, Lucknow",
+      "url": "https://www.biddetail.com/latest-tenders/122482125$00208e6c-502a-4c8d-8a26-022b15b37f02",
+      "source": "Bid Detail",
+      "found": "2027-01-02",
+      "desc": "King George Medical University seeks ICU beds and accessories with five years of warranty and five additional years of comprehensive maintenance.",
+      "checked": true
+    },
+    {
+      "id": "t122416531",
+      "tid": "122416531",
+      "state": "Chhattisgarh",
+      "org": "Health And Family Welfare Department",
+      "title": "Bids Are invited for Icu Bed (V2) (Q2)",
+      "name": "Raipur JNM Medical College ICU beds",
+      "items": [
+        "ICU beds"
+      ],
+      "work": "Bids Are invited for Icu Bed (V2) (Q2)",
+      "value": "",
+      "published": "2026-12-29",
+      "closes": "2027-01-13",
+      "address": "492001,Jail Road, Pt. J.N.M Medical College, Raipur",
+      "url": "https://www.biddetail.com/latest-tenders/122416531$a2bd4fd2-b0f2-4ab8-803e-cfbfac324655",
+      "source": "Bid Detail",
+      "found": "2027-01-02",
+      "desc": "The health department seeks ICU beds for Pt. J.N.M. Medical College, Raipur. Quantity is not shown in the public listing.",
+      "estimate": {
+        "low": 100000,
+        "high": 5500000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. A Maharashtra government rate is ₹1.35 lakh for a full ICU bed; comparable current bids at AIIMS Guwahati and KGMU are ₹28 lakh and ₹54 lakh respectively, the latter including maintenance. Quantity is not disclosed, so a wide range is used. https://gr.maharashtra.gov.in/gr/202607131102412713/en"
+      },
+      "checked": true
+    },
+    {
+      "id": "t122416215",
+      "tid": "122416215",
+      "state": "Assam",
+      "org": "Department Of Health And Family Welfare",
+      "title": "Bids Are invited for Icu Bed (V2) (Q2)",
+      "name": "AIIMS Guwahati ICU beds",
+      "items": [
+        "ICU beds"
+      ],
+      "work": "Bids Are invited for Icu Bed (V2) (Q2)",
+      "value": "INR 2,800,000",
+      "published": "2026-12-29",
+      "closes": "2027-02-02",
+      "address": "781021,For and on behalf of AIIMS Guwahati, 7th Floor, East Point Tower, Bamunimaidam, Guwahati, Assam 781021",
+      "url": "https://www.biddetail.com/latest-tenders/122416215$963a5b36-ce17-4fd4-be60-c937ebe3a498",
+      "source": "Bid Detail",
+      "found": "2027-01-02",
+      "desc": "AIIMS Guwahati seeks ICU beds through GeM. The posted tender value is ₹28 lakh.",
+      "checked": true
+    },
+    {
+      "id": "t122468771",
+      "tid": "122468771",
+      "state": "Jharkhand",
+      "org": "Rural Development Department",
+      "title": "Bids Are invited for Patient Cot Adult , Patient Cot Child , Bedside Locker , Revolving Stool Or Chair , Modular Kitchen Set , Community Bag With Articles , Cctv Camera , Fire Extinguisher For Hostel And School , Smart Board , Phototherapy Machine ,",
+      "name": "Dhanbad DRDA patient cots and furniture",
+      "items": [
+        "Adult patient cots",
+        "Child patient cots",
+        "Bedside lockers",
+        "Revolving stools or chairs",
+        "Delivery tables",
+        "Child mattresses"
+      ],
+      "work": "Bids Are invited for Patient Cot Adult , Patient Cot Child , Bedside Locker , Revolving Stool Or Chair , Modular Kitchen Set , Community Bag With Articles , Cctv Camera , Fire Extinguisher For Hostel And School , Smart Board , Phototherapy Machine , Radiant Warmer , Single Door Almirah For Hostel , Biometric Attendance Machine For Students , Glass Almirah For Library Lab And Classroom , Book Racks For Library , Delivery Labour Table , Mattress Child , Overhead Projector , Lcd Projector",
+      "value": "",
+      "published": "2026-12-30",
+      "closes": "2027-01-16",
+      "address": "826001,DRDA, COMBINED BUILDING, 2ND FLOOR, DHANBAD",
+      "url": "https://www.biddetail.com/latest-tenders/122468771$be00d42f-e56f-44c3-8599-9a128ca00419",
+      "source": "Bid Detail",
+      "found": "2027-01-02",
+      "desc": "A mixed DRDA procurement includes patient furniture alongside school, hostel and clinical equipment; the estimate covers the mixed bid, not the furniture alone.",
+      "estimate": {
+        "low": 500000,
+        "high": 4000000,
+        "basis": "Rough estimate: the listing gives no value, and a second search found no published figure. Tender247 lists 424 assorted units and ₹20,000 EMD for GeM GEM/2026/B/8433891; at an illustrative 2% EMD the implied amount is ₹10 lakh. Actual EMD rate and item quantities are unknown. https://www.tender247.com/state/jharkhand-tenders/table-tenders"
+      },
+      "checked": true
+    },
+    {
       "id": "t122368017",
       "tid": "122368017",
       "state": "Sikkim",
@@ -4302,7 +4462,7 @@
       }
     }
   ],
-  "lastSearched": "2026-12-30",
+  "lastSearched": "2027-01-02",
   "rejected": [
     "121050477",
     "121498628",
@@ -4329,6 +4489,8 @@
     "122214250",
     "122243408",
     "122321380",
-    "122378573"
+    "122378573",
+    "122413159",
+    "122488900"
   ]
 }

@@ -1,0 +1,262 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T03:44:53+05:30",
+ "items": [
+  {
+   "id": "2027-01-01-fw1",
+   "type": "fashion",
+   "source": "Esquire",
+   "emoji": "🧴",
+   "color": "#244358",
+   "headline": "Eight December fragrances close the year",
+   "caption": "Eight December fragrances close the year",
+   "body": [
+    "Esquire reviewed eight new colognes released in December.",
+    "The editors approached fragrance as a fresh start for the new year.",
+    "Style lesson: Sample on skin before buying a full bottle."
+   ],
+   "url": "https://www.esquire.com/style/grooming/a74812357/new-fragrances-to-buy-december-2026/",
+   "linkLabel": "Esquire",
+   "image": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/7aaade29-7389-4639-bdf9-42f60eca7612.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
+    "credit": "Esquire",
+    "creditUrl": "https://www.esquire.com/style/grooming/a74812357/new-fragrances-to-buy-december-2026/",
+    "preview": true,
+    "bg": "#462b24"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-01-fw2",
+   "type": "fashion",
+   "source": "Hypebeast",
+   "emoji": "🧥",
+   "color": "#5d3547",
+   "headline": "Human Made celebrates the Year of the Sheep",
+   "caption": "Human Made celebrates the Year of the Sheep",
+   "body": [
+    "Human Made plans a six-piece collection for January 2.",
+    "A wool stadium jacket and handmade figurine feature sheep motifs.",
+    "Style lesson: Pair a graphic varsity jacket with plain denim."
+   ],
+   "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+   "linkLabel": "Hypebeast",
+   "image": {
+    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+    "credit": "Hypebeast",
+    "creditUrl": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+    "preview": true,
+    "bg": "#c8d2d4"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-01-fw3",
+   "type": "fashion",
+   "source": "Vogue",
+   "emoji": "🧵",
+   "color": "#79522d",
+   "headline": "Getting dressed up can be a ritual",
+   "caption": "Getting dressed up can be a ritual",
+   "body": [
+    "Vogue makes the case for dressing formally even without a party.",
+    "The writer treats New Year dressing as a personal ceremony.",
+    "Style lesson: Wear a crisp shirt and polished shoes for a small celebration."
+   ],
+   "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
+   "linkLabel": "Vogue",
+   "image": {
+    "url": "https://assets.vogue.com/photos/6b27feb2a9f3411ee932e6f3/16:9/w_1280,c_limit/DR-171226-100_677_F4_EXT_cmyk-production_digital.jpg",
+    "credit": "Vogue",
+    "creditUrl": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
+    "preview": true,
+    "bg": "#27392a"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-01-fw4",
+   "type": "fashion",
+   "source": "Vogue India",
+   "emoji": "✨",
+   "color": "#3e5361",
+   "headline": "Indian stars redefined the red carpet",
+   "caption": "Indian stars redefined the red carpet",
+   "body": [
+    "Vogue India looks back at 24 celebrity outfits.",
+    "The selection features Isha Ambani and Priyanka Chopra in distinctive designer creations.",
+    "Style lesson: Let a strong silhouette be the centre of your formal look."
+   ],
+   "url": "https://www.vogue.in/content/from-isha-ambani-in-matieres-fecales-to-priyanka-chopra-in-amit-aggarwal-24-looks-by-indian-celebrities-that-owned-the-red-carpet-in-2026",
+   "linkLabel": "Vogue India",
+   "image": {
+    "url": "https://assets.vogue.in/photos/6b1f8e93df28aa87cb902770/16:9/w_1280,c_limit/954687144_18662396359018748_3252373001451008524_n.jpg",
+    "credit": "Vogue India",
+    "creditUrl": "https://www.vogue.in/content/from-isha-ambani-in-matieres-fecales-to-priyanka-chopra-in-amit-aggarwal-24-looks-by-indian-celebrities-that-owned-the-red-carpet-in-2026",
+    "preview": true,
+    "bg": "#c8c7c7"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-01-fw5",
+   "type": "fashion",
+   "source": "Dazed",
+   "emoji": "🧵",
+   "color": "#573760",
+   "headline": "Nightlife fashion embraces individuality",
+   "caption": "Nightlife fashion embraces individuality",
+   "body": [
+    "Dazed revisits club style around the world in 2026.",
+    "Its photography covers looks from Shanghai to New York.",
+    "Style lesson: Use one bold texture or colour when dressing for a night out."
+   ],
+   "url": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026",
+   "linkLabel": "Dazed",
+   "image": {
+    "url": "https://images-prod.dazeddigital.com/1200/135-0-1620-1080/azure/dazed-prod/1460/1/1461992.jpg",
+    "credit": "Dazed",
+    "creditUrl": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026",
+    "preview": true,
+    "bg": "#040402"
+   },
+   "embed": true
+  },
+  {
+   "id": "2027-01-01-fw6",
+   "type": "fashion",
+   "source": "Hypebeast",
+   "emoji": "🕶️",
+   "color": "#355a48",
+   "headline": "Jacques Marie Mage channels cinema in eyewear",
+   "caption": "Jacques Marie Mage channels cinema in eyewear",
+   "body": [
+    "The Moloko Velocet sunglasses draw from A Clockwork Orange.",
+    "Their acetate shape references the film’s visual design.",
+    "Style lesson: Keep other accessories simple when wearing bold frames."
+   ],
+   "url": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
+   "linkLabel": "Hypebeast",
+   "image": {
+    "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2FtwSTANLEY-KUBRICK-BY-jacques-marie-mage-A-CLOCKWORK-ORANGE-Sunglasses-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+    "credit": "Hypebeast",
+    "creditUrl": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
+    "preview": true,
+    "bg": "#ffffff"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-01-fw7",
+   "type": "fashion",
+   "source": "GQ UK",
+   "emoji": "✨",
+   "color": "#75413b",
+   "headline": "John Malkovich makes quiet style memorable",
+   "caption": "John Malkovich makes quiet style memorable",
+   "body": [
+    "GQ UK singled out Malkovich for his outfits this year.",
+    "The actor wore new-season Dior during his occasional public appearances.",
+    "Style lesson: Try an unusual jacket with understated trousers."
+   ],
+   "url": "https://www.gq-magazine.co.uk/article/how-john-malkovich-ended-up-2026s-best-dressed-man",
+   "linkLabel": "GQ UK",
+   "image": {
+    "url": "https://media.gq-magazine.co.uk/photos/6b251aeda7ca2c02c95a8537/16:9/w_1280,c_limit/058-Jon-Malcovich.jpg",
+    "credit": "GQ UK",
+    "creditUrl": "https://www.gq-magazine.co.uk/article/how-john-malkovich-ended-up-2026s-best-dressed-man",
+    "preview": true,
+    "bg": "#babab8"
+   },
+   "embed": false
+  },
+  {
+   "id": "2027-01-01-f1",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🌼",
+   "headline": "Private landowners help conserve South Africa’s floral kingdom",
+   "caption": "Private landowners help conserve South Africa’s floral kingdom",
+   "body": [
+    "Landowners volunteered their properties to create protected areas in the Western Cape during 2026.",
+    "CapeNature’s biodiversity programme helps protect a region with thousands of unique plant species."
+   ],
+   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "linkLabel": "Good News Network",
+   "color": "#355e4b",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2027-01-01-f2",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🌳",
+   "headline": "Tree rings reveal greater carbon absorption",
+   "caption": "Tree rings reveal greater carbon absorption",
+   "body": [
+    "A study of tree rings from 144 species indicates trees now take in about 25% more carbon dioxide than a century ago.",
+    "This reinforces the importance of preserving forests, while not eliminating the need to reduce emissions."
+   ],
+   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "linkLabel": "Good News Network",
+   "color": "#38574b",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2027-01-01-f3",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🐕",
+   "headline": "Missing hiking dog reunites with owner",
+   "caption": "Missing hiking dog reunites with owner",
+   "body": [
+    "A dog named Tucker went missing while hiking in the Adirondacks.",
+    "After weeks of sightings, volunteers helped bring him safely home."
+   ],
+   "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+   "linkLabel": "Good News Network",
+   "color": "#65475a",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+    "preview": true
+   },
+   "embed": true
+  },
+  {
+   "id": "2027-01-01-f4",
+   "type": "good",
+   "source": "Good News Network",
+   "emoji": "🏃",
+   "headline": "Runner approaches 365th charity half marathon",
+   "caption": "Runner approaches 365th charity half marathon",
+   "body": [
+    "Mark Allison set out to run a half marathon every day in 2026.",
+    "He raised about $10,300 for a Northumberland hospice in memory of his family."
+   ],
+   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "linkLabel": "Good News Network",
+   "color": "#3f486c",
+   "image": {
+    "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+    "credit": "Good News Network",
+    "creditUrl": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+    "preview": true
+   },
+   "embed": true
+  }
+ ]
+}

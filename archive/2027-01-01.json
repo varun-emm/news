@@ -1,0 +1,384 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:44:53+05:30",
+  "stories": [
+    {
+      "id": "2027-01-01-h1",
+      "section": "health",
+      "source": "PIB",
+      "kicker": "Punjab",
+      "emoji": "🏥",
+      "stat": "100",
+      "statLabel": "planned beds",
+      "headline": "PGIMER opens outpatient services at Ferozepur satellite centre",
+      "body": [
+        "India’s health minister inaugurated outpatient services at PGIMER’s Ferozepur centre on December 31.",
+        "The site is planned as a 100-bed hospital with emergency, intensive care and high-dependency beds.",
+        "The government expects building work to finish by March 31, 2027."
+      ],
+      "joke": "",
+      "vc": "The remaining hospital fit-out may require beds, examination furniture and ICU accessories.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357619&lang=1&reg=48",
+      "linkLabel": "PIB",
+      "color": "#204c50",
+      "font": "news"
+    },
+    {
+      "id": "2027-01-01-h2",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Assam",
+      "emoji": "🏥",
+      "stat": "1",
+      "statLabel": "new medical college",
+      "headline": "Assam approves new medical college in Golaghat",
+      "body": [
+        "Assam’s cabinet approved a new medical college in Golaghat district.",
+        "Chief Minister Himanta Biswa Sarma announced the decision after the December 29 cabinet meeting.",
+        "The plan aims to expand medical training and healthcare access outside Guwahati."
+      ],
+      "joke": "",
+      "vc": "Track the project as it advances towards design, procurement and commissioning.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/new-medical-college-coming-up-in-golaghat-assam-186388",
+      "linkLabel": "Medical Dialogues",
+      "color": "#384f61",
+      "font": "news"
+    },
+    {
+      "id": "2027-01-01-h3",
+      "section": "health",
+      "source": "Medical Dialogues",
+      "kicker": "Odisha",
+      "emoji": "🏥",
+      "stat": "₹1,411 cr",
+      "statLabel": "health infrastructure allocation",
+      "headline": "Centre details Odisha health funding and medical colleges",
+      "body": [
+        "The Centre reported approving ₹1,411.38 crore for health infrastructure in Odisha under PM-ABHIM.",
+        "The parliamentary reply also identified seven approved new medical colleges across the state.",
+        "Three government medical colleges have also been approved for upgrades under PMSSY."
+      ],
+      "joke": "",
+      "vc": "Government college upgrades can create demand for ward and clinical furniture.",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/centre-sanctions-rs-1411-crore-for-healthcare-infrastructure-approves-7-medical-colleges-in-odisha-186101",
+      "linkLabel": "Medical Dialogues",
+      "color": "#69493c",
+      "font": "news"
+    },
+    {
+      "id": "2027-01-01-m1",
+      "section": "money",
+      "source": "FT Unhedged",
+      "kicker": "Market outlook",
+      "emoji": "💰",
+      "stat": "2",
+      "statLabel": "FT hosts",
+      "headline": "FT Unhedged weighs competing predictions for 2027",
+      "body": [
+        "Katie Martin and Rob Armstrong discuss what may shape financial markets in 2027.",
+        "Their December 31 episode questions the reliability of annual forecasts from banks and fund managers.",
+        "The hosts offer differing predictions rather than a single confident outlook."
+      ],
+      "joke": "",
+      "vc": "Scenario planning can be more useful than relying on one market forecast.",
+      "url": "https://shows.acast.com/unhedged/episodes/brace-yourselves-for-2027",
+      "linkLabel": "FT Unhedged",
+      "color": "#435039",
+      "font": "finance"
+    },
+    {
+      "id": "2027-01-01-m2",
+      "section": "money",
+      "source": "TechCrunch",
+      "kicker": "Venture capital",
+      "emoji": "💰",
+      "stat": "183",
+      "statLabel": "new US unicorns tracked",
+      "headline": "TechCrunch tracks a surge in billion-dollar startups",
+      "body": [
+        "TechCrunch identified 183 US venture-backed startups reaching billion-dollar valuations in 2026.",
+        "Its list uses Crunchbase and PitchBook data on funding and estimated valuations.",
+        "Many of the companies work in AI, including chips, infrastructure and industry applications."
+      ],
+      "joke": "",
+      "vc": "Private valuations reflect investor expectations rather than proven profitability.",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "linkLabel": "TechCrunch",
+      "color": "#633952",
+      "font": "finance"
+    },
+    {
+      "id": "2027-01-01-m3",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Fintech",
+      "emoji": "💰",
+      "stat": "$2.5M",
+      "statLabel": "funding raised",
+      "headline": "Tradomate raises funds to enter stockbroking",
+      "body": [
+        "Analytics startup Tradomate raised $2.5 million.",
+        "The company is expanding into stockbroking.",
+        "It expects brokerage fees to become its main revenue source."
+      ],
+      "joke": "",
+      "vc": "A transactional business model requires reliable execution and customer trust.",
+      "url": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+      "linkLabel": "Inc42",
+      "color": "#254c69",
+      "font": "finance"
+    },
+    {
+      "id": "2027-01-01-m4",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Mobility funding",
+      "emoji": "💰",
+      "stat": "$2M",
+      "statLabel": "pre-Series A",
+      "headline": "Drivers4Me raises funds for driver booking platform",
+      "body": [
+        "Drivers4Me secured $2 million in a pre-Series A funding round.",
+        "IPV, Firstport Capital, 888VC Fund and VC Grid co-led the financing.",
+        "The startup intends to scale its driver-booking service."
+      ],
+      "joke": "",
+      "vc": "The platform must balance supply availability with repeat customer demand.",
+      "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+      "linkLabel": "Inc42",
+      "color": "#574474",
+      "font": "finance"
+    },
+    {
+      "id": "2027-01-01-m5",
+      "section": "money",
+      "source": "Inc42",
+      "kicker": "Ecommerce VC",
+      "emoji": "💰",
+      "stat": "$1.53B",
+      "statLabel": "ecommerce funding",
+      "headline": "Ecommerce deal volume rises as funding declines",
+      "body": [
+        "Inc42 reports Indian ecommerce startups raised $1.53 billion during 2026.",
+        "Funding fell 18% compared with 2025, despite an increase in the number of deals.",
+        "The sector recorded 238 deals, the highest count among the sectors measured."
+      ],
+      "joke": "",
+      "vc": "More deals alongside lower total funding suggests smaller average cheque sizes.",
+      "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+      "linkLabel": "Inc42",
+      "color": "#3f5d4a",
+      "font": "finance"
+    },
+    {
+      "id": "2027-01-01-w1",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Asia-Pacific",
+      "emoji": "🌍",
+      "stat": "12 min",
+      "statLabel": "Sydney midnight display",
+      "headline": "Pacific islands lead celebrations welcoming 2027",
+      "body": [
+        "Kiribati was among the earliest places to welcome 2027.",
+        "New Zealand and Australia followed with public celebrations.",
+        "Sydney staged a large midnight fireworks show lasting 12 minutes."
+      ],
+      "joke": "",
+      "vc": "Celebrations bring opportunities for events, hospitality and local tourism.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies",
+      "linkLabel": "Al Jazeera",
+      "color": "#56382d",
+      "font": "serious"
+    },
+    {
+      "id": "2027-01-01-w2",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Europe",
+      "emoji": "🌍",
+      "stat": "700",
+      "statLabel": "prisoners exchanged",
+      "headline": "Russia and Ukraine exchange prisoners during holiday truce",
+      "body": [
+        "Russia and Ukraine exchanged 700 prisoners on December 31.",
+        "Each side accused the other of breaches of the New Year ceasefire.",
+        "Diplomatic efforts have yet to secure a lasting peace agreement."
+      ],
+      "joke": "",
+      "vc": "The exchange shows limited cooperation despite continuing uncertainty.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+      "linkLabel": "Al Jazeera",
+      "color": "#244658",
+      "font": "serious"
+    },
+    {
+      "id": "2027-01-01-w3",
+      "section": "world",
+      "source": "Al Jazeera",
+      "kicker": "Central America",
+      "emoji": "🌍",
+      "stat": "10 years",
+      "statLabel": "prison sentence",
+      "headline": "Panama court sentences former president in corruption case",
+      "body": [
+        "A Panamanian court sentenced former president Ricardo Martinelli to ten years for money laundering.",
+        "The case involves payments from Brazilian construction group Odebrecht.",
+        "Martinelli has maintained his innocence and received asylum in Colombia in 2025."
+      ],
+      "joke": "",
+      "vc": "The case underscores the importance of transparent public procurement.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+      "linkLabel": "Al Jazeera",
+      "color": "#693e50",
+      "font": "serious"
+    },
+    {
+      "id": "2027-01-01-i1",
+      "section": "india",
+      "source": "Economic Times",
+      "kicker": "Equities",
+      "emoji": "🇮🇳",
+      "stat": "~0.9%",
+      "statLabel": "final-day gains",
+      "headline": "Sensex and Nifty rebound to close 2026",
+      "body": [
+        "India’s main stock indices climbed almost 0.9% on the final trading day of 2026.",
+        "The Sensex gained about 700 points and Nifty finished above 25,300.",
+        "Both benchmarks nevertheless ended the calendar year lower."
+      ],
+      "joke": "",
+      "vc": "The final session does not erase the year’s broader market weakness.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-st-rebounds-on-final-day-of-2026-sensex-jumps-700-points-nifty-above-25300-but-both-end-year-in-red-what-lies-ahead-in-2027/articleshow/137196445.cms?track404=1",
+      "linkLabel": "Economic Times",
+      "color": "#3b4760",
+      "font": "news"
+    },
+    {
+      "id": "2027-01-01-i2",
+      "section": "india",
+      "source": "Inc42",
+      "kicker": "Used cars",
+      "emoji": "🇮🇳",
+      "stat": "₹5,820 cr",
+      "statLabel": "FY26 operating revenue",
+      "headline": "Spinny increases annual revenue while losses widen",
+      "body": [
+        "Used-car platform Spinny reported ₹5,820.5 crore of operating revenue in FY26.",
+        "Revenue grew 24.9% from the previous financial year.",
+        "Its consolidated net loss widened to ₹469 crore."
+      ],
+      "joke": "",
+      "vc": "The figures illustrate the challenge of scaling a business while improving profitability.",
+      "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
+      "linkLabel": "Inc42",
+      "color": "#5e4638",
+      "font": "news"
+    },
+    {
+      "id": "2027-01-01-i3",
+      "section": "india",
+      "source": "PIB",
+      "kicker": "Electoral policy",
+      "emoji": "🇮🇳",
+      "stat": "2 years",
+      "statLabel": "commission term",
+      "headline": "India establishes commission to redraw electoral boundaries",
+      "body": [
+        "The Central government constituted the Delimitation Commission under the 2026 Act.",
+        "Retired Supreme Court judge Satish Chandra Sharma assumed the chair.",
+        "The statutory framework provides for a 50% increase in assembly and Lok Sabha seats and representation provisions."
+      ],
+      "joke": "",
+      "vc": "Changes to electoral boundaries will shape representation across constituencies.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357681&lang=1&reg=1",
+      "linkLabel": "PIB",
+      "color": "#254b45",
+      "font": "news"
+    },
+    {
+      "id": "2027-01-01-a1",
+      "section": "ai",
+      "source": "Pandaily",
+      "kicker": "Efficient AI",
+      "emoji": "🤖",
+      "stat": "124B",
+      "statLabel": "total parameters",
+      "headline": "Ant Group releases new parallel-drafting AI model",
+      "body": [
+        "Ant Group’s inclusionAI released LLaDA3.0-Air-Preview under the MIT licence.",
+        "It uses 5.5 billion active parameters within a 124-billion-parameter architecture.",
+        "The team reports faster generation by drafting blocks of tokens and verifying them in a single pass."
+      ],
+      "joke": "",
+      "vc": "Faster generation may reduce inference costs if results hold in real deployments.",
+      "url": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source",
+      "linkLabel": "Pandaily",
+      "color": "#473d6e",
+      "font": "tech"
+    },
+    {
+      "id": "2027-01-01-a2",
+      "section": "ai",
+      "source": "arXiv",
+      "kicker": "Robotics research",
+      "emoji": "🤖",
+      "stat": "10 min",
+      "statLabel": "simulated training time",
+      "headline": "QMimic trains humanoid motion tracking rapidly",
+      "body": [
+        "Researchers describe QMimic, a method for training humanoid motion tracking without a learned world model.",
+        "Their experiment tracked 129,514 motions on a simulated Unitree G1.",
+        "They report training took ten minutes using one RTX 5090 graphics card."
+      ],
+      "joke": "",
+      "vc": "Efficient simulation training can shorten robotics development, though real-world results still need testing.",
+      "url": "https://arxiv.org/abs/2612.49114",
+      "linkLabel": "arXiv",
+      "color": "#704c33",
+      "font": "tech"
+    },
+    {
+      "id": "2027-01-01-a3",
+      "section": "ai",
+      "source": "OpenBMB",
+      "kicker": "Multimodal agents",
+      "emoji": "🤖",
+      "stat": "35B",
+      "statLabel": "total parameters",
+      "headline": "MiniCPM-o 5.5 opens multimodal agent weights",
+      "body": [
+        "OpenBMB released code and weights for MiniCPM-o 5.5 under Apache 2.0.",
+        "The model can process live audio and video while speaking and calling tools.",
+        "Its 35-billion-parameter architecture uses only three billion active parameters per token."
+      ],
+      "joke": "",
+      "vc": "Open weights make real-time agent experimentation possible without relying solely on a hosted API.",
+      "url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md",
+      "linkLabel": "OpenBMB",
+      "color": "#2b4e68",
+      "font": "tech"
+    },
+    {
+      "id": "2027-01-01-r1",
+      "section": "f1",
+      "source": "Autosport",
+      "kicker": "New team",
+      "emoji": "🏎️",
+      "stat": "2029",
+      "statLabel": "Perez contract end",
+      "headline": "Perez urges Cadillac to deliver faster Formula One progress",
+      "body": [
+        "Sergio Perez says Cadillac must balance immediate performance with its long-term plans.",
+        "The team is building new facilities in Indiana and developing its own power unit in North Carolina.",
+        "Perez has committed to the team through the end of 2029."
+      ],
+      "joke": "",
+      "vc": "Cadillac must convert major infrastructure investment into competitive results.",
+      "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/",
+      "linkLabel": "Autosport",
+      "color": "#573d42",
+      "font": "impact"
+    }
+  ]
+}

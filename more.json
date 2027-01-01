@@ -1,111 +1,48 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T03:44:53+05:30",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:47:02+05:30",
   "stories": [
     {
-      "id": "2027-01-01-x1",
+      "id": "2027-01-02-x1",
       "section": "world",
       "source": "Al Jazeera",
-      "kicker": "Brazil",
+      "kicker": "Africa",
       "emoji": "🌍",
-      "stat": "5 Jan",
-      "statLabel": "new term begins",
-      "headline": "Lula chooses Jorge Viana for environmental ministry",
+      "stat": "5",
+      "statLabel": "pages in statement",
+      "headline": "Ethiopia urges focus on Sudan peace",
       "body": [
-        "Brazilian President Luiz Inacio Lula da Silva named Jorge Viana as his incoming environment minister.",
-        "Marina Silva, who previously led the ministry, was left out of the next cabinet.",
-        "Environmental groups had advocated for Silva’s return."
+        "Ethiopia’s prime minister accused unspecified external parties of exploiting the Sudan war.",
+        "He published a five-page statement on Ethiopia’s relations with the Arab world on Friday.",
+        "The conflict remains a major regional diplomatic challenge."
       ],
       "joke": "",
-      "vc": "The appointment could influence how Brazil reconciles nature protection with business interests.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet",
+      "vc": "Regional stability is essential for cross-border commerce and humanitarian access.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
       "linkLabel": "Al Jazeera",
       "color": "#204c50",
       "font": "serious"
     },
     {
-      "id": "2027-01-01-x2",
-      "section": "world",
-      "source": "Al Jazeera",
-      "kicker": "US trade",
-      "emoji": "🌍",
-      "stat": "2040s",
-      "statLabel": "restriction horizon",
-      "headline": "US tightens rules on foreign connected vehicle technology",
+      "id": "2027-01-02-x2",
+      "section": "ai",
+      "source": "arXiv",
+      "kicker": "Robotics research",
+      "emoji": "🤖",
+      "stat": "6",
+      "statLabel": "produce categories tested",
+      "headline": "PiVLA studies force-sensitive robot manipulation",
       "body": [
-        "The US president signed the Connected Vehicle Security Act.",
-        "It expands earlier restrictions on vehicles linked to countries including China.",
-        "The law responds to concerns over data and connected vehicle security."
+        "Researchers introduced PiVLA, a vision-language-action policy for controlling physical interaction.",
+        "The work addresses how different grasp forces can crush or drop objects even when motion is correct.",
+        "Its experiments include handling six produce categories."
       ],
       "joke": "",
-      "vc": "Automotive suppliers face a more fragmented regulatory landscape.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
-      "linkLabel": "Al Jazeera",
+      "vc": "Force-aware robotics may make automation more useful for delicate picking tasks.",
+      "url": "https://arxiv.org/abs/2612.49205",
+      "linkLabel": "arXiv",
       "color": "#384f61",
-      "font": "serious"
-    },
-    {
-      "id": "2027-01-01-x3",
-      "section": "money",
-      "source": "TechCrunch",
-      "kicker": "Clean energy",
-      "emoji": "💰",
-      "stat": "250 MW",
-      "statLabel": "Starforge design target",
-      "headline": "New fusion startups pursue lower construction costs",
-      "body": [
-        "TechCrunch describes new companies pursuing commercial fusion energy.",
-        "Starforge aims to design spherical tokamaks for 250 megawatts of electricity.",
-        "It plans to design for manufacturing and maintenance from the outset."
-      ],
-      "joke": "",
-      "vc": "Cost-effective manufacturing remains crucial for commercial fusion viability.",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "linkLabel": "TechCrunch",
-      "color": "#69493c",
-      "font": "finance"
-    },
-    {
-      "id": "2027-01-01-x4",
-      "section": "india",
-      "source": "Inc42",
-      "kicker": "Hyderabad",
-      "emoji": "🇮🇳",
-      "stat": "$309M",
-      "statLabel": "startup investment",
-      "headline": "Hyderabad funding rises against wider startup pressure",
-      "body": [
-        "Hyderabad startups raised $309 million across 48 deals in 2026, according to Inc42.",
-        "They had raised $280 million across 31 deals in 2025.",
-        "The figures suggest greater deal activity in the emerging startup hub."
-      ],
-      "joke": "",
-      "vc": "Growing regional venture ecosystems can attract talent beyond the largest metros.",
-      "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
-      "linkLabel": "Inc42",
-      "color": "#435039",
-      "font": "news"
-    },
-    {
-      "id": "2027-01-01-x5",
-      "section": "india",
-      "source": "Inc42",
-      "kicker": "Electric mobility",
-      "emoji": "🇮🇳",
-      "stat": "-21%",
-      "statLabel": "monthly registrations",
-      "headline": "Electric two-wheeler registrations decline in December",
-      "body": [
-        "India’s electric two-wheeler registrations fell 21% month on month in December.",
-        "TVS Motor remained the market leader.",
-        "Ola Electric dropped to eighth place in the ranking."
-      ],
-      "joke": "",
-      "vc": "Monthly sales can shift quickly as manufacturers compete on price and distribution.",
-      "url": "https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/",
-      "linkLabel": "Inc42",
-      "color": "#633952",
-      "font": "news"
+      "font": "tech"
     }
   ]
 }
